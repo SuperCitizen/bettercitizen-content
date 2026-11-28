@@ -1,0 +1,72 @@
+schema: bettercitizen.assessment/v1
+lesson: the-myth-of-the-informed-voter
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: "In Philip Converse's 1964 analysis of the 1956 American National Election Study and Arthur Lupia's 1994 study of California's 1988 insurance ballot initiatives, what contrast emerges?"
+    choices:
+      - id: a
+        text: "Converse found most voters held stable ideologies, whereas Lupia found voters rarely used group endorsements."
+      - id: b
+        text: "Converse found voters tracked policy details well, whereas Lupia found ballot cues misled uninformed voters."
+      - id: c
+        text: "Converse found few abstract ideologues, whereas Lupia found a single clear cue guided uninformed voters."
+      - id: d
+        text: "Converse found voters held coherent doctrine, whereas Lupia found uninformed voters needed full ballot text."
+    correct_choice_id: c
+    explanation: "Converse (1964) classified only 2.5 percent of 1956 ANES respondents as ideologues and 9 percent as near-ideologues, showing that few citizens organize politics around abstract doctrine. Lupia (1994) showed that low-information voters in California's 1988 insurance elections who knew a visible interest group's endorsement still voted much like well-informed voters. Choices a, b, and d each invert both studies—overstating how ideological or detail-driven 1956 respondents were while claiming Lupia's cue went unused, misled voters, or could not substitute for reading the full ballot text."
+    concepts: [democracy, popular-sovereignty]
+
+  - id: q2
+    kind: multiple-choice
+    text: "Why did Anthony Fowler and Andrew Hall's 2018 study become a benchmark example of scientific self-correction in political psychology?"
+    choices:
+      - id: a
+        text: "They tested fatal shark attacks from 1872 to 2012 and found no systematic electoral penalty against incumbents."
+      - id: b
+        text: "They replicated the 1916 New Jersey shark-attack effect across coastal states and expanded it to local mayors."
+      - id: c
+        text: "They proved that individual voters hold consistent policy ideologies across major domestic economic issues."
+      - id: d
+        text: "They showed that group identity plays no measurable role in how American voters choose presidential candidates."
+    correct_choice_id: a
+    explanation: "Achen and Bartels (2016) used the 1916 New Jersey shark attacks to illustrate 'blind retrospection' against incumbent Woodrow Wilson. Fowler and Hall (2018) examined county-level presidential returns and fatal shark attacks from 1872 to 2012 and found no systematic effect, showing that a vivid headline finding did not survive broader statistical testing. Importantly, that check undercut the shark-attack claim without disproving every part of group-identity voting (d) or reversing Converse's ideology findings (c)."
+    concepts: [representative-democracy]
+
+  - id: q3
+    kind: multiple-choice
+    text: "A regional media outlet runs identical misleading stories for six weeks about a proposed county bridge bond, and almost every resident hears only that framing. According to the lesson, why does collective aggregation fail to rescue the vote here?"
+    choices:
+      - id: a
+        text: "A single county electorate is too small for independent random errors to balance out across opposing voters."
+      - id: b
+        text: "Low local voter turnout leaves too few informed residents to notice real-world bridge costs or project facts."
+      - id: c
+        text: "Collective averaging breaks down whenever fewer than half of local voters hold an abstract political ideology."
+      - id: d
+        text: "Random errors cancel when mistakes are independent, whereas a shared misleading cue pushes errors the same way."
+    correct_choice_id: d
+    explanation: "Page and Shapiro (1992) showed that random, unsystematic individual errors cancel out in aggregate—like independent guesses of an ox's weight. When nearly everyone absorbs the same misleading framing or distorted cue, errors become correlated in one direction, so averaging locks in the distortion instead of washing it away. Choice a misses the real flaw, since even a huge electorate cannot average away correlated error. Choice b blames low turnout, which the scenario never mentions and which does not explain shared directional bias. Choice c misstates aggregation theory, because Page and Shapiro explicitly argued that collective opinion stays coherent without an ideological majority."
+    concepts: [framing, democracy]
+
+  - id: q4
+    kind: multiple-choice
+    text: "A city switches its city council elections from partisan ballots to nonpartisan ballots, removing party labels next to candidates' names while keeping every other rule the same. Drawing on Schattschneider (1960), Lupia (1994), and Kuklinski and Quirk (2000), what is the likeliest effect on low-information voters?"
+    choices:
+      - id: a
+        text: "Low-information voters will study candidates' detailed policy records instead of relying on ballot shortcuts."
+      - id: b
+        text: "Removing a familiar label weakens a key shortcut unless clearer competing signals replace that guidance."
+      - id: c
+        text: "Removing party labels helps low-information voters match the choices of well-informed voters more closely."
+      - id: d
+        text: "Nonpartisan ballots help random individual mistakes cancel out even when voters hear one-sided campaign claims."
+    correct_choice_id: b
+    explanation: "Schattschneider (1960) emphasized that organized partisan competition helps define clear alternatives for busy citizens, while Lupia (1994) and Kuklinski and Quirk (2000) showed that shortcuts work only when the information environment supplies recognizable, competing cues. Stripping away party labels removes a familiar heuristic, so low-information voters have a harder time matching informed choices unless other transparent, rival endorsements replace it (b). Removing a label does not turn busy citizens into policy encyclopedias (a), nor does it improve cue accuracy on its own (c) or shield collective averaging from one-sided, correlated misinformation (d)."
+    concepts: [partisan, representative-democracy]
+
+  - id: q5
+    kind: free-response
+    text: "A friend says: 'Political science proved voters don't even know basic facts, so democracy is basically a coin flip.' Write a one-paragraph reply that uses the evidence from this lesson—including both what supports your friend's worry and what pushes back against it—and explains what a busy citizen can actually do."
+    socratic_seed: "Start by checking whether the learner separates established findings from verdicts. A strong answer concedes the grain of truth in the friend's worry—Converse (1964) found only 2.5 percent ideologues and 9 percent near-ideologues in the 1956 ANES along with unstable non-attitudes, and Lippmann (1922) noted the limits of the 'omnicompetent citizen'—then pushes back with Lupia's (1994) California insurance finding that a recognized interest-group cue lets uninformed voters match informed choices, Page and Shapiro's (1992) fifty years of coherent aggregate opinion, and Fowler and Hall's (2018) 1872 to 2012 check showing Achen and Bartels's (2016) 1916 shark-attack claim did not hold up systematically. Next, press the learner on limits: ask when shortcuts and averages break down (Kuklinski and Quirk 2000; Schattschneider 1960; shared misleading cues or hollowed-out local news) and check that they offer a concrete, non-preachy habit (inspect who funded an endorsement, compare two competing credible guides, separate vivid anecdotes from replicated patterns). Finally, ask which of the three perspectives their reply leaned on most and how the strongest rival perspective would answer back."
+    concepts: [democracy, popular-sovereignty, partisan, framing]

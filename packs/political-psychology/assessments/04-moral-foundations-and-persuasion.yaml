@@ -1,0 +1,83 @@
+schema: bettercitizen.assessment/v1
+lesson: moral-foundations-and-persuasion
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: "What contrast emerged between Kalla and Broockman's 2018 meta-analysis of 49 general-election field experiments and their 2016 and 2020 deep-canvassing studies?"
+    choices:
+      - id: a
+        text: "General-election ads shifted candidate choice for months, while doorstep conversations faded within days."
+      - id: b
+        text: "General-election contact averaged zero persuasion, while ten-minute doorstep talks shifted attitudes for months."
+      - id: c
+        text: "Both general-election ads and ten-minute doorstep talks shifted votes when speakers lectured voters directly."
+      - id: d
+        text: "Neither general-election campaign contact nor doorstep conversations produced durable attitude shifts in voters."
+    correct_choice_id: b
+    concepts:
+      - framing
+      - pluralism
+    explanation: "Across 40 prior and 9 original field experiments (49 total) published in 2018, Kalla and Broockman found a best estimate of zero average persuasive effect for general-election campaign contact and ads. In contrast, their roughly 10-minute non-judgmental deep-canvassing conversations produced attitude shifts lasting at least 3 months in the Miami-Dade trial (2016 Science study, 501 voters) and through final follow-up surveys averaging roughly 4.5 months later across three multi-site trials (published 2020). Choice a reverses the two findings, choice c contradicts the finding that lecturing bounces off while non-judgmental listening works, and choice d ignores the multi-month shifts documented in both deep-canvassing studies."
+
+  - id: q2
+    kind: multiple-choice
+    text: "In a psychology study, participants condemn someone who privately defaces a historic town seal that nobody else will ever see. When asked why it is wrong, they spontaneously invent a story about how the act erodes civic trust and hurts future residents. Which framework directly explains that pattern?"
+    choices:
+      - id: a
+        text: "Moral Foundations Theory, which treats sanctity and authority intuitions as separate from perceived harm."
+      - id: b
+        text: "The reverse-causality view, which argues that partisan ideology shapes later moral-foundation scores."
+      - id: c
+        text: "Deep-canvassing research, which explains attitude shifts through non-judgmental personal perspective-taking."
+      - id: d
+        text: "The Theory of Dyadic Morality, which argues that moral condemnation triggers a search for a harmed party."
+    correct_choice_id: d
+    concepts:
+      - framing
+      - culture-war
+    explanation: "Schein and Gray's Theory of Dyadic Morality (2018) proposes that moral judgment runs on one cognitive template—an intentional agent harming a vulnerable patient—so when a symbolic act feels wrong, a 'dyadic loop' prompts people to infer a harmed party such as future residents or community trust. Choice a reverses the prediction, since Moral Foundations Theory treats sanctity and authority as distinct intuitions rather than harm-driven ones. Choice b refers to Hatemi, Crabtree, and Smith's panel research on political ideology preceding moral-foundation scores, which does not explain inventing harm in a nonpartisan scenario. Choice c describes Broockman and Kalla's interpersonal persuasion mechanism rather than how moral judgment processes symbolic violations."
+
+  - id: q3
+    kind: multiple-choice
+    text: "A city considers relaxing historic-preservation rules so older single-family blocks can add lower-cost apartments. One neighbor argues the change protects families priced out of housing; another argues it weakens inherited neighborhood norms and respect for civic stewardship. How does Moral Foundations Theory interpret this disagreement?"
+    choices:
+      - id: a
+        text: "The neighbors weight different moral foundations, and the theory describes that contrast without ranking either side."
+      - id: b
+        text: "Both neighbors apply the same five weights equally, so better housing data alone should resolve their disagreement."
+      - id: c
+        text: "The dispute shows political identity coming first, since zoning debates cannot involve pre-political moral intuitions."
+      - id: d
+        text: "The supporter relies on loyalty and authority, while the preservationist appeals mainly to care and equal treatment."
+    correct_choice_id: a
+    concepts:
+      - culture-war
+      - pluralism
+    explanation: "Under Graham, Haidt, and Nosek (2009) and Haidt (2012), the housing-access advocate foregrounds care and fairness (protecting priced-out families), while the preservationist foregrounds loyalty, authority, and sanctity (protecting inherited neighborhood norms and civic stewardship). Moral Foundations Theory describes those competing weights without declaring either profile morally superior. Choice b mistakes a clash of moral weights for a purely factual gap, choice c reflects the reverse-causality critique rather than Moral Foundations Theory, and choice d swaps which neighbor draws on which foundations."
+
+  - id: q4
+    kind: multiple-choice
+    text: "How do general-election campaign ads, Pennycook and coauthors' 2021 accuracy prompts, and Broockman and Kalla's deep canvassing compare on the scale-versus-depth tradeoff?"
+    choices:
+      - id: a
+        text: "Deep canvassing reaches millions cheaply, whereas accuracy prompts require trained ten-minute doorstep talks."
+      - id: b
+        text: "Campaign ads shift deep moral values at scale, whereas accuracy prompts and canvassing move almost nobody."
+      - id: c
+        text: "Accuracy prompts scale cheaply to nudge attention, while deep canvassing shifts deep attitudes slowly."
+      - id: d
+        text: "All three tools deliver identical multi-month attitude shifts once partisan cues are removed from messages."
+    correct_choice_id: c
+    concepts:
+      - framing
+      - steel-man
+    explanation: "Pennycook et al. (2021) showed that subtle accuracy prompts scale cheaply across digital platforms to improve the quality of news shared, though they shift attention rather than deep values. Deep canvassing shifted sensitive attitudes through follow-ups of at least 3 to roughly 4.5 months in Broockman and Kalla's published trials, yet requires slow, labor-intensive ten-minute conversations, while general-election campaign contact and ads reach mass audiences widely at high cost yet average zero persuasive effect. Choice a swaps the scale and labor profiles of accuracy prompts and deep canvassing, choice b contradicts the 49-experiment null average for general-election campaign contact, and choice d falsely equates tools with very different reach and durability."
+
+  - id: q5
+    kind: free-response
+    text: "Pick a civic or policy disagreement where both sides know the basic facts yet still talk past each other. First, state the strongest moral case for the side you personally find less convincing, in words its own supporters would recognize—noting either which moral foundations it prioritizes or whom it sees as vulnerable to harm. Second, explain why a ten-minute non-judgmental conversation would work differently on that issue than a partisan ad or online debate."
+    concepts:
+      - steel-man
+      - pluralism
+      - framing
+    socratic_seed: "Check first whether the learner genuinely steel-manned the less-convincing side in language its own supporters would recognize, without smuggling in a caricature, condescending aside, or partisan verdict. A strong answer identifies the concrete moral priority at stake—naming specific Moral Foundations (care, fairness, loyalty, authority, or sanctity, without ranking either profile superior) or whom that side sees as vulnerable to harm under Dyadic Morality—and distinguishes that value conflict from a factual error. Next, grade their persuasion contrast against the field evidence: check that they explain why one-way general-election campaign contact and combative online debates typically stall (existing partisan cues, opposing messages canceling out, and defensive pushback, matching Kalla and Broockman's 2018 zero average across 49 trials) versus how Broockman and Kalla's (2016, 2020) roughly ten-minute doorstep talks work (active, non-judgmental perspective-taking grounded in personal memory, not mere politeness). Finally, invite them to weigh the reach-versus-depth tradeoff alongside accuracy prompts (Pennycook et al. 2021) and note open limits across ideological directions and contested elections."

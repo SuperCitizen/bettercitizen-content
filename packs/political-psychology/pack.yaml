@@ -1,0 +1,17 @@
+schema: bettercitizen.content/v1
+slug: political-psychology
+title: How Citizens Make Up Their Minds
+summary: What political psychology and public-opinion research actually show about how voters reason, why partisanship feels like a team identity, what happens when facts collide with beliefs, and why some conversations change minds while billion-dollar ad campaigns rarely do.
+author: BetterCitizen Editorial
+license: CC-BY-SA-4.0
+version: 1.0.0
+tags: [psychology, public-opinion, polarization, misinformation, persuasion, elections]
+level: intermediate
+official: true
+contested: true
+languages: [en]
+lessons:
+  - 01-the-myth-of-the-informed-voter.mdx
+  - 02-team-sports-and-motivated-reasoning.mdx
+  - 03-misinformation-and-the-backfire-saga.mdx
+  - 04-moral-foundations-and-persuasion.mdx

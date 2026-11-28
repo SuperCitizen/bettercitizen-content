@@ -1,0 +1,65 @@
+schema: bettercitizen.assessment/v1
+lesson: team-sports-and-motivated-reasoning
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: "According to Iyengar and his coauthors' 2019 review of American National Election Studies feeling thermometers, what primarily drove the widening party warmth gap between 1978 and recent decades?"
+    choices:
+      - { id: a, text: "Voters grew much warmer toward their own party while out-party views stayed flat" }
+      - { id: b, text: "Independent voters stopped answering thermometer items on national election surveys" }
+      - { id: c, text: "Out-party ratings plunged sharply while in-party ratings stayed fairly steady" }
+      - { id: d, text: "Ratings of both major parties rose together as turnout grew in presidential contests" }
+    correct_choice_id: c
+    explanation: "The ANES feeling-thermometer gap roughly doubled from about 22 degrees in 1978 to over 40 degrees in recent decades almost entirely because out-party ratings plunged, while ratings of one's own party stayed roughly steady. Choice a reverses that pattern, since in-party warmth barely rose; choice b misattributes a shift in partisans' out-party ratings to nonresponse by independents; and choice d contradicts the sharp drop in out-party warmth."
+    concepts:
+      - partisan
+      - identity-politics
+  - id: q2
+    kind: multiple-choice
+    text: "In Pennycook and Rand's 2019 studies of 3,446 participants, what did higher scores on the Cognitive Reflection Test predict when people evaluated partisan headlines?"
+    choices:
+      - { id: a, text: "Better ability to tell real from fake headlines, even when falsehoods flattered their own side" }
+      - { id: b, text: "Stronger bias toward false headlines that helped their party, matching the gun-control math split" }
+      - { id: c, text: "No difference in accuracy, because partisan loyalty erased any effect of reflective thinking" }
+      - { id: d, text: "Higher trust in most political headlines regardless of whether the story matched their views" }
+    correct_choice_id: a
+    explanation: "Pennycook and Rand (2019) found that higher Cognitive Reflection Test scores predicted better truth discernment even when false headlines flattered the reader's own party, supporting cognitive frugality. Choice b describes the motivated-numeracy pattern from Kahan et al. (2017) rather than Pennycook and Rand's headline results; choice c wrongly claims reflection had no effect; and choice d confuses stronger truth discernment with blanket gullibility."
+    concepts:
+      - bias
+      - framing
+  - id: q3
+    kind: multiple-choice
+    text: "A hospital researcher publishes a clean statistical report on a new vaccine protocol, and a pundit later republishes the exact same table under a partisan headline attacking rival governors. Which pattern would Kahan et al.'s 2017 study lead you to watch for?"
+    choices:
+      - { id: a, text: "High-numeracy readers from both parties quickly converge on the right ratio once the headline turns partisan" }
+      - { id: b, text: "Low-numeracy readers drive most of the partisan split, while skilled readers screen out the political frame" }
+      - { id: c, text: "Readers across skill levels abandon ratio math and guess at random once a political leader is mentioned" }
+      - { id: d, text: "High-numeracy readers split more sharply along party lines once the identical data carry a partisan frame" }
+    correct_choice_id: d
+    explanation: "In Kahan, Peters, Dawson, and Slovic's 2017 experiment with 1,111 U.S. adults, high numeracy improved accuracy on a neutral skin-rash table but widened partisan polarization once the identical numbers were relabeled as a concealed-handgun ban. Choice a describes the neutral-frame pattern rather than the partisan-frame reversal; choice b misses that higher math skill magnified rather than dampened the divide; and choice c misstates the finding as random guessing rather than directional, identity-protective interpretation."
+    concepts:
+      - bias
+      - framing
+      - partisan
+  - id: q4
+    kind: multiple-choice
+    text: "A nonpartisan research center wants its annual civic survey to separate public anger toward national party combatants from how residents feel about ordinary opposing-party voters. Drawing on Druckman and Levendusky (2019), which survey design change best addresses that goal?"
+    choices:
+      - { id: a, text: "Replace the 0-to-100 feeling thermometer with a shorter five-point scale for party ratings" }
+      - { id: b, text: "Ask separate thermometer items naming party elites and ordinary voters from the other party" }
+      - { id: c, text: "Drop party labels from the survey and ask only about cross-party marriage discomfort instead" }
+      - { id: d, text: "Weight the survey sample more heavily toward politically active respondents in both parties" }
+    correct_choice_id: b
+    explanation: "Druckman and Levendusky (2019) showed that generic party labels ('Democrats' or 'Republicans') trigger images of politicians, media figures, and loud activists, whereas specifying ordinary opposing-party voters substantially lowers reported hostility—so asking separate items isolates the two targets. Shortening the scale (a) still leaves the generic party label ambiguous; replacing thermometers with marriage questions (c) switches to a social-distance measure rather than separating elites from voters; and overweighting activists (d) magnifies elite-focused responses instead of distinguishing them from ordinary citizens."
+    concepts:
+      - partisan
+      - echo-chamber
+  - id: q5
+    kind: free-response
+    text: "Imagine you read a striking chart online that appears to prove your own political side right on a contested policy. Drawing on at least two studies from this lesson, explain both why your first reaction could mislead you and what concrete check you would run before sharing it."
+    concepts:
+      - bias
+      - partisan
+      - framing
+      - steel-man
+    socratic_seed: "Start by checking whether the learner accurately grounds their answer in at least two studies from the lesson rather than offering vague promises like 'I'd stay objective.' A strong answer clearly distinguishes two failure modes: cognitive frugality from Pennycook and Rand (2019), where 3,446 participants showed that rushing on gut instinct lets partisan falsehoods slip past reflection, versus motivated numeracy and identity-protective cognition from Kahan et al. (2017), where 1,111 U.S. adults showed that high numeracy can widen partisan splits once identical data carry a politically charged frame. Learners may also cite Green, Palmquist, and Schickler (2002) or Mason (2018) on social sorting. Next, press for a concrete pre-sharing habit—such as Kahan's label-swap check or steel-manning the rival interpretation. If they rely only on slowing down, ask why extra effort can deepen splits on identity-charged charts; if they treat bias as inescapable, ask why reflective thinkers spotted falsehoods better."

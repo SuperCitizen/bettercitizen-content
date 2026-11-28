@@ -1,0 +1,81 @@
+schema: bettercitizen.assessment/v1
+lesson: misinformation-and-the-backfire-saga
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: "A county school board sees a viral rumor claiming a proposed bus-route update eliminates special-education pickups. One board member warns against publishing a factual FAQ, arguing that skeptical parents will react defensively and cling to the rumor even more firmly. What does Wood and Porter's 2019 study of more than 10,100 subjects across 52 political issues suggest?"
+    choices:
+      - id: a
+        text: "Publishing a clear FAQ is likely to provoke widespread defensive backfire among distrustful readers"
+      - id: b
+        text: "Publishing a clear FAQ is likely to improve factual accuracy across partisan groups overall"
+      - id: c
+        text: "Publishing a clear FAQ is likely to help primarily when the rumor involves deliberate deception"
+      - id: d
+        text: "Publishing a clear FAQ is likely to leave beliefs largely unchanged once partisan cues appear"
+    correct_choice_id: b
+    explanation: "Wood and Porter (2019) tested more than 10,100 subjects on 52 political issues across the ideological spectrum and found that clear corrections generally improve factual accuracy across groups rather than triggering broad backfire, ruling out choice a. Choice c is wrong because factual corrections work across both accidental misinformation and deliberate disinformation, and choice d is wrong because respondents across groups did move toward the facts immediately after reading clear corrections, even though long-term durability remains an open question."
+    concepts:
+      - fact-checking
+      - misinformation
+  - id: q2
+    kind: multiple-choice
+    text: "In Allen, Watts, and Rand's 2024 Science study of early-2021 Facebook data, why did unflagged, factually accurate vaccine-skeptical stories have roughly 46 times the estimated cumulative downward effect on vaccination intent of flagged falsehoods?"
+    choices:
+      - id: a
+        text: "Because fact-check labels immediately caused most Facebook users to dismiss flagged falsehoods"
+      - id: b
+        text: "Because each individual view of an unflagged true story was more persuasive than a flagged lie"
+      - id: c
+        text: "Because platform moderation removed most false vaccine posts before ordinary users saw them"
+      - id: d
+        text: "Because unflagged stories reached far larger audiences, outweighing lies' higher per-view effect"
+    correct_choice_id: d
+    explanation: "Flagged falsehoods actually had a larger persuasive effect per view, which rules out choice b, and users still encountered flagged posts on the platform rather than moderation removing them beforehand, ruling out choice c. Nor did fact-check labels render flagged falsehoods inert, ruling out choice a. Multiplying reach by per-view potency showed that unflagged, factually accurate skeptical stories reached vastly larger audiences, producing roughly 46 times the estimated cumulative downward effect on vaccination intent."
+    concepts:
+      - framing
+      - misinformation
+  - id: q3
+    kind: multiple-choice
+    text: "A neighborhood group shares a fabricated claim about a school budget five times before anyone posts a rebuttal. Based on Hasher, Goldstein, and Toppino (1977) and Pennycook, Cannon, and Rand (2018), what makes that repetition risky?"
+    choices:
+      - id: a
+        text: "Prior exposure increases processing fluency, making repeated claims feel more accurate later"
+      - id: b
+        text: "Prior exposure boosts perceived accuracy mostly when the headline aligns with a reader's party"
+      - id: c
+        text: "Prior exposure loses its familiarity boost once a platform adds a disputed warning label"
+      - id: d
+        text: "Prior exposure persuades readers mainly by signaling that a claim is deliberate disinformation"
+    correct_choice_id: a
+    explanation: "Hasher, Goldstein, and Toppino (1977) showed that repetition increases processing fluency, which the mind quietly treats as a cue for accuracy. Pennycook, Cannon, and Rand (2018) found that even a single prior exposure raised perceived accuracy of fake political headlines regardless of partisan alignment—ruling out choice b—and even when a disputed warning tag appeared—ruling out choice c. Choice d is wrong because the fluency shortcut operates below conscious awareness rather than by evaluating whether an author intended to deceive."
+    concepts:
+      - misinformation
+      - source-criticism
+  - id: q4
+    kind: multiple-choice
+    text: "Which statement best combines Guess, Nyhan, and Reifler's 2020 web-tracking findings with Pennycook and coauthors' 2021 Nature accuracy-prompt experiments?"
+    choices:
+      - id: a
+        text: "Most Americans visited fake-news sites daily in 2016, making strict bans the main remedy"
+      - id: b
+        text: "Untrustworthy traffic was evenly spread across voters, while nudges failed outside lab trials"
+      - id: c
+        text: "Untrustworthy traffic was concentrated in 2016, while attention nudges improved sharing quality"
+      - id: d
+        text: "Fact-checks reached most heavy fake-news users, leaving accuracy prompts largely redundant"
+    correct_choice_id: c
+    explanation: "Guess, Nyhan, and Reifler (2020) found that roughly 1 in 4 Americans visited an untrustworthy website from October 7 to November 14, 2016, with nearly 60 percent of visits concentrated in the top 10 percent with the most conservative online news diets—an empirical snapshot of the autumn 2016 web ecosystem rather than a trait unique to one ideology. That concentration and narrower overall reach rule out choices a and b, while low fact-check reach among heavy untrustworthy-site users rules out choice d. Pennycook and coauthors (2021) showed in both survey and Twitter field experiments that brief accuracy prompts measurably improve sharing quality, also ruling out choice b."
+    concepts:
+      - fact-checking
+      - disinformation
+      - source-criticism
+  - id: q5
+    kind: free-response
+    text: "A local nonpartisan civic newsletter asks how it should handle a misleading rumor about city housing funds—and whether fact-checking outright lies or highlighting missing context in technically accurate headlines matters more. Using evidence from this lesson, outline your advice and identify which of the three scholarly perspectives you find strongest and what evidence would change your mind."
+    concepts:
+      - fact-checking
+      - misinformation
+      - framing
+      - source-criticism
+    socratic_seed: "Evaluate both halves of the response against concrete criteria. For the newsletter advice, a strong answer combines Wood and Porter (2019)—issuing a clear factual correction rather than staying silent—with Hasher, Goldstein, and Toppino (1977) and Pennycook, Cannon, and Rand (2018)—leading with verified facts so headlines do not amplify the rumor via the illusory-truth effect—and weighs reach versus per-view potency from Allen, Watts, and Rand (2024) alongside accuracy prompts from Pennycook et al. (2021) when explaining why missing context in technically accurate stories also needs attention. Follow up by asking how the newsletter can address misleading framing without overstepping into partisan gatekeeping. For the scholarly-judgment half, require the learner to name one of the three perspectives, ground it in specific lesson evidence, identify a serious limit of that view, and state a concrete empirical finding that would pull them toward another perspective. Probe any missing criterion before confirming mastery."
