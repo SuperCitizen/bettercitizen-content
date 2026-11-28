@@ -1,0 +1,72 @@
+schema: bettercitizen.assessment/v1
+lesson: who-wins-and-who-serves
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: "A representative's district office helps a local bakery untangle a delayed federal small-business disaster loan and announces a federal grant for a rural water-treatment plant. Under David Mayhew's framework, which concept best explains this work?"
+    choices:
+      - id: a
+        text: "Advertising, because the representative builds local familiarity without referencing specific federal actions or benefits"
+      - id: b
+        text: "Position taking, because the representative puts a recorded ideological stance in front of partisan primary voters"
+      - id: c
+        text: "Credit claiming, because the representative points to concrete federal benefits delivered directly to constituents"
+      - id: d
+        text: "Name recognition alone, because credit claiming covers only enacted national statutes rather than agency casework"
+    correct_choice_id: c
+    explanation: "Mayhew defines credit claiming as convincing voters that a member personally generated concrete, localized benefits—which explicitly includes both individual constituent casework (like resolving a stalled disaster loan) and targeted federal grants or pork-barrel projects (ruling out d). Advertising (a) builds a familiar image with little specific action or issue content, and position taking (b) earns value from a public statement or vote itself rather than a delivered benefit."
+    concepts: [incumbency, pork-barrel]
+
+  - id: q2
+    kind: multiple-choice
+    text: "Senate incumbent reelection rates have fluctuated widely across election cycles—from 75 percent in 1986 to 100 percent in 2022—while House reelection rates have rarely dropped below 85 percent. Which structural difference best explains that wider swing?"
+    choices:
+      - id: a
+        text: "Senators run statewide against stronger, better-funded challengers and absorb national political swings more directly"
+      - id: b
+        text: "Senators serve six-year terms, leaving them less reliant on hometown constituent casework and local district outreach"
+      - id: c
+        text: "Senators face partisan primary challenges in gerrymandered single-party districts more often than House incumbents"
+      - id: d
+        text: "Senators average six years older than House members, so higher voluntary retirements lower their reelection percentages"
+    correct_choice_id: a
+    explanation: "Because senators represent entire states rather than partisan-leaning or gerrymandered districts, their races attract stronger, better-funded challengers and react more sharply to shifts in the national mood. Six-year terms slow turnover rather than eliminating constituent service (b), single-party gerrymandered districts shift real competition to primaries primarily in the House rather than statewide Senate seats (c), and reelection rates count only incumbents who seek reelection, so voluntary retirements do not lower the percentage (d)."
+    concepts: [incumbency, gerrymandering, campaign-finance]
+
+  - id: q3
+    kind: multiple-choice
+    text: "At the start of the 119th Congress (2025–2026), the average senator was 63.9 years old compared with 57.9 in the House, and women made up roughly 28 percent of voting members. What best explains why congressional demographics shift gradually?"
+    choices:
+      - id: a
+        text: "High institutional approval of Congress leads voters to reelect familiar members instead of backing newcomers"
+      - id: b
+        text: "House seats face voters less frequently than Senate seats, leaving fewer chances for new candidates to enter"
+      - id: c
+        text: "Few newcomers from underrepresented groups seek open seats, even though sitting incumbents lose at high rates"
+      - id: d
+        text: "High incumbent retention, higher Senate age floors, six-year terms, and steep fundraising networks slow turnover"
+    correct_choice_id: d
+    explanation: "Slow demographic turnover flows from institutional and electoral structure: sitting members rarely lose, senators face a higher constitutional age minimum (30 vs. 25), six-year terms slow turnover, and statewide campaigns reward established fundraising networks. Institutional approval of Congress actually sits near historic lows rather than highs (a), House members face voters every two years—more often than senators' six-year terms (b)—and the CRS profile shows that even as newcomer classes diversify, high incumbent retention keeps overall change gradual (c)."
+    concepts: [incumbency, campaign-finance]
+
+  - id: q4
+    kind: multiple-choice
+    text: "Suppose a state legislature passes a statute barring any candidate from appearing on the federal ballot after twelve years in the U.S. House. Under U.S. Term Limits, Inc. v. Thornton (1995), how would federal courts treat that law?"
+    choices:
+      - id: a
+        text: "Uphold it as a valid exercise of state election authority because the law restricts ballot access rather than eligibility"
+      - id: b
+        text: "Strike it down because Article I sets exclusive qualifications and states cannot add congressional term limits"
+      - id: c
+        text: "Uphold it for House races specifically because Article I gives states broader control over two-year elections"
+      - id: d
+        text: "Pause enforcement until Congress votes by simple majority to approve or reject the state's added qualification"
+    correct_choice_id: b
+    explanation: "In Thornton (1995), a 5–4 Supreme Court majority led by Justice Stevens held that Article I, Sections 2 and 3 list fixed, exclusive qualifications (age, citizenship, and residency), so states cannot impose congressional term limits—whether framed directly or as ballot-access bans like Arkansas's Amendment 73 (ruling out a). The holding applies equally to both chambers (c), and because the restriction is constitutional, ordinary congressional legislation cannot authorize state-imposed limits (d); only a constitutional amendment can."
+    concepts: [incumbency]
+
+  - id: q5
+    kind: free-response
+    text: "Because U.S. Term Limits, Inc. v. Thornton (1995) barred state-level caps, any congressional term limit would require a constitutional amendment. Should the United States adopt a constitutional amendment limiting how many terms members of Congress may serve? Make the strongest case for the side you disagree with first, then make your own case."
+    socratic_seed: "Begin by pressing the learner to steel-man the side they disagree with before defending their own view. If they favor term limits, ask who fills the institutional vacuum when seasoned committee leaders rotate out—specifically probing whether power shifts to ordinary citizens or to unelected congressional staff, professional lobbyists, and career executive-branch officials, and why regular elections at the ballot box are not already a working term limit. If they oppose term limits, confront them with the 2024 House reelection rate of roughly 95 to 96 percent alongside near-historic-low institutional approval: ask how first-time challengers can realistically overcome incumbent fundraising, constituent casework, and safe partisan districts without mandatory rotation. Encourage the learner to name the exact trade-off they accept—weighing institutional expertise and voter choice against democratic renewal—rather than treating either side's cost as zero."
+    concepts: [incumbency, lobbyist, primary-election]

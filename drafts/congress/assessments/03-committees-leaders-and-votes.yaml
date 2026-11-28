@@ -1,0 +1,72 @@
+schema: bettercitizen.assessment/v1
+lesson: committees-leaders-and-votes
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: "The House passes a disaster-aid bill with one funding formula, and the Senate passes a different version of the same bill. Which panel reconciles both versions into identical text for final passage?"
+    choices:
+      - id: a
+        text: "The House Rules Committee, which writes a special floor rule combining both bills"
+      - id: b
+        text: "A permanent standing committee, which holds a new markup to adopt one chamber's text"
+      - id: c
+        text: "A temporary conference committee with members from both chambers reconciling the text"
+      - id: d
+        text: "A joint committee that oversees shared operations and substitutes its own final draft"
+    correct_choice_id: c
+    explanation: "When the House and Senate pass differing versions of the same bill, both chambers appoint a temporary conference committee (c) to reconcile the two drafts into identical text. The House Rules Committee (a) sets debate time and amendment terms for House floor bills rather than merging Senate text, standing committees (b) run hearings and markup inside a single chamber, and joint committees (d) seat members of both chambers to study issues or oversee operations without normally reporting legislation."
+    concepts: [legislative-branch, conference-committee]
+
+  - id: q2
+    kind: multiple-choice
+    text: "How does the institutional source of the Senate Majority Leader's floor agenda power differ from that of the Speaker of the House?"
+    choices:
+      - id: a
+        text: "The Speaker is named in Article I, Section 2; the Senate Majority Leader rests on the 1937 Garner precedent"
+      - id: b
+        text: "The Senate Majority Leader is named in Article I, Section 3; the Speaker rests on a twentieth-century House rule"
+      - id: c
+        text: "Both leaders are established in Article I, Section 2; each chamber's Rules Committee sets their floor schedules"
+      - id: d
+        text: "Neither leader appears in the Constitution; both rely on unanimous consent agreements to schedule major floor votes"
+    correct_choice_id: a
+    explanation: "Article I, Section 2 explicitly provides that the House shall choose its Speaker, whereas Article I, Section 3 names the Vice President and President pro tempore for the Senate. The Senate Majority Leader is absent from the Constitution and draws key floor leverage from Vice President John Nance Garner's August 13, 1937 precedent granting preferential right of first recognition. That rules out (b), (c), and (d): the Senate has no Rules Committee equivalent (c), and the House relies on the Rules Committee rather than unanimous consent agreements to schedule major bills (d)."
+    concepts: [legislative-branch, caucus-legislative]
+
+  - id: q3
+    kind: multiple-choice
+    text: "A narrow House majority refuses to schedule a bipartisan energy bill that splits its own caucus, while bringing up a partisan tax bill certain to fail in the Senate. Which pair of frameworks best explains those two choices?"
+    choices:
+      - id: a
+        text: "The trustee voting model for blocking the energy bill, and the delegate model for the tax bill"
+      - id: b
+        text: "Positive agenda control for blocking the energy bill, and subcommittee markup rules for the tax bill"
+      - id: c
+        text: "The 1937 Garner precedent for blocking the energy bill, and conference committees for the tax bill"
+      - id: d
+        text: "Negative agenda control for blocking the energy bill, and the perpetual campaign for the tax bill"
+    correct_choice_id: d
+    explanation: "In Setting the Agenda (2005), Cox and McCubbins explain that majority leaders use negative agenda control to keep party-dividing bills off the floor so their caucus is not rolled. In Insecure Majorities (2016), Frances Lee argues that razor-thin margins drive a perpetual campaign of messaging votes drafted for electoral contrast rather than Senate passage. Burke's trustee and delegate models (a) describe individual member voting rather than floor scheduling. In (b), positive agenda control is about passing bills rather than blocking them, and subcommittee markup edits bills in committee rather than explaining messaging votes. In (c), the 1937 Garner precedent governs Senate floor recognition rather than House blocking, and conference committees reconcile bills both chambers have already passed."
+    concepts: [partisan, caucus-legislative]
+
+  - id: q4
+    kind: multiple-choice
+    text: "District polling shows strong constituent backing for a new federal rail subsidy, yet after studying the budget numbers a representative concludes its long-term costs outweigh the local benefits and votes no. Which representational model best fits that vote?"
+    choices:
+      - id: a
+        text: "The delegate model, because the representative reviewed district polling before casting a floor vote"
+      - id: b
+        text: "The trustee model, because the representative chose independent judgment over local preference"
+      - id: c
+        text: "The party-cue model, because the representative followed caucus spending discipline over district polling"
+      - id: d
+        text: "The politico model, because the representative waited for a high-visibility vote before deciding"
+    correct_choice_id: b
+    explanation: "In his 1774 Speech to the Electors of Bristol, Edmund Burke articulated the trustee model: a lawmaker owes constituents mature judgment and conscience rather than automatic obedience to local preferences. A delegate (a) would have voted with the district's stated preference despite personal doubts, party cues (c) are a practical influence from whips and caucus strategy rather than a representational model and no caucus pressure appears in this scenario, and a politico (d) leans toward the delegate role on high-visibility constituent issues rather than defying clear local demand."
+    concepts: [representative-democracy, appropriations]
+
+  - id: q5
+    kind: free-response
+    text: "Congress faces a lasting trade-off between strong party agenda discipline and decentralized member independence. Make the strongest case you can for the side you find less convincing first, then make the case for the side you favor, grounding both in how committees and leaders actually operate."
+    socratic_seed: "Begin by checking whether the learner gave the less-favored side its sharpest institutional argument before rebutting it. If they favor decentralized member independence, press them with Cox and McCubbins's logic: without strong party agenda discipline, how can voters tell which party deserves credit or blame for Congress's record, and how do 435 House members avoid gridlock or chaotic floor amendments? If they favor strong party discipline, press them with Frances Lee's perpetual-campaign warning and the steep 218-signature discharge hurdle: when leaders keep bipartisan bills off the floor to protect caucus unity, what happens to local constituent representation and serious committee markup? Invite them to weigh whether the House and Senate deliberately strike different balances through the Rules Committee versus unanimous consent, and ask what trade-off any reform would leave intact."
+    concepts: [legislative-branch, partisan, representative-democracy]

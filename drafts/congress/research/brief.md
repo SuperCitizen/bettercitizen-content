@@ -1,0 +1,38 @@
+# Writer brief: Expanding Congress (`drafts/congress/`, Lessons 2 and 3)
+
+Compiled November 27, 2026 under the Pack Factory workflow (`docs/pack-factory/`) and benchmarked against `docs/benchmarks/crash-course.md` (Foundations Track #1: finishing the `congress` pack whose Lesson 1 ends with *"Next in this pack: who actually wins House and Senate seats, and why incumbents so rarely lose."*).
+
+## Pack context
+
+- **Existing Lesson 1:** `packs/congress/lessons/01-two-chambers.mdx` (`Why does Congress have two chambers?`), `level: intro`, `reading_level: 3`, `contested: false`.
+- **Target register:** Same Crash-Course-benchmarked foundations voice as `01-two-chambers.mdx` — question-led title, crisp cold open, concrete-before-abstract, comparison table or visual `<DataBars>` / `<Flow>`, near-miss `<QuickCheck>`, steel-manned closing debate (even though `contested: false`, present live institutional debates symmetrically with no verdict!), and forward pointer.
+- **Length targets (`level: intro`, reading level 3, Lesson Spec v1.1.0):**
+  - Reading version: **1,500 to 1,950 words of prose** (strictly inside the `1,400 to 2,000` intro band!).
+  - Listening version: **1,900 to 2,400 spoken words** (inside `1,800 to 2,800`), average sentence ≤ 15.5 words, 3 to 5 `##` sections, 5 to 7 standalone key lines (≤ 14 words), 3 think-pauses, at least 1 recall prompt (`"Earlier in this lecture..."`), gather, ≥ 12 silences/1,000 words, zero TTS markup (`*`, `U.S.`, em-dash asides).
+  - Assessment: 5 questions (4 MCQs with varied `correct_choice_id` across `a/b/c/d`, equalized choice character lengths, zero absolute-word giveaways, zero duplicates of in-lesson checks + 1 closing free response with a concrete ~130-word `socratic_seed`).
+  - Video: 4 to 5 scenes, 220 to 360 spoken words, 3 to 4 key lines (≤ 14 words), 6 to 8 points (≤ 8 words), 2 `[check qN]` stops placed strictly AFTER the video teaches the tested authors/mechanisms.
+
+## Lesson map
+
+### Lesson 2: `02-who-wins-and-who-serves.mdx` (slug: `who-wins-and-who-serves`)
+- **Title:** `Who wins Congress—and why do incumbents rarely lose?`
+- **Cold open:** The classic American paradox — public approval of Congress routinely sits near historic lows, yet in the 2024 general election roughly 95 to 96 percent of U.S. House incumbents who ran again won reelection (and overall House incumbency rates have rarely dipped below 85 percent for decades). How can voters dislike the institution and keep sending the same people back?
+- **Core material:**
+  1. **The incumbency advantage:** David Mayhew's *Congress: The Electoral Connection* (1974) — members as "single-minded seekers of reelection" through **advertising**, **credit claiming** (casework and federal grants/pork), and **position taking**; Richard Fenno's *Home Style* (1978) — the four concentric circles of a constituency (geographic, reelection, primary, personal) and why voters judge local trust differently from national Congress; structural advantages (name recognition, constituent service, fundraising edge, partisan sorting and safe districts — pointing to *Gerrymandering* and *Primaries and Caucuses* in plain words).
+  2. **Who actually serves (119th Congress, 2025–2026):** CRS profile — average age 57.9 in the House and 63.9 in the Senate; 155 women total (129 House including 4 Delegates, 26 Senate — roughly 28 percent of voting members); 66 African American members (61 House including 2 Delegates, 5 Senate); 56 Hispanic or Latino members (50 House including 2 Delegates and Resident Commissioner, 6 Senate); military veterans roughly 15 percent (gradual multi-year decline). Include a `<DataBars>` visual figure comparing House vs. Senate average age or incumbency figures cleanly.
+  3. **The live debate over term limits:** *U.S. Term Limits, Inc. v. Thornton* (1995, 5–4, Justice Stevens for the majority vs. Justice Thomas in dissent — Arkansas Amendment 73 and 23 states' restrictions struck down; only a constitutional amendment can add term limits). Steel-man both the case for congressional term limits (breaking entrenchment, reducing careerism, opening seats) and the case against (losing legislative expertise, shifting power to unelected staff, lobbyists, and the executive branch, restricting voters' right to reelect representatives they trust).
+- **Handoff:** Winning a seat gets a member into the Capitol; Lesson 3 asks what happens once the gavel falls — how committees, party leaders, and individual lawmakers actually decide which bills live or die.
+
+### Lesson 3: `03-committees-leaders-and-votes.mdx` (slug: `committees-leaders-and-votes`)
+- **Title:** `How do committees, leaders, and members actually decide?`
+- **Cold open:** Every Congress, thousands of bills are introduced, yet only a small fraction ever reach the floor for a vote. The Constitution spends paragraphs on elections and vetoes, yet says almost nothing about the two engines that actually run the Capitol: **committees** and **party leaders**.
+- **Core material:**
+  1. **Committees as gatekeepers and workshops:** 20 standing committees in the House and 16 in the Senate (plus select, joint, and conference committees); subcommittees, hearings, and markup; the House Rules Committee setting floor debate and amendment rules; the **discharge petition** (218 House signatures — an absolute majority — required to pry a bill out of committee over leadership objections). Include a clean `<Flow>` or `<Panels>` visual figure comparing how bills move through House vs. Senate leadership and committees.
+  2. **Party leadership and agenda control:** Speaker of the House (Article I, Section 2 — elected by the House, controls floor schedule and committee leverage); House Majority/Minority Leaders and Whips; the **Senate Majority Leader** (nowhere in the Constitution — built on custom and the August 13, 1937 precedent announced by Vice President John Nance Garner granting preferential **right of first recognition**); Gary Cox & Mathew McCubbins's *Setting the Agenda* (2005) procedural cartel theory (negative agenda control — keeping party-dividing bills off the floor); Frances Lee's *Insecure Majorities* (2016) on razor-thin chamber parity creating a "perpetual campaign" of messaging votes.
+  3. **How individual members decide how to vote:** Edmund Burke's 1774 *Speech to the Electors of Bristol* — **trustee** (independent judgment) versus **delegate** (constituents' instructions) versus **politico** (blending both depending on visibility and stakes), weighed alongside party loyalty, committee expertise, and constituent feedback.
+- **Handoff:** Closes the three-lesson Congress pack by naming the unsettled tension between strong party discipline (clear accountability to voters) and decentralized member independence (local responsiveness and bipartisan compromise), pointing to *How a bill becomes law*, *The administrative state*, and *Three branches* in plain words.
+
+## Verified cross-reference slugs (checked on disk)
+
+Use 4 to 7 verified `[[term:...]]` links per lesson (first meaningful mention only), and `concepts:` from this verified list:
+`advice-and-consent`, `appropriations`, `bicameral`, `campaign-finance`, `caucus-legislative`, `checks-and-balances`, `cloture`, `conference-committee`, `continuing-resolution`, `earmark`, `federalism`, `filibuster`, `gerrymandering`, `impeachment`, `incumbency`, `legislative-branch`, `lobbyist`, `midterm-elections`, `omnibus-bill`, `partisan`, `pork-barrel`, `primary-election`, `quorum`, `reconciliation`, `redistricting`, `representative-democracy`, `separation-of-powers`, `supermajority`, `veto-power`, `voter-turnout`.
