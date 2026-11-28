@@ -1,10 +1,18 @@
 {
   "$comment": "Generated from bettercitizen.ai (src/lib/lesson-spec). Do not edit by hand: change the spec there and run `pnpm lesson-spec:write`.",
   "id": "bettercitizen.lesson-spec",
-  "version": "1.0.1",
-  "updated": "2026-11-24",
+  "version": "1.1.0",
+  "updated": "2026-11-27",
   "summary": "How to write a Better Citizen lesson: three files (a reading version in MDX, a listening version for the narrator, and an assessment), the parts each needs in order, length and cadence targets, recall and challenge checks, and the sourcing and neutrality rules. Read it before writing or editing a lesson; validate_lesson checks a draft against it.",
   "changelog": [
+    {
+      "version": "1.1.0",
+      "date": "2026-11-27",
+      "changes": [
+        "validate_lesson now rejects banned quote-aggregator and user-edited quote URLs in lesson sources: (sourcing.aggregators, matching bettercitizen-content/meta/banned-sources.yaml).",
+        "validate_lesson now warns when an assessment multiple-choice answer is markedly longer than every distractor, or when the correct answer is strictly the longest choice in every question of a three-or-more-question assessment (checks.assessment-distractors)."
+      ]
+    },
     {
       "version": "1.0.1",
       "date": "2026-11-24",
@@ -313,7 +321,8 @@
         },
         {
           "id": "checks.assessment-distractors",
-          "text": "Distractors are plausible near misses (the classic confusions), never jokes. At least one question requires transfer to a new scenario."
+          "text": "Distractors are plausible near misses (the classic confusions), never jokes, and match the right answer in length so the test cannot be gamed by picking the longest option. At least one question requires transfer to a new scenario.",
+          "checked": "warning"
         }
       ]
     },
@@ -480,7 +489,8 @@
         },
         {
           "id": "sourcing.aggregators",
-          "text": "Never cite a quote aggregator (BrainyQuote, Goodreads quote pages and the rest of bettercitizen-content’s meta/banned-sources.yaml)."
+          "text": "Never cite a quote aggregator (BrainyQuote, Goodreads quote pages and the rest of bettercitizen-content’s meta/banned-sources.yaml).",
+          "checked": "error"
         },
         {
           "id": "sourcing.facts-vs-interpretation",

@@ -1,10 +1,10 @@
-# Better Citizen lesson spec, version 1.0.1
+# Better Citizen lesson spec, version 1.1.0
 
 <!-- Generated from bettercitizen.ai (src/lib/lesson-spec). Do not edit by hand: change the spec there and run `pnpm lesson-spec:write`. -->
 
 How to write a Better Citizen lesson: three files (a reading version in MDX, a listening version for the narrator, and an assessment), the parts each needs in order, length and cadence targets, recall and challenge checks, and the sourcing and neutrality rules. Read it before writing or editing a lesson; validate_lesson checks a draft against it.
 
-Spec `bettercitizen.lesson-spec` 1.0.1, updated 2026-11-24. The current version is always at `/api/v1/lesson-spec` on bettercitizen.ai and from the MCP tool `get_lesson_spec`. Rule ids in bold are what `validate_lesson` cites; a rule marked *validator* is checked automatically, and the rest are for the author and the editor.
+Spec `bettercitizen.lesson-spec` 1.1.0, updated 2026-11-27. The current version is always at `/api/v1/lesson-spec` on bettercitizen.ai and from the MCP tool `get_lesson_spec`. Rule ids in bold are what `validate_lesson` cites; a rule marked *validator* is checked automatically, and the rest are for the author and the editor.
 
 ## How a lesson gets written
 
@@ -188,7 +188,7 @@ A reader practises with checks in the page; a listener practises with think-paus
 - **`checks.never-ask-to-act`** A lecture never asks the listener to do, write, click or say anything. “Take a moment.” “Think it through.”
 - **`checks.assessment-count`** An assessment has 3 to 5 questions, mostly multiple choice, closing with one free response that carries a socratic_seed. *(validator: warning)*
 - **`checks.assessment-explanations`** Every multiple-choice question carries an explanation that teaches the distinction, and its correct_choice_id names one of its choices. *(validator: error)*
-- **`checks.assessment-distractors`** Distractors are plausible near misses (the classic confusions), never jokes. At least one question requires transfer to a new scenario.
+- **`checks.assessment-distractors`** Distractors are plausible near misses (the classic confusions), never jokes, and match the right answer in length so the test cannot be gamed by picking the longest option. At least one question requires transfer to a new scenario. *(validator: warning)*
 
 ## The listening version
 
@@ -230,7 +230,7 @@ The lesson rewritten for the ear: a different text that teaches the same lesson.
 - **`sourcing.dated`** Every number carries a date: “as of mid-2026”, “in 2024”. A source citation names its date. *(validator: warning)*
 - **`sourcing.figures`** Every plotted value is a claim and is sourced like one.
 - **`sourcing.quotations`** Quotations are exact and attributed (speaker, work, year). Paraphrase when the exact wording cannot be confirmed.
-- **`sourcing.aggregators`** Never cite a quote aggregator (BrainyQuote, Goodreads quote pages and the rest of bettercitizen-content’s meta/banned-sources.yaml).
+- **`sourcing.aggregators`** Never cite a quote aggregator (BrainyQuote, Goodreads quote pages and the rest of bettercitizen-content’s meta/banned-sources.yaml). *(validator: error)*
 - **`sourcing.facts-vs-interpretation`** Separate what is well established from what is an interpretation. State settled findings as findings, with their source; attribute interpretations to the people and schools that hold them.
 
 ## Neutrality
@@ -371,6 +371,11 @@ questions:
 ````
 
 ## Changelog
+
+### 1.1.0 (2026-11-27)
+
+- validate_lesson now rejects banned quote-aggregator and user-edited quote URLs in lesson sources: (sourcing.aggregators, matching bettercitizen-content/meta/banned-sources.yaml).
+- validate_lesson now warns when an assessment multiple-choice answer is markedly longer than every distractor, or when the correct answer is strictly the longest choice in every question of a three-or-more-question assessment (checks.assessment-distractors).
 
 ### 1.0.1 (2026-11-24)
 
