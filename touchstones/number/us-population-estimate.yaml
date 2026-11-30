@@ -1,0 +1,30 @@
+slug: us-population-estimate
+kind: number
+line: "The Census Bureau's Vintage 2025 estimates put the U.S. population at 341,784,857 on July 1, 2025."
+explanation: >
+  Between censuses, the Census Bureau estimates the population every year,
+  and each new release, called a vintage, revises the years before it. A
+  population figure is therefore only complete with its vintage: this one
+  comes from Vintage 2025, released in January 2026, which put the year's
+  growth at about 0.5%, half the year before, mostly because net
+  international migration fell by more than half. The same release revised
+  July 2024 down to 340,003,797. These estimates matter between censuses
+  because federal funding formulas use them; dividing House seats still
+  waits for the next census.
+value: "341,784,857"
+unit: people
+subject: U.S. resident population estimate (Vintage 2025)
+covers: July 1, 2025
+published: 2026-01-27
+recheck_by: 2027-01-31
+series_id: "Census Bureau Population Estimates Program, Vintage 2025 (NST-EST2025-ALLDATA, POPESTIMATE2025)"
+tolerance: measured
+sources:
+  - type: website
+    citation: "U.S. Census Bureau — \"U.S. Population Growth Slows Due to Historic Decline in Net International Migration,\" Vintage 2025 national population estimates press release (January 27, 2026)"
+    url: https://www.census.gov/newsroom/press-releases/2026/population-growth-slows.html
+  - type: website
+    citation: "U.S. Census Bureau — NST-EST2025-ALLDATA, national and state population estimates, 2020–2025 (dataset)"
+    url: https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/totals/NST-EST2025-ALLDATA.csv
+tags: [census, population]
+level: intermediate
