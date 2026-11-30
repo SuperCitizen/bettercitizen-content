@@ -1,0 +1,21 @@
+slug: contingent-election-one-vote-per-state
+kind: fact
+line: "When no candidate wins a majority of electoral votes, the House picks the President and each state delegation casts a single vote."
+explanation: >
+  This is the Twelfth Amendment's fallback, and the detail people miss is the
+  counting rule: not 435 members voting as individuals but 50 delegations,
+  one vote each, with a majority of the states (26) needed to win. Wyoming's
+  lone representative weighs as much as California's whole delegation. The
+  House has decided a presidency this way once, in 1825, choosing John Quincy
+  Adams over Andrew Jackson, who had led in electoral votes.
+claim: Votes each state delegation casts when the House chooses the President
+value: "1"
+sources:
+  - type: website
+    citation: "National Archives — The Constitution: Amendments 11–27, Amendment XII (ratified June 15, 1804)"
+    url: https://www.archives.gov/founding-docs/amendments-11-27
+related:
+  - { type: term, slug: electoral-college }
+  - { type: lesson, slug: how-its-played-out }
+tags: [elections, electoral-college, amendments]
+level: intermediate

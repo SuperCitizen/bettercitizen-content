@@ -1,0 +1,22 @@
+slug: amendment-ratification-three-fourths
+kind: fact
+line: "Amending the U.S. Constitution requires ratification by three-fourths of the states."
+explanation: >
+  Article V sets two gates: proposal (two-thirds of both chambers, or a
+  convention sought by two-thirds of the states) and ratification
+  (three-fourths of the states, which is 38 of 50 today). The second gate is
+  why thousands of amendments have been proposed and twenty-seven have made
+  it: a supermajority that wide is one of the hardest thresholds in American
+  law.
+claim: Share of the states needed to ratify a constitutional amendment
+value: Three-fourths
+sources:
+  - type: website
+    citation: "National Archives — The Constitution of the United States, Article V (transcript)"
+    url: https://www.archives.gov/founding-docs/constitution-transcript
+related:
+  - { type: term, slug: amendment }
+  - { type: term, slug: ratification }
+  - { type: lesson, slug: amending-the-constitution }
+tags: [constitution, amendments]
+level: foundational

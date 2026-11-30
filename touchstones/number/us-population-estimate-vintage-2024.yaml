@@ -1,0 +1,28 @@
+slug: us-population-estimate-vintage-2024
+kind: number
+line: "The Census Bureau's Vintage 2024 estimates put the U.S. population at 340,110,988 on July 1, 2024."
+explanation: >
+  Between censuses, the Census Bureau estimates the population every year,
+  and each new release, called a vintage, revises the years before it. A
+  population figure is therefore only complete with its vintage: this one
+  comes from Vintage 2024, released in December 2024, which put the year's
+  growth at nearly 1%, driven mainly by net international migration. These
+  estimates matter between censuses because federal funding formulas use them;
+  dividing House seats still waits for the next census.
+value: "340,110,988"
+unit: people
+subject: U.S. resident population estimate (Vintage 2024)
+covers: July 1, 2024
+published: 2024-12-19
+recheck_by: 2025-12-31
+series_id: "Census Bureau Population Estimates Program, Vintage 2024 (NST-EST2024-ALLDATA, POPESTIMATE2024)"
+tolerance: measured
+sources:
+  - type: website
+    citation: "U.S. Census Bureau — Vintage 2024 national population estimates press release (December 19, 2024)"
+    url: https://www.census.gov/newsroom/press-releases/2024/population-estimates-international-migration.html
+  - type: website
+    citation: "U.S. Census Bureau — NST-EST2024-ALLDATA, national and state population estimates, 2020–2024 (dataset)"
+    url: https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/state/totals/NST-EST2024-ALLDATA.csv
+tags: [census, population]
+level: intermediate

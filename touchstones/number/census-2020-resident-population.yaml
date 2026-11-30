@@ -1,0 +1,26 @@
+slug: census-2020-resident-population
+kind: number
+line: "The 2020 Census counted 331,449,281 people living in the United States."
+explanation: >
+  The census is the one count the Constitution itself demands, every ten
+  years, so that House seats can be divided among the states. The resident
+  figure covers the 50 states and D.C.; the slightly different "apportionment
+  population" used to divide seats adds Americans stationed overseas with the
+  military or federal government and leaves out D.C., which has no voting
+  House seat. The 2020 count was 7.4% higher than 2010's.
+value: "331,449,281"
+unit: people
+subject: U.S. resident population, 2020 Census
+covers: Census Day, April 1, 2020 (50 states and the District of Columbia)
+published: 2021-04-26
+recheck_by: 2031-01-01
+series_id: "2020 Census apportionment results, U.S. Census Bureau release CB21-CN.30"
+tolerance: measured
+sources:
+  - type: website
+    citation: "U.S. Census Bureau — 2020 Census Apportionment Results Delivered to the President (press release CB21-CN.30, April 26, 2021)"
+    url: https://www.census.gov/newsroom/press-releases/2021/2020-census-apportionment-results.html
+related:
+  - { type: term, slug: redistricting }
+tags: [census, apportionment, population]
+level: foundational

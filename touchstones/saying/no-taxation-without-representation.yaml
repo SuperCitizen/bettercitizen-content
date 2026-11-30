@@ -1,0 +1,36 @@
+slug: no-taxation-without-representation
+kind: saying
+line: "No taxation without representation."
+explanation: >
+  The colonists' case against Parliament in the 1760s: a legislature in which
+  they had no members had no right to tax them, because taxes were a grant
+  from the people through their own elected representatives. The Stamp Act
+  Congress put the principle in writing in 1765, and the Constitution builds
+  it in: Article I gives the power to tax to Congress and requires revenue
+  bills to start in the House, the chamber chosen directly by voters.
+origin_note: >
+  Anonymous slogan of the Revolutionary era. The Stamp Act Congress stated
+  the principle on October 19, 1765 ("that no taxes be imposed on them, but
+  with their own consent, given personally, or by their representatives").
+  The compact phrase is in print by February 1768, as a running head in The
+  London Magazine over Lord Camden's speech against taxing the colonies. The
+  longer "Taxation without representation is tyranny" is credited to James
+  Otis only through John Adams's recollection in 1818; it does not appear in
+  Otis's own pamphlets.
+sources:
+  - type: book
+    citation: "Wolfgang Mieder, Stewart A. Kingsbury, and Kelsie B. Harder (eds.), A Dictionary of American Proverbs (Oxford University Press, 1992), 'Taxation without representation is tyranny'"
+    url: https://archive.org/details/dictionaryofamer0000unse_q4i0
+  - type: website
+    citation: "Resolutions of the Stamp Act Congress, October 19, 1765 — The Avalon Project, Yale Law School"
+    url: https://avalon.law.yale.edu/18th_century/resolu65.asp
+  - type: website
+    citation: "The London Magazine, vol. 37 (February 1768), p. 89, running head 'No Taxation without Representation' — earliest compact form found"
+    url: https://archive.org/details/bim_eighteenth-century_the-london-magazine-or-_1768_37
+  - type: book
+    citation: "Fred R. Shapiro (ed.), The Yale Book of Quotations (Yale University Press, 2006), James Otis 6 — attributed via John Adams to William Tudor, March 29, 1818"
+    url: https://archive.org/details/isbn_9780300107982
+related:
+  - { type: term, slug: representative-democracy }
+tags: [founding, taxation, representation]
+level: foundational

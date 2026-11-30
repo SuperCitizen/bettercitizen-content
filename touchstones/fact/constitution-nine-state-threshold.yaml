@@ -1,0 +1,21 @@
+slug: constitution-nine-state-threshold
+kind: fact
+line: "Under Article VII, the Constitution took effect once nine of the thirteen states had ratified it."
+explanation: >
+  The framers wrote their own on-ramp. Changing the Articles of Confederation
+  needed every one of the thirteen state legislatures, so Article VII went
+  around both rules: special ratifying conventions instead of legislatures,
+  and nine states instead of thirteen. New Hampshire became the ninth on
+  June 21, 1788. Virginia and New York followed within weeks; North Carolina
+  and Rhode Island joined only after the new government had begun in 1789.
+claim: Number of state ratifications Article VII required for the Constitution to take effect
+value: "9"
+sources:
+  - type: website
+    citation: "National Archives — The Constitution of the United States, Article VII (transcript)"
+    url: https://www.archives.gov/founding-docs/constitution-transcript
+related:
+  - { type: term, slug: ratification }
+  - { type: lesson, slug: preamble-and-articles }
+tags: [constitution, ratification, founding]
+level: foundational

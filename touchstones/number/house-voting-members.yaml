@@ -1,0 +1,30 @@
+slug: house-voting-members
+kind: number
+line: "The House of Representatives has 435 voting members, a number set by statute rather than by the Constitution."
+explanation: >
+  The Constitution sets only a floor (every state gets at least one seat) and
+  a ceiling (no more than one member per 30,000 people). The House grew after
+  nearly every census until it reached 435 in 1913. After the 1920 census
+  Congress deadlocked and, for the only time, failed to reapportion at all; the
+  Permanent Apportionment Act of 1929 then froze the size and made the
+  division of seats automatic after each census. Changing the number takes
+  only an ordinary law, and proposals to enlarge the House come up regularly.
+value: "435"
+unit: voting members
+subject: Size of the U.S. House of Representatives
+covers: Fixed by statute since 1913, apart from a temporary enlargement in 1959–1963
+published: 2026-11-06
+recheck_by: 2027-01-03
+tolerance: exact
+sources:
+  - type: website
+    citation: "U.S. House of Representatives, History, Art & Archives — The Permanent Apportionment Act of 1929"
+    url: https://history.house.gov/Historical-Highlights/1901-1950/The-Permanent-Apportionment-Act-of-1929/
+  - type: statute
+    citation: "2 U.S.C. § 2a (apportionment of the then-existing number of Representatives), United States Code, 2024 ed."
+    url: https://www.govinfo.gov/content/pkg/USCODE-2024-title2/html/USCODE-2024-title2-chap1-sec2a.htm
+related:
+  - { type: term, slug: legislative-branch }
+  - { type: term, slug: redistricting }
+tags: [house, apportionment, congress]
+level: foundational

@@ -1,0 +1,27 @@
+slug: electoral-votes-to-win
+kind: number
+line: "Winning the presidency takes 270 electoral votes, an outright majority."
+explanation: >
+  The Twelfth Amendment requires a majority of all the electors appointed,
+  not just the most votes, so with 538 electors the number is 270, and a
+  269–269 tie is possible. If no one gets there, the House decides, voting
+  one state, one vote. Because electors are won state by state, a candidate
+  can reach 270 while losing the national popular vote, as happened in 2000
+  and 2016.
+value: "270"
+unit: electoral votes
+subject: Electoral votes needed to win the presidency
+covers: Majority of all electors appointed; in effect since the 1964 election
+published: 2026-11-06
+recheck_by: 2027-01-03
+tolerance: exact
+sources:
+  - type: website
+    citation: "National Archives — Electoral College: Distribution of Electoral Votes (Majority Needed to Elect: 270)"
+    url: https://www.archives.gov/electoral-college/allocation
+related:
+  - { type: term, slug: electoral-college }
+  - { type: term, slug: popular-vote }
+  - { type: issue, slug: electoral-college }
+tags: [elections, electoral-college]
+level: foundational

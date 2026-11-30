@@ -1,0 +1,31 @@
+slug: ambition-must-be-made-to-counteract-ambition
+kind: quote
+line: "Ambition must be made to counteract ambition."
+explanation: >
+  Madison's answer to the problem of power: people in office will always
+  want more of it, so give each branch both the motive and the legal means
+  to resist the others. The sentence assumes ambition rather than virtue and
+  puts it to work, which makes it the operating principle of checks and
+  balances. The essay appeared anonymously under the pen name Publius, and
+  both Madison and Hamilton later claimed it; historians now credit Madison.
+  The same essay holds the better-known line that if men were angels, no
+  government would be necessary.
+speaker: James Madison
+occasion: The Federalist No. 51, published under the pen name Publius
+date: "February 6, 1788"
+attribution_status: verified
+attribution_checks: [wikiquote, quote-investigator]
+sources:
+  - type: website
+    citation: "The Federalist Number 51, [6 February] 1788 — Founders Online, National Archives (The Papers of James Madison, vol. 10, pp. 476–480)"
+    url: https://founders.archives.gov/documents/Madison/01-10-02-0279
+  - type: pdf
+    citation: "Publius, The Federalist 51, New York Independent Journal, February 6, 1788 — Documentary History of the Ratification of the Constitution, Commentaries on the Constitution, vol. XVI"
+    url: https://archive.csac.history.wisc.edu/51.pdf
+related:
+  - { type: term, slug: checks-and-balances }
+  - { type: term, slug: separation-of-powers }
+  - { type: term, slug: federalist-papers }
+  - { type: lesson, slug: checks-and-balances }
+tags: [separation-of-powers, federalist-papers, founders]
+level: foundational

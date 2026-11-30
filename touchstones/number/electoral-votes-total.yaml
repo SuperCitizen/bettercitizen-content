@@ -1,0 +1,31 @@
+slug: electoral-votes-total
+kind: number
+line: "There are 538 electoral votes: one for each senator and representative, plus three for the District of Columbia."
+explanation: >
+  A state gets as many electors as it has members of Congress: two for its
+  senators plus one per House seat. The Twenty-third Amendment (1961) gives
+  Washington, D.C., the electors it would have as a state, capped at the
+  least populous state's number, which has always meant three. The census
+  moves electors between states every ten years, but the total stays at 538
+  unless the House is resized or a state is added. Because every
+  state starts with two Senate-based electors, small states have more electors
+  per resident than large ones.
+value: "538"
+unit: electoral votes
+subject: Total electoral votes
+covers: In effect since the 1964 election; current state allocation (2020 Census) used for 2024 and 2028
+published: 2026-11-06
+recheck_by: 2027-01-03
+tolerance: exact
+sources:
+  - type: website
+    citation: "National Archives — Electoral College: Distribution of Electoral Votes (allocations based on the 2020 Census)"
+    url: https://www.archives.gov/electoral-college/allocation
+  - type: website
+    citation: "National Archives — About the Electoral College"
+    url: https://www.archives.gov/electoral-college/about
+related:
+  - { type: term, slug: electoral-college }
+  - { type: issue, slug: electoral-college }
+tags: [elections, electoral-college]
+level: foundational

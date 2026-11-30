@@ -1,0 +1,33 @@
+slug: government-of-the-people-by-the-people-for-the-people
+kind: quote
+line: "…that government of the people, by the people, for the people, shall not perish from the earth."
+explanation: >
+  Lincoln ended his two-minute dedication of the battlefield cemetery by
+  naming what the war was for: proof that a government run by its own people
+  could survive. The three-part phrase had forerunners. Daniel Webster in 1830
+  called the Constitution the people's government, "made for the people; made
+  by the people," and the preacher Theodore Parker in 1850 described democracy
+  as "a government of all the people, by all the people, for all the people."
+  Lincoln's compression became the standard American definition of democracy.
+  The line is the closing clause of the address's 82-word final sentence, in
+  the wording of the last copy Lincoln wrote out.
+speaker: Abraham Lincoln
+occasion: Address at the dedication of the Soldiers' National Cemetery, Gettysburg
+date: "November 19, 1863"
+attribution_status: verified
+attribution_checks: [wikiquote, quote-investigator]
+sources:
+  - type: book
+    citation: "Roy P. Basler (ed.), The Collected Works of Abraham Lincoln, vol. 7 (Rutgers University Press, 1953), pp. 17–23, 'Address Delivered at the Dedication of the Cemetery at Gettysburg' — Final Text (Bliss copy), p. 23"
+    url: https://quod.lib.umich.edu/l/lincoln/lincoln7/1:40?rgn=div1;view=fulltext
+  - type: website
+    citation: "Library of Congress, The Gettysburg Address exhibition — transcription of the Nicolay copy"
+    url: https://www.loc.gov/exhibits/gettysburg-address/ext/trans-nicolay-copy.html
+  - type: book
+    citation: "Theodore Parker, Speeches, Addresses, and Occasional Sermons, vol. 2 (Boston, 1852), p. 176 — the 1850 precursor"
+    url: https://archive.org/details/speechesaddress03parkgoog
+related:
+  - { type: term, slug: democracy }
+  - { type: term, slug: popular-sovereignty }
+tags: [democracy, self-government, presidents]
+level: foundational

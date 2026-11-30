@@ -1,0 +1,26 @@
+slug: electoral-count-objection-one-fifth
+kind: fact
+line: "Since the Electoral Count Reform Act of 2022, an objection to a state's electoral votes must be signed by one-fifth of the members of each chamber."
+explanation: >
+  Under the 1887 Electoral Count Act, one senator and one representative
+  together could force both chambers to break off and debate a state's
+  electoral votes, which is how objections reached floor debate in 2005 and
+  2021. The 2022 law raised the bar to 20 senators and 87 representatives,
+  limited the grounds for objecting, and spelled out that the Vice President's
+  role in the count is only ministerial. As before, rejecting a state's votes
+  takes both chambers.
+claim: Share of each chamber that must sign an objection to a state's electoral votes under the 2022 Electoral Count Reform Act
+value: One-fifth
+sources:
+  - type: statute
+    citation: "3 U.S.C. § 15(d)(2)(B), as amended by the Electoral Count Reform Act of 2022 (Pub. L. 117-328, div. P, title I, § 109), United States Code, 2024 ed."
+    url: https://www.govinfo.gov/content/pkg/USCODE-2024-title3/html/USCODE-2024-title3-chap1-sec15.htm
+  - type: statute
+    citation: "3 U.S.C. § 15 before the 2022 amendment (one Senator and one Member could object), United States Code, 2021 ed."
+    url: https://www.govinfo.gov/content/pkg/USCODE-2021-title3/html/USCODE-2021-title3-chap1-sec15.htm
+related:
+  - { type: term, slug: electoral-college }
+  - { type: lesson, slug: how-its-played-out }
+  - { type: lesson, slug: the-unwritten-constitution }
+tags: [elections, electoral-college, congress]
+level: advanced

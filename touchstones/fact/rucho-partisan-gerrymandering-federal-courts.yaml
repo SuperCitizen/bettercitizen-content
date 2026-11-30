@@ -1,0 +1,24 @@
+slug: rucho-partisan-gerrymandering-federal-courts
+kind: fact
+line: "Rucho v. Common Cause (2019) put claims of partisan gerrymandering beyond the reach of the federal courts."
+explanation: >
+  The 5–4 ruling did not bless partisan maps. It held that the Constitution
+  gives federal judges no manageable standard for deciding how much
+  partisanship is too much, so the question belongs to voters, Congress, and
+  the states. That is why the fight moved to state courts applying state
+  constitutions, independent redistricting commissions, and ballot measures.
+  Racial gerrymandering claims can still be brought in federal court, so the
+  same map may be open to challenge on one ground and closed on the other.
+claim: The 2019 case holding that partisan-gerrymandering claims are not for federal courts to decide
+value: Rucho v. Common Cause
+sources:
+  - type: court-opinion
+    citation: "Rucho v. Common Cause, 588 U.S. 684 (2019), No. 18-422, slip opinion (decided June 27, 2019)"
+    url: https://www.supremecourt.gov/opinions/18pdf/18-422_9ol1.pdf
+related:
+  - { type: term, slug: gerrymandering }
+  - { type: issue, slug: gerrymandering }
+  - { type: issue, slug: independent-redistricting-commissions }
+  - { type: lesson, slug: where-the-courts-have-landed }
+tags: [gerrymandering, redistricting, supreme-court]
+level: intermediate

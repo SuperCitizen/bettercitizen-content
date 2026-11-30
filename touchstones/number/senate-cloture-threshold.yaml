@@ -1,0 +1,31 @@
+slug: senate-cloture-threshold
+kind: number
+line: "Ending a filibuster on legislation in the U.S. Senate takes 60 votes."
+explanation: >
+  Cloture is the only way to force debate to end. Sixty is three-fifths of the
+  full Senate, not of those present, set by Rule XXII in 1975, down from
+  two-thirds. It covers legislation only: nominations were carved out to a
+  simple majority in 2013 and again in 2017, which is why "you need 60 votes
+  to pass anything" is half true. Changing the Senate's rules themselves still
+  takes two-thirds of those present and voting.
+value: "60"
+unit: votes
+subject: Senate cloture threshold, legislation
+covers: Standing rule, in force since 1975
+published: 2026-11-06
+recheck_by: 2027-01-03
+tolerance: exact
+sources:
+  - type: pdf
+    citation: "Standing Rules of the Senate, Rule XXII, paragraph 2 (S. Doc. 113-18, 2013), via govinfo"
+    url: https://www.govinfo.gov/content/pkg/CDOC-113sdoc18/pdf/CDOC-113sdoc18.pdf
+  - type: website
+    citation: "U.S. Senate — About Filibusters and Cloture"
+    url: https://www.senate.gov/about/powers-procedures/filibusters-cloture.htm
+related:
+  - { type: term, slug: filibuster }
+  - { type: term, slug: cloture }
+  - { type: issue, slug: filibuster }
+  - { type: lesson, slug: from-idea-to-law }
+tags: [senate, procedure]
+level: foundational

@@ -1,0 +1,29 @@
+slug: a-republic-if-you-can-keep-it
+kind: quote
+line: "A republic, if you can keep it."
+explanation: >
+  Asked, as the Constitutional Convention closed, what kind of government the
+  delegates had produced, Franklin answered with a conditional: the design is
+  half the machine, and keeping it is the citizens' half. The exchange
+  reaches us through one witness, the Maryland delegate James McHenry, who
+  wrote in his notes "A republic replied the Doctor if you can keep it" and
+  added that the questioner was Mrs. Powel of Philadelphia. Elizabeth Powel,
+  asked about it in 1814, said she did not recall the conversation, so the
+  scene is McHenry's account; the line follows his note, minus his "replied
+  the Doctor."
+speaker: Benjamin Franklin
+occasion: Reply to Elizabeth Powel as the Constitutional Convention closed, recorded in James McHenry's notes
+date: "1787"
+attribution_status: verified
+attribution_checks: [wikiquote, quote-investigator]
+sources:
+  - type: book
+    citation: "Max Farrand (ed.), The Records of the Federal Convention of 1787, vol. 3 (Yale University Press, 1911), appendix A, no. CXVI, 'James McHenry: Anecdotes,' p. 85 — Library of Congress"
+    url: https://www.loc.gov/resource/law.llfr003/?sp=89
+  - type: website
+    citation: "Library of Congress, Manuscripts blog — \"'A republic if you can keep it': Elizabeth Willing Powel, Benjamin Franklin, and the James McHenry Journal\" (January 6, 2022)"
+    url: https://blogs.loc.gov/manuscripts/2022/01/a-republic-if-you-can-keep-it-elizabeth-willing-powel-benjamin-franklin-and-the-james-mchenry-journal/
+related:
+  - { type: term, slug: republic }
+tags: [founding, self-government, constitution]
+level: foundational

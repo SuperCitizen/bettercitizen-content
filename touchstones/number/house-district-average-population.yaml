@@ -1,0 +1,27 @@
+slug: house-district-average-population
+kind: number
+line: "After the 2020 Census, the average U.S. House district holds 761,169 people."
+explanation: >
+  After the first census in 1790, each member represented about 34,000
+  people. The House stopped growing at 435 seats in 1913 while the country
+  kept growing, so districts have swelled to more than twenty times that size.
+  Averages hide a wide spread: seats come in whole numbers and every state gets
+  at least one, so actual districts after 2020 range from roughly half a million
+  people to nearly a million.
+value: "761,169"
+unit: people per district, on average
+subject: Average population of a U.S. House district, 2020 apportionment
+covers: 2020 Census apportionment (districts used for the 2022–2030 elections)
+published: 2021-04-26
+recheck_by: 2031-01-01
+series_id: "2020 Census apportionment results, U.S. Census Bureau release CB21-CN.30"
+tolerance: measured
+sources:
+  - type: website
+    citation: "U.S. Census Bureau — 2020 Census Apportionment Results Delivered to the President (press release CB21-CN.30, April 26, 2021)"
+    url: https://www.census.gov/newsroom/press-releases/2021/2020-census-apportionment-results.html
+related:
+  - { type: term, slug: redistricting }
+  - { type: term, slug: representative-democracy }
+tags: [house, apportionment, representation]
+level: intermediate

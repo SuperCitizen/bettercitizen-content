@@ -1,0 +1,34 @@
+slug: vote-early-and-often
+kind: saying
+line: "Vote early and often."
+explanation: >
+  Mock advice from the era of machine politics: cast a ballot when the polls
+  open, then come back and cast more under other names. Repeat voting and
+  padded rolls were real problems in nineteenth-century cities, and reformers
+  answered with voter registration and the secret ballot. Today it is an
+  Election Day joke, and a line wrongly credited to Chicago figures such as
+  Al Capone and Mayor Richard J. Daley, both born decades after it was in
+  print.
+origin_note: >
+  Anonymous mid-nineteenth-century American slogan mocking ballot-box fraud.
+  Earliest record found: Rep. William Porcher Miles in the House of
+  Representatives on March 31, 1858, describing banners at an election in a
+  northern city inscribed "Vote early and vote often!" (Appendix to the
+  Congressional Globe, 35th Cong., 1st Sess., p. 286). Miles quoted it; he did
+  not coin it. The shorter "vote early and often" is in print by 1859. Credits
+  to Al Capone, Richard J. Daley, and William Hale Thompson are all
+  anachronistic.
+sources:
+  - type: book
+    citation: "William Safire, Safire's Political Dictionary (Oxford University Press, 2008), 'vote early and often'"
+    url: https://archive.org/details/safirespolitical0000safi
+  - type: book
+    citation: "Fred R. Shapiro (ed.), The Yale Book of Quotations (Yale University Press, 2006), William Porcher Miles 1 (speech of March 31, 1858)"
+    url: https://archive.org/details/isbn_9780300107982
+  - type: website
+    citation: "Appendix to the Congressional Globe, 35th Cong., 1st Sess. (1858), p. 286 — speech of Rep. William Porcher Miles on the admission of Kansas (scan)"
+    url: https://archive.org/details/sim_united-states-congress-congressional-globe_1858_index
+related:
+  - { type: term, slug: voter-registration }
+tags: [elections, election-integrity, humor]
+level: foundational

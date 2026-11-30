@@ -1,0 +1,38 @@
+slug: eternal-vigilance-is-the-price-of-liberty
+kind: quote
+line: "Eternal vigilance is the price of liberty."
+explanation: >
+  The idea is that freedom does not maintain itself: citizens who stop
+  watching how power is used tend to lose it. It is an old idea in the
+  Anglo-American tradition, which is why it feels as if a founder must have
+  said it, and why it is so often printed under Jefferson's name. Nothing in
+  his papers supports that. Quote it as an anonymous saying, or credit the
+  Irish lawyer whose 1790 speech it descends from.
+speaker: Thomas Jefferson
+attribution_status: misattributed
+actual_speaker: John Philpot Curran
+correction_note: >
+  No form of this line appears in Jefferson's papers, and Monticello's
+  researchers list it as spurious. Its ancestor is John Philpot Curran's
+  speech in Dublin on July 10, 1790: "The condition upon which God hath given
+  liberty to man is eternal vigilance." A compact version was already being
+  quoted as a saying by 1809 ("the price of liberty is eternal vigilance," in
+  Thomas Charlton's life of James Jackson), Wendell Phillips made the modern
+  wording famous in an 1852 speech, and newspapers were crediting Jefferson by
+  the 1830s.
+attribution_checks: [wikiquote, quote-investigator]
+sources:
+  - type: website
+    citation: "Monticello, Thomas Jefferson Encyclopedia — 'Eternal vigilance is the price of liberty (Spurious Quotation)'"
+    url: https://www.monticello.org/encyclopedia/eternal-vigilance-price-liberty-spurious-quotation
+  - type: book
+    citation: "Suzy Platt (ed.), Respectfully Quoted: A Dictionary of Quotations (Library of Congress, 1989), nos. 1054 (Curran) and 1073 (Phillips)"
+    url: https://archive.org/details/respectfullyquot00plat
+  - type: book
+    citation: "Thomas Davis (ed.), The Speeches of the Right Honorable John Philpot Curran (London: Henry G. Bohn, 1845), pp. 94–95 — on the election of the Lord Mayor of Dublin, July 10, 1790"
+    url: https://archive.org/details/speechesofrighth00curr_1
+  - type: book
+    citation: "Thomas U. P. Charlton, The Life of Major General James Jackson (Augusta, Ga., 1809), p. 85 (1897 reprint)"
+    url: https://archive.org/details/lifeofmajorgener00char
+tags: [misattributed, founders, self-government]
+level: foundational

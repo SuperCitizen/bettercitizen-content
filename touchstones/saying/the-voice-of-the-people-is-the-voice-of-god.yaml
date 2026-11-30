@@ -1,0 +1,31 @@
+slug: the-voice-of-the-people-is-the-voice-of-god
+kind: saying
+line: "The voice of the people is the voice of God."
+explanation: >
+  An ancient maxim, best known in Latin, that treats public opinion as
+  something close to divine judgment. Its earliest surviving use is a warning
+  against it: around 798 the scholar Alcuin advised Charlemagne not to listen
+  to those who repeat it, because the uproar of a crowd is always close to
+  madness. That double life, as a democratic creed and as a caution about
+  mobs, is why it still turns up in arguments over majority rule.
+origin_note: >
+  Traditional maxim, in Latin "Vox populi, vox Dei." Earliest record: Alcuin's
+  letter to Charlemagne, c. 798 (MGH Epistolae IV, Ep. 132, p. 199), which
+  quotes it as a common saying in order to reject it. In English by c. 1412
+  (Thomas Hoccleve, "Peples vois is goddes voys, men seyne"), and in its
+  modern wording by 1450. No known author.
+sources:
+  - type: website
+    citation: "Oxford Dictionary of Proverbs, 6th ed. (Oxford University Press, 2015), 'The voice of the people is the voice of God' — Oxford Reference"
+    url: https://www.oxfordreference.com/display/10.1093/acref/9780198734901.001.0001/acref-9780198734901-e-2384
+  - type: paper
+    citation: "S. A. Gallacher, 'Vox Populi, Vox Dei,' Philological Quarterly 24, no. 1 (January 1945)"
+    url: https://archive.org/details/sim_philological-quarterly_1945-01_24_1
+  - type: book
+    citation: "Ernst Dümmler (ed.), Monumenta Germaniae Historica, Epistolae IV (Berlin, 1895), Alcuin, Ep. 132, p. 199"
+    url: https://archive.org/details/sim_monumenta-germaniae-historica_1895
+related:
+  - { type: term, slug: popular-sovereignty }
+  - { type: term, slug: democracy }
+tags: [democracy, majority-rule, maxims]
+level: intermediate

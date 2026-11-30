@@ -1,0 +1,42 @@
+slug: as-maine-goes-so-goes-the-nation
+kind: saying
+line: "As Maine goes, so goes the nation."
+explanation: >
+  A nineteenth-century electioneering proverb from the decades when one New
+  England state held its state and congressional elections in September,
+  weeks ahead of the rest of the country, so its result was read as a forecast
+  of November. It survives as shorthand for treating an early result as
+  destiny, and it carries its own warning: in 1936 that state and Vermont were
+  the only two to vote against Franklin Roosevelt, and his campaign manager
+  joked that the proverb needed a new ending.
+origin_note: >
+  Traditional American electioneering saying, dated "ca. 1840" by the Yale
+  Book of Quotations and "c.1840" by the Oxford Dictionary of Quotations. It
+  grew out of a stock formula of the 1830s ("as goes [state], so goes the
+  Union"), already called proverbial for North Carolina in 1836. The earliest
+  Maine form found is "As Maine goes, so goes the Union!" (American Volunteer,
+  Carlisle, Pa., September 21, 1848); "the nation" came later. No known
+  coiner. James Farley's "As Maine goes, so goes Vermont" (November 1936) is
+  an attributed quip about the saying, not its origin. Maine moved its general
+  election to November by a 1957 constitutional amendment, first applied in
+  1960.
+usage_note: >
+  Use it against early-result determinism: it names the habit of reading one
+  bellwether as the whole election, and it carries its own counterexample.
+sources:
+  - type: book
+    citation: "Fred R. Shapiro (ed.), The Yale Book of Quotations (Yale University Press, 2006), 'Political Slogans': 'As Maine goes, so goes the nation' (ca. 1840)"
+    url: https://archive.org/details/isbn_9780300107982
+  - type: book
+    citation: "William Safire, Safire's Political Dictionary (Oxford University Press, 2008), 'as Maine goes' (see 'bellwether')"
+    url: https://archive.org/details/safirespolitical0000safi
+  - type: website
+    citation: "American Volunteer (Carlisle, Pa.), September 21, 1848, 'Maine Election' — earliest Maine form found"
+    url: https://archive.org/details/per_american-volunteer_american-volunteer_1848-09-21_1
+  - type: pdf
+    citation: "Maine Legislature, Resolves of 1957, ch. 94, 'Changing the Date of the General Election' (first applied in 1960)"
+    url: https://lldc.mainelegislature.org/Open/Laws/1957/1957_RES_c094.pdf
+related:
+  - { type: term, slug: general-election }
+tags: [elections, forecasting]
+level: foundational

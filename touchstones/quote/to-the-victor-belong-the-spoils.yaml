@@ -1,0 +1,31 @@
+slug: to-the-victor-belong-the-spoils
+kind: quote
+line: "…to the victor belong the spoils of the enemy."
+explanation: >
+  Senator William Marcy of New York, defending Martin Van Buren's nomination
+  as minister to Britain against attacks on New York's party politics, said
+  that politicians "see nothing wrong in the rule" that winners take the
+  government jobs. His phrase named an era:
+  the spoils system, in which a change of party meant a change of
+  postmasters, clerks, and customs officers. After a disappointed
+  office-seeker shot President Garfield in 1881, the Pendleton Act of 1883
+  began the merit-based civil service. The short form "to the victor go the
+  spoils" is a later compression; Marcy said "belong," and he finished the
+  sentence with "of the enemy."
+speaker: William L. Marcy
+occasion: Senate debate on Martin Van Buren's nomination as minister to Great Britain
+date: "January 1832"
+attribution_status: verified
+attribution_checks: [wikiquote, quote-investigator]
+sources:
+  - type: book
+    citation: "Register of Debates in Congress, vol. 8, pt. 1 (22nd Cong., 1st Sess.; Gales & Seaton, 1832), Senate, Executive Proceedings: Nomination of Mr. Van Buren, col. 1325"
+    url: https://archive.org/details/registerdebates21seatgoog/page/1325
+  - type: website
+    citation: "Library of Congress, A Century of Lawmaking for a New Nation — Register of Debates, Senate, 22nd Congress, 1st Session, pp. 1325–1326 (archived page image)"
+    url: https://web.archive.org/web/20230131153443/http://memory.loc.gov/cgi-bin/ampage?collId=llrd&fileName=011/llrd011.db&recNum=666
+related:
+  - { type: term, slug: patronage-system }
+  - { type: lesson, slug: the-accountability-debate }
+tags: [elections, patronage, congress]
+level: intermediate

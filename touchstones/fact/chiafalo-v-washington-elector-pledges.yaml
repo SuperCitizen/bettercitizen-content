@@ -1,0 +1,22 @@
+slug: chiafalo-v-washington-elector-pledges
+kind: fact
+line: "In Chiafalo v. Washington (2020), the Supreme Court ruled unanimously that a state may enforce its presidential electors' pledges to vote for the candidate its voters chose."
+explanation: >
+  In 2016 seven electors broke ranks, and Washington fined three of them
+  $1,000 each. The electors argued that the Constitution makes them free
+  agents. The Court disagreed: Article II lets each state appoint electors "in
+  such Manner as the Legislature thereof may direct," and that power includes
+  conditions on how they vote. The practical upshot is that in a state that
+  binds its electors, the binding can be made to stick.
+claim: The 2020 case holding that a state may enforce a presidential elector's pledge
+value: Chiafalo v. Washington
+sources:
+  - type: court-opinion
+    citation: "Chiafalo v. Washington, 591 U.S. ___ (2020), No. 19-465, slip opinion (decided July 6, 2020)"
+    url: https://www.supremecourt.gov/opinions/19pdf/19-465_i425.pdf
+related:
+  - { type: term, slug: electoral-college }
+  - { type: issue, slug: electoral-college }
+  - { type: lesson, slug: how-its-played-out }
+tags: [elections, electoral-college, supreme-court]
+level: intermediate

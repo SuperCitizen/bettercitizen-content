@@ -1,0 +1,32 @@
+slug: you-cant-beat-somebody-with-nobody
+kind: saying
+line: "You can't beat somebody with nobody."
+explanation: >
+  A party strategist's rule: however unpopular an officeholder is, voters
+  will not throw them out in favor of a blank. Discontent needs a credible
+  alternative with a name, a record, and a campaign behind it. It explains why
+  parties recruit challengers early, and why movements built only on opposing
+  someone often fizzle once the ballot asks who should replace them.
+origin_note: >
+  Anonymous American political proverb. Barry Popik reports it in the
+  Washington Post of July 4, 1900, on the Democratic vice-presidential
+  contest ("they could not beat somebody with nobody"); the earliest use seen
+  directly for this batch is the New York Times of May 24, 1906 ("You cannot
+  beat somebody with nobody"), and a Trenton paper called it "a familiar
+  political saying" in 1903. Credits to Speaker Joseph G. Cannon, Gov.
+  Benjamin Odell, and Roscoe Conkling are unsupported; Safire notes only that
+  it was "often attributed" to Cannon.
+sources:
+  - type: book
+    citation: "William Safire, Safire's Political Dictionary (Oxford University Press, 2008), 'you can't beat somebody with nobody'"
+    url: https://archive.org/details/safirespolitical0000safi
+  - type: book
+    citation: "Charles Clay Doyle, Wolfgang Mieder, and Fred R. Shapiro, The Dictionary of Modern Proverbs (Yale University Press, 2012), 'You can't beat something with nothing (somebody with nobody)'"
+    url: https://archive.org/details/dictionaryofmode0000doyl
+  - type: website
+    citation: "The New York Times, May 24, 1906 (scan) — earliest use seen directly"
+    url: https://archive.org/details/sim_new-york-times_1906-05-24_55_17652
+related:
+  - { type: term, slug: incumbency }
+tags: [elections, campaigns, strategy]
+level: intermediate

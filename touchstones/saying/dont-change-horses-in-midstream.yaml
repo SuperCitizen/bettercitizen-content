@@ -1,0 +1,37 @@
+slug: dont-change-horses-in-midstream
+kind: saying
+line: "Don't change horses in midstream."
+explanation: >
+  An argument for keeping a leader in the middle of a crisis: switching mounts
+  halfway across a river risks losing both. Abraham Lincoln told it as an old
+  Dutch farmer's advice when he was renominated in the middle of the Civil War,
+  and incumbents in hard times have leaned on it ever since, Franklin
+  Roosevelt's wartime campaigns among them. The challenger's answer is built
+  in: sometimes the horse is the reason you are sinking.
+origin_note: >
+  Traditional American saying. Its earliest known form is a joke in print by
+  April 4, 1840 (American Masonic Register): an Irishman clinging to a colt's
+  tail in a river refuses advice to switch to the mare's, because "this is no
+  time to swap horses." Politicians used it by the 1850s, and Lincoln,
+  accepting the National Union League's support on June 9, 1864, credited "an
+  old Dutch farmer" with the remark "that 'it was not best to swap horses when
+  crossing streams.'" Lincoln popularized it; he did not coin it. The modern
+  wording with "change" and "midstream" became standard by Roosevelt's 1940
+  and 1944 campaigns.
+sources:
+  - type: website
+    citation: "Oxford Dictionary of Proverbs, 5th ed. (Oxford University Press, 2008), 'Don't change horses in mid-stream' — Oxford Reference"
+    url: https://www.oxfordreference.com/display/10.1093/acref/9780199539536.001.0001/acref-9780199539536-e-331
+  - type: book
+    citation: "William Safire, Safire's Political Dictionary (Oxford University Press, 2008), 'don't change horses'"
+    url: https://archive.org/details/safirespolitical0000safi
+  - type: website
+    citation: "American Masonic Register and Literary Companion, vol. 1, no. 31 (April 4, 1840) — earliest form found"
+    url: https://archive.org/details/sim_american-masonic-register-and-literary-companion_1840-04-04_1_31
+  - type: book
+    citation: "Roy P. Basler (ed.), The Collected Works of Abraham Lincoln, vol. 7 (1953), pp. 383–384 — Reply to Delegation from the National Union League, June 9, 1864"
+    url: https://quod.lib.umich.edu/l/lincoln/lincoln7/1:852?rgn=div1;view=fulltext
+related:
+  - { type: term, slug: incumbency }
+tags: [elections, incumbency]
+level: foundational

@@ -1,0 +1,32 @@
+slug: supreme-court-nine-justices
+kind: number
+line: "The Supreme Court has nine justices, a number Congress has kept by statute since 1869."
+explanation: >
+  The Constitution creates "one supreme Court" but never says how big it is.
+  The Judiciary Act of 1789 set six seats, and Congress moved the number
+  between five and ten before the Judiciary Act of 1869 settled on nine.
+  Because the size is ordinary law, changing it takes only a bill, which is
+  why proposals to add seats keep resurfacing; Franklin Roosevelt's 1937 plan
+  to add up to six justices is the best-known one that failed. Six justices
+  make a quorum.
+value: "9"
+unit: justices
+subject: Number of justices on the U.S. Supreme Court
+covers: Set by the Judiciary Act of 1869; current law is 28 U.S.C. § 1
+published: 2026-11-06
+recheck_by: 2027-01-03
+tolerance: exact
+sources:
+  - type: statute
+    citation: "28 U.S.C. § 1 (a Chief Justice and eight associate justices; six make a quorum), United States Code, 2024 ed."
+    url: https://www.govinfo.gov/content/pkg/USCODE-2024-title28/html/USCODE-2024-title28-partI-chap1-sec1.htm
+  - type: website
+    citation: "Supreme Court of the United States — General Information FAQ (Who decides how many Justices are on the Court?)"
+    url: https://www.supremecourt.gov/about/faq_general.aspx
+related:
+  - { type: term, slug: judicial-branch }
+  - { type: issue, slug: court-packing }
+  - { type: issue, slug: supreme-court-reform }
+  - { type: lesson, slug: how-the-court-works }
+tags: [supreme-court, judiciary]
+level: foundational

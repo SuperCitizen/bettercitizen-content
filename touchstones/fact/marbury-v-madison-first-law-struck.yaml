@@ -1,0 +1,26 @@
+slug: marbury-v-madison-first-law-struck
+kind: fact
+line: "Marbury v. Madison (1803) was the first time the Supreme Court declared an act of Congress unconstitutional."
+explanation: >
+  The power the Court used, judicial review, appears nowhere in the
+  Constitution's text; Chief Justice John Marshall reasoned it out of a written
+  constitution's supremacy and the judges' duty to decide cases under it. The
+  move was shrewd. Marshall ruled that William Marbury deserved his
+  commission but that the Court could not order it delivered, because the
+  1789 statute giving the Court that power went beyond Article III. The Court
+  gave up a small power and claimed a vast one. It did not strike down another
+  federal law until Dred Scott in 1857.
+claim: The 1803 case in which the Supreme Court first struck down an act of Congress
+value: Marbury v. Madison
+sources:
+  - type: website
+    citation: "National Archives — Milestone Documents: Marbury v. Madison (1803)"
+    url: https://www.archives.gov/milestone-documents/marbury-v-madison
+  - type: court-opinion
+    citation: "Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803), U.S. Reports via the Library of Congress"
+    url: https://tile.loc.gov/storage-services/service/ll/usrep/usrep005/usrep005137/usrep005137.pdf
+related:
+  - { type: term, slug: judicial-review }
+  - { type: lesson, slug: judicial-review-and-its-critics }
+tags: [supreme-court, judicial-review, separation-of-powers]
+level: foundational

@@ -1,0 +1,34 @@
+slug: throw-your-hat-in-the-ring
+kind: saying
+line: "Throw your hat in the ring."
+explanation: >
+  To announce that you are running. The image comes from prize fights and
+  country-fair contests, where a challenger tossed his headgear into the
+  ropes to take on all comers. Theodore Roosevelt made it political in
+  February 1912, when he was asked in Cleveland whether he would challenge
+  President Taft for the Republican nomination. It marks the formal start of a
+  candidacy, as opposed to the months of "exploring" that usually come first.
+origin_note: >
+  Traditional English idiom from the prize ring and country-fair contests,
+  where a challenger threw his hat into the ring: literal use in print by
+  January 1810 (The Mirror of Taste, Philadelphia), figurative by 1826 (Sir
+  Walter Scott), and in the House of Representatives by 1893. Theodore
+  Roosevelt popularized it in American politics on February 21, 1912, telling
+  a questioner in Cleveland, "My hat is in the ring." He did not coin it.
+sources:
+  - type: book
+    citation: "William Safire, Safire's Political Dictionary (Oxford University Press, 2008), 'hat in the ring'"
+    url: https://archive.org/details/safirespolitical0000safi
+  - type: website
+    citation: "Oxford Dictionary of Idioms, 4th ed. (Oxford University Press, 2020), 'hat': 'throw your hat in the ring' — Oxford Reference"
+    url: https://www.oxfordreference.com/display/10.1093/acref/9780198845621.001.0001/acref-9780198845621-e-1170
+  - type: website
+    citation: "The Mirror of Taste and Dramatic Censor (Philadelphia), January 1810 — earliest literal use found"
+    url: https://archive.org/details/sim_mirror-of-taste-and-dramatic-censor_1810-01_1_1
+  - type: website
+    citation: "Associated Press dispatch, Cleveland, February 21, 1912, in The Morning Star (Wilmington, N.C.), February 22, 1912"
+    url: https://archive.org/details/per_star-news_the-morning-star_1912-02-22_89_131
+related:
+  - { type: term, slug: primary-election }
+tags: [elections, campaigns]
+level: foundational

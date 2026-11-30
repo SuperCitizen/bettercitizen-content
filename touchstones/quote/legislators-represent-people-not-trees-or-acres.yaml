@@ -1,0 +1,26 @@
+slug: legislators-represent-people-not-trees-or-acres
+kind: quote
+line: "Legislators represent people, not trees or acres. Legislators are elected by voters, not farms or cities or economic interests."
+explanation: >
+  Chief Justice Warren wrote this in the decision requiring both chambers of
+  every state legislature to be drawn by population. Alabama, where the case
+  arose, was still using districts that rested on its 1901 constitution, and
+  some of its state senate districts held about 41 times as many people as
+  others. Warren's answer is the core of "one person, one vote":
+  representation belongs to people, not to land or to the places they live.
+  Justice Harlan, dissenting, argued that the Constitution left states free
+  to weigh other factors, such as geography and history.
+speaker: Earl Warren
+occasion: Opinion of the Court in Reynolds v. Sims
+date: "1964"
+attribution_status: verified
+attribution_checks: [wikiquote, quote-investigator]
+sources:
+  - type: court-opinion
+    citation: "Reynolds v. Sims, 377 U.S. 533, 562 (1964), U.S. Reports via the Library of Congress"
+    url: https://tile.loc.gov/storage-services/service/ll/usrep/usrep377/usrep377533/usrep377533.pdf
+related:
+  - { type: term, slug: redistricting }
+  - { type: lesson, slug: where-the-courts-have-landed }
+tags: [apportionment, supreme-court, representation]
+level: intermediate

@@ -1,0 +1,34 @@
+slug: the-buck-stops-here
+kind: saying
+line: "The buck stops here."
+explanation: >
+  A statement of where final responsibility lies. It plays on poker slang, in
+  which a marker showed whose turn it was to deal and could be passed along to
+  dodge the job. President Truman kept a sign with the motto on his desk from
+  1945, a gift made at the federal reformatory in El Reno, Oklahoma, and used
+  it to mean that a President cannot hand the final decision to anyone else.
+origin_note: >
+  Anonymous American office motto, in print by 1929 and common on U.S.
+  military desks by the 1940s; an Associated Press dispatch of November 1943
+  describes a captain's desk sign proclaiming it. President Truman made it
+  famous: his friend Fred Canfil, a U.S. marshal, saw a similar sign at the
+  Federal Reformatory in El Reno, Oklahoma, which made one that was mailed to
+  Truman on October 2, 1945. Truman popularized the motto; he did not coin it.
+  It plays on the poker idiom "pass the buck."
+sources:
+  - type: book
+    citation: "Charles Clay Doyle, Wolfgang Mieder, and Fred R. Shapiro, The Dictionary of Modern Proverbs (Yale University Press, 2012), 'The buck stops here'"
+    url: https://archive.org/details/dictionaryofmode0000doyl
+  - type: website
+    citation: "Harry S. Truman Library & Museum — 'The Buck Stops Here' Desk Sign"
+    url: https://www.trumanlibrary.gov/education/trivia/buck-stops-here-sign
+  - type: website
+    citation: "Quote Investigator, 'Motto Origin: The Buck Stops Here' (2015, revised 2024)"
+    url: https://quoteinvestigator.com/2015/02/07/buck-stops/
+  - type: website
+    citation: "Associated Press dispatch, Atlanta, November 24, 1943, in the Wilmington (N.C.) Morning Star, November 25, 1943, p. 10"
+    url: https://www.loc.gov/resource/sn78002169/1943-11-25/ed-1/?sp=10
+related:
+  - { type: term, slug: executive-branch }
+tags: [presidency, responsibility, executive-branch]
+level: foundational

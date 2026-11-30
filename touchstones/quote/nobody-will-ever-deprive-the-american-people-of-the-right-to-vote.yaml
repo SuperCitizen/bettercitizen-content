@@ -1,0 +1,32 @@
+slug: nobody-will-ever-deprive-the-american-people-of-the-right-to-vote
+kind: quote
+line: "Nobody will ever deprive the American people of the right to vote except the American people themselves—and the only way they could do that is by not voting at all."
+explanation: >
+  Roosevelt made this appeal to register a month before the 1944 election, in
+  the middle of the Second World War, when millions of voters were in
+  uniform or had moved for war work. The broadcast was sponsored by his
+  party's national committee, but the argument does not belong to a party: a right
+  that goes unused can be lost without anyone taking it away. The popular
+  version shortens the ending; the White House text and the recording both
+  end "by not voting at all."
+speaker: Franklin D. Roosevelt
+occasion: Radio address from the White House
+date: "October 5, 1944"
+attribution_status: verified
+attribution_checks: [wikiquote, quote-investigator]
+sources:
+  - type: website
+    citation: "Franklin D. Roosevelt, 'Radio Address from the White House,' October 5, 1944 — The American Presidency Project (Gerhard Peters and John T. Woolley)"
+    url: https://www.presidency.ucsb.edu/documents/radio-address-from-the-white-house
+  - type: audio
+    citation: "National Archives, Franklin D. Roosevelt's Radio Address on the Right to Vote, October 5, 1944 (sound recording, NAID 2325909)"
+    url: https://catalog.archives.gov/id/2325909
+media_refs:
+  - kind: audio
+    url: https://catalog.archives.gov/id/2325909
+    title: "National Archives recording of the address (the line comes about two minutes in)"
+related:
+  - { type: term, slug: voter-registration }
+  - { type: term, slug: voter-turnout }
+tags: [voting, elections, presidents]
+level: foundational

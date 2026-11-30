@@ -1,0 +1,22 @@
+slug: shelby-county-coverage-formula
+kind: fact
+line: "Shelby County v. Holder (2013) struck down the Voting Rights Act formula that decided which places needed federal approval to change voting rules."
+explanation: >
+  Under Section 5, covered jurisdictions, most of them in the South, had to
+  get federal "preclearance" before changing any voting rule. The Court left
+  Section 5 itself standing but voided Section 4(b), the formula naming who
+  was covered, as resting on decades-old data. With no formula, preclearance
+  stopped. Congress may write a new one; none has become law. Section 2's
+  nationwide ban on discriminatory voting rules still applies, which is where
+  most Voting Rights Act cases are now fought.
+claim: The 2013 case that struck down the Voting Rights Act's preclearance coverage formula
+value: Shelby County v. Holder
+sources:
+  - type: court-opinion
+    citation: "Shelby County v. Holder, 570 U.S. 529 (2013), U.S. Reports via the Library of Congress"
+    url: https://tile.loc.gov/storage-services/service/ll/usrep/usrep570/usrep570529/usrep570529.pdf
+related:
+  - { type: lesson, slug: the-voting-rights-act }
+  - { type: issue, slug: voting-rights-act-restoration }
+tags: [voting-rights, supreme-court, voting-rights-act]
+level: intermediate

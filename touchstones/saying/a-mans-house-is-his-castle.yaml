@@ -1,0 +1,32 @@
+slug: a-mans-house-is-his-castle
+kind: saying
+line: "A man's house is his castle."
+explanation: >
+  The old principle that a person's dwelling is protected ground, even
+  against officers of the state. English judges stated it in 1604, and
+  colonists invoked it against general warrants that let customs officers
+  search any building they chose. The Fourth Amendment's ban on unreasonable
+  searches and seizures carries it into the Constitution, which is why a
+  search of a home usually needs a warrant.
+origin_note: >
+  Traditional English legal maxim. In print by 1581 (Richard Mulcaster,
+  Positions, "his house is his castle," the Oxford Dictionary of Proverbs'
+  first citation) and presented as settled law by William Lambarde in
+  1581–82. Sir Edward Coke reported it in Semayne's Case (1604): "the house of
+  every one is to him as his Castle and Fortress." Coke did not coin it. "An
+  Englishman's house" and "a man's home" are later variants.
+sources:
+  - type: website
+    citation: "Oxford Dictionary of Proverbs, 6th ed. (Oxford University Press, 2015), 'An Englishman's house is his castle' — Oxford Reference"
+    url: https://www.oxfordreference.com/display/10.1093/acref/9780198734901.001.0001/acref-9780198734901-e-670
+  - type: website
+    citation: "Constitution Annotated (Congress.gov), Amdt4.2, 'Historical Background on Fourth Amendment'"
+    url: https://constitution.congress.gov/browse/essay/amdt4-2/ALDE_00013706/
+  - type: website
+    citation: "Richard Mulcaster, Positions (London, 1581), ch. 40 — earliest attestation found (scan)"
+    url: https://archive.org/details/bim_early-english-books-1475-1640_positions-wherin-those-p_mulcaster-richard_1581
+related:
+  - { type: term, slug: bill-of-rights }
+  - { type: lesson, slug: first-ten-amendments }
+tags: [bill-of-rights, fourth-amendment, privacy]
+level: foundational

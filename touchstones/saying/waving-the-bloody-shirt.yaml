@@ -1,0 +1,35 @@
+slug: waving-the-bloody-shirt
+kind: saying
+line: "Waving the bloody shirt."
+explanation: >
+  For roughly three decades after the Civil War, Republican campaigners
+  reminded Northern voters who had fought on which side, and their opponents
+  gave the tactic its name. By extension it means any appeal that reopens an
+  old wound to win a new election. A popular story says a congressman held up
+  a bloodstained garment on the House floor in 1871, but no record of that
+  scene exists.
+origin_note: >
+  Anonymous Reconstruction-era political idiom. The earliest political uses
+  found come from the 1868 Grant–Seymour campaign, in Democratic papers
+  mocking Republican atrocity talk ("the bloody shirt which they flaunt in the
+  air," Erie Observer, September 24, 1868); "waving" and "shaking" the bloody
+  shirt are common by 1875–76. The story that Rep. Benjamin Butler waved a
+  whipped man's shirt in the House in 1871 is unsupported: the record has his
+  speech but no shirt.
+sources:
+  - type: book
+    citation: "William Safire, Safire's Political Dictionary (Oxford University Press, 2008), 'bloody shirt'"
+    url: https://archive.org/details/safirespolitical0000safi
+  - type: book
+    citation: "Hans Sperber and Travis Trittschuh, American Political Terms: An Historical Dictionary (Wayne State University Press, 1962), 'bloody shirt'"
+    url: https://archive.org/details/americanpolitica00sper
+  - type: website
+    citation: "Erie Observer (Erie, Pa.), September 24, 1868 — earliest political use found"
+    url: https://archive.org/details/per_the-erie-observer_the-erie-observer_1868-09-24_1
+  - type: book
+    citation: "Stephen Budiansky, The Bloody Shirt: Terror After Appomattox (Viking, 2008) — on the unsupported Butler story"
+    url: https://archive.org/details/bloodyshirtterro0000budi
+related:
+  - { type: term, slug: reconstruction }
+tags: [elections, rhetoric, reconstruction]
+level: intermediate

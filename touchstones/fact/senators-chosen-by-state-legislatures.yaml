@@ -1,0 +1,25 @@
+slug: senators-chosen-by-state-legislatures
+kind: fact
+line: "Before the Seventeenth Amendment was ratified in 1913, state legislatures, not voters, chose U.S. senators."
+explanation: >
+  The original Article I gave each legislature the pick, which made the
+  Senate the states' chamber and the House the people's. By the 1890s,
+  deadlocked legislatures were leaving seats empty for months, bribery
+  scandals had piled up, and many states had built a workaround: a popular
+  preference vote that legislators pledged to follow. The Seventeenth
+  Amendment made direct election the rule, and the first popular Senate
+  elections nationwide came in 1914.
+claim: Who chose U.S. senators before the Seventeenth Amendment
+value: State legislatures
+sources:
+  - type: website
+    citation: "National Archives — The Constitution of the United States, Article I, Section 3 (transcript)"
+    url: https://www.archives.gov/founding-docs/constitution-transcript
+  - type: website
+    citation: "National Archives — The Constitution: Amendments 11–27, Amendment XVII (ratified April 8, 1913)"
+    url: https://www.archives.gov/founding-docs/amendments-11-27
+related:
+  - { type: term, slug: legislative-branch }
+  - { type: lesson, slug: overview }
+tags: [senate, elections, amendments]
+level: foundational

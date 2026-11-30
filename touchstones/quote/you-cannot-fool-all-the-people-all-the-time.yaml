@@ -1,0 +1,36 @@
+slug: you-cannot-fool-all-the-people-all-the-time
+kind: quote
+line: "You can fool all the people some of the time and some of the people all the time, but you cannot fool all the people all the time."
+explanation: >
+  The line is a hopeful theory of elections: deception works for a while and
+  on some voters, but not on a whole electorate for long. Whether Lincoln
+  said it is genuinely uncertain. No record from his lifetime contains it,
+  and it first appears in print in 1885, twenty years after his death.
+  Witnesses later placed it in a speech he gave at Clinton, Illinois, in 1858,
+  and the standard edition of his works records that as tradition rather than
+  rejecting it, but the leading reference on Lincoln's recollected words
+  rates those memories doubtful, and Quote Investigator concludes that he
+  probably did not say it. The wording here is the traditional form recorded
+  in that edition.
+speaker: Abraham Lincoln
+occasion: Attributed by later tradition to a speech at Clinton, Illinois
+date: "September 2, 1858 (attributed)"
+attribution_status: disputed
+correction_note: >
+  No record from Lincoln's lifetime contains it. It first appears in print in
+  1885, and the recollections placing it in an 1858 speech are rated doubtful
+  by the standard reference on Lincoln's recollected words. The credit to
+  P. T. Barnum has no support either.
+attribution_checks: [wikiquote, quote-investigator]
+sources:
+  - type: book
+    citation: "Suzy Platt (ed.), Respectfully Quoted: A Dictionary of Quotations (Library of Congress, 1989), no. 609 — quoting Roy P. Basler (ed.), The Collected Works of Abraham Lincoln, vol. 3, p. 81, note"
+    url: https://archive.org/details/respectfullyquot00plat
+  - type: pdf
+    citation: "Thomas F. Schwartz, \"'You Can Fool All of the People': Lincoln Never Said That,\" For the People (Abraham Lincoln Association) 5, no. 4 (Winter 2003)"
+    url: https://abrahamlincolnassociation.org/wp-content/uploads/2021/05/5-4.pdf
+  - type: website
+    citation: "Quote Investigator, 'Quote Origin: You Cannot Fool All the People All the Time' (2013, revised 2026)"
+    url: https://quoteinvestigator.com/2013/12/11/cannot-fool/
+tags: [disputed, elections, persuasion]
+level: intermediate

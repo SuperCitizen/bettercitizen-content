@@ -1,0 +1,30 @@
+slug: judges-are-like-umpires
+kind: quote
+line: "Judges are like umpires. Umpires don’t make the rules, they apply them."
+explanation: >
+  John Roberts opened his 2005 confirmation hearing with this comparison and
+  promised to "call balls and strikes, and not to pitch or bat." The image
+  became the standard short description of judicial restraint: judges apply
+  law made by others and should not substitute their own preferences. It is
+  also a standing target: critics argue that constitutional cases turn on
+  contested judgment calls in a way that balls and strikes do not.
+speaker: John G. Roberts Jr.
+speaker_slug: john-roberts
+occasion: Opening statement at his Senate Judiciary Committee confirmation hearing
+date: "September 12, 2005"
+attribution_status: verified
+attribution_checks: [wikiquote, quote-investigator]
+sources:
+  - type: pdf
+    citation: "Confirmation Hearing on the Nomination of John G. Roberts, Jr. to be Chief Justice of the United States, S. Hrg. 109-158 (Senate Committee on the Judiciary, 2005), p. 55, via govinfo"
+    url: https://www.govinfo.gov/content/pkg/GPO-CHRG-ROBERTS/pdf/GPO-CHRG-ROBERTS-2-3-1.pdf
+media_refs:
+  - kind: video
+    url: https://www.c-span.org/program/senate-committee/roberts-confirmation-hearing-day-1/149093
+    title: "C-SPAN: Roberts Confirmation Hearing, Day 1 (his statement closes the day)"
+related:
+  - { type: person, slug: john-roberts }
+  - { type: term, slug: judicial-branch }
+  - { type: lesson, slug: how-the-court-works }
+tags: [supreme-court, judiciary, confirmation]
+level: intermediate

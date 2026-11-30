@@ -1,0 +1,21 @@
+slug: twenty-sixth-amendment-voting-age
+kind: fact
+line: "The Twenty-sixth Amendment, ratified in 1971, forbids denying the vote on account of age to any citizen 18 or older."
+explanation: >
+  The argument behind it was "old enough to fight, old enough to vote": men
+  could be drafted at 18, but most states set the voting age at 21. Congress
+  first lowered the age by statute in 1970; the Supreme Court held in Oregon
+  v. Mitchell that Congress could do that only for federal elections. Rather
+  than run two voting ages, the states ratified the amendment in about 100
+  days, the fastest ratification in the Constitution's history.
+claim: Age at which the Twenty-sixth Amendment guarantees the right to vote
+value: "18"
+sources:
+  - type: website
+    citation: "National Archives — The Constitution: Amendments 11–27, Amendment XXVI (passed March 23, 1971; ratified July 1, 1971)"
+    url: https://www.archives.gov/founding-docs/amendments-11-27
+related:
+  - { type: term, slug: suffrage }
+  - { type: lesson, slug: the-long-expansion }
+tags: [voting-rights, amendments, elections]
+level: foundational

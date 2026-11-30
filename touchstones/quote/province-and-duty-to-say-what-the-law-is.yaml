@@ -1,0 +1,26 @@
+slug: province-and-duty-to-say-what-the-law-is
+kind: quote
+line: "It is emphatically the province and duty of the judicial department to say what the law is."
+explanation: >
+  The sentence at the center of Marbury v. Madison. When a statute and the
+  Constitution conflict in a case, a court must follow one of them, and
+  Marshall reasoned that interpreting law, the Constitution included, is what
+  courts are for. That reasoning grounds judicial review. Critics then and
+  since have accepted that courts must decide the cases in front of them
+  while denying that the Court's reading of the Constitution binds Congress
+  and the President on every other question; that is the long argument over
+  judicial supremacy.
+speaker: John Marshall
+occasion: Opinion of the Court in Marbury v. Madison
+date: "February 24, 1803"
+attribution_status: verified
+attribution_checks: [wikiquote, quote-investigator]
+sources:
+  - type: court-opinion
+    citation: "Marbury v. Madison, 5 U.S. (1 Cranch) 137, 177 (1803), U.S. Reports via the Library of Congress"
+    url: https://tile.loc.gov/storage-services/service/ll/usrep/usrep005/usrep005137/usrep005137.pdf
+related:
+  - { type: term, slug: judicial-review }
+  - { type: lesson, slug: judicial-review-and-its-critics }
+tags: [supreme-court, judicial-review, separation-of-powers]
+level: intermediate

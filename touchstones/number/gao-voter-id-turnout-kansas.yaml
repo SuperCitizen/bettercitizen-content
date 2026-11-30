@@ -1,0 +1,31 @@
+slug: gao-voter-id-turnout-kansas
+kind: number
+line: "GAO attributed a 1.9-to-2.2-point extra drop in Kansas's 2012 turnout to the state's new voter-ID requirements."
+explanation: >
+  Whether voter-ID laws lower turnout is contested, so this item does not
+  state an answer as fact; it records who measured what. The Government
+  Accountability Office compared Kansas and Tennessee, which tightened their
+  ID rules before 2012, with similar states that did not. It estimated that
+  turnout fell 1.9 to 2.2 percentage points more in Kansas, and 2.2 to 3.2
+  more in Tennessee, with larger drops among voters aged 18 to 23, newly
+  registered voters, and Black voters. The same report found earlier research
+  split: of ten studies it reviewed, five found no significant effect, four
+  found decreases, and one found an increase. When someone cites "the
+  evidence" on voter ID, the useful questions are which study, which state,
+  and which election.
+value: "1.9 to 2.2"
+unit: percentage points
+subject: GAO's estimate of the extra decline in Kansas turnout attributable to its voter-ID requirements
+covers: 2012 general election compared with 2008, Kansas against comparison states
+published: 2015-02-27
+recheck_by: 2027-01-03
+series_id: GAO-14-634
+tolerance: measured
+sources:
+  - type: website
+    citation: "U.S. Government Accountability Office — Elections: Issues Related to State Voter Identification Laws, GAO-14-634 (published Sept. 19, 2014; reissued Feb. 27, 2015)"
+    url: https://www.gao.gov/products/gao-14-634
+related:
+  - { type: issue, slug: voter-id }
+tags: [voting, voter-id, turnout, contested]
+level: advanced

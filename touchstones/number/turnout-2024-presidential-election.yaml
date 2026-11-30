@@ -1,0 +1,29 @@
+slug: turnout-2024-presidential-election
+kind: number
+line: "In the 2024 presidential election, 65.3% of voting-age U.S. citizens said they voted, according to the Census Bureau's survey."
+explanation: >
+  The figure comes from the Current Population Survey's voting supplement,
+  which asks a large national sample after each November election, so it is
+  what people report rather than a count of ballots, and the two can differ
+  by a point or two. The same survey found 73.6% of voting-age citizens
+  registered. It is the standard source for comparing turnout across groups
+  and years; 2024 came in just below 2020's 66.8%.
+value: "65.3%"
+unit: of voting-age citizens
+subject: Reported turnout among voting-age citizens, 2024 presidential election
+covers: November 5, 2024 general election
+published: 2025-04-30
+recheck_by: 2029-06-30
+series_id: "Current Population Survey, November 2024 Voting and Registration Supplement (Census release CB25-TPS.29; report P20-590)"
+tolerance: measured
+sources:
+  - type: website
+    citation: "U.S. Census Bureau — 2024 Presidential Election Voting and Registration Tables Now Available (press release CB25-TPS.29, April 30, 2025)"
+    url: https://www.census.gov/newsroom/press-releases/2025/2024-presidential-election-voting-registration-tables.html
+  - type: website
+    citation: "U.S. Census Bureau — Voting and Registration in the Election of November 2024 (P20-590 tables)"
+    url: https://www.census.gov/data/tables/time-series/demo/voting-and-registration/p20-590.html
+related:
+  - { type: term, slug: voter-turnout }
+tags: [elections, turnout, voting]
+level: foundational
