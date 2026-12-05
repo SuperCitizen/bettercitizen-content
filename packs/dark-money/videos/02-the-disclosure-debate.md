@@ -5,7 +5,7 @@ lesson: the-disclosure-debate
 
 ## The list Alabama wanted
 
-In 1956, Alabama's attorney general went to court to expel the NAACP from his state, and demanded its complete membership list. A member named in 1950s Alabama faced firing, foreclosure, and worse. The NAACP produced every record except the names, and took a 100,000 dollar contempt fine. In 1958 a unanimous Supreme Court held that the Constitution protected the secrecy of the list.
+In 1956, Alabama's attorney general went to court to expel the NAACP from his state, and demanded its complete membership list. A member named in 1950s Alabama faced firing, foreclosure, and worse. The NAACP produced nearly every record except the names, and took a 100,000 dollar contempt fine. In 1958 a unanimous Supreme Court held that the Constitution protected the secrecy of the list.
 
 - NAACP v. Alabama, 1958: 9–0
 

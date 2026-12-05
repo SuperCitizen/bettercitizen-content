@@ -1,0 +1,48 @@
+slug: rucho-v-common-cause
+name: Rucho v. Common Cause
+short_name: Rucho
+court: scotus
+argued: 2019-03-26
+decided: 2019-06-27
+citation: 588 U.S. 684 (2019)
+docket: No. 18-422 (with No. 18-726, Lamone v. Benisek)
+holding: 'Claims that a districting map is an unconstitutional partisan gerrymander present political questions beyond the reach of the federal courts. The Court vacated the judgments against North Carolina''s congressional map and Maryland''s Sixth District and sent both cases back with instructions to dismiss them for lack of jurisdiction.'
+laws: []
+overrules: []
+summary: 'The 2019 decision that federal courts cannot hear claims that an election map is too partisan. It left those claims to state courts, state law and Congress.'
+body_md: |
+  ## One map from each party
+
+  The Court heard two cases together, one gerrymander drawn by each party. In 2016 North Carolina's Republican-controlled General Assembly redrew the state's thirteen congressional districts. The legislators leading the effort told their mapmaker to use political data to produce a delegation of ten Republicans and three Democrats, and one of them said, "I think electing Republicans is better than electing Democrats." Republicans won 10 of the 13 seats that November. Voters, the state Democratic Party and [[org:common-cause]] sued.
+
+  In Maryland, a legislature controlled by Democrats had redrawn the map in 2011. Governor Martin O'Malley later testified that his aim was to change the state's delegation to seven Democrats and one Republican by flipping one district. The plan moved roughly 360,000 voters out of the Sixth District and 350,000 in, and a Democrat won the seat in 2012. Three Maryland voters sued, claiming the plan discriminated against Republicans.
+
+  Lower federal courts ruled for the challengers in both states. The Supreme Court heard the appeals on March 26, 2019. The question was whether federal courts can decide when partisan [[term:gerrymandering]] goes too far.
+
+  ## The majority: no standard to apply
+
+  Chief Justice [[person:john-roberts]] wrote for five justices, joined by Justices Thomas, Alito, Gorsuch and Kavanaugh. The Framers, he wrote, gave districting to state legislatures, checked by Congress's power under the Elections Clause, and some partisanship in districting is lawful. The question is therefore always one of degree, and every proposed measure of how much is too much, whether competitive districts, a party's proportional share of seats or adherence to traditional criteria, rests on a theory of fairness that the Constitution does not choose. Population inequality, the subject of [[case:reynolds-v-sims]], could be judged under basic equal protection principles; partisan fairness, the Court said, could not. "Federal judges have no license to reallocate political power between the two major political parties, with no plausible grant of authority in the Constitution, and no legal standards to limit and direct their decisions."
+
+  The majority said its conclusion did not condone excessive partisan gerrymandering, and it pointed to other forums. Florida's Supreme Court had struck down that state's congressional map in 2015 under a "Fair Districts" amendment to the state constitution. Voters in Colorado and Michigan had created [[issue:independent-redistricting-commissions|independent redistricting commissions]] in 2018. And Congress could act under the Elections Clause.
+
+  ## The dissent
+
+  Justice [[person:elena-kagan]] dissented, joined by Justices Ginsburg, Breyer and Sotomayor. "For the first time ever," she wrote, "this Court refuses to remedy a constitutional violation because it thinks the task beyond judicial capabilities." She argued that the lower courts had applied a workable test of intent, effects and causation. In her account the courts had measured the maps against alternatives drawn by computer to follow the state's own nonpartisan criteria, so the baseline came from the state, not from a judge's idea of fairness. Thousands of such maps, she wrote, were the core of the challengers' case that North Carolina's plan was an extreme outlier. She closed: "With respect but deep sadness, I dissent."
+
+  ## What followed
+
+  Challengers turned to state courts and state constitutions. In 2022 the North Carolina Supreme Court held that such claims could be heard under the state constitution and blocked the legislature's new maps. The next year it reversed itself, overruling that decision and relying on *Rucho* and a fresh reading of the state constitution.
+
+  The U.S. Supreme Court then decided *Moore v. Harper* (2023), which arose from the same North Carolina litigation. By 6–3 it held that the Elections Clause "does not insulate state legislatures from the ordinary exercise of state judicial review," so state courts may apply state constitutions to congressional maps.
+
+  In 2026 the Court cited *Rucho* in [[case:louisiana-v-callais]]. Because partisan claims cannot be brought in federal court, the majority said, litigants have an incentive to recast them as racial claims under the Voting Rights Act, and that was one reason it required Voting Rights Act plaintiffs to separate the effects of race from those of party.
+sources:
+  - type: court-opinion
+    citation: 'Rucho v. Common Cause, 588 U.S. 684 (2019).'
+    url: https://www.supremecourt.gov/opinions/18pdf/18-422_9ol1.pdf
+  - type: court-opinion
+    citation: 'Moore v. Harper, 600 U.S. 1 (2023): the North Carolina Supreme Court''s 2022 decision (Harper I), its 2023 overruling of it, and the Elections Clause holding.'
+    url: https://www.supremecourt.gov/opinions/22pdf/21-1271_3f14.pdf
+  - type: court-opinion
+    citation: 'Louisiana v. Callais, 608 U.S. ___ (2026) (No. 24-109, decided April 29, 2026).'
+    url: https://www.supremecourt.gov/opinions/25pdf/24-109_21o3.pdf

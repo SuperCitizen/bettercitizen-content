@@ -1,0 +1,55 @@
+slug: barron-v-baltimore
+name: Barron v. Baltimore
+short_name: Barron
+court: scotus
+argued: 1833-02
+decided: 1833-02-16
+citation: 32 U.S. (7 Pet.) 243 (1833)
+holding: 'The Fifth Amendment''s rule that private property shall not be taken for public use without just compensation limits only the federal government and does not apply to the states, because the amendments that make up the Bill of Rights contain no expression of an intention to apply them to state governments. Finding no conflict between Maryland''s laws and the federal Constitution, the Court held that it had no jurisdiction and dismissed the case.'
+laws: []
+overrules: []
+summary: 'The 1833 decision that the Bill of Rights restrains only the federal government. For decades afterward a state or city could act without regard to it, until the Fourteenth Amendment and the decisions applying it brought most of its guarantees to bear on the states.'
+body_md: |
+  ## A wharf filled with sand
+
+  John Barron and his partner John Craig owned a wharf in the eastern section of Baltimore that, when they bought it, had the deepest water in the harbor. Barron alleged that between 1815 and 1821 the city, grading and paving its streets, turned several streams toward the wharf. In heavy rain the streams carried sand and earth down from the hills and left it in front of the wharf, until the water was too shallow for large vessels and the wharf lost its income. Barron sued the city in 1822. A jury in the Baltimore County Court awarded him $4,500, and Maryland's Court of Appeals reversed.
+
+  Barron took the case to the Supreme Court on the Fifth Amendment, which says that private property shall not "be taken for public use, without just compensation," the rule behind the government's power of [[term:eminent-domain|eminent domain]]. His lawyers argued that an amendment written in favor of the liberty of the citizen ought to restrain the states as well as the United States. Everything turned on that point, because the Court could review a state court's judgment only if it raised a question of federal law.
+
+  ## Marshall's answer
+
+  Chief Justice John Marshall wrote for all seven justices. The question, he said, was "of great importance, but not of much difficulty." The people of the United States had ordained the Constitution for the government they were creating, not for the states, each of which had its own constitution and set its own limits on its own government.
+
+  The original text showed the pattern. Article I, Section 9 lists limits on the federal government, some of them in general words, such as the ban on bills of attainder and ex post facto laws, which Marshall said plainly applied to the federal government alone. Section 10, which restrains the states, says so expressly: "No state shall." The amendments use no such words. History pointed the same way. The conventions that ratified the Constitution had recommended amendments to guard against the feared new national government, and those amendments, Marshall wrote, "demanded security against the apprehended encroachments of the general government—not against those of the local governments." A state whose people wanted more protection from their own government could amend its own constitution. "These amendments contain no expression indicating an intention to apply them to the state governments," he concluded. "This court cannot so apply them." With no federal question in the case, the Court dismissed it for want of jurisdiction.
+
+  The reasoning reached past the Fifth Amendment to "these amendments" as a group, which is why the case stands for the rule that the [[term:bill-of-rights]] originally bound only the federal government.
+
+  ## The Fourteenth Amendment and incorporation
+
+  The [[term:civil-war-amendments]] changed the text Marshall had read. The Fourteenth Amendment, ratified in 1868, speaks to the states in the express words he had found missing: "No State shall make or enforce any law which shall abridge the privileges or immunities of citizens of the United States; nor shall any State deprive any person of life, liberty, or property, without due process of law." In *Chicago, Burlington & Quincy Railroad Co. v. Chicago* (1897), the Court held that a state's taking of private property for public use without provision for compensation is not [[term:due-process|due process]] of law, so the guarantee Barron had invoked came to bind the states through that clause.
+
+  Through the twentieth century the Court took the guarantees one at a time, a method called selective incorporation, and eventually applied almost all of them to the states through the Due Process Clause; [[case:gideon-v-wainwright]] did so for the right to counsel in 1963. Justice Hugo Black argued that the amendment took in the whole Bill of Rights at once, and that its chief sponsors in Congress had meant it to overrule *Barron*, but the Court never adopted his view.
+
+  *Barron*'s reading of the original amendments is still the Court's. In *McDonald v. City of Chicago* (2010), which applied the Second Amendment to the states, the Court said again that the Bill of Rights "originally applied only to the Federal Government," citing *Barron*. What remains in dispute is the route by which it now reaches the states. Concurring in *McDonald*, Justice [[person:clarence-thomas]] agreed with the result but wrote that he could not agree the right was enforceable against the states "through a clause that speaks only to 'process'"; it applied instead, he argued, through the amendment's Privileges or Immunities Clause.
+sources:
+  - type: court-opinion
+    citation: 'Barron v. Mayor and City Council of Baltimore, 32 U.S. (7 Pet.) 243 (1833).'
+    url: https://www.law.cornell.edu/supremecourt/text/32/243
+  - type: website
+    citation: 'Oyez, "Barron v. Baltimore": argued February 1833, decided February 16, 1833; 7–0, opinion by Chief Justice Marshall.'
+    url: https://www.oyez.org/cases/1789-1850/32us243
+  - type: website
+    citation: 'Federal Judicial Center, "Barron v. Baltimore," February 16, 1833.'
+    url: https://www.fjc.gov/history/timeline/barron-v-baltimore
+  - type: statute
+    citation: 'U.S. Const. amend. XIV, § 1.'
+    url: https://constitution.congress.gov/constitution/amendment-14/
+  - type: court-opinion
+    citation: 'Chicago, Burlington & Quincy Railroad Co. v. Chicago, 166 U.S. 226 (1897).'
+    url: https://www.law.cornell.edu/supremecourt/text/166/226
+  - type: court-opinion
+    citation: 'McDonald v. City of Chicago, 561 U.S. 742 (2010), opinion of the Court, Part II-B: Barron, Justice Black''s total-incorporation view and selective incorporation.'
+    url: https://www.law.cornell.edu/supct/html/08-1521.ZO.html
+  - type: court-opinion
+    citation: 'McDonald v. City of Chicago, 561 U.S. 742 (2010) (Thomas, J., concurring in part and concurring in the judgment).'
+    url: https://www.law.cornell.edu/supct/html/08-1521.ZC1.html

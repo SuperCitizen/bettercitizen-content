@@ -1,0 +1,61 @@
+slug: gideon-v-wainwright
+name: Gideon v. Wainwright
+short_name: Gideon
+court: scotus
+argued: 1963-01-15
+decided: 1963-03-18
+citation: 372 U.S. 335 (1963)
+docket: No. 155
+holding: 'The Sixth Amendment''s guarantee of the assistance of counsel is a fundamental right that the Fourteenth Amendment makes binding on the states, so Florida had to provide a lawyer to a defendant charged with a felony who could not afford one. The Court overruled Betts v. Brady (1942), which had left the appointment of counsel in state courts to a case-by-case judgment about whether a trial without a lawyer was fundamentally unfair.'
+laws: []
+overrules: []
+summary: 'The 1963 decision that a state must provide a lawyer to a person charged with a felony who cannot afford one. Clarence Earl Gideon, convicted in Florida after defending himself, brought the case with a petition he wrote in prison.'
+body_md: |
+  ## A trial without a lawyer
+
+  Clarence Earl Gideon was charged in a Florida court with breaking and entering a poolroom with intent to commit a misdemeanor, which Florida law made a felony. He had no money and no lawyer, and he asked the court to appoint one. The judge refused: "Under the laws of the State of Florida, the only time the Court can appoint Counsel to represent a Defendant is when that person is charged with a capital offense."
+
+  So Gideon defended himself. He made an opening statement, cross-examined the state's witnesses, called his own and argued his innocence to the jury, which convicted him. He was sentenced to five years in prison. The Florida Supreme Court denied his petition for [[term:habeas-corpus|habeas corpus]] without an opinion, and Gideon sent the Supreme Court a petition written by hand. The Court agreed to hear the case, appointed Abe Fortas, a Washington lawyer, to argue it for him, and asked both sides to address one question: should *Betts v. Brady* be reconsidered?
+
+  ## The precedent in the way
+
+  *Betts v. Brady* (1942) had facts much like Gideon's. The defendant there, charged with robbery in Maryland, asked for a lawyer and was told the county appointed counsel only in murder and rape cases. By a vote of 6–3 the Court held that refusing him one did not necessarily violate the Fourteenth Amendment's guarantee of [[term:due-process|due process]]; whether it did depended on the totality of the facts in each case. Justice Hugo Black dissented.
+
+  Twenty-one years later Black wrote for a unanimous Court overruling *Betts*. The Sixth Amendment says that "in all criminal prosecutions, the accused shall enjoy the right ... to have the Assistance of Counsel for his defence," and the federal courts already had to supply a lawyer to defendants who could not pay. Black accepted *Betts*'s premise that a guarantee of the [[term:bill-of-rights]] that is "fundamental and essential to a fair trial" binds the states through the Fourteenth Amendment. Where *Betts* went wrong, he wrote, was in deciding that counsel was not such a right, an "abrupt break" with the Court's earlier cases, above all *Powell v. Alabama* (1932). Governments spend heavily to prosecute, and defendants who can afford it hire the best lawyers they can, which Black took as the strongest sign that "lawyers in criminal courts are necessities, not luxuries." Florida, supported by two other states, had asked the Court to leave *Betts* alone; twenty-two states, filing as friends of the Court in an [[term:amicus-brief|amicus brief]], had asked it to overrule the decision.
+
+  ## Three concurrences
+
+  Justice William O. Douglas joined the opinion and added a short history: ten justices over the years had taken the view that the Fourteenth Amendment applies the whole Bill of Rights to the states, a view that had "never commanded a Court." Justice Tom Clark concurred in the result. The Court had already required counsel in every capital case, he wrote, and its decision did "no more than erase a distinction which has no basis in logic and an increasingly eroded basis in authority." Justice John Marshall Harlan agreed that *Betts* should be overruled but thought it "entitled to a more respectful burial," and disputed that it had been an abrupt break with the cases before it. He did not read the decision as carrying the whole body of federal right-to-counsel law over to the states, and he left open whether the rule reached offenses that carried no possibility of a substantial prison sentence.
+
+  ## After the decision
+
+  Gideon was tried again, this time with an appointed lawyer, and acquitted. The question Harlan left open came back in *Argersinger v. Hamlin* (1972), where the Court held that, unless the right is knowingly waived, no one may be imprisoned for any offense, petty, misdemeanor or felony, without having had counsel at trial.
+
+  Providing those lawyers fell to governments. For federal courts, Congress passed the Criminal Justice Act, signed on August 20, 1964, which pays for lawyers for defendants who cannot afford them. In the states, much of the work went to public defender offices. A federal census of those offices counted about 1,000 in 49 states and the District of Columbia in 2007, handling nearly 5.6 million cases. The Bureau of Justice Statistics, which ran it, also reported that most of the offices had more cases per lawyer than the maximum that a national caseload standard recommends.
+
+  *Gideon* was also one step in a larger change. It is among the decisions that applied the Bill of Rights to the states, moving away, one guarantee at a time, from the rule of [[case:barron-v-baltimore]].
+sources:
+  - type: court-opinion
+    citation: 'Gideon v. Wainwright, 372 U.S. 335 (1963).'
+    url: https://www.law.cornell.edu/supremecourt/text/372/335
+  - type: website
+    citation: 'Oyez, "Gideon v. Wainwright": argued January 15, 1963, decided March 18, 1963; 9–0, opinion by Justice Black, with Justices Douglas, Clark and Harlan writing separately.'
+    url: https://www.oyez.org/cases/1962/155
+  - type: court-opinion
+    citation: 'Betts v. Brady, 316 U.S. 455 (1942).'
+    url: https://www.law.cornell.edu/supremecourt/text/316/455
+  - type: website
+    citation: 'United States Courts, "Facts and Case Summary: Gideon v. Wainwright": the trial without a lawyer and the handwritten petition.'
+    url: https://www.uscourts.gov/about-federal-courts/educational-resources/educational-activities/sixth-amendment-activities/gideon-v-wainwright/facts-and-case-summary-gideon-v-wainwright
+  - type: website
+    citation: 'United States Courts, Supreme Court Landmarks, "Gideon v. Wainwright": the retrial with an appointed lawyer and the acquittal.'
+    url: https://www.uscourts.gov/about-federal-courts/educational-resources/supreme-court-landmarks/gideon-v-wainwright-podcast
+  - type: court-opinion
+    citation: 'Argersinger v. Hamlin, 407 U.S. 25 (1972).'
+    url: https://www.law.cornell.edu/supremecourt/text/407/25
+  - type: website
+    citation: 'United States Courts, "Criminal Justice Act: Protecting the Right to Counsel for 60 Years" (August 15, 2024): the Act signed August 20, 1964.'
+    url: https://www.uscourts.gov/data-news/judiciary-news/2024/08/15/criminal-justice-act-protecting-right-counsel-60-years
+  - type: website
+    citation: 'Bureau of Justice Statistics, "Public Defender Offices Nationwide Received Nearly 5.6 Million Indigent Defense Cases in 2007" (press release, September 16, 2010): about 1,000 offices in 49 states and the District of Columbia; most exceeded the National Advisory Commission''s caseload standard.'
+    url: https://www.ojp.gov/sites/ojp/files/archives/pressreleases/2010/BJS10122.htm

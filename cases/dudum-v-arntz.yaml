@@ -1,0 +1,39 @@
+slug: dudum-v-arntz
+name: Dudum v. Arntz
+short_name: Dudum
+court: ca9
+argued: 2011-03-15
+decided: 2011-05-20
+citation: 640 F.3d 1098 (9th Cir. 2011)
+docket: No. 10-17198
+holding: 'San Francisco''s restricted instant runoff system, which let voters rank up to three candidates and stopped counting a ballot once all of its ranked candidates had been eliminated, does not violate the First Amendment or the Equal Protection and Due Process Clauses of the Fourteenth Amendment. Any burden it places on the right to vote is minimal at best and is justified by the city''s important interests, so the court affirmed summary judgment for the city.'
+laws: []
+overrules: []
+summary: 'The 2011 Ninth Circuit decision that upheld San Francisco''s ranked-choice voting, holding that ranking several candidates gives no one extra votes and that an exhausted ballot is not a disenfranchised voter.'
+body_md: |
+  ## San Francisco's three rankings
+
+  In March 2002 San Francisco voters approved Proposition A, which amended the city charter to replace two-round [[term:runoff-election|runoff elections]] for mayor, sheriff, district attorney, the Board of Supervisors and other offices with [[term:instant-runoff|instant runoff voting]]. Voters rank candidates. If no one wins a majority of first choices, the last-place candidate is eliminated and those ballots move to their next choice, round after round, until someone has a majority of the ballots still in play. The charter called for letting voters rank every candidate, but it allowed the elections director to set a limit of no fewer than three if the city's equipment could not handle more. In every election since, the limit had been three. A ballot whose three choices had all been eliminated was "exhausted" and not counted in later rounds.
+
+  Ron Dudum and other San Francisco voters sued under the First Amendment and the Equal Protection and Due Process Clauses. They challenged only the three-ranking limit and the exhaustion that went with it. Exhausting a ballot, they argued, was no different from barring a voter from a runoff: when more than four candidates ran, voters whose choices were all eliminated had no say in the deciding rounds, sometimes in numbers larger than the winner's margin. In the 2004 race for the District 5 supervisor seat, the parties agreed, 16.2 percent of ballots were exhausted that way. The city pointed to other races where the share was 3.4 and 0.2 percent. The challengers also argued that voters who ranked more candidates were in effect casting more votes. District Judge Richard Seeborg granted summary judgment for the city.
+
+  ## The court's reasoning
+
+  Judge Marsha Berzon wrote for a unanimous panel that also included Judges Richard Paez and Carlos Bea. She opened with Charles Dodgson, the mathematician better known as Lewis Carroll, who designed election systems and conceded that none was perfect.
+
+  The court applied the balancing test the Supreme Court uses for election rules, which reserves strict scrutiny for severe burdens. The runoff comparison, it held, was "just that—an analogy." Every voter had a single and equal chance to rank up to three candidates, and once the polls closed no new votes were cast; the rounds were steps in a calculation. An exhausted ballot was counted for what it was, a vote for candidates who lost, and the result would be the same if such ballots were carried to the end.
+
+  On the claim of extra votes, the court explained that the one-person, one-vote cases, from [[case:reynolds-v-sims]] on, concern districts of unequal population. The court held that "the option to rank multiple preferences is not the same as providing additional votes, or more heavily-weighted votes, relative to other votes cast. Each ballot is counted as no more than one vote at each tabulation step." It relied on [[case:minnesota-voters-alliance-v-city-of-minneapolis]], decided two years earlier, which had rejected the same argument against Minneapolis's system.
+
+  Finding the burdens minimal at best, the court weighed the city's interests. Its voting machines could not process unlimited rankings, and ballots with many more choices risked confusing voters. Each separate runoff had cost the city between $1.5 million and $3 million. Ranking also let voters express more nuanced preferences and tended to elect candidates with strong [[term:plurality]] support. The court acknowledged that, unlike a two-round runoff, restricted instant runoff "will not always produce a candidate with majority support." And it disclaimed any view of the method's merits: "We, of course, express no views on the wisdom of using IRV, restricted IRV, or any other electoral method."
+
+  ## What followed
+
+  Later federal courts have cited the decision in challenges to [[term:ranked-choice-voting|ranked-choice voting]]. In 2018 a federal district court in Maine, in *Baber v. Dunlap*, rejected constitutional challenges and a Voting Rights Act claim brought against the ranked-choice count in Maine's 2nd Congressional District. That court noted that the Ninth Circuit in *Dudum*, like several state courts, had held that ranked ballots do not dilute unranked ones. The same court later rejected similar challenges in *Hagopian v. Dunlap* (2020).
+sources:
+  - type: court-opinion
+    citation: 'Dudum v. Arntz, 640 F.3d 1098 (9th Cir. 2011) (No. 10-17198, argued and submitted March 15, 2011, filed May 20, 2011).'
+    url: https://cdn.ca9.uscourts.gov/datastore/opinions/2011/05/20/10-17198.pdf
+  - type: crs-report
+    citation: 'Congressional Research Service, "Ranked-Choice Voting: Legal Challenges and Considerations for Congress," LSB10837 (updated October 8, 2026): Dudum v. Arntz, Baber v. Dunlap and Hagopian v. Dunlap.'
+    url: https://crsreports.congress.gov/product/pdf/LSB/LSB10837

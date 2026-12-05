@@ -7,7 +7,7 @@ The spring of 1956. Alabama's attorney general, John Patterson, goes to court to
 
 Everyone understood what the list was for. An NAACP member, named in 1950s Alabama, faced firing, foreclosure, and worse. The organization had watched it happen.
 
-So the NAACP produced every record demanded. [beat] Except the names. It took a contempt fine of 100,000 dollars, and it fought to the Supreme Court.
+So the NAACP produced nearly every record demanded. [beat] Except the names. It took a contempt fine of 100,000 dollars, and it fought to the Supreme Court.
 
 In 1958, in NAACP v. Alabama, a unanimous Court held that the Constitution protected the secrecy of the list. Justice Harlan wrote for the Court. Listen for one word: indispensable.
 

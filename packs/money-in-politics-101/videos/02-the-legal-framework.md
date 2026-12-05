@@ -49,4 +49,4 @@ The whole line of cases turns on one choice in Buckley: corruption means quid pr
 
 - Quid pro quo, or dependence?
 
-The lesson does not settle it. It gives the full ledger: what each decision struck and what it left standing, from the 2002 reform act to the case on party spending still pending as of mid-2026.
+The lesson does not settle it. It gives the full ledger: what each decision struck and what it left standing, from the 2002 reform act to the 2026 decision that freed party spending.

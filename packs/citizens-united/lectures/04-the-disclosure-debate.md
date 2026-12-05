@@ -97,7 +97,7 @@ First, the logic is viewpoint-neutral. Take a donor to an LGBT-rights group, in 
 
 Second, the doctrine has been re-armed. In 2021, in Americans for Prosperity Foundation v. Bonta, the Court struck down a California rule, six to three. California had made a blanket demand: charities must file their lists of major donors with the state attorney general. The filings were nominally confidential. The Court struck the rule down anyway.
 
-Chief Justice Roberts's opinion requires what is called exacting scrutiny, with narrow tailoring, for any compelled donor disclosure. It found a dragnet collection unconstitutional on its face.
+Six justices held that the test for compelled donor disclosure, called exacting scrutiny, requires narrow tailoring. And they found a dragnet collection unconstitutional on its face. Only three of them said that one standard governs every kind of compelled disclosure.
 
 Bonta concerned the regulation of charities, not elections. But its tailoring requirement is the template that every future challenge to a DISCLOSE-style law will invoke.
 
@@ -149,9 +149,9 @@ It is, in miniature, the DISCLOSE Act model: aimed at the pipeline, not at the s
 
 And the litigation is the doctrinal test in motion. The challengers are two Arizona groups, represented by the Goldwater Institute, on behalf of donors who say they fear harassment. They argue that Proposition 211 violates the anonymity rights of NAACP and Bonta, and Arizona's own constitution.
 
-As of mid-2026, the law had survived its early rounds and remained in effect, with proceedings in the state supreme court still unresolved.
+In 2026 the law won twice. In June, a divided Arizona Supreme Court rejected the broad challenges under the state constitution, four to three, while letting a narrower claim go forward. In September, a divided federal appeals court, the Ninth Circuit, rejected a separate First Amendment challenge, two to one. It applied Bonta's own tailoring rule, and found the law tailored.
 
-Watch it. A square ruling for Proposition 211 gives every state a blueprint. A ruling against it, on Bonta grounds, would for the first time turn the donor-privacy doctrine loose on electoral disclosure. And it would put the question on a path back to a Supreme Court far friendlier to anonymity than the one that voted eight to one in 2010.
+Watch what comes next. If those rulings stand, every state has a blueprint. If the Supreme Court takes the question and rules against the law on Bonta grounds, it would for the first time turn the donor-privacy doctrine loose on electoral disclosure. And this Court is far friendlier to anonymity than the one that voted eight to one in 2010.
 
 So here is a question for you. Arizona's Proposition 211 and California's scheme in Bonta both compelled information about donors. One survives, so far. One was struck down. What is the difference that a court would seize on? Think it through.
 
@@ -203,7 +203,7 @@ Four. The maximalist case: disclosure itself chills speech. One Justice holds it
 
 [beat]
 
-And five. The test in motion is Arizona's Proposition 211, which traces election money to its original source. As of mid-2026 it was in effect, with challenges pending.
+And five. The test in motion is Arizona's Proposition 211, which traces election money to its original source. In 2026 it was upheld by Arizona's highest court and by a federal appeals court.
 
 [pause]
 

@@ -11,7 +11,7 @@ The commissions are signed. They are sealed. But in the rush, some of them are n
 
 [beat]
 
-In March 1801, Jefferson takes office. He finds a stack of those commissions sitting on a desk in the State Department. And he tells his Secretary of State, James Madison, to leave them there.
+In March 1801, Jefferson takes office. He finds a stack of those commissions sitting on a desk in the State Department. And he orders them held back. His Secretary of State, James Madison, never delivers them.
 
 One of them belongs to a Maryland businessman named William Marbury. Marbury wants his minor judgeship badly enough to sue, and he sues directly in the Supreme Court.
 

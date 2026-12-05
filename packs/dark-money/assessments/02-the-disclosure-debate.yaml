@@ -26,11 +26,11 @@ questions:
       - id: b
         text: "It upheld California's donor-collection regime because the lists went only to a government office, not the public."
       - id: c
-        text: "It held 6–3 that compelled donor disclosure is reviewed under exacting scrutiny with a narrow-tailoring requirement, and facially invalidated California's blanket demand that charities file their major-donor lists (IRS Schedule B) with the state attorney general."
+        text: "It held 6–3 that California's compelled donor disclosure failed exacting scrutiny, which requires narrow tailoring, and facially invalidated California's blanket demand that charities file their major-donor lists (IRS Schedule B) with the state attorney general."
       - id: d
         text: "It overruled Citizens United's disclosure holding."
     correct_choice_id: c
-    explanation: "Bonta concerned charity regulation, not election law — the Court took pains to leave the electoral-disclosure precedents untouched, so (a) and (d) are wrong. And (b) inverts the case's most striking feature: the disclosure ran only to a regulator, and the Court found unconstitutional chill anyway, striking the regime facially. That is why Bonta is the privacy side's strongest doctrinal resource since NAACP v. Alabama — and why the open question is whether its exacting-scrutiny-plus-tailoring framework migrates into election-law review."
+    explanation: "Bonta concerned charity regulation, not election law; it overruled no electoral-disclosure precedent and struck no federal campaign rule, so (a) and (d) are wrong. And (b) inverts the case's most striking feature: the disclosure ran only to a regulator, and the Court found unconstitutional chill anyway, striking the regime facially. That is why Bonta is the privacy side's strongest doctrinal resource since NAACP v. Alabama — and why the open question is whether its exacting-scrutiny-plus-tailoring framework migrates into election-law review."
     concepts: [donor-disclosure, first-amendment]
 
   - id: q3

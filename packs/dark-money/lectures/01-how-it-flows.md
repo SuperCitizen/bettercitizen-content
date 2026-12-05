@@ -205,7 +205,7 @@ Take one that was not. For broadcast ads that name a candidate in the weeks befo
 
 Fact three. A countervailing doctrine is rising. In 2021, in Americans for Prosperity Foundation v. Bonta, the Supreme Court struck down a California rule, six to three. The rule was a blanket demand that charities hand their major-donor lists to the state attorney general.
 
-Bonta concerned charity regulation, not election law, and the majority took pains not to disturb the precedents on electoral disclosure. But its logic is the strongest doctrinal resource the donor-privacy side has had since 1958, and both camps know it. What happened in 1958 is where the next lecture begins.
+Bonta concerned charity regulation, not election law. The majority left the precedents on electoral disclosure standing, but it did not say how its tailoring rule applies to them. But its logic is the strongest doctrinal resource the donor-privacy side has had since 1958, and both camps know it. What happened in 1958 is where the next lecture begins.
 
 Put the three facts together, and one thing follows.
 

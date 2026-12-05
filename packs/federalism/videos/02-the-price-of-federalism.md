@@ -41,7 +41,7 @@ The Dole case set four requirements for a string. The spending must serve the ge
 
 In 2012, in NFIB v. Sebelius, the Supreme Court met a deal designed so that no state could walk away. The Affordable Care Act expanded Medicaid, and a state that refused could lose all of its existing Medicaid funding.
 
-In Dole, South Dakota stood to lose less than half of one percent of its budget. Here the money was more than 10 percent of most states' entire budgets.
+In Dole, South Dakota stood to lose less than half of one percent of its budget. Here the money was more than 10 percent of a typical state's entire budget.
 
 - Dole: under half of 1%
 - NFIB: over 10% of state budgets

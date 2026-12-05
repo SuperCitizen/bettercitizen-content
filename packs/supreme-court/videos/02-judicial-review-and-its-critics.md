@@ -5,7 +5,7 @@ lesson: judicial-review-and-its-critics
 
 ## The commission left on a desk
 
-In the last days of his presidency, John Adams signed commissions for dozens of new judges. In the rush, some were never delivered. Thomas Jefferson took office in March 1801, found them on a desk, and told his Secretary of State, James Madison, to leave them there. One belonged to William Marbury, who sued, directly in the Supreme Court.
+In the last days of his presidency, John Adams signed commissions for dozens of new judges. In the rush, some were never delivered. Thomas Jefferson took office in March 1801, found them on a desk, and ordered them held back. His Secretary of State, James Madison, never delivered them. One belonged to William Marbury, who sued, directly in the Supreme Court.
 
 - Signed and sealed, never delivered
 

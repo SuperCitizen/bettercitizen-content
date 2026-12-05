@@ -1,0 +1,44 @@
+slug: louisiana-v-callais
+name: Louisiana v. Callais
+short_name: Callais
+court: scotus
+argued: 2025-10-15
+decided: 2026-04-29
+citation: 608 U.S. ___ (2026)
+docket: No. 24-109 (with No. 24-110, Robinson v. Callais)
+holding: 'Because the Voting Rights Act did not require Louisiana to create a second majority-Black congressional district, no compelling interest justified the state''s use of race in drawing its new map, SB8, and that map is an unconstitutional racial gerrymander. Compliance with Section 2 of the Act, properly construed, can justify race-based districting, but Section 2 imposes liability only when the evidence supports a strong inference that a state intentionally drew its districts to give minority voters less opportunity because of their race, and the Court updated the Thornburg v. Gingles framework to match.'
+laws: []
+overrules: []
+summary: 'The 2026 decision that struck down Louisiana''s second majority-Black congressional district and read Section 2 of the Voting Rights Act to reach a districting plan only when the evidence strongly suggests intentional racial discrimination.'
+body_md: |
+  ## Two lawsuits over one map
+
+  After the 2020 census Louisiana, a state about one-third Black, drew a congressional map with one majority-Black district of six. In 2022, in *Robinson v. Ardoin*, a federal judge held that the map likely violated Section 2 of the Voting Rights Act because it lacked a second such district. Rather than wait for a court to draw one, the legislature enacted its own map, SB8. Its new District 6 ran some 250 miles, joining Black communities in Baton Rouge and Lafayette with Shreveport's. The Supreme Court later said Louisiana chose that shape over the alternatives to protect the Republican incumbents it considered most important, among them Speaker Mike Johnson and Majority Leader Steve Scalise.
+
+  Another group of voters, the Callais plaintiffs, then sued, and a three-judge federal court held District 6 an unconstitutional racial gerrymander under the [[term:equal-protection|Equal Protection Clause]]. Louisiana and the Robinson plaintiffs appealed. The Court heard argument on March 24, 2025, then restored the case to the calendar for reargument and asked the parties whether the state's intentional creation of a second majority-minority district violated the Fourteenth or Fifteenth Amendment. It heard the case again on October 15, 2025.
+
+  ## The majority
+
+  Justice [[person:samuel-alito]] wrote for six justices, joined by Chief Justice Roberts and Justices Thomas, Gorsuch, Kavanaugh and Barrett. For more than 30 years the Court had assumed, without deciding, that complying with the Voting Rights Act could justify drawing districts by race. The majority now held that compliance with Section 2, properly construed, can. But it read Section 2 in light of the Fifteenth Amendment, which, the majority said, forbids only intentional discrimination, and concluded that Section 2 "imposes liability only when the evidence supports a strong inference that the State intentionally drew its districts to afford minority voters less opportunity because of their race."
+
+  The Court kept the test of *Thornburg v. Gingles* (1986) but updated it. It pointed to four changes since then: social change in the South; a two-party system in which race and party often go together; [[case:rucho-v-common-cause]], whose holding that partisan claims cannot be heard in federal court gives litigants a reason to recast them as racial claims; and computers that make alternative maps easy to draw. Under the updated test, a plaintiff's illustrative map must meet all of the state's legitimate goals, its political goals included, without using race. Evidence of racially polarized voting must control for party, and present-day intentional discrimination counts for more than discrimination long past. The Robinson plaintiffs, the Court held, had failed at every step, so Section 2 had not required the new district. If evidence of present intentional discrimination is now hard to find because of the nation's progress, the majority wrote, "that is cause for celebration."
+
+  ## The separate opinions
+
+  Justice [[person:clarence-thomas]], joined by Justice Gorsuch, concurred. He would go further and hold that Section 2 does not regulate districting at all.
+
+  Justice [[person:elena-kagan]], joined by Justices Sotomayor and Jackson, dissented. She recalled that Congress amended Section 2 in 1982 to turn on discriminatory effects, after the Court had required proof of intent. The new proof requirements, she argued, use two facts of modern politics, the link between race and party and states' freedom to draw partisan maps, to bring the intent test back. "Today's decision renders Section 2 all but a dead letter," she wrote, and she set it beside [[case:shelby-county-v-holder]] (2013) and *Brnovich v. Democratic National Committee* (2021) as steps in dismantling the Act. The majority answered that the dissent itself was "unabashedly at war with key precedents," including *Rucho* and *Shelby County*.
+
+  ## What followed
+
+  The next day, April 30, 2026, Governor Jeff Landry suspended Louisiana's U.S. House primaries, set for May 16, to give the legislature time to enact a new map. The other contests on that ballot went ahead.
+sources:
+  - type: court-opinion
+    citation: 'Louisiana v. Callais, 608 U.S. ___ (2026) (Nos. 24-109 and 24-110, reargued October 15, 2025, decided April 29, 2026).'
+    url: https://www.supremecourt.gov/opinions/25pdf/24-109_21o3.pdf
+  - type: website
+    citation: 'Supreme Court of the United States, docket No. 24-109: argued March 24, 2025; restored to the calendar for reargument June 27, 2025; reargued October 15, 2025; judgment April 29, 2026.'
+    url: https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/24-109.html
+  - type: website
+    citation: 'Office of the Governor of Louisiana, "Governor Jeff Landry Suspends Only U.S. House Primary Elections Following Supreme Court Ruling" (April 30, 2026).'
+    url: https://gov.louisiana.gov/news/5093

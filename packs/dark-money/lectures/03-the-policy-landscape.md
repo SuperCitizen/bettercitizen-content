@@ -149,13 +149,13 @@ It is also the test case for whether Bonta reaches electoral disclosure.
 
 Challengers argue that original-source tracing burdens associational privacy under the First Amendment, exactly as the dragnet in Bonta did.
 
-Defenders argue that Bonta itself preserved the line of cases on electoral disclosure.
+Defenders argue that Bonta was about charities, and left the line of cases on electoral disclosure standing.
 
 Montana's experience cuts in the defenders' favor, because its law survived review in federal court. But that was before Bonta.
 
 [pause]
 
-Where does Arizona's law stand, as of mid-2026? It is in force, and it has survived challenges so far. But in September 2025, the Arizona Supreme Court allowed a legislative challenge to proceed, and the merits are still pending. A definitive ruling, whenever it lands, will be the most important dark-money decision since Bonta itself.
+Where does Arizona's law stand? It is in force, and in 2026 it won twice. In June, the Arizona Supreme Court rejected the broad challenges under the state constitution, four to three. In September, a divided federal appeals court, the Ninth Circuit, applied Bonta's own tailoring rule, and upheld the law against a First Amendment challenge, two to one. Whether the Supreme Court takes up the question is the next thing to watch.
 
 One quieter lesson, about which states act. A deep-blue state, California. A red-leaning state, Montana, whose hostility to moneyed capture dates to the Copper Kings. And a purple state, Arizona, by direct democracy.
 
@@ -179,7 +179,7 @@ That collision is the open constitutional question of the next few years.
 
 So where does this go? Four tripwires. Any one of them would reshape the landscape.
 
-One. A ruling on the merits of Proposition 211. It would be the first square test, after Bonta, of original-source disclosure in elections. If the law survives, expect copycat initiatives. If it falls, Bonta has effectively migrated into election law.
+One. Whether the Supreme Court takes up Proposition 211. The Ninth Circuit's ruling was the first square test, after Bonta, of original-source disclosure in elections, and the law survived it. If that holds, expect copycat initiatives. If the Supreme Court reverses, Bonta has effectively migrated into election law.
 
 [beat]
 

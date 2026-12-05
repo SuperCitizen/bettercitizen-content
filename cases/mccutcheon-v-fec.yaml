@@ -1,0 +1,49 @@
+slug: mccutcheon-v-fec
+name: McCutcheon v. FEC
+short_name: McCutcheon
+court: scotus
+argued: 2013-10-08
+decided: 2014-04-02
+citation: 572 U.S. 185 (2014)
+docket: 12-536
+holding: 'The Federal Election Campaign Act''s aggregate limits, which capped the total an individual could give to all federal candidates and to all political parties and committees in a two-year cycle, violate the First Amendment. The base limits on what an individual may give to any one candidate or committee were not challenged and remain in force.'
+laws: []
+overrules: []
+summary: 'The 2014 decision that struck down the overall cap on how much one person may give to all federal candidates, parties and PACs in an election cycle. The limits on what a donor may give to each one still stand.'
+body_md: |
+  ## Two kinds of limit
+
+  Federal law limits campaign giving in two ways. Base limits cap what one donor may give to a single candidate or committee. Aggregate limits capped what the donor could give to all of them together. In the 2013–14 cycle a person could give no more than $48,600 in all to federal candidates and $74,600 to other political committees, $123,200 altogether. In 1976 [[case:buckley-v-valeo|Buckley v. Valeo]] had upheld an earlier aggregate limit of $25,000 a year.
+
+  Shaun McCutcheon had given $33,088 to 16 federal candidates in the 2011–12 cycle, within the base limits, and wanted to give $1,776 each to 12 more. He had also given $27,328 to political committees other than candidates' campaigns and wanted to give $25,000 to each of three Republican national party committees. The aggregate limits barred both. He and the Republican National Committee sued the [[org:federal-election-commission]].
+
+  ## What the Court held
+
+  The Court ruled for McCutcheon, 5–4. [[person:john-roberts|Chief Justice John Roberts]] announced the judgment in an opinion joined by Justices Antonin Scalia, Anthony Kennedy and Samuel Alito. It opened: "There is no right more basic in our democracy than the right to participate in electing our political leaders."
+
+  The plurality applied the "closely drawn" scrutiny the Court uses for contribution limits, insisting: "In the First Amendment context, fit matters." It reasoned that the only interest that can justify such limits is preventing corruption or its appearance, and that "Congress may target only a specific type of corruption—'quid pro quo' corruption." The base limits already serve that interest for each gift. A cap on how many candidates a donor may support at the lawful amount does not prevent any further corrupt exchange, the plurality reasoned; it restricts participation. The government's fear that money could be routed around the base limits was answered, in its view, by other rules, including the rule that a contribution earmarked through a party or committee for a particular candidate counts as a gift to that candidate. *Buckley*'s approval of the old aggregate limit did not control, it said, because that ruling took only a few sentences, the limit had not been separately argued, and the law around it had since changed.
+
+  ## The separate opinions
+
+  [[person:clarence-thomas|Justice Clarence Thomas]] supplied the fifth vote but would have gone further: "I would overrule Buckley and subject the aggregate limits in BCRA to strict scrutiny, which they would surely fail."
+
+  Justice Stephen Breyer dissented, joined by Justices Ruth Bader Ginsburg, Sonia Sotomayor and [[person:elena-kagan|Elena Kagan]]. He argued that the aggregate limits were what kept the base limits meaningful: without them a single donor could write a check of millions of dollars to a joint fundraising committee, money that could be moved toward particular candidates. His example was a "Rich Donor" able "to write a single check to, say, the Smith Victory Committee, for up to $3.6 million." His conclusion was that, taken together with *Citizens United*, "today's decision eviscerates our Nation's campaign finance laws, leaving a remnant incapable of dealing with the grave problems of democratic legitimacy that those laws were intended to resolve." He also wrote: "Where enough money calls the tune, the general public will not be heard."
+
+  ## What followed
+
+  On December 24, 2014, the FEC revised its rules to remove the aggregate limits on individuals' contributions. The base limits remain.
+
+  The plurality's test outlasted the case. In 2026 the Court relied on *McCutcheon* to strike down the limits on what parties may spend in coordination with their candidates in [[case:nrsc-v-fec|NRSC v. FEC]]. Writing for the majority there, Justice Brett Kavanaugh read *McCutcheon* to require "rigorous" review of contribution limits and pointed to its account of the earmarking rules as a better tool against circumvention. Justice Kagan's dissent in that case pressed the circumvention concern that Breyer had raised in 2014. The wider argument over [[issue:campaign-contribution-limits|campaign contribution limits]] goes on.
+sources:
+  - type: court-opinion
+    citation: 'McCutcheon v. FEC, 572 U.S. 185 (2014), plurality opinion of Roberts, C.J.; Thomas, J., concurring in the judgment; Breyer, J., dissenting.'
+    url: https://www.law.cornell.edu/supremecourt/text/12-536
+  - type: website
+    citation: 'Federal Election Commission, "FEC historical timeline": McCutcheon v. FEC (Apr. 2, 2014) and the revised rules removing the aggregate limits (Dec. 24, 2014).'
+    url: https://www.fec.gov/about/fec-historical-timeline/
+  - type: court-opinion
+    citation: 'Buckley v. Valeo, 424 U.S. 1 (1976) (per curiam).'
+    url: https://www.law.cornell.edu/supremecourt/text/424/1
+  - type: court-opinion
+    citation: 'National Republican Senatorial Committee v. FEC, No. 24-621, 609 U.S. ___ (2026), opinion of the Court (Kavanaugh, J.) and Kagan, J., dissenting.'
+    url: https://www.supremecourt.gov/opinions/25pdf/24-621_h315.pdf

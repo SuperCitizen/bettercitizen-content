@@ -1,0 +1,55 @@
+slug: speechnow-org-v-fec
+name: SpeechNow.org v. FEC
+short_name: SpeechNow
+court: cadc
+argued: 2010-01-27
+decided: 2010-03-26
+citation: 599 F.3d 686 (D.C. Cir. 2010) (en banc)
+docket: 08-5223, 09-5342
+holding: 'The Federal Election Campaign Act''s limits on contributions to political committees, including the biennial aggregate limit, cannot constitutionally be applied to individuals'' contributions to a group that makes only independent expenditures. The Act''s organizational, administrative and reporting requirements for political committees can be applied to such a group.'
+laws: []
+overrules: []
+summary: 'The 2010 federal appeals court decision that let groups spending only independently of candidates take unlimited contributions from individuals, the ruling behind the super PAC. Such groups must still register with the FEC and report their donors.'
+body_md: |
+  ## The group and the question
+
+  SpeechNow.org was an unincorporated nonprofit association, registered as a political organization under section 527 of the tax code. Its president, David Keating, meant to raise money only from individuals and spend it only on independent expenditures: ads urging the election or defeat of federal candidates, made without coordinating with any campaign. Its backers had pledged sums such as $5,500 from Keating, $6,000 from Edward Crane and $110,000 from Fred Young.
+
+  Federal law stood in the way. In 2007 SpeechNow asked the [[org:federal-election-commission]] for an advisory opinion. The Commission lacked enough members to issue one, but a draft concluded that SpeechNow would be a political committee, so no individual could give it more than $5,000 a year, and gifts to it would count against each donor's two-year aggregate limit. SpeechNow and five individuals sued in 2008 under a provision of the Act that sends constitutional questions straight to the full court of appeals, sitting en banc.
+
+  ## What the court held
+
+  The D.C. Circuit heard the case on January 27, 2010, six days after the Supreme Court decided [[case:citizens-united-v-fec|Citizens United v. FEC]], which the court said "resolves this appeal." Chief Judge David Sentelle wrote for all nine judges, among them [[person:merrick-garland|Merrick Garland]] and [[person:brett-kavanaugh|Brett Kavanaugh]]. No one wrote separately.
+
+  The reasoning was a short chain. The Supreme Court had held, as a matter of law, that independent expenditures do not corrupt or create the appearance of quid pro quo corruption. So, the court wrote, "contributions to groups that make only independent expenditures also cannot corrupt or create the appearance of corruption." The FEC had argued that large contributions to such groups "lead to preferential access for donors and undue influence over officeholders." The court answered: "Whatever the merits of those arguments before Citizens United, they plainly have no merit after Citizens United." With no anti-corruption interest on the government's side, the balance was easy. Borrowing an earlier opinion's line that "something . . . outweighs nothing every time," the court said it did not need to decide whether giving money is itself speech: "All that matters is that the First Amendment cannot be encroached upon for naught." The court also noted the FEC's point that *Citizens United* left [[case:buckley-v-valeo|Buckley v. Valeo]] standing, and agreed it was "literally true": the limits *Buckley* upheld were on contributions made directly to candidates.
+
+  The second half of the opinion went the other way. SpeechNow had challenged the duty to register, organize and report as a political committee. The court upheld it, reasoning that "the public has an interest in knowing who is speaking about a candidate and who is funding that speech," and that disclosure helps expose violations such as foreign contributions.
+
+  Friends of the court filed on both sides. The Alliance for Justice and other groups supported SpeechNow. The [[org:brennan-center|Brennan Center for Justice]] and the law professor Richard Briffault supported the FEC, and the Campaign Legal Center and Democracy 21 also filed briefs.
+
+  ## What followed
+
+  The FEC did not ask the Supreme Court to review the contribution holding. SpeechNow did ask it to review the reporting holding, as *Keating v. FEC*, and the Court denied review on November 1, 2010. So the Supreme Court has not itself ruled on contribution limits for these groups.
+
+  On July 22, 2010, the FEC applied the decision in two advisory opinions. In the second, for a committee called Commonsense Ten, it concluded that a committee making only independent expenditures may solicit and accept unlimited contributions from individuals, political committees, corporations and labor unions. These independent-expenditure-only committees became known as [[term:super-pac|super PACs]]. In the 2023–24 election cycle the FEC counted 2,526 of them; they reported $2.7 billion of the $4.4 billion in independent expenditures disclosed to the Commission.
+
+  When the Supreme Court struck down limits on parties' coordinated spending in [[case:nrsc-v-fec|NRSC v. FEC]] (2026), it cited *SpeechNow* among the developments since 2001 that the challengers pointed to, alongside what they called the diminished power of parties relative to outside groups.
+sources:
+  - type: court-opinion
+    citation: 'SpeechNow.org v. FEC, 599 F.3d 686 (D.C. Cir. 2010) (en banc), Nos. 08-5223 and 09-5342, argued Jan. 27, 2010, decided Mar. 26, 2010.'
+    url: https://media.cadc.uscourts.gov/opinions/docs/2010/03/08-5223-1236837.pdf
+  - type: website
+    citation: 'Federal Election Commission, "SpeechNow.org v. FEC": case history, including the advisory opinion request of Nov. 19, 2007 and the petition for certiorari of July 23, 2010.'
+    url: https://www.fec.gov/legal-resources/court-cases/speechnoworg-v-fec/
+  - type: website
+    citation: 'Campaign Legal Center, "Supreme Court Rejects Latest Attempt to Undermine Disclosure, Denies Cert in SpeechNow.org v. FEC" (Nov. 2010). Keating v. FEC, No. 10-145, cert. denied, 562 U.S. 1003 (Nov. 1, 2010).'
+    url: https://campaignlegal.org/press-releases/supreme-court-rejects-latest-attempt-undermine-disclosure-denies-cert-speechnoworg-v
+  - type: website
+    citation: 'Federal Election Commission, "FEC approves two advisory opinions on independent expenditure-only political committees" (July 22, 2010): AO 2010-09 (Club for Growth) and AO 2010-11 (Commonsense Ten).'
+    url: https://www.fec.gov/updates/fec-approves-two-advisory-opinions-on-independent-expenditure-only-political-committees
+  - type: website
+    citation: 'Federal Election Commission, "Statistical summary of 24-month campaign activity of the 2023-2024 election cycle" (Apr. 23, 2025).'
+    url: https://www.fec.gov/updates/statistical-summary-of-24-month-campaign-activity-of-the-2023-2024-election-cycle
+  - type: court-opinion
+    citation: 'National Republican Senatorial Committee v. FEC, No. 24-621, 609 U.S. ___ (2026).'
+    url: https://www.supremecourt.gov/opinions/25pdf/24-621_h315.pdf

@@ -1,0 +1,57 @@
+slug: marbury-v-madison
+name: Marbury v. Madison
+short_name: Marbury
+court: scotus
+argued: 1803-02
+decided: 1803-02-24
+citation: 5 U.S. (1 Cranch) 137 (1803)
+holding: 'William Marbury had a legal right to his commission as a justice of the peace, and the law gave him a remedy for its being withheld, but the Supreme Court could not order the Secretary of State to deliver it. The provision of the Judiciary Act of 1789 that let him ask the Court directly for a writ of mandamus added to the original jurisdiction that Article III gives the Court, and because an act of Congress repugnant to the Constitution is void, the Court declined to apply it.'
+laws: []
+overrules: []
+summary: 'The 1803 decision in which the Supreme Court first refused to apply an act of Congress because it conflicted with the Constitution. It is the starting point of the courts'' power of judicial review.'
+body_md: |
+  ## The undelivered commission
+
+  In the last weeks of John Adams's presidency, a February 1801 act of Congress for the District of Columbia provided for justices of the peace, who would serve five-year terms. Adams nominated William Marbury to one of the posts, the Senate confirmed him, Adams signed his commission, and the seal of the United States was affixed by the secretary of state, John Marshall, who had also just been appointed Chief Justice. Some of the commissions, Marbury's among them, had not been delivered when Adams left office in March 1801, and Thomas Jefferson's administration withheld them.
+
+  In December 1801 Marbury and three other appointees asked the [[org:supreme-court-of-the-united-states]] for a writ of mandamus, an order commanding an official to do his legal duty, directed at Secretary of State James Madison. The Court told Madison to show cause why it should not issue, and no cause was shown. While the request was pending, Congress changed the timing of the Court's term, so the justices did not sit again until February 1803.
+
+  ## Three questions, then a fourth
+
+  Marshall's opinion took three questions in turn. Did Marbury have a right to the commission? Yes: once the President had signed it and the seal was affixed, the appointment was complete, and it gave him the office for five years. Did the law give him a remedy? Yes: withholding the commission violated a vested legal right, and the laws of the country supplied a remedy for that. Could this Court give it to him? No.
+
+  The obstacle was jurisdiction. Section 13 of the Judiciary Act of 1789 let the Supreme Court issue writs of mandamus to "persons holding office, under the authority of the United States." Article III gives the Court original jurisdiction, the power to hear a case first, only in cases affecting ambassadors, other public ministers and consuls and in those to which a state is a party; everything else reaches it on appeal. An order telling an official to hand over a paper, Marshall reasoned, is in effect an original action, so the statute tried to give the Court a jurisdiction the Constitution withholds.
+
+  That raised the question the case is remembered for: what a court must do with a law that conflicts with the Constitution. A written constitution is "a superior, paramount law," Marshall wrote, which the legislature cannot change by ordinary means, and so "an act of the legislature repugnant to the constitution is void." Deciding which of two conflicting laws governs a case is the ordinary work of courts: "It is emphatically the province and duty of the judicial department to say what the law is." He added that judges swear an oath to support the Constitution, and that the [[term:supremacy-clause]] ranks as supreme law only the laws of the United States made in pursuance of it. The Court discharged its order, and Marbury never received his commission.
+
+  Marshall wrote for all four justices who took part: William Paterson, Samuel Chase and Bushrod Washington joined him, and Justices William Cushing and Alfred Moore did not participate. There were no separate opinions.
+
+  ## What it settled and what it did not
+
+  No clause of Article III says that courts may set aside an act of Congress. *Marbury* inferred that power from the nature of a written constitution and from the judge's duty to decide cases, and [[term:judicial-review|judicial review]] has rested on that inference since. The Court did not strike down another federal statute until *Dred Scott v. Sandford* in 1857.
+
+  Jefferson, whose administration had withheld the commissions, was among the opinion's critics. Writing to Justice William Johnson in 1823, he objected that once the Court found it had no jurisdiction, it should not have gone on to say what the law required. He called Marshall's practice of "travelling out of his case" in this way "very irregular and very censurable."
+
+  How far the power reaches is still argued. In *Cooper v. Aaron* (1958), when Arkansas officials resisted the school desegregation ordered after [[term:brown-v-board-of-education]], a unanimous Court read *Marbury* as declaring "the basic principle that the federal judiciary is supreme in the exposition of the law of the Constitution." The 1803 opinion itself ties the power to the work of deciding particular cases, and it closes by saying that "courts, as well as other departments, are bound by" the Constitution. Whether *Marbury* makes the Court's reading binding on the other branches, as *Cooper* said, or speaks only to the case in front of a court is a dispute about [[term:checks-and-balances|checks and balances]] that the opinion does not settle.
+sources:
+  - type: court-opinion
+    citation: 'Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803).'
+    url: https://www.law.cornell.edu/supremecourt/text/5/137
+  - type: website
+    citation: 'Oyez, "Marbury v. Madison": decided February 24, 1803; 4–0, with Justices Cushing and Moore not participating.'
+    url: https://www.oyez.org/cases/1789-1850/5us137
+  - type: statute
+    citation: 'Judiciary Act of 1789, ch. 20, § 13, 1 Stat. 73.'
+    url: https://avalon.law.yale.edu/18th_century/judiciary_act.asp
+  - type: statute
+    citation: 'U.S. Const. art. III, § 2.'
+    url: https://constitution.congress.gov/constitution/article-3/
+  - type: website
+    citation: 'Federal Judicial Center, "Marbury v. Madison," Cases that Shaped the Federal Courts: the withheld commissions, the change in the Court''s term that kept it from sitting until February 1803, and Scott v. Sandford (1857) as the next federal statute the Court struck down.'
+    url: https://www.fjc.gov/history/cases/cases-that-shaped-the-federal-courts/marbury-v-madison
+  - type: website
+    citation: 'Thomas Jefferson to William Johnson, June 12, 1823 (Teaching American History).'
+    url: https://teachingamericanhistory.org/document/letter-to-justice-william-johnson/
+  - type: court-opinion
+    citation: 'Cooper v. Aaron, 358 U.S. 1 (1958).'
+    url: https://www.law.cornell.edu/supremecourt/text/358/1

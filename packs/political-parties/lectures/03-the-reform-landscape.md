@@ -7,7 +7,7 @@ December 9, 2025. The Supreme Court hears argument in a case where the Republica
 
 The case is NRSC v. FEC. The National Republican Senatorial Committee is challenging federal limits, in place since the 1970s, on how much a party committee may spend in coordination with its own candidates.
 
-For many House races in 2026, that limit is about 65 thousand dollars. For a Senate race in the largest state, it is about 4 million.
+For many House races in 2026, that limit was about 65 thousand dollars. For a Senate race in the largest state, it was about 4 million.
 
 Then the case turned. The Justice Department took the rare step of siding with the challengers. So the Democratic Party's national committees stepped in to defend the law.
 
@@ -17,7 +17,7 @@ Both parties showed up, on opposite sides, to argue about how strong parties sho
 
 [pause]
 
-As of mid-2026, the decision is pending. But hold the oddity in mind. The strongest case for letting parties spend freely does not come from people who like money in politics. It comes from scholars who watched the money go somewhere worse.
+On June 30, 2026, the Court struck the limits down, six to three. But hold the oddity in mind. The strongest case for letting parties spend freely does not come from people who like money in politics. It comes from scholars who watched the money go somewhere worse.
 
 Every reform in this lecture has that shape. It is a bet on a diagnosis. And it usually has surprising friends, and surprising enemies.
 
@@ -147,7 +147,7 @@ As of mid-2026, the bill is an agenda-setting exercise, with no path to passage.
 
 ## Party money
 
-Now the reform that would strengthen the parties we have. This is the responsible-party bet, and it is the one in court.
+Now the reform that would strengthen the parties we have. This is the responsible-party bet, and it is the one the Supreme Court has just answered.
 
 Campaign-finance law has whipsawed the parties for fifty years. In the 1970s, the law capped what parties could give to their candidates, and spend with them. The parties found a workaround, called soft money: unlimited funds for what was called party-building. In 2002, the McCain-Feingold Act banned soft money for the national parties outright. And then, in 2010, Citizens United and the cases after it unleashed unlimited outside spending.
 
@@ -171,11 +171,13 @@ The defenders of the limits answer with a prediction of their own. They argue th
 
 > The defenders' case: without coordination limits, candidate contribution limits die.
 
-That argument carried a 2001 case called FEC v. Colorado Republican, and the full Sixth Circuit in 2024. Both predictions cannot be fully right. And one of them is about to be tested.
+That argument carried a 2001 case called FEC v. Colorado Republican, and the full Sixth Circuit in 2024. It did not carry the Supreme Court in 2026. The majority held that the limits on giving to candidates, earmarking rules, and disclosure already block that circumvention. The dissent warned that a party can now serve as an alternative checking account for a campaign.
+
+Both predictions cannot be fully right. And now they will be tested.
 
 [pause]
 
-Let's test it ourselves. Suppose the Court strikes the limits on coordinated spending. On La Raja and Schaffner's evidence from the states, what first effect should you predict? Take a moment.
+Let's test it ourselves. The Court has struck the limits on coordinated spending. On La Raja and Schaffner's evidence from the states, what first effect should you predict? Take a moment.
 
 [long pause]
 
@@ -243,7 +245,7 @@ So choose the reform you would be least inclined to support. State the best case
 
 This series ends here, but the argument does not. Watch three things from mid-2026 forward.
 
-The decision in NRSC v. FEC, which will either re-arm the formal parties, or confirm the super PAC status quo.
+What the parties do with the room NRSC v. FEC gave them. Either money and control shift from super PACs back to the party committees, or the super PAC status quo holds.
 
 [beat]
 

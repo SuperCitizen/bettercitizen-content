@@ -2712,12 +2712,10 @@
           ],
           "effective": [
             "campaign-finance",
-            "citizens-united",
             "first-amendment"
           ],
           "links": [
             "campaign-finance",
-            "citizens-united",
             "first-amendment"
           ],
           "slug": "the-hard-cases",
@@ -2757,7 +2755,6 @@
         "bill-of-rights",
         "campaign-finance",
         "cancel-culture",
-        "citizens-united",
         "disinformation",
         "first-amendment",
         "misinformation",
@@ -2768,7 +2765,6 @@
         "bill-of-rights",
         "campaign-finance",
         "cancel-culture",
-        "citizens-united",
         "disinformation",
         "first-amendment",
         "misinformation",
@@ -3642,12 +3638,10 @@
           ],
           "effective": [
             "campaign-finance",
-            "citizens-united",
             "first-amendment"
           ],
           "links": [
             "campaign-finance",
-            "citizens-united",
             "first-amendment"
           ],
           "slug": "the-strongest-cases",
@@ -3683,7 +3677,6 @@
       "references": [
         "astroturfing",
         "campaign-finance",
-        "citizens-united",
         "federalism",
         "filibuster",
         "first-amendment",
@@ -3692,7 +3685,6 @@
       "teaches": [
         "astroturfing",
         "campaign-finance",
-        "citizens-united",
         "federalism",
         "filibuster",
         "first-amendment",
@@ -3925,12 +3917,10 @@
             "independent-expenditure"
           ],
           "effective": [
-            "citizens-united",
             "first-amendment",
             "watergate"
           ],
           "links": [
-            "citizens-united",
             "first-amendment",
             "watergate"
           ],
@@ -4168,7 +4158,6 @@
           ],
           "effective": [
             "campaign-finance",
-            "citizens-united",
             "dark-money",
             "gerrymandering",
             "plurality",
@@ -4178,7 +4167,6 @@
           ],
           "links": [
             "campaign-finance",
-            "citizens-united",
             "dark-money",
             "gerrymandering",
             "plurality",
@@ -4196,7 +4184,6 @@
       "references": [
         "bipartisan",
         "campaign-finance",
-        "citizens-united",
         "dark-money",
         "electoral-realignment",
         "federalist-papers",
@@ -4213,7 +4200,6 @@
       "teaches": [
         "bipartisan",
         "campaign-finance",
-        "citizens-united",
         "dark-money",
         "electoral-realignment",
         "federalist-papers",
@@ -8120,62 +8106,27 @@
     "citizens-united": {
       "glossary": true,
       "packs": [
-        "free-speech",
-        "lobbying",
         "money-in-politics-101",
-        "pacs-and-super-pacs",
-        "political-parties"
+        "pacs-and-super-pacs"
       ],
       "referenced_in": [
-        {
-          "lesson": "the-hard-cases",
-          "pack": "free-speech"
-        },
-        {
-          "lesson": "the-strongest-cases",
-          "pack": "lobbying"
-        },
         {
           "lesson": "give-thoughtfully",
           "pack": "money-in-politics-101"
         },
         {
-          "lesson": "the-legal-framework",
-          "pack": "money-in-politics-101"
-        },
-        {
           "lesson": "how-it-works",
           "pack": "pacs-and-super-pacs"
-        },
-        {
-          "lesson": "the-reform-landscape",
-          "pack": "political-parties"
         }
       ],
       "taught_in": [
         {
-          "lesson": "the-hard-cases",
-          "pack": "free-speech"
-        },
-        {
-          "lesson": "the-strongest-cases",
-          "pack": "lobbying"
-        },
-        {
           "lesson": "give-thoughtfully",
-          "pack": "money-in-politics-101"
-        },
-        {
-          "lesson": "the-legal-framework",
           "pack": "money-in-politics-101"
         },
         {
           "lesson": "how-it-works",
           "pack": "pacs-and-super-pacs"
-        },
-        {
-          "lesson": "the-reform-landscape",
-          "pack": "political-parties"
         }
       ]
     },

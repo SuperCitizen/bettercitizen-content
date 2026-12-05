@@ -1,0 +1,59 @@
+slug: youngstown-sheet-and-tube-co-v-sawyer
+name: Youngstown Sheet & Tube Co. v. Sawyer
+short_name: Youngstown
+court: scotus
+argued: 1952-05-12
+decided: 1952-06-02
+citation: 343 U.S. 579 (1952)
+holding: 'President Truman had no power, under any act of Congress or under the Constitution, to order the government to seize and run the nation''s steel mills to head off a strike. The order made policy in the way a statute does, a power the Constitution gives to Congress, so the District Court''s injunction against the seizure was affirmed.'
+laws: []
+overrules: []
+summary: 'The 1952 steel seizure case, in which the Court held, 6–3, that President Truman could not take over the steel mills during the Korean War without authority from Congress. Justice Jackson''s concurrence, with its three categories of presidential power, set out the framework the Court has used since.'
+body_md: |
+  ## The seizure
+
+  In late 1951 the steel companies and the United Steelworkers deadlocked over a new contract. The Korean War was under way, and steel went into nearly every weapon. President Harry Truman sent the dispute to the Wage Stabilization Board, but no settlement followed, and the union called a nationwide strike for 12:01 a.m. on April 9, 1952. A few hours before it was to begin, Truman issued [[term:executive-order|Executive Order]] 10340, directing Charles Sawyer, the Secretary of [[org:us-department-of-commerce|Commerce]], to take possession of most of the nation's steel mills and keep them running. Truman reported to Congress twice; it took no action.
+
+  No statute authorized the seizure, and the government did not claim one did. And when Congress passed the Taft-Hartley Act in 1947, it had rejected an amendment that would have authorized seizures in emergencies. The government rested instead on the President's "inherent power," drawn from his powers as Chief Executive and Commander in Chief. The steel companies sued, and on April 30 the District Court enjoined the seizure.
+
+  ## What the Court held
+
+  By 6–3 the Court affirmed the injunction. Justice Hugo Black's opinion for the Court held that the President's power "must stem either from an act of Congress or from the Constitution itself," and found neither. The Commander in Chief could not take private property "to keep labor disputes from stopping production. This is a job for the Nation's lawmakers, not for its military authorities." The duty to see that the laws are faithfully executed "refutes the idea that he is to be a lawmaker." Truman's order did not carry out a policy Congress had set; it directed "that a presidential policy be executed in a manner prescribed by the President." Black concluded: "The Founders of this Nation entrusted the law making power to the Congress alone in both good and bad times."
+
+  ## The separate opinions
+
+  Every justice in the majority also wrote separately, and Justice Tom Clark joined only the judgment. Justice Felix Frankfurter stressed what Congress had done in 1947: it had, in effect, told the President, "You may not seize." Justice William O. Douglas wrote that "the emergency did not create power" and quoted Justice Brandeis that the [[term:separation-of-powers|separation of powers]] was adopted "not to promote efficiency but to preclude the exercise of arbitrary power." Clark held that where Congress has laid down procedures for a crisis, the President must follow them.
+
+  Justice Robert Jackson's concurrence set out the framework that later courts adopted. He sorted presidential action into three categories, by what Congress had said:
+
+  1. When the President acts "pursuant to an express or implied authorization of Congress, his authority is at its maximum."
+  2. When he acts "in absence of either a congressional grant or denial of authority," he relies on his own powers, but "there is a zone of twilight in which he and Congress may have concurrent authority."
+  3. When he "takes measures incompatible with the expressed or implied will of Congress, his power is at its lowest ebb."
+
+  Jackson put the seizure in the third category, because Congress had covered seizures with statutes that Truman bypassed. He wrote that the Framers "suspected that emergency powers would tend to kindle emergencies." He ended: "With all its defects, delays and inconveniences, men have discovered no technique for long preserving free government except that the Executive be under the law, and that the law be made by parliamentary deliberations."
+
+  ## The dissent
+
+  Chief Justice Fred Vinson, joined by Justices Stanley Reed and Sherman Minton, dissented. Faced with "immediate national peril" and with defense programs Congress had enacted, he wrote, the President took temporary possession of the mills to keep those programs alive until Congress could act. Vinson called the majority's view a "messenger-boy concept of the Office," and argued that Presidents "have been in the past, and any man worthy of the Office should be in the future, free to take at least interim action necessary to execute legislative programs essential to survival of the Nation."
+
+  ## What followed
+
+  Truman complied. He had "immediately ordered that Government possession of the mills be relinquished," he told Congress on June 10; a strike began the same day, and he asked for seizure legislation rather than a Taft-Hartley injunction.
+
+  The Congressional Research Service's annotation of the Constitution notes that "the Court has used Justice Jackson's framework when assessing assertions of presidential power." In Zivotofsky v. Kerry (2015) the Court placed a President's refusal to follow a passport statute in the third category and still ruled for him, because the power to recognize foreign governments is the President's alone. And in [[case:learning-resources-v-trump|Learning Resources, Inc. v. Trump]] (2026), [[person:john-roberts|Chief Justice John Roberts]], writing for three justices, quoted Jackson's warning about emergencies in refusing to exempt emergency statutes from the major questions doctrine.
+sources:
+  - type: court-opinion
+    citation: 'Youngstown Sheet & Tube Co. v. Sawyer, 343 U.S. 579 (1952), with the concurring opinions of Justices Frankfurter, Douglas, Jackson, Burton and Clark and the dissent of Chief Justice Vinson.'
+    url: https://www.law.cornell.edu/supremecourt/text/343/579
+  - type: website
+    citation: 'Harry S. Truman, "Special Message to the Congress on the Steel Strike," June 10, 1952. The American Presidency Project.'
+    url: https://www.presidency.ucsb.edu/documents/special-message-the-congress-the-steel-strike
+  - type: website
+    citation: 'Congressional Research Service, Constitution Annotated, "ArtII.S1.C1.5 The President''s Powers and Youngstown Framework."'
+    url: https://www.law.cornell.edu/constitution-conan/article-2/section-1/clause-1/the-presidents-powers-and-youngstown-framework
+  - type: court-opinion
+    citation: 'Zivotofsky v. Kerry, 576 U.S. 1 (2015).'
+    url: https://www.law.cornell.edu/supremecourt/text/13-628
+  - type: court-opinion
+    citation: 'Learning Resources, Inc. v. Trump, 607 U.S. ___ (2026), opinion of Roberts, C.J., Part II-A-2.'
+    url: https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf

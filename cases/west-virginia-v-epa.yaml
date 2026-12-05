@@ -1,0 +1,53 @@
+slug: west-virginia-v-epa
+name: West Virginia v. EPA
+court: scotus
+argued: 2022-02-28
+decided: 2022-06-30
+citation: 597 U.S. 697 (2022)
+docket: No. 20-1530 (consolidated with Nos. 20-1531, 20-1778 and 20-1780)
+holding: 'Section 111(d) of the Clean Air Act did not give the Environmental Protection Agency authority to set carbon dioxide limits for existing power plants based on shifting electricity generation from coal to natural gas and renewable sources, as the Clean Power Plan did. Because the claimed power was of vast economic and political significance, EPA needed clear authorization from Congress, and the statute did not supply it. The case was not moot even though EPA had said it would not enforce the plan.'
+laws: []
+overrules: []
+summary: 'The 2022 decision, 6–3, that the Clean Air Act did not authorize the Clean Power Plan''s shift of electricity generation away from coal. It rested on the major questions doctrine: when an agency claims power of vast economic and political significance, it must point to clear authorization from Congress.'
+body_md: |
+  ## The Clean Power Plan
+
+  Section 111 of the Clean Air Act sets emission standards for new sources of pollution, and one provision, Section 111(d), also reaches some pollutants from existing ones. The states write the enforceable rules, but the [[org:environmental-protection-agency|Environmental Protection Agency]] sets the limit they must meet, based on the "best system of emission reduction" that has been "adequately demonstrated." Before 2015 EPA had used Section 111(d) only a handful of times, and always for measures that make a plant itself run cleaner.
+
+  The Clean Power Plan of 2015 set carbon dioxide limits for existing coal and gas power plants. Its "best system" had three parts: efficiency improvements at coal plants, and two kinds of "generation shifting" across the grid, from coal to natural gas and from fossil fuels to wind and solar. By the Court's account, no equipment a coal plant could install would meet the limits; owners would have to cut output, invest in cleaner generation or buy allowances. EPA projected that the plan would make it feasible for coal to supply 27 percent of the nation's electricity by 2030, down from 38 percent in 2014. EPA's own modeling, the Court noted, predicted billions of dollars in compliance costs, the retirement of dozens of coal plants and the loss of tens of thousands of jobs.
+
+  The Supreme Court stayed the plan in 2016, before it took effect. In 2019 a new administration's EPA repealed it, concluding that Section 111(d) allows only measures applied at the plant, and replaced it with the Affordable Clean Energy rule. In 2021 the D.C. Circuit vacated both the repeal and the replacement. Another change of administration followed, and EPA said it would write a new rule rather than revive the old one. West Virginia, other states and coal companies asked the Supreme Court to review the D.C. Circuit's ruling.
+
+  ## What the Court held
+
+  The Court reversed, 6–3. [[person:john-roberts|Chief Justice John Roberts]] wrote for the Court, joined by Justices Thomas, Alito, Gorsuch, Kavanaugh and Barrett. The case was still live, he wrote, because "voluntary cessation does not moot a case," and the government had not said it would never reimpose limits built on generation shifting.
+
+  On the merits, the Court drew on earlier cases in which it had refused to read broad agency power into vague words, from tobacco regulation to the eviction moratorium, and called that body of law the major questions doctrine. In "extraordinary cases," where the history and breadth of an agency's claimed authority and its "economic and political significance" give a "reason to hesitate," the agency must point to "clear congressional authorization." EPA had "claim[ed] to discover in a long-extant statute an unheralded power," located in a provision "designed to function as a gap filler," which let it adopt a cap-and-trade program "that Congress had conspicuously and repeatedly declined to enact itself." The word "system," standing alone, was "an empty vessel." The opinion's conclusion: "A decision of such magnitude and consequence rests with Congress itself, or an agency acting pursuant to a clear delegation from that representative body."
+
+  The holding was confined to the Clean Power Plan's approach. The Court said it had "no occasion to decide" whether Section 111 limits EPA to measures at individual plants.
+
+  ## The separate opinions
+
+  [[person:neil-gorsuch|Justice Neil Gorsuch]], joined by Justice Alito, concurred. He described the major questions doctrine as a clear-statement rule that protects Article I's Vesting Clause, much as other such rules protect against retroactive laws or suits against the states.
+
+  [[person:elena-kagan|Justice Elena Kagan]], joined by Justices Breyer and Sotomayor, dissented: "Today, the Court strips the Environmental Protection Agency (EPA) of the power Congress gave it to respond to 'the most pressing environmental challenge of our time.'" Congress, she wrote, "used an obviously broad word" in "system" to give EPA "lots of latitude," and "a broad term is not the same thing as a 'vague' one." Plants, she noted, were already using generation shifting to cut emissions. She accused the majority of abandoning its own method: "The current Court is textualist only when being so suits it," and "special canons like the 'major questions doctrine' magically appear as get-out-of-text-free cards." She ended: "The Court appoints itself—instead of Congress or the expert agency—the decision-maker on climate policy. I cannot think of many things more frightening."
+
+  ## What followed
+
+  Two years later, [[case:loper-bright-enterprises-v-raimondo|Loper Bright Enterprises v. Raimondo]] ended deference to agencies' readings of unclear statutes. In 2024 EPA issued new power-plant standards, some of them based on carbon capture and storage. In September 2026 EPA repealed most of those standards, describing the 2024 rule as an attempt to reach "the unlawful generation-shifting goals" of the Clean Power Plan, and proposed repealing the rest. The major questions doctrine also reached beyond agencies: in [[case:learning-resources-v-trump|Learning Resources, Inc. v. Trump]] (2026), three justices applied it to a President's tariffs, citing this case.
+sources:
+  - type: court-opinion
+    citation: 'West Virginia v. EPA, 597 U.S. 697 (2022). Slip opinion, including the syllabus, the concurrence of Justice Gorsuch and the dissent of Justice Kagan.'
+    url: https://www.supremecourt.gov/opinions/21pdf/20-1530_n758.pdf
+  - type: website
+    citation: 'Environmental Protection Agency, "New Source Performance Standards for Greenhouse Gas Emissions From New, Modified, and Reconstructed Fossil Fuel-Fired Electric Generating Units; Emission Guidelines for Greenhouse Gas Emissions From Existing Fossil Fuel-Fired Electric Generating Units; and Repeal of the Affordable Clean Energy Rule," final rule, 89 Fed. Reg. 39798 (May 9, 2024).'
+    url: https://www.federalregister.gov/documents/2024/05/09/2024-09233/new-source-performance-standards-for-greenhouse-gas-emissions-from-new-modified-and-reconstructed
+  - type: pdf
+    citation: 'Environmental Protection Agency, fact sheet on the final repeal of most of the 2024 Carbon Pollution Standards and the supplemental proposal to repeal the remaining power-plant greenhouse gas standards, September 2026.'
+    url: https://www.epa.gov/system/files/documents/2026-09/fact-sheet_final-and-supp_general_september2026_1.pdf
+  - type: website
+    citation: 'Environmental Protection Agency, "Partial Repeal of the Carbon Pollution Standards for Fossil Fuel-Fired Electric Generating Units," final rule, 91 Fed. Reg. 58954 (September 17, 2026), effective November 16, 2026.'
+    url: https://www.federalregister.gov/documents/2026/09/17/2026-19071/partial-repeal-of-the-carbon-pollution-standards-for-fossil-fuel-fired-electric-generating-units
+  - type: court-opinion
+    citation: 'Learning Resources, Inc. v. Trump, 607 U.S. ___ (2026), opinion of Roberts, C.J., Part II-A-2.'
+    url: https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf

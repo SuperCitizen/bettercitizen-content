@@ -213,7 +213,7 @@ Pressure turns into compulsion.
 
 That caveat had waited twenty-five years for a client. Now it had one. The case was NFIB v. Sebelius, and the Court made the comparison with numbers.
 
-In Dole, South Dakota stood to lose less than half of one percent of its budget. Here, Medicaid's federal funds amounted to more than 10 percent of most states' entire budgets.
+In Dole, South Dakota stood to lose less than half of one percent of its budget. Here, the threatened Medicaid funds came to more than 10 percent of a typical state's entire budget.
 
 Chief Justice Roberts called the threat "a gun to the head." [beat] He called it "economic dragooning that leaves the States with no real option but to acquiesce." And seven justices agreed that the condition crossed the line, from pressure into compulsion.
 

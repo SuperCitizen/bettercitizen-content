@@ -1,0 +1,47 @@
+slug: nrsc-v-fec
+name: NRSC v. FEC
+short_name: NRSC
+court: scotus
+argued: 2025-12-09
+decided: 2026-06-30
+citation: 609 U.S. ___ (2026)
+docket: 24-621
+holding: 'The Federal Election Campaign Act''s limits on what a political party may spend in coordination with its candidates violate the First Amendment. Base contribution limits, earmarking rules and disclosure requirements are enough to prevent donors from circumventing the limits on contributions to candidates, so the coordinated-expenditure limits are not narrowly tailored. To the extent FEC v. Colorado Republican Federal Campaign Committee (2001) retained any vitality, it is overruled.'
+laws: []
+overrules: []
+summary: 'The 2026 decision that struck down federal limits on how much political parties may spend in coordination with their own candidates, overruling a 2001 decision that had upheld them.'
+body_md: |
+  ## The limits and the challenge
+
+  A party may spend as much as it likes on its own independent ads; the Court had settled that in 1996. But federal law capped what a party could spend *in coordination with* a candidate, for example on an ad made after consulting the candidate's campaign about its content or timing. The caps varied by state and office. For 2026 a national party committee could spend from $130,600 to $4,071,800 in coordination with a Senate candidate and from $65,300 to $130,600 with a House candidate. In *FEC v. Colorado Republican Federal Campaign Committee* (2001), known as *Colorado II*, the Court had upheld the caps over the dissent of Justice Thomas, writing for four justices.
+
+  In 2022 the National Republican Senatorial Committee, the National Republican Congressional Committee, [[person:jd-vance|JD Vance]], then a candidate for the Senate, and Representative Steve Chabot sued. The en banc Sixth Circuit rejected their challenge because *Colorado II* bound it, though most of its judges questioned that precedent. In the Supreme Court the federal government agreed with the challengers and declined to defend the law. The Court appointed a lawyer, Roman Martinez, to defend it, and the Democratic National Committee and the Democrats' Senate and House campaign committees intervened on the same side.
+
+  ## What the Court held
+
+  The Court ruled 6–3. [[person:brett-kavanaugh|Justice Brett Kavanaugh]] wrote for the majority, joined by Chief Justice John Roberts and Justices Clarence Thomas, Samuel Alito, Neil Gorsuch and Amy Coney Barrett.
+
+  First, the case was still live. Vance, now vice president, kept an active statement of candidacy for a 2028 Senate race and a campaign committee, and private suits remained possible even if the government would not enforce the law.
+
+  On the merits, the opinion began from [[case:buckley-v-valeo|Buckley v. Valeo]]'s premise that limiting political spending limits speech. The only interest that can justify a campaign finance restriction, it said, is preventing quid pro quo corruption or its appearance, and the question here "boils down to" whether the caps were needed to stop donors from evading the limits on giving to candidates by routing money through parties. *Colorado II* said they were, but it had applied deferential review. After [[case:mccutcheon-v-fec|McCutcheon v. FEC]] (2014), the Court said, review under the "closely drawn" test must be "rigorous." Under it, the caps failed: rules treating earmarked gifts as gifts to the candidate, and public disclosure of what parties raise and spend, already do the work "without unduly restricting core political party speech." To the intervenors' point that the Framers distrusted parties, the majority replied that "the Framers were even more famously suspicious of government suppression of political speech." It stressed that its ruling "treats all political parties equally," and in a footnote said it did not address limits on coordinated spending by outside groups.
+
+  ## The dissent
+
+  [[person:elena-kagan|Justice Elena Kagan]], joined by Justices Sonia Sotomayor and Ketanji Brown Jackson, dissented. A coordinated expenditure, she wrote, "essentially pays the candidate's bills." Without the caps a party can "serve as an alternative checking account for a campaign," and "a donor will be able to give a party as much as half a million dollars (as compared to the $7,000 he can give directly to the candidate) to cover the candidate's bills." In her view "the Court ushers back in the same opportunities for quid pro quo corruption that the contribution limits were meant to check," and by overruling *Colorado II* it "once again, disregards and disrespects the core legal principle of stare decisis."
+
+  The majority described the disagreement as "legally quite narrow, albeit practically significant": both sides accepted that preventing circumvention is a valid goal, and they split over whether the caps were still needed to achieve it.
+
+  ## What followed
+
+  The Court reversed the Sixth Circuit and sent the case back, and the [[org:federal-election-commission]] reported the ruling the next day. The decision ended limits Congress had enacted in 1974. The majority noted that for nearly 200 years after the First Amendment was ratified, parties could spend in coordination with their candidates; the dissent pointed to the Watergate-era revelations of quid pro quo corruption that led Congress to act.
+
+  Arguments about its effects predate it. The political scientists Raymond La Raja and Brian Schaffner had argued in 2015 that capping party money pushes it toward ideological outside groups and that party-centered finance is associated with less polarized legislatures. The dissent's prediction runs the other way: that big donors will now reach candidates through the parties. Which effect dominates is an open empirical question.
+sources:
+  - type: court-opinion
+    citation: 'National Republican Senatorial Committee v. FEC, No. 24-621, 609 U.S. ___ (2026), argued Dec. 9, 2025, decided June 30, 2026; Kavanaugh, J., for the Court; Kagan, J., dissenting.'
+    url: https://www.supremecourt.gov/opinions/25pdf/24-621_h315.pdf
+  - type: website
+    citation: 'Federal Election Commission, "Supreme Court finds limits on coordinated party expenditures unconstitutional in NRSC v. FEC" (July 1, 2026).'
+    url: https://www.fec.gov/updates/supreme-court-finds-limits-on-coordinated-party-expenditures-unconstitutional-in-nrsc-v-fec-609-us-____2026/
+  - type: book
+    citation: 'La Raja, R. J. & Schaffner, B. F. (2015), Campaign Finance and Political Polarization: When Purists Prevail, University of Michigan Press.'

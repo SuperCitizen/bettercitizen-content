@@ -207,7 +207,7 @@ Under the spending power, Congress attaches conditions to money that states are 
 
 But look at the sums, because the sums make "free to refuse" complicated. In fiscal 2023, federal grants to state and local governments came to about 1.1 trillion dollars. Medicaid alone was over half.
 
-In 2012, the Court finally located a limit. The case was NFIB v. Sebelius. The Affordable Care Act threatened to pull all of a state's existing Medicaid funding, unless the state expanded the program. Chief Justice Roberts had a phrase for that threat: "a gun to the head." It was coercion, not inducement. And seven justices made the expansion, in effect, optional.
+In 2012, the Court finally located a limit. The case was NFIB v. Sebelius. The Affordable Care Act threatened to pull all of a state's existing Medicaid funding, unless the state expanded the program. Chief Justice Roberts had a phrase for that threat: "a gun to the head." It was coercion, not inducement. Seven justices found the threat coercive. And five made the expansion, in effect, optional.
 
 [pause]
 

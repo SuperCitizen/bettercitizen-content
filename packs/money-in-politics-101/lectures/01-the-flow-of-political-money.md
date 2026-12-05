@@ -79,9 +79,9 @@ Channel two is the party committee. Parties are the channel that reformers forge
 
 An individual can give 44,300 dollars a year to a national party committee, the DNC or the RNC.
 
-What can a party do with the money? It can give a candidate a modest 5,000 dollars per election, directly. More important, it can spend on a candidate's behalf, in coordination with the campaign. That is called a coordinated expenditure. Coordinated expenditures have a separate schedule of caps, and in 2026 the largest is about 4 million dollars, for a Senate nominee in the largest state.
+What can a party do with the money? It can give a candidate a modest 5,000 dollars per election, directly. More important, it can spend on a candidate's behalf, in coordination with the campaign. That is called a coordinated expenditure. Coordinated expenditures had a separate schedule of caps, and for 2026 the largest was about 4 million dollars, for a Senate nominee in the largest state.
 
-Those caps on coordinated spending are under challenge. As of mid-2026 they are before the Supreme Court, in a case called NRSC v. FEC, which was argued in December of 2025. If the caps fall, the party channel widens dramatically. That is a case to watch.
+Those caps are gone. On June 30, 2026, the Supreme Court struck them down, six to three, in a case called NRSC v. FEC. The party channel widened dramatically.
 
 [pause]
 

@@ -1,0 +1,57 @@
+slug: reynolds-v-sims
+name: Reynolds v. Sims
+short_name: Reynolds
+court: scotus
+argued: 1963-11-13
+decided: 1964-06-15
+citation: 377 U.S. 533 (1964)
+docket: No. 23
+holding: 'The Equal Protection Clause of the Fourteenth Amendment requires that the seats in both houses of a state legislature be apportioned on a population basis, with districts as nearly equal in population as is practicable. Alabama''s apportionment, unchanged since 1901, violated that requirement, and neither of the two replacement plans its legislature produced would have cured the violation.'
+laws: []
+overrules: []
+summary: 'The 1964 decision that brought "one person, one vote" to state legislatures: both houses must be drawn on a population basis, with districts as nearly equal in population as is practicable.'
+body_md: |
+  ## A legislature drawn in 1901
+
+  Alabama's constitution told its legislature to reapportion its seats every ten years. The last time it had done so was 1901, on the census of 1900. Voters from Jefferson County, home to Birmingham, sued. By the Supreme Court's count, only 25.1 percent of the state's people lived in districts that elected a majority of the state Senate, and only 25.7 percent lived in counties that could elect a majority of the House.
+
+  A three-judge federal court held that the 1901 apportionment violated the Fourteenth Amendment's [[term:equal-protection|Equal Protection Clause]]. It also found that neither of the legislature's two answers would cure it: a proposed constitutional amendment giving each of Alabama's 67 counties one senator, and a standby statute called the Crawford-Webb Act. It ordered a temporary plan for the November 1962 election, and the case went to the Supreme Court on appeal. The question for the Supreme Court was whether the Constitution requires both houses of a state legislature to be apportioned by population, or whether a state may base one of them on geography, as the United States Senate is.
+
+  ## The Court's answer
+
+  The vote to affirm was 8–1, and Chief Justice Earl Warren wrote the opinion of the Court for six justices. He treated the right to vote as a right to a vote of equal weight, which a state can deny by diluting it as surely as by keeping a citizen from the polls. Population, not land or local government, was therefore the measure. In the opinion's best-known lines, "Legislators represent people, not trees or acres. Legislators are elected by voters, not farms or cities or economic interests."
+
+  The Court rejected the comparison with Congress: the United States Senate, it held, was no model for a state legislature's apportionment. It asked each state to make an honest, good-faith effort to draw districts in both houses as nearly equal in population as practicable, and it said that mathematical exactness was not a workable requirement.
+
+  ## The separate opinions
+
+  Justices Tom C. Clark and Potter Stewart agreed that Alabama's apportionment was unconstitutional but did not join the Court's opinion. Clark wrote that it was enough to find each plan before the trial court a "crazy quilt" of invidious discrimination, and he suggested that if one house of a legislature met the population standard, the other might depart from it. Stewart would have affirmed because some sixty years of inaction had left the 1901 plan completely lacking in rationality.
+
+  Justice John Marshall Harlan II dissented. He argued that nothing in the Constitution let the Court impose population equality on the states: "I think it demonstrable that the Fourteenth Amendment does not impose this political tenet on the States." He rested much of his dissent on the history of that Amendment's adoption, reading its second section as leaving control of voting with the states, and he warned that the day's decisions "cut deeply into the fabric of our [[term:federalism]]."
+
+  ## What followed
+
+  The same day, in *Lucas v. Forty-Fourth General Assembly*, the Court applied the rule to Colorado, whose voters had approved their own apportionment at the polls, 305,700 to 172,725. Warren answered the vote directly: "A citizen's constitutional rights can hardly be infringed simply because a majority of the people choose that it be."
+
+  Population equality became one of the two areas, with racial gerrymandering, where the Court has held that federal judges have a role in drawing districts. In [[case:rucho-v-common-cause]] (2019), the Court set partisan [[term:gerrymandering]] apart from both, holding that population inequality could be judged under basic equal protection principles while partisan fairness could not.
+
+  The ranked-choice voting cases read *Reynolds* the same way, as a rule about the weight of a vote across districts of unequal size. The Minnesota Supreme Court in [[case:minnesota-voters-alliance-v-city-of-minneapolis]] (2009) found the one-person, one-vote cases inapposite to Minneapolis's ranked ballots, because instant runoff creates no inequality of that kind. The Ninth Circuit in [[case:dudum-v-arntz]] (2011) said the same of San Francisco's system.
+sources:
+  - type: court-opinion
+    citation: 'Reynolds v. Sims, 377 U.S. 533 (1964).'
+    url: https://www.law.cornell.edu/supremecourt/text/377/533
+  - type: website
+    citation: 'Oyez, "Reynolds v. Sims": argued November 13, 1963, decided June 15, 1964; 8–1, with Justices Clark and Stewart concurring separately.'
+    url: https://www.oyez.org/cases/1963/23
+  - type: court-opinion
+    citation: 'Lucas v. Forty-Fourth General Assembly of Colorado, 377 U.S. 713 (1964).'
+    url: https://www.law.cornell.edu/supremecourt/text/377/713
+  - type: court-opinion
+    citation: 'Rucho v. Common Cause, 588 U.S. 684 (2019).'
+    url: https://www.supremecourt.gov/opinions/18pdf/18-422_9ol1.pdf
+  - type: court-opinion
+    citation: 'Minnesota Voters Alliance v. City of Minneapolis, 766 N.W.2d 683 (Minn. 2009).'
+    url: https://www.mn.gov/web/prod/static/lawlib/live/archive/supct/0906/OPA090182-0611.pdf
+  - type: court-opinion
+    citation: 'Dudum v. Arntz, 640 F.3d 1098 (9th Cir. 2011).'
+    url: https://cdn.ca9.uscourts.gov/datastore/opinions/2011/05/20/10-17198.pdf

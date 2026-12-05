@@ -83,9 +83,9 @@ For five decades, IEEPA was the workhorse of sanctions. The freeze on Iranian as
 
 Then came 2025. In February, the administration used IEEPA emergencies to impose tariffs on Canada, Mexico and China. In April, it declared an emergency over trade deficits themselves, and imposed a global schedule of tariffs. No president had ever used IEEPA to impose a tariff.
 
-Importers sued within days. A trade court ruled against the tariffs. An appeals court affirmed. And on February 20, 2026, the Supreme Court affirmed as well, six to three, in a case called Learning Resources v. Trump.
+Importers sued within days. A trade court ruled against the tariffs. An appeals court affirmed. And on February 20, 2026, the Supreme Court ruled against the tariffs as well, six to three, in a case called Learning Resources v. Trump.
 
-The majority opinion, by Chief Justice Roberts, is a holding about a statute, and its language repays exact quotation. "IEEPA contains no reference to tariffs or duties." The government had argued that those two words, regulate importation, include taxing imports at any rate, indefinitely. Roberts answered: "Those words cannot bear such weight."
+The majority opinion, by Chief Justice Roberts, is a holding about a statute, and its language repays exact quotation. "Absent from this lengthy list of powers is any mention of tariffs or duties." The government had argued that those two words, regulate importation, include taxing imports at any rate, indefinitely. Roberts answered: "Those words cannot bear such weight."
 
 Justice Kavanaugh, in dissent, argued that tariffs are a traditional instrument of import regulation. And the lineup, once again, scrambled the usual coalitions.
 

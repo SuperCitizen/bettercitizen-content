@@ -1,0 +1,41 @@
+slug: brown-v-smallwood
+name: Brown v. Smallwood
+court: minn
+decided: 1915-07-30
+citation: 130 Minn. 492, 153 N.W. 953 (1915)
+holding: 'Duluth''s preferential system of voting, under which voters marked first, second and additional choices that were added together when no candidate won a majority of first choices, violated article 7, sections 1 and 6, of the Minnesota Constitution. The court reversed the judgment that W. H. Smallwood had been elected municipal judge, and it later denied rehearing.'
+laws: []
+overrules: []
+summary: 'The 1915 Minnesota Supreme Court decision that struck down Duluth''s preferential ballot because a voter''s added choices could count against another voter''s single choice. It binds only Minnesota, where a 2009 decision read it narrowly.'
+body_md: |
+  ## A judge's race in Duluth
+
+  Duluth's 1912 home rule charter replaced the separate [[term:primary-election|primary]] with a single preferential ballot. Each voter could mark a first choice, a second choice, and "additional" choices for as many of the remaining candidates as he wished. If no candidate had a majority of first choices, second choices were added to first choices. If there was still no majority, the additional choices were added as well, and the candidate with a [[term:plurality]] of all the marks won. No voter could mark more than one choice for the same candidate.
+
+  At the general municipal election of April 6, 1915, four candidates ran for municipal judge. William L. Windom received the most first-choice votes, but no one had a majority, and W. H. Smallwood was declared elected after the added choices were counted. John Brown Jr., a Duluth voter, contested the result, arguing that Windom had won. A three-judge trial court ruled for Smallwood, and Brown appealed.
+
+  ## The court's opinion
+
+  The opinion of the court was written by Homer B. Dibell, then a commissioner of the Minnesota Supreme Court. He first held that the legislature had meant the charter's preferential system to govern the election of municipal judges. He then held the system unconstitutional under article 7 of the state constitution, which entitles each qualified voter "to vote" for all elective officers and requires elections by ballot.
+
+  The word "vote," the court reasoned, had always meant that one elector's ballot for one candidate had the same effect as another's. "It was never thought that with four candidates one elector could vote for the candidate of his choice, and another elector could vote for three candidates against him." A voter who marked only his favorite could not help that candidate any further, while a voter who marked several choices might harm his own favorite. The court noted that 12,313 people had voted and that 18,860 marks were counted in the final tally: "It was not a voting of man against man." It said it was not passing on the merits of preferential voting, only on the act before it, and that a preferential system would need the sanction of the people through their constitution.
+
+  ## The dissent and the rehearing
+
+  Justice Oscar Hallam dissented from that second holding. He read article 7 as a guarantee of who may vote, adopted when many states restricted the franchise, and wrote that methods of voting "never entered their minds" when the framers drafted it. Under Duluth's charter every voter had the same rights as every other, and no voter could give more than one vote to any candidate. "Many reasons might be given why this legislation should not have been passed by the people of Duluth," he wrote. "With its wisdom we are not concerned." He also noted that earlier elections under the charter, including two contests for mayor, had been decided the same way without any voter complaining.
+
+  Smallwood petitioned for rehearing, and the city of Duluth asked to be heard, warning of disputes over offices, salaries and the city's credit. On August 27, 1915, the court denied rehearing. It acknowledged that the decision was unpopular, said that fact had played no part in it, and assured the city that officials already holding office and the city's obligations were unaffected.
+
+  ## What followed
+
+  *Brown* interprets Minnesota's constitution, so it binds only Minnesota's courts. Its reach there was tested almost a century later. In [[case:minnesota-voters-alliance-v-city-of-minneapolis]] (2009), challengers argued that it required the court to strike down Minneapolis's [[term:instant-runoff|instant-runoff]] system. The Minnesota Supreme Court declined. It held that the principles of *Brown* "arise from and are defined by the cumulative voting system at issue in that case." Duluth had added later choices to first choices at the same time, so one voter's single choice could be opposed at once by several marks on another's ballot. Instant runoff counts only one choice per ballot in each round. The court distinguished *Brown* without overruling it, and it closed its opinion by quoting Hallam's dissent.
+sources:
+  - type: court-opinion
+    citation: 'Brown v. Smallwood, 130 Minn. 492, 153 N.W. 953 (1915), with the per curiam opinion denying rehearing, August 27, 1915.'
+    url: https://www.courtlistener.com/opinion/8022213/brown-v-smallwood/
+  - type: website
+    citation: 'Minnesota State Law Library, "Biography: Homer B. Dibell, Associate Justice 1918–1934" (appointed Supreme Court Commissioner April 1, 1913).'
+    url: https://mncourts.libguides.com/dibell/bio
+  - type: court-opinion
+    citation: 'Minnesota Voters Alliance v. City of Minneapolis, 766 N.W.2d 683 (Minn. 2009).'
+    url: https://www.mn.gov/web/prod/static/lawlib/live/archive/supct/0906/OPA090182-0611.pdf

@@ -1,0 +1,51 @@
+slug: nfib-v-sebelius
+name: NFIB v. Sebelius
+short_name: NFIB
+court: scotus
+argued: 2012-03-26
+decided: 2012-06-28
+citation: 567 U.S. 519 (2012)
+docket: No. 11-393
+holding: 'The Affordable Care Act''s requirement that most people carry health insurance, enforced by a payment to the Internal Revenue Service, is a valid exercise of Congress''s power to lay taxes, although five justices concluded that the Commerce Clause did not authorize it. The Act''s expansion of Medicaid was unconstitutional to the extent that it threatened states that declined to expand with the loss of their existing Medicaid funds; the remedy barred that penalty, leaving the expansion an offer each state could accept or refuse and the rest of the Act in force.'
+laws: []
+overrules: []
+summary: 'The 2012 decision on the Affordable Care Act. The Court upheld the requirement to carry health insurance as a tax, and held that Congress could not take away a state''s existing Medicaid money for refusing the Act''s Medicaid expansion, which made the expansion each state''s choice.'
+body_md: |
+  ## Two parts of the Affordable Care Act
+
+  The Patient Protection and Affordable Care Act, signed by President [[person:barack-obama]] in 2010, put two provisions before the Court. The individual mandate required most Americans to maintain "minimum essential" health coverage; those who did not would make a "shared responsibility payment" to the Internal Revenue Service, which the Act called a penalty. The Medicaid expansion required states to cover many more low-income adults, and a state that refused could lose not only the new federal money but all of its existing federal Medicaid funds.
+
+  On the day the President signed the Act, Florida and 12 other states sued, and 13 more states, several individuals and the National Federation of Independent Business joined them. The respondent named first was the Secretary of Health and Human Services, Kathleen Sebelius.
+
+  ## A decision assembled from different majorities
+
+  Chief Justice [[person:john-roberts]] announced the judgment, but different justices joined different parts of his opinion. On the [[term:commerce-clause]], he wrote for himself alone. The power to regulate commerce, he reasoned, presupposes commercial activity to regulate, and the mandate instead compelled people to buy a product because their not buying it affected commerce. "The Framers gave Congress the power to regulate commerce, not to compel it." Nor was the mandate a "proper" means under the Necessary and Proper Clause. The four joint dissenters reached the same conclusion in their own opinion, so five justices took that view, though no part of an opinion for the Court states it.
+
+  On taxes, Roberts wrote for the Court, joined by Justices Ruth Bader Ginsburg, Stephen Breyer, [[person:sonia-sotomayor]] and Elena Kagan. The payment was not so high that it left no real choice, it applied regardless of intent, and the IRS collected it through the ordinary means of taxation, so it could reasonably be read as a tax on going without insurance. "Because the Constitution permits such a tax, it is not our role to forbid it, or to pass upon its wisdom or fairness." All nine agreed that the Anti-Injunction Act, which bars suits to stop the collection of a tax, did not block the case.
+
+  On Medicaid, Roberts wrote for himself, Breyer and Kagan. Under [[case:south-dakota-v-dole]], Congress may attach conditions to grants to the states, but not conditions so coercive that pressure turns into compulsion. Threatening a state with the loss of "over 10 percent of a State's overall budget" was, he wrote, "economic dragooning that leaves the States with no real option but to acquiesce," and "a gun to the head." With the four joint dissenters, seven justices agreed that the expansion, as enacted, was unconstitutional. The remedy was to bar the Secretary from withdrawing existing funds from a state that declined to expand, and Ginsburg and Sotomayor, who saw no coercion, agreed to that remedy given the majority's view.
+
+  ## The other opinions
+
+  Ginsburg, joined by Sotomayor, and by Breyer and Kagan on the commerce question, would also have upheld the mandate under the Commerce Clause. Everyone takes part in the market for medical care sooner or later, she wrote, and the cost of care the uninsured cannot pay for is passed on in higher prices and premiums. "Those with health insurance subsidize the medical care of those without it." She called Roberts's reading of the clause "crabbed." On Medicaid, joined only by Sotomayor, she argued that the amended program "is not two spending programs; it is a single program with a constant aim," and wrote that the Chief Justice had "for the first time ever" found an exercise of the spending power unconstitutionally coercive.
+
+  Justices Antonin Scalia, Anthony Kennedy, [[person:clarence-thomas]] and [[person:samuel-alito]] dissented jointly. The payment was a penalty, they argued, and "to say that the Individual Mandate merely imposes a tax is not to interpret the statute but to rewrite it." Because the mandate and the expansion were both invalid and central to the Act, they concluded, "we would find the Act invalid in its entirety." Thomas, writing alone as well, repeated his view that the test letting Congress regulate activity that substantially affects interstate commerce is inconsistent with the original understanding of its powers.
+
+  ## What followed
+
+  The expansion became each state's decision. As of November 2026, 41 states, counting the District of Columbia, had adopted [[issue:medicaid-expansion]] and 10 had not. In 2017 Congress set the mandate's payment at $0, and in *California v. Texas* (2021) the Court, 7–2, held that the states and individuals challenging the now penalty-free mandate lacked standing to sue.
+
+  Nor did the decision say where encouragement of the states ends and coercion begins. Roberts declined to fix that line: "It is enough for today that wherever that line may be, this statute is surely beyond it."
+sources:
+  - type: court-opinion
+    citation: 'National Federation of Independent Business v. Sebelius, 567 U.S. 519 (2012).'
+    url: https://www.law.cornell.edu/supremecourt/text/11-393
+  - type: website
+    citation: 'Oyez, "National Federation of Independent Business v. Sebelius": argued March 26–28, 2012, decided June 28, 2012; the votes on each part.'
+    url: https://www.oyez.org/cases/2011/11-393
+  - type: website
+    citation: 'KFF, "Status of State Medicaid Expansion Decisions" (November 6, 2026): 41 states including DC have adopted the expansion and 10 have not.'
+    url: https://www.kff.org/medicaid/issue-brief/status-of-state-medicaid-expansion-decisions/
+  - type: court-opinion
+    citation: 'California v. Texas, No. 19-840 (U.S. June 17, 2021): the 2017 amendment setting the payment at $0, and the holding that the plaintiffs lacked standing.'
+    url: https://www.law.cornell.edu/supremecourt/text/19-840

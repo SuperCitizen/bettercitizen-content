@@ -1,0 +1,43 @@
+slug: americans-for-prosperity-foundation-v-bonta
+name: Americans for Prosperity Foundation v. Bonta
+short_name: Bonta
+court: scotus
+argued: 2021-04-26
+decided: 2021-07-01
+citation: 594 U.S. 595 (2021)
+docket: 19-251, 19-255
+holding: 'California''s requirement that charities soliciting in the state file their Schedule B, the list of their major donors, with the Attorney General is facially invalid under the First Amendment: it burdens donors'' freedom of association and is not narrowly tailored to the state''s interest in policing charitable fraud. Exacting scrutiny of compelled disclosure requires narrow tailoring to the government''s interest, though not the least restrictive means.'
+laws: []
+overrules: []
+summary: 'The 2021 decision that struck down California''s rule requiring charities to give the state attorney general the names of their major donors, and held that compelled disclosure must be narrowly tailored to the government''s interest.'
+body_md: |
+  ## A form in a filing cabinet
+
+  Charities that ask Californians for money must register with the state attorney general and renew each year; about 60,000 renew annually. The attorney general required each one to file a copy of Schedule B to its federal Form 990, which lists the names and addresses of its major donors. The state said having the lists on hand helped it police fraud and self-dealing.
+
+  Two charities, Americans for Prosperity Foundation and the Thomas More Law Center, had filed their Forms 990 for years but withheld their unredacted Schedule Bs. California stepped up enforcement in 2010 and eventually threatened them with suspension and fines, and they sued. After trials, a federal district court found that the attorney general's investigators rarely used Schedule Bs, that both groups had faced threats and harassment, and that the office had trouble keeping the forms confidential: nearly 2,000 of them had been posted on its website by mistake. The Ninth Circuit reversed, holding that the trial court had wrongly demanded narrow tailoring. The case bears the name of Rob Bonta, California's attorney general when the Supreme Court decided it.
+
+  ## What the Court held
+
+  The Court ruled for the charities, 6–3, in an opinion by [[person:john-roberts|Chief Justice John Roberts]]. Its starting point was [[case:naacp-v-alabama]], where, it said, compelled disclosure's chilling effect on association appeared "in its starkest form." The majority held that exacting scrutiny, the test the Court has applied to compelled disclosure since [[case:buckley-v-valeo|Buckley v. Valeo]], requires a disclosure rule to be narrowly tailored to the government's interest, even if it need not be the least restrictive means.
+
+  California's rule failed that test. The state did not use Schedule Bs to start investigations and could get them by subpoena or audit letter when it needed them; its real interest, the Court found, was administrative convenience. "California casts a dragnet for sensitive donor information from tens of thousands of charities each year, even though that information will become relevant in only a small number of cases involving filed complaints." Because the rule lacked tailoring in every application, the Court struck it down on its face, adding that keeping the lists from the public did not cure the problem. "The risk of a chilling effect on association is enough," the Court wrote.
+
+  One part of the opinion spoke only for three justices. Roberts, joined by Justices Brett Kavanaugh and Amy Coney Barrett, wrote that exacting scrutiny applies to every compelled-disclosure challenge, whatever the kind of association involved.
+
+  ## The separate opinions
+
+  Justice Clarence Thomas concurred in part, arguing that laws compelling disclosure of protected association deserve strict scrutiny and that the text and history of the Assembly Clause suggest the right to assemble includes the right to associate anonymously. Justice Samuel Alito, joined by Justice Neil Gorsuch, was "not prepared at this time to hold that a single standard applies to all disclosure requirements," but said California failed under either test.
+
+  [[person:sonia-sotomayor|Justice Sonia Sotomayor]], joined by Justices Stephen Breyer and Elena Kagan, dissented. The majority, she wrote, "discards its decades-long requirement that, to establish a cognizable burden on their associational rights, plaintiffs must plead and prove that disclosure will likely expose them to objective harms, such as threats, harassment, or reprisals." Her warning: "Today's analysis marks reporting and disclosure requirements with a bull's-eye."
+
+  ## What followed
+
+  *Bonta* was a case about charities, not elections. The question it left open, and one at the center of the argument over [[term:dark-money|dark money]], is how its tailoring rule applies to campaign disclosure. In *Americans for Prosperity v. Meyer* (September 30, 2026), a divided Ninth Circuit panel took up that question. Americans for Prosperity and its foundation had challenged Arizona's Proposition 211, which requires those who spend heavily on campaign media to disclose the original sources of their money. Quoting *Bonta*'s rule that a disclosure requirement "must be narrowly tailored to the interest it promotes," the panel upheld the law. Judge Gabriel Sanchez wrote for the majority that it "is substantially related to Arizona's vital interest in informing the public of the original sources of significant campaign media spending." Judge Patrick Bumatay dissented, arguing that the First Amendment as originally understood protected the right to speak and fund speech on public affairs anonymously.
+sources:
+  - type: court-opinion
+    citation: 'Americans for Prosperity Foundation v. Bonta, 594 U.S. 595 (2021), with Thomas More Law Center v. Bonta, No. 19-255; opinion of Roberts, C.J., separate opinions of Thomas, J., and Alito, J., and Sotomayor, J., dissenting.'
+    url: https://www.supremecourt.gov/opinions/20pdf/19-251_p86b.pdf
+  - type: court-opinion
+    citation: 'Americans for Prosperity v. Meyer, No. 24-2933 (9th Cir. Sept. 30, 2026); Sanchez, J., for the court; Bumatay, J., dissenting.'
+    url: https://cdn.ca9.uscourts.gov/datastore/opinions/2026/09/30/24-2933.pdf

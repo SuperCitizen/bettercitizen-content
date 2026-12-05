@@ -1,0 +1,44 @@
+slug: naacp-v-alabama
+name: NAACP v. Alabama ex rel. Patterson
+short_name: NAACP v. Alabama
+court: scotus
+argued: 1958-01-15
+decided: 1958-06-30
+citation: 357 U.S. 449 (1958)
+holding: 'Alabama''s order compelling the NAACP to produce its membership lists violated the freedom of association protected by the Due Process Clause of the Fourteenth Amendment, because the state showed no interest in the names sufficient to justify the deterrent effect of disclosure on the members. The civil contempt judgment and the $100,000 fine imposed for refusing to produce the lists were reversed.'
+laws: []
+overrules: []
+summary: 'The 1958 decision that Alabama could not force the NAACP to hand over its membership lists, and the founding case for the constitutional protection of private association.'
+body_md: |
+  ## The ouster suit
+
+  The National Association for the Advancement of Colored People was a nonprofit membership corporation organized under New York law. Its first Alabama affiliates were chartered in 1918, and in 1951 it opened a regional office in the state. In 1956 Alabama's attorney general, John Patterson, went to state court to oust it. His suit rested mainly on the NAACP's failure to register as an out-of-state corporation, and it also charged that the association had given financial support and legal help to Black students seeking admission to the state university and had supported a Black boycott of the bus lines in Montgomery. On the day the suit was filed, June 1, 1956, the court barred the NAACP from operating in Alabama.
+
+  The state then demanded the association's records, including lists of its Alabama members. When the NAACP did not comply, it was held in civil contempt and fined $10,000, with the fine to rise to $100,000 if it did not comply within five days. It then produced substantially all the other records but not the membership lists, and the fine was raised to $100,000. Alabama said it needed the names only to decide whether the association was doing business in the state without registering.
+
+  ## What the Court held
+
+  The Court reversed, unanimously, in an opinion by Justice John Marshall Harlan. Freedom to associate for the advancement of beliefs and ideas, it held, is part of the "liberty" the [[term:due-process|Due Process]] Clause of the Fourteenth Amendment protects, and that protection reaches beyond outright bans: "compelled disclosure of affiliation with groups engaged in advocacy may constitute as effective a restraint on freedom of association" as more direct forms of government action. The NAACP had made "an uncontroverted showing" that when its members' names had become known in the past, they had faced "economic reprisal, loss of employment, threat of physical coercion, and other manifestations of public hostility." Privacy could be the condition of association itself: "Inviolability of privacy in group association may in many circumstances be indispensable to preservation of freedom of association, particularly where a group espouses dissident beliefs."
+
+  Two of Alabama's arguments failed. The state said any harm would come from private community pressures, not from state action; the Court replied, "The crucial factor is the interplay of governmental and private action," since it was the state's order that would expose the members. The state also said the NAACP lacked standing to assert its members' rights. The Court disagreed, because requiring members to come forward and claim the right themselves would mean its "nullification" at "the very moment of its assertion." Weighing the state's stated interest, the Court could not see that the members' names had "a substantial bearing" on the registration question, and found that Alabama had "fallen short of showing a controlling justification for the deterrent effect" of disclosure. The Court did not decide whether the NAACP could be ousted; that question had not yet been tried.
+
+  ## What followed
+
+  The ouster suit came back to the Court three more times. In December 1961 an Alabama court finally heard it and permanently barred the NAACP from doing business in the state. In *NAACP v. Alabama ex rel. Flowers* (1964), the Supreme Court reversed the judgment upholding that decree, noting that the association had been restrained since 1956.
+
+  The case became the foundation of a line of association cases. In *Shelton v. Tucker* (1960) the Court struck down an Arkansas law requiring teachers to list every organization they belonged to. In [[case:buckley-v-valeo|Buckley v. Valeo]] (1976) the Court drew on these cases for the exacting scrutiny it applied to campaign disclosure, with an exemption for groups that can show a reasonable probability of threats, harassment or reprisals.
+
+  Both sides of today's arguments over donor disclosure and [[term:dark-money|dark money]] claim the case. In [[case:americans-for-prosperity-foundation-v-bonta|Americans for Prosperity Foundation v. Bonta]] (2021), [[person:john-roberts|Chief Justice John Roberts]] described *NAACP v. Alabama* as the chilling effect of compelled disclosure "in its starkest form" and relied on it to strike down California's demand for charities' donor lists. Dissenting, [[person:sonia-sotomayor|Justice Sonia Sotomayor]] argued that the Court was abandoning the requirement, rooted in these cases, that plaintiffs prove disclosure would likely expose them to "objective harms, such as threats, harassment, or reprisals."
+sources:
+  - type: court-opinion
+    citation: 'NAACP v. Alabama ex rel. Patterson, 357 U.S. 449 (1958).'
+    url: https://www.law.cornell.edu/supremecourt/text/357/449
+  - type: court-opinion
+    citation: 'NAACP v. Alabama ex rel. Flowers, 377 U.S. 288 (1964): the history of the ouster suit, the restraining order of June 1, 1956 and the decree of December 29, 1961.'
+    url: https://www.law.cornell.edu/supremecourt/text/377/288
+  - type: court-opinion
+    citation: 'Americans for Prosperity Foundation v. Bonta, 594 U.S. 595 (2021), opinion of Roberts, C.J. (describing NAACP v. Alabama and Shelton v. Tucker) and Sotomayor, J., dissenting.'
+    url: https://www.supremecourt.gov/opinions/20pdf/19-251_p86b.pdf
+  - type: court-opinion
+    citation: 'Buckley v. Valeo, 424 U.S. 1 (1976) (per curiam).'
+    url: https://www.law.cornell.edu/supremecourt/text/424/1

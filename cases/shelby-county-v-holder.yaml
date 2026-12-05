@@ -1,0 +1,49 @@
+slug: shelby-county-v-holder
+name: Shelby County v. Holder
+short_name: Shelby County
+court: scotus
+argued: 2013-02-27
+decided: 2013-06-25
+citation: 570 U.S. 529 (2013)
+docket: No. 12-96
+holding: 'Section 4(b) of the Voting Rights Act, the coverage formula that decided which states and localities had to get federal approval before changing their voting rules, is unconstitutional and can no longer be used to subject any jurisdiction to preclearance. The Court issued no holding on the preclearance requirement of Section 5 itself, and its decision did not affect Section 2''s permanent, nationwide ban on racial discrimination in voting.'
+laws: []
+overrules: []
+summary: 'The 2013 decision that struck down the Voting Rights Act''s coverage formula, leaving the Act''s preclearance requirement in the statute with no formula to say where it applies.'
+body_md: |
+  ## Preclearance and the formula
+
+  The Voting Rights Act of 1965 attacks racial discrimination in voting in two ways. Section 2 bans it nationwide and permanently. Section 5 went further for certain places: a jurisdiction covered by the formula in Section 4(b) could not change any voting rule, district maps included, until the Justice Department or a federal court in Washington approved it. That approval is called preclearance. Coverage turned on whether a jurisdiction had used a voting test and had low registration or turnout in the 1960s or early 1970s.
+
+  Congress reauthorized the Act in 2006 for another 25 years without changing the formula. The House passed it 390 to 33 and the Senate 98 to 0. By 2013 the formula covered nine states and parts of several others. Shelby County, Alabama, sued the Attorney General, Eric Holder, arguing that Sections 4(b) and 5 were unconstitutional. The federal district court and the D.C. Circuit upheld both.
+
+  ## The majority: current burdens, current needs
+
+  The Court reversed, 5–4. Chief Justice [[person:john-roberts]] wrote for Justices Scalia, Kennedy, Thomas and Alito. He started from a standard the Court had set out in 2009: the Act "imposes current burdens and must be justified by current needs," and treating some states differently from others departs from their equal sovereignty, so the coverage must fit the problem it targets.
+
+  The formula, in the majority's view, no longer did. "Nearly 50 years later, things have changed dramatically," Roberts wrote. The opinion set out the registration figures that were before Congress in 2006. In Mississippi, for example, Black registration had risen from 6.7 percent in 1965 to 76.1 percent in 2004, above the white rate. Yet the formula still rested on data and practices from decades earlier. Congress could have updated it and had not, so the Court declared Section 4(b) unconstitutional. It stressed the limits of the ruling: "We issue no holding on §5 itself, only on the coverage formula. Congress may draft another formula based on current conditions."
+
+  ## The separate opinions
+
+  Justice [[person:clarence-thomas]] joined the opinion in full but wrote separately to say he would have struck down Section 5 as well, for the reasons the Court gave.
+
+  Justice Ruth Bader Ginsburg dissented, joined by Justices Breyer, Sotomayor and Kagan. The real question, she wrote, was who decides whether Section 5 is still justified: the Court, or a Congress charged with enforcing the [[term:civil-war-amendments|post-Civil War Amendments]] "by appropriate legislation." Congress had answered after 21 hearings and a record of more than 15,000 pages, and she argued its judgment deserved the Court's deference. Without the formula, she noted, Section 5 "is immobilized." On the majority's reading of the progress since 1965, she wrote: "Throwing out preclearance when it has worked and is continuing to work to stop discriminatory changes is like throwing away your umbrella in a rainstorm because you are not getting wet."
+
+  ## What followed
+
+  Proposals to write a new formula became part of the [[issue:voting-rights-act-restoration]] debate. The John R. Lewis Voting Rights Advancement Act, one such bill, would have based coverage on voting-rights violations in the previous 25 years. It passed the House 219 to 212 in August 2021 and did not pass the Senate.
+
+  In [[case:louisiana-v-callais]] (2026), the Court narrowed Section 2 as it applies to districting, and each side of that case read *Shelby County* its own way. The majority repeated its finding that the nation had "made great strides" in ending racial discrimination in voting, and it faulted the dissent for criticizing *Shelby County* and other precedents. Justice [[person:elena-kagan]], dissenting, called the 2013 decision the first stage of a "judicial project to destroy the Voting Rights Act." In her account, "a flood of discriminatory voting laws followed" it, and Section 2 alone "stood in the gap."
+sources:
+  - type: court-opinion
+    citation: 'Shelby County v. Holder, 570 U.S. 529 (2013).'
+    url: https://www.law.cornell.edu/supremecourt/text/12-96
+  - type: website
+    citation: 'Oyez, "Shelby County v. Holder": argued February 27, 2013, decided June 25, 2013, 5–4.'
+    url: https://www.oyez.org/cases/2012/12-96
+  - type: website
+    citation: 'H.R. 4, 117th Congress, John R. Lewis Voting Rights Advancement Act of 2021: CRS summary (new preclearance criteria based on violations in the previous 25 years); passed the House August 24, 2021, 219–212 (Roll no. 260); received in the Senate September 14, 2021. Congress.gov.'
+    url: https://www.congress.gov/bill/117th-congress/house-bill/4
+  - type: court-opinion
+    citation: 'Louisiana v. Callais, 608 U.S. ___ (2026) (No. 24-109, decided April 29, 2026): opinion of the Court and Kagan, J., dissenting.'
+    url: https://www.supremecourt.gov/opinions/25pdf/24-109_21o3.pdf

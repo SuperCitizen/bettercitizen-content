@@ -69,7 +69,7 @@ In 2009, the EPA made that finding. It is called the endangerment finding, and i
 
 The second landmark is from 2022: West Virginia v. EPA. It capped how far that authority stretches. The Court held that the EPA could not use a marginal provision of the act to force a restructuring of the grid away from coal. And it announced the major questions doctrine: an agency needs clear authorization from Congress for an action of vast economic and political significance.
 
-So a standard for an individual plant remained lawful. Redesigning the whole system by agency rule did not.
+So redesigning the whole system by agency rule did not survive. Whether the act limits the EPA to measures at each individual plant, the Court left open.
 
 The third landmark is the deregulatory turn of 2025 and 2026, which went to the wall itself. In February 2026, the EPA finalized the rescission of the endangerment finding, together with every federal greenhouse-gas standard for vehicles built on it. The agency billed it as the largest deregulatory action in American history. Petitions for review were filed the day the rule was published.
 

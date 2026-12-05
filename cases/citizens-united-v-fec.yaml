@@ -1,0 +1,61 @@
+slug: citizens-united-v-fec
+name: Citizens United v. FEC
+short_name: Citizens United
+court: scotus
+argued: 2009-03-24
+decided: 2010-01-21
+citation: 558 U.S. 310 (2010)
+docket: '08-205'
+holding: 'The federal ban on corporations using their general treasury funds for independent expenditures and electioneering communications (2 U.S.C. §441b, as extended by §203 of the Bipartisan Campaign Reform Act) violates the First Amendment. Austin v. Michigan Chamber of Commerce and the part of McConnell v. FEC that upheld §203 are overruled. The Act''s disclaimer and disclosure requirements are valid as applied to Hillary: The Movie and the ads for it.'
+laws: []
+overrules: []
+summary: 'The 2010 decision that the government may not ban corporations from spending their own money on independent political advocacy. It left the ban on corporate contributions to candidates, and the disclosure rules, in place.'
+body_md: |
+  ## A film and a ban
+
+  In January 2008 Citizens United, a nonprofit corporation, released *Hillary: The Movie*, which the Court called "a 90-minute documentary about then-Senator Hillary Clinton," who was then seeking the Democratic presidential nomination. A cable company offered to carry it on a video-on-demand channel called "Elections '08" for a payment of $1.2 million. Federal law stood in the way. Corporations and unions were barred from paying for express advocacy out of their treasuries, and the Bipartisan Campaign Reform Act of 2002 (McCain–Feingold) had extended the ban, in its §203, to "electioneering communications": broadcast, cable or satellite messages naming a federal candidate within 30 days of a primary or 60 days of a general election. A three-judge district court ruled for the [[org:federal-election-commission]].
+
+  The Supreme Court heard argument on March 24, 2009, then did something unusual: it ordered the case reargued on whether to overrule *Austin v. Michigan Chamber of Commerce* (1990), which had upheld a state ban on corporate independent spending, and the part of *McConnell v. FEC* (2003) that had upheld §203. The new Solicitor General, [[person:elena-kagan|Elena Kagan]], defended the law at the reargument on September 9, 2009.
+
+  ## What the Court held
+
+  Justice Anthony Kennedy wrote for a 5–4 majority, joined by [[person:john-roberts|Chief Justice John Roberts]] and Justices Antonin Scalia, Samuel Alito and Clarence Thomas. The opinion treated the ban as a restriction on speech based on the identity of the speaker. Political speech, it held, does not lose First Amendment protection "simply because its source is a corporation." "If the First Amendment has any force, it prohibits Congress from fining or jailing citizens, or associations of citizens, for simply engaging in political speech." Building on [[case:buckley-v-valeo|Buckley v. Valeo]], it found no anti-corruption interest strong enough to justify the ban, concluding that "independent expenditures, including those made by corporations, do not give rise to corruption or the appearance of corruption." *Austin* was overruled, along with the part of *McConnell* that relied on it.
+
+  Eight justices, all but Thomas, upheld the Act's disclaimer and disclosure rules. The Court wrote that "disclosure permits citizens and shareholders to react to the speech of corporate entities in a proper way." The ban on corporate contributions to candidates was not at issue and stayed in place.
+
+  ## The separate opinions
+
+  Chief Justice Roberts, joined by Justice Alito, wrote on stare decisis, explaining why the Court could reach the broad question and set *Austin* aside. Justice Scalia, joined by Alito and in part by Thomas, answered the dissent's reading of the founding era: "The Amendment is written in terms of 'speech,' not speakers."
+
+  Justice John Paul Stevens, joined by Justices Ruth Bader Ginsburg, Stephen Breyer and Sonia Sotomayor, agreed about disclosure and dissented from the rest. Corporations, he wrote, "are not themselves members of 'We the People' by whom and for whom our Constitution was established." "A democracy cannot function effectively when its constituent members believe laws are being bought and sold," he warned. "The Court's ruling threatens to undermine the integrity of elected institutions across the Nation." He closed by observing that "few outside the majority of this Court would have thought its flaws included a dearth of corporate money in politics." Justice Thomas, writing alone, would have struck the disclosure rules too, citing threats and reprisals against donors to California's Proposition 8 campaign.
+
+  ## What followed
+
+  On February 5, 2010, the FEC announced it would no longer enforce the bans on independent expenditures and electioneering communications by corporations or by labor unions. Two months after the decision, the D.C. Circuit relied on it in [[case:speechnow-org-v-fec|SpeechNow.org v. FEC]] to strike the limits on contributions to groups that spend only independently, which gave rise to the [[term:super-pac|super PAC]]. In *American Tradition Partnership v. Bullock* (2012), the Court summarily reversed a Montana ruling that had kept that state's ban on corporate election spending; on whether *Citizens United* applies to state law, its unsigned opinion said, "There can be no serious doubt that it does." Four justices dissented.
+
+  The decision drew judgments from the start. Senate Republican leader [[person:mitch-mcconnell|Mitch McConnell]] said that day that the Court "took an important step in the direction of restoring the First Amendment rights of these groups." Six days later, in his State of the Union address, President [[person:barack-obama|Barack Obama]] said the Court had "reversed a century of law that I believe will open the floodgates for special interests." Proposals to amend the Constitution followed; in 2014 one of them, S.J. Res. 19, won 54 votes to end debate in the Senate, short of the 60 it needed.
+sources:
+  - type: court-opinion
+    citation: 'Citizens United v. FEC, 558 U.S. 310 (2010), opinion of the Court (Kennedy, J.) and syllabus.'
+    url: https://www.law.cornell.edu/supct/html/08-205.ZO.html
+  - type: court-opinion
+    citation: 'Citizens United v. FEC, 558 U.S. 310 (2010), Stevens, J., concurring in part and dissenting in part.'
+    url: https://www.law.cornell.edu/supct/html/08-205.ZX.html
+  - type: court-opinion
+    citation: 'Citizens United v. FEC, 558 U.S. 310 (2010), Scalia, J., concurring.'
+    url: https://www.law.cornell.edu/supct/html/08-205.ZC1.html
+  - type: website
+    citation: 'Federal Election Commission, statement on the Supreme Court''s decision in Citizens United v. FEC (Feb. 5, 2010).'
+    url: https://www.fec.gov/updates/fec-statement-on-the-supreme-courts-decision-in
+  - type: court-opinion
+    citation: 'American Tradition Partnership, Inc. v. Bullock, 567 U.S. 516 (2012) (per curiam).'
+    url: https://www.law.cornell.edu/supremecourt/text/11-1179
+  - type: website
+    citation: 'Mitch McConnell, statement on the Citizens United decision (Jan. 21, 2010), as reprinted in The American Spectator, "McConnell Vindicated" (Jan. 21, 2010).'
+    url: https://spectator.org/mcconnell-vindicated/
+  - type: website
+    citation: 'Barack Obama, Remarks by the President in State of the Union Address (Jan. 27, 2010), The White House (archived).'
+    url: https://obamawhitehouse.archives.gov/the-press-office/remarks-president-state-union-address
+  - type: website
+    citation: 'U.S. Senate, Roll Call Vote 113th Congress, 2nd Session, No. 261 (Sept. 11, 2014): cloture on S.J. Res. 19, rejected 54–42.'
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1132/vote_113_2_00261.htm

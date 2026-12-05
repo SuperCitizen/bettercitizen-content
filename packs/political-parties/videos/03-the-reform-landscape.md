@@ -5,9 +5,9 @@ lesson: the-reform-landscape
 
 ## A party sues to act like one
 
-On December 9, 2025, the Supreme Court heard a case about how much a party committee may spend in coordination with its own candidates. The Republican Party's Senate committee challenged the federal limits. The Democratic Party's national committees intervened to defend them.
+On December 9, 2025, the Supreme Court heard a case about how much a party committee may spend in coordination with its own candidates. The Republican Party's Senate committee challenged the federal limits. The Democratic Party's national committees intervened to defend them. On June 30, 2026, the Court struck the limits down, six to three.
 
-- NRSC v. FEC: pending as of mid-2026
+- NRSC v. FEC: limits struck, June 2026
 
 > Both parties showed up, on opposite sides, to argue how strong parties should be.
 
@@ -38,7 +38,7 @@ In the 19th century this was ordinary practice. Most states then banned it. In 1
 
 ## Party money: two predictions
 
-Now the case in court. The challengers' side argues from research comparing the states. Legislatures in states that restrict party money are more polarized, not less. Parties are pragmatists that fund electable moderates, and the donors who fill the vacuum are purists.
+Now the case itself. The challengers' side argues from research comparing the states. Legislatures in states that restrict party money are more polarized, not less. Parties are pragmatists that fund electable moderates, and the donors who fill the vacuum are purists.
 
 - For striking the limits: party money moderates
 
@@ -46,7 +46,7 @@ The defenders' side argues that the limits stop circumvention. Without them, a d
 
 - For keeping them: they stop circumvention
 
-> Both predictions cannot be fully right, and one is about to be tested.
+> Both predictions cannot be fully right, and now they will be tested.
 
 [check q4]
 

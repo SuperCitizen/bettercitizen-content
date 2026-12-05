@@ -43,7 +43,7 @@ That is federalism doing what it was built to do: states experimenting with the 
 
 And that history is why Poliquin's lead argument went nowhere. Article One provides for election "by the People." His lawyers argued that the phrase implies a plurality count. The case was called Baber versus Dunlap, and the court entered judgment for the state on every claim: Article One, due process, the First Amendment, the Voting Rights Act. Poliquin dropped the suit before New Year's.
 
-In 2020, four Maine voters came back, to challenge ranked ballots in the presidential race. That case was Hagopian versus Dunlap, and Judge Walker was more direct. Listen for the last three words. His "limited charge," he wrote, was "to determine only whether the RCV Act is contrary to the text of the United States Constitution. It is not."
+In 2020, four Maine voters came back, to challenge ranked ballots in that year's race for the U.S. Senate. That case was Hagopian versus Dunlap, and Judge Walker was more direct. Listen for the last three words. His "limited charge," he wrote, was "to determine only whether the RCV Act is contrary to the text of the United States Constitution. It is not."
 
 It is not.
 
@@ -69,7 +69,7 @@ Put another way, a ranking isn't extra votes. It is standing instructions for yo
 
 The leading federal case is Dudum versus Arntz, from 2011. San Francisco voters attacked the city's instant runoff, and from the opposite direction. The city let voters rank only three candidates. They argued that the limit disenfranchised voters whose ballots ran out of rankings.
 
-Judge Marsha Berzon wrote the opinion for the Ninth Circuit, and it upheld the system. Three holdings. Ballots are not counted unequally. An exhausted ballot reflects the voter's own choice to rank no further. And the burden on voting rights is minimal. The court rejected the equal-protection theory, and a Voting Rights Act claim besides.
+Judge Marsha Berzon wrote the opinion for the Ninth Circuit, and it upheld the system. Three holdings. Ranking several candidates gives no one extra votes. An exhausted ballot is counted for what it was, a vote for candidates who lost. And the burden on voting rights is minimal at best. The court rejected the claims under the First Amendment, equal protection, and due process alike.
 
 Two years earlier, the Minnesota Supreme Court had reached the same destination. In a case called Minnesota Voters Alliance versus City of Minneapolis, it rejected challenges based on the right to vote, on association, and on equal protection. It did so under both the federal and the state constitutions, before Minneapolis had counted a single ranked ballot.
 
@@ -79,7 +79,7 @@ Now a test of the mechanics. One voter ranks five candidates. Her neighbor ranks
 
 Neither. In any round, each ballot counts once, for one continuing candidate. Rankings are contingency instructions for a single vote, not additional votes.
 
-If the neighbor's one choice is eliminated, her ballot exhausts. Courts treat that as her own choice, not as the system diluting anyone. That is the mechanics question both of those cases turned on.
+If the neighbor's one choice is eliminated, her ballot exhausts. Courts treat that as a vote counted for a candidate who lost, not as the system diluting anyone. That is the mechanics question both of those cases turned on.
 
 ## Where ranked choice voting lost
 

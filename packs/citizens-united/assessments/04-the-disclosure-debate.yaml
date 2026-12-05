@@ -46,7 +46,7 @@ questions:
       - id: d
         text: "Neither side has any precedent; the area is a blank slate."
     correct_choice_id: a
-    explanation: "The 2010 cases (Citizens United on disclosure, 8–1; Doe v. Reed, 8–1) bless electoral transparency on the voters' informational interest. Bonta (2021, 6–3) struck a nonelectoral donor-disclosure dragnet and demands narrow tailoring for any compelled disclosure. The unresolved question — likely to be tested by litigation over state laws like Arizona's Prop 211 — is whether Bonta stays confined to its non-election context or migrates."
+    explanation: "The 2010 cases (Citizens United on disclosure, 8–1; Doe v. Reed, 8–1) bless electoral transparency on the voters' informational interest. Bonta (2021, 6–3) struck a nonelectoral donor-disclosure dragnet and held that exacting scrutiny requires narrow tailoring. The unresolved question — likely to be tested by litigation over state laws like Arizona's Prop 211 — is whether Bonta stays confined to its non-election context or migrates."
     concepts: [donor-disclosure, citizens-united]
 
   - id: q4
@@ -62,7 +62,7 @@ questions:
       - id: d
         text: "applies only to corporations, not individuals."
     correct_choice_id: b
-    explanation: "Prop 211 (adopted with about 72 percent of the vote) traces money spent on campaign media back through intermediaries to true sources, but only for spenders over \\$50,000 statewide (\\$25,000 other) and donors over \\$5,000. That election nexus plus tailoring is the design distinction from Bonta's dragnet — and exactly the ground on which its pending court challenges will be decided. It bans nothing; it identifies."
+    explanation: "Prop 211 (adopted with about 72 percent of the vote) traces money spent on campaign media back through intermediaries to true sources, but only for spenders over \\$50,000 statewide (\\$25,000 other) and donors over \\$5,000. That election nexus plus tailoring is the design distinction from Bonta's dragnet — and the ground on which the Ninth Circuit upheld it in 2026. It bans nothing; it identifies."
     concepts: [donor-disclosure, dark-money]
 
   - id: q5

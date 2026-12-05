@@ -165,7 +165,7 @@ For tax policy, the holding matters beyond trade.
 
 > The taxing power belongs to Congress.
 
-And revenue measures of vast "economic and political significance," the holding reaffirmed, cannot ride in on statutory silence.
+And an emergency power to regulate imports is not a power to tax them. Three of the six justices added a warning: measures of vast "economic and political significance" need clear authorization from Congress.
 
 Let's put that to work. Without any new act of Congress, which of these four things can a president actually do?
 

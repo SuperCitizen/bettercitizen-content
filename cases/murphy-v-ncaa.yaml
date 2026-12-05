@@ -1,0 +1,54 @@
+slug: murphy-v-ncaa
+name: Murphy v. NCAA
+short_name: Murphy
+court: scotus
+argued: 2017-12-04
+decided: 2018-05-14
+citation: 584 U.S. 453 (2018)
+docket: No. 16-476
+holding: 'When New Jersey repealed its ban on sports gambling at casinos and racetracks, it "authorized" sports gambling within the meaning of the Professional and Amateur Sports Protection Act, and the Act''s prohibition on state authorization violates the anticommandeering rule, because it dictates what a state legislature may and may not do. No other provision of the Act could be severed from that prohibition, so the whole Act fell.'
+laws: []
+overrules: []
+summary: 'The 2018 decision that struck down the federal law barring states from authorizing sports betting, holding that Congress may not dictate what a state legislature may enact or repeal. Each state has been free since then to decide for itself whether to allow it.'
+body_md: |
+  ## New Jersey's bet
+
+  In 1992 Congress passed the Professional and Amateur Sports Protection Act, known as PASPA. It made it unlawful for a state to "sponsor, operate, advertise, promote, license, or authorize" sports gambling schemes, and for private parties to run such schemes under state law. It let Nevada's sports betting and a few other existing schemes continue, and it gave New Jersey one year to legalize sports gambling in Atlantic City. New Jersey let the year pass.
+
+  Later its voters amended the state constitution, and in 2012 the legislature legalized sports gambling at Atlantic City casinos and at racetracks. The NCAA and major professional sports leagues sued under PASPA and won. In 2014 New Jersey tried again in a different form: instead of authorizing sports betting, it repealed its own prohibitions as they applied to bets placed at Atlantic City casinos and at racetracks by people 21 and older. The leagues sued again, and the Third Circuit, sitting en banc, held that the repeal was itself an authorization that violated PASPA, and that PASPA did not unconstitutionally commandeer the state. The petition to the Supreme Court was filed in the name of Governor Chris Christie; after Phil Murphy succeeded him as governor in January 2018, the case took Murphy's name.
+
+  ## A legislature under Congress's control
+
+  Justice [[person:samuel-alito]] wrote for the Court, joined by Chief Justice [[person:john-roberts]] and Justices Anthony Kennedy, [[person:clarence-thomas]], Elena Kagan and Neil Gorsuch, with Justice Stephen Breyer joining all but one part. The Court first agreed with the Third Circuit that repealing a ban, in whole or in part, "authorizes" what the ban had forbidden. That made the constitutional question unavoidable.
+
+  The Constitution gives Congress only enumerated powers and reserves the rest to the states, as the Tenth Amendment confirms, and "conspicuously absent from the list of powers given to Congress is the power to issue direct orders to the governments of the States." That is the anticommandeering rule of *New York v. United States* (1992), which held that Congress cannot order a state legislature to enact a regulatory program, and *Printz v. United States* (1997), which held that it cannot conscript state officers to enforce federal law. The leagues and the United States argued that those cases involved commands to act, while PASPA only told states what not to do. "This distinction is empty," Alito wrote. A ban on repealing a law puts the legislature under the direct control of Congress: "It is as if federal officers were installed in state legislative chambers and were armed with the authority to stop legislators from voting on any offending proposals."
+
+  Nor could the provision be saved as a form of preemption under the [[term:supremacy-clause]], because preemption works through federal laws that regulate private conduct, and this provision regulated only the states. The Court then held that none of PASPA's other provisions could stand without the one it struck down. "The legalization of sports gambling requires an important policy choice, but the choice is not ours to make," Alito wrote. "Congress can regulate sports gambling directly, but if it elects not to do so, each State is free to act on its own."
+
+  ## Agreement and dissent
+
+  Seven justices held the ban on state authorization unconstitutional; six held that the whole Act fell with it. Thomas joined the opinion in full but wrote separately to express his "growing discomfort with our modern severability precedents." Breyer agreed that the anti-authorization provision was invalid but would have kept the separate ban on private parties operating sports-gambling schemes under state law, which he saw as Congress regulating individuals directly.
+
+  Justice Ruth Bader Ginsburg, joined by Justice [[person:sonia-sotomayor]] and in part by Breyer, dissented. Even assuming the anti-authorization provision commandeered the states, she wrote, there was "no cause to deploy a wrecking ball destroying" the whole Act. The bans on states running sports-gambling schemes themselves, and on private parties running them under state authorization, command the states to do nothing except refrain from conduct federal law forbids, and she would have saved them, as the Court ordinarily performs "a salvage rather than a demolition operation" when a statute has a constitutional flaw.
+
+  ## After the decision
+
+  The decision returned the choice to the states. In written testimony to a Senate Commerce subcommittee in May 2026, the president of the American Gaming Association reported that 39 states and the District of Columbia had legalized sports betting since 2018, while other states had chosen not to.
+
+  The case belongs to the same body of [[term:federalism|federalism]] doctrine as [[case:south-dakota-v-dole]]. Congress may regulate people directly, and it may offer the states money on conditions, but under *Murphy* it may not dictate which laws a state legislature keeps or repeals.
+sources:
+  - type: court-opinion
+    citation: 'Murphy v. National Collegiate Athletic Association, 584 U.S. 453 (2018).'
+    url: https://www.law.cornell.edu/supremecourt/text/16-476
+  - type: website
+    citation: 'Oyez, "Murphy v. National Collegiate Athletic Association": argued December 4, 2017, decided May 14, 2018.'
+    url: https://www.oyez.org/cases/2017/16-476
+  - type: statute
+    citation: 'Professional and Amateur Sports Protection Act, Pub. L. 102–559 (October 28, 1992), codified at 28 U.S.C. §§ 3701–3704.'
+    url: https://www.law.cornell.edu/uscode/text/28/3702
+  - type: website
+    citation: 'Supreme Court of the United States, docket No. 16-476: filed as Christopher J. Christie, Governor of New Jersey, et al.; Rule 35.3 letter of January 19, 2018.'
+    url: https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/16-476.html
+  - type: pdf
+    citation: 'Bill Miller, President and CEO, American Gaming Association, written testimony to the Senate Commerce Subcommittee on Consumer Protection, Technology, and Data Privacy, "No Sure Bets: Protecting Sports Integrity in America," May 20, 2026: 39 states plus DC have legal sports betting.'
+    url: https://www.commerce.senate.gov/wp-content/uploads/meetings/bddea854-94c8-5ba9-aca1-3920c8e1742b/Bill-Miller-Written-Testimony-Senate-Commerce-Committee.-docx88_58dcc0fb-c533-4a0a-976b-d126a47ece92-1.pdf

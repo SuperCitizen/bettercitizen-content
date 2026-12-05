@@ -9,11 +9,11 @@ In 1915, the Minnesota Supreme Court looked at a city election in Duluth, and th
 
 Duluth had adopted a method called Bucklin voting. You marked a first choice, then a second choice, then as many additional choices as you liked. The court declared it incompatible with the state constitution. Here is the sentence it wrote.
 
-"Preferential voting directly diminishes the right of a voter to cast an effective vote for the candidate of his choice."
+"The preferential system directly diminishes the right of an elector to give an effective vote for the candidate of his choice."
 
 [pause]
 
-That case is Brown v. Smallwood. It is now a hundred and eleven years old. It concerned a voting method nobody uses, under one state's constitution, over a dissent that called the majority's logic wrong on its face.
+That case is Brown v. Smallwood. It is now a hundred and eleven years old. It concerned a voting method nobody uses, under one state's constitution, over a dissent that read the constitution as guaranteeing who may vote, not how the votes are counted.
 
 And it is still the single most reliable scare cite in American election reform. It gets waved at every city council that considers letting voters say more than one thing on a ballot.
 
@@ -73,7 +73,7 @@ Duluth's Bucklin system counted a voter's later choices into the same totals as 
 
 "It was not a voting of man against man," the court wrote. And it held that a vote "must be counted one, and it cannot be defeated or its effect lessened, except by the vote of another elector voting for one."
 
-Justice Hallam, in dissent, made the obvious reply. No voter had cast more than one vote for any candidate. On rehearing, the majority all but conceded it was outvoting the legal profession. Then it reaffirmed anyway.
+Justice Hallam, in dissent, made the obvious reply. No voter had cast more than one vote for any candidate. On rehearing, the court acknowledged that its decision was unpopular, and said that had played no part in it. Then it reaffirmed.
 
 [pause]
 

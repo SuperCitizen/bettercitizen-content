@@ -1,0 +1,43 @@
+slug: minnesota-voters-alliance-v-city-of-minneapolis
+name: Minnesota Voters Alliance v. City of Minneapolis
+short_name: Minnesota Voters Alliance
+court: minn
+decided: 2009-06-11
+citation: 766 N.W.2d 683 (Minn. 2009)
+docket: A09-182
+holding: 'Instant runoff voting as Minneapolis adopted it is not facially invalid under the United States or Minnesota Constitution, and it does not contravene the principles of Brown v. Smallwood (1915), because only one of a voter''s choices counts in any round and every vote in a round carries the same value. The court affirmed the district court''s judgment for the city.'
+laws: []
+overrules: []
+summary: 'The 2009 Minnesota Supreme Court decision that upheld Minneapolis''s ranked-choice voting before the city first used it, reading the 1915 Brown v. Smallwood decision narrowly instead of overruling it.'
+body_md: |
+  ## A new way to elect the city
+
+  Minneapolis had elected its mayor, council and boards through a nonpartisan [[term:primary-election|primary]] that narrowed the field for each office before a general election. In November 2006 its voters approved, 65 to 35 percent, a charter amendment to elect those offices instead by "Single Transferable Vote, sometimes known as Ranked Choice Voting or Instant Runoff Voting," in a single election. In April 2008 the city council adopted an ordinance setting out the ballot and the counting rules. Voters would rank candidates, and the count would simulate a series of runoffs, eliminating the last-place candidate in each round, until one reached the threshold to win.
+
+  Before the system was used, the Minnesota Voters Alliance, a nonprofit, and six Minneapolis voters sued. They argued that [[term:ranked-choice-voting|ranked-choice voting]] violated their rights to vote, to associate for political purposes and to [[term:equal-protection|equal protection]] under both the federal and state constitutions. Their claims were that it gives some votes more weight than others, that one voter's later choices can work against another voter's first choice, that the transfer of a winner's surplus votes in multiple-seat races hands out fractions of votes, and that it is "non-monotonic": in some circumstances, ranking a candidate higher can hurt that candidate. They also argued that the court's 1915 decision in [[case:brown-v-smallwood]], which struck down Duluth's preferential ballot, required the same result. The district court ruled for the city and for FairVote Minnesota, which had joined the case to defend the system. Because the system had not yet been used, the challenge was a facial one: to win, the challengers had to show it would be unconstitutional in every application.
+
+  ## The court's reasoning
+
+  Chief Justice Eric Magnuson wrote for the court, and no justice wrote separately. Following the U.S. Supreme Court's approach to election rules, the court reserved strict scrutiny for severe burdens on voting and weighed lesser burdens against the city's interests.
+
+  On *Brown*, the court rejected the reading that would forbid any ranked ballot. In Duluth, second and additional choices had been added to first choices at the same time, so a voter could have more than one vote counted at once and one voter's single choice could be opposed by several marks on another's ballot. The principles of *Brown*, the court held, "arise from and are defined by the cumulative voting system at issue in that case." Under instant runoff, only one vote per voter counts in each round, and later choices count only after a voter's higher choice is eliminated. "Every voter has the same opportunity to rank candidates when she casts her ballot, and in each round every voter's vote carries the same value."
+
+  The court rejected the other objections as well. The transfer of surplus votes would not happen in every multiple-seat race, so on a facial challenge it could not show the system unconstitutional in all its applications. On non-monotonicity, both sides agreed the method has that property, and the district court had found that the old primaries did too. But the challengers cited no case using monotonicity as a legal standard and offered no evidence of how often it would occur. The city's interests were legitimate: holding one election instead of two, which spares voters, candidates and taxpayers cost and inconvenience, raising turnout, encouraging less divisive campaigns and fostering minority representation in multiple-seat races. "Whether and to what degree implementation of IRV will achieve those benefits remains to be seen," the court wrote, but the possibility was enough to justify a minimal burden. The one-person, one-vote cases from [[case:reynolds-v-sims]] onward concerned districts of unequal population and did not apply, since instant runoff creates no such inequality.
+
+  The court closed by quoting the dissent in *Brown*: the wisdom of the system was not its concern, only whether the city had the constitutional right to adopt it.
+
+  ## What followed
+
+  Minneapolis used ranked-choice voting for the first time in November 2009. With no certified equipment yet available, staff hand-counted that election over 15 days. The city lists it in use at its municipal elections of 2013, 2017, 2021 and 2023 as well, for all 22 offices on its municipal ballot. In 2011 the Ninth Circuit relied on this decision in [[case:dudum-v-arntz]], upholding San Francisco's system and quoting the Minnesota court's conclusion that every vote carries the same value in each round.
+
+  The court distinguished *Brown* rather than overruling it, and it decided only the facial challenge before it. *Brown*'s holding against Duluth's cumulative count still stands in Minnesota.
+sources:
+  - type: court-opinion
+    citation: 'Minnesota Voters Alliance v. City of Minneapolis, 766 N.W.2d 683 (Minn. 2009) (No. A09-182, filed June 11, 2009).'
+    url: https://www.mn.gov/web/prod/static/lawlib/live/archive/supct/0906/OPA090182-0611.pdf
+  - type: website
+    citation: 'City of Minneapolis Elections & Voter Services, "Ranked choice voting history": first used November 2009, hand-counted over 15 days; used in the municipal elections of 2009, 2013, 2017, 2021 and 2023; all 22 municipal offices.'
+    url: https://vote.minneapolismn.gov/ranked-choice-voting/history/
+  - type: court-opinion
+    citation: 'Dudum v. Arntz, 640 F.3d 1098 (9th Cir. 2011).'
+    url: https://cdn.ca9.uscourts.gov/datastore/opinions/2011/05/20/10-17198.pdf

@@ -1,0 +1,13 @@
+# Courts that case pages name (content ADR 0003, decision 3). Each id is
+# CourtListener's court id. A state court gets `state:` (its lowercase USPS
+# code) once states/ has that state's page; until then the validator would
+# reject the link, so the Minnesota Supreme Court has none yet.
+courts:
+  - id: scotus
+    name: Supreme Court of the United States
+  - id: cadc
+    name: United States Court of Appeals for the District of Columbia Circuit
+  - id: ca9
+    name: United States Court of Appeals for the Ninth Circuit
+  - id: minn
+    name: Minnesota Supreme Court

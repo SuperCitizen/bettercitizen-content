@@ -1,0 +1,53 @@
+slug: buckley-v-valeo
+name: Buckley v. Valeo
+short_name: Buckley
+court: scotus
+argued: 1975-11-10
+decided: 1976-01-30
+citation: 424 U.S. 1 (1976)
+holding: 'Limits on contributions to candidates, the Federal Election Campaign Act''s disclosure and reporting rules, and public funding of presidential campaigns are constitutional. Limits on independent expenditures, on what candidates spend of their own money and on total campaign spending violate the First Amendment, and the Federal Election Commission as Congress had appointed it could not exercise executive power.'
+laws: []
+overrules: []
+summary: 'The 1976 decision that set the constitutional frame for campaign finance law. Limits on giving to candidates can stand; limits on spending cannot.'
+body_md: |
+  ## The 1974 law and the challenge
+
+  After Watergate, Congress rewrote the Federal Election Campaign Act. Its 1974 amendments capped what an individual could give a candidate ($1,000 per election) and give in all ($25,000 a year). They also capped spending: $1,000 a year by any person "relative to a clearly identified candidate," what candidates could spend from their own and their family's funds, and each campaign's total. The law set up public funding for presidential campaigns and created the [[org:federal-election-commission]] to enforce it all.
+
+  The challengers included Senator James L. Buckley of New York, Eugene McCarthy, then a candidate for president, and several parties and political groups. Francis R. Valeo, the Secretary of the Senate, was sued as an ex officio member of the Commission. The question was how far the [[term:first-amendment]] lets Congress regulate the money behind political speech.
+
+  ## What the Court held
+
+  The Court answered in a long unsigned (per curiam) opinion; Justice John Paul Stevens took no part. Its starting point was that "virtually every means of communicating ideas in today's mass society requires the expenditure of money," so a limit on political money is a limit on speech. From there it split the law in two.
+
+  A limit on contributions, the Court held, "entails only a marginal restriction upon the contributor's ability to engage in free communication," and it serves the government's interest in preventing corruption and its appearance. The contribution limits stood. The spending limits fell, because they "impose direct and substantial restraints on the quantity of political speech." The absence of coordination with a candidate, the opinion reasoned, "alleviates the danger that expenditures will be given as a quid pro quo for improper commitments from the candidate." The Court also rejected equalizing influence as a reason for the limits: "the concept that government may restrict the speech of some elements of our society in order to enhance the relative voice of others is wholly foreign to the First Amendment."
+
+  Disclosure survived exacting scrutiny, a standard the Court took from [[case:naacp-v-alabama]] and the association cases after it, with a safety valve: a minor party that shows "a reasonable probability" that naming its contributors will expose them to "threats, harassment, or reprisals" may be exempted. To avoid vagueness, the Court read the limit on independent spending, and a disclosure rule for independent spenders, to reach only express calls for a candidate's election or defeat, such as "vote for" or "defeat." Public funding of presidential campaigns was upheld. The Commission was not: its members had not been appointed as the Appointments Clause requires, so it could not use the law's enforcement and rulemaking powers. The Court gave Congress 30 days to act.
+
+  ## The separate opinions
+
+  Five justices wrote separately, each joining some answers and dissenting from others. Chief Justice Warren Burger would have struck the contribution limits, the low thresholds for disclosing contributors and public funding as well: "For me contributions and expenditures are two sides of the same First Amendment coin." Justice Byron White would have upheld the spending limits, arguing that "money is not always equivalent to or used for speech, even in the context of political campaigns," and deferring to Congress's judgment that "reasonably effective campaigns could be conducted within the limits established by the Act." Justice Thurgood Marshall would have upheld the cap on candidates' personal spending as serving "the interest in promoting the reality and appearance of equal access to the political arena." Justice Harry Blackmun saw no principled line between contributions and expenditures. Justice William Rehnquist would have struck the public-funding rules that favored the major parties over minor parties and independents.
+
+  ## What followed
+
+  Congress answered within months. Amendments signed on May 11, 1976 made the commissioners presidential appointees confirmed by the Senate, and the reconstituted Commission, its executive powers suspended since March 22, was sworn in on May 21.
+
+  The line between giving and spending has organized [[term:campaign-finance|campaign finance]] law since. In *Randall v. Sorrell* (2006) the Court relied on it to strike Vermont's limits on candidate spending. [[case:citizens-united-v-fec|Citizens United]] (2010) extended the protection for independent spending to corporations, [[case:mccutcheon-v-fec|McCutcheon]] (2014) struck down an aggregate limit like the one *Buckley* upheld, and [[case:nrsc-v-fec|NRSC v. FEC]] (2026) opened by quoting it.
+
+  Justices have urged overruling the decision from both sides. Dissenting in *Randall*, Justice Stevens wrote: "I am convinced that Buckley's holding on expenditure limits is wrong, and that the time has come to overrule it." [[person:clarence-thomas|Justice Clarence Thomas]], concurring in *McCutcheon*, would have gone the other way: "I would overrule Buckley and subject the aggregate limits in BCRA to strict scrutiny, which they would surely fail."
+sources:
+  - type: court-opinion
+    citation: 'Buckley v. Valeo, 424 U.S. 1 (1976) (per curiam), with the separate opinions of Burger, C.J., and White, Marshall, Blackmun and Rehnquist, JJ.'
+    url: https://www.law.cornell.edu/supremecourt/text/424/1
+  - type: website
+    citation: 'Federal Election Commission, "FEC historical timeline": the 1976 suspension of the Commission''s executive powers (March 22 to May 21, 1976), the Federal Election Campaign Act Amendments of 1976 (May 11, 1976) and the reconstituted Commission''s swearing-in.'
+    url: https://www.fec.gov/about/fec-historical-timeline/
+  - type: court-opinion
+    citation: 'Randall v. Sorrell, 548 U.S. 230 (2006), Stevens, J., dissenting.'
+    url: https://www.law.cornell.edu/supct/html/04-1528.ZD.html
+  - type: court-opinion
+    citation: 'McCutcheon v. FEC, 572 U.S. 185 (2014), Thomas, J., concurring in the judgment.'
+    url: https://www.law.cornell.edu/supremecourt/text/12-536
+  - type: court-opinion
+    citation: 'National Republican Senatorial Committee v. FEC, No. 24-621, 609 U.S. ___ (2026).'
+    url: https://www.supremecourt.gov/opinions/25pdf/24-621_h315.pdf

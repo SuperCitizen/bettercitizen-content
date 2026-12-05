@@ -1,0 +1,57 @@
+slug: south-dakota-v-dole
+name: South Dakota v. Dole
+short_name: Dole
+court: scotus
+argued: 1987-04-28
+decided: 1987-06-23
+citation: 483 U.S. 203 (1987)
+docket: No. 86-260
+holding: 'Congress may encourage the states to adopt a minimum drinking age of 21 by withholding part of their federal highway funds, because the condition serves the general welfare, is stated unambiguously, relates to the federal interest in safe interstate travel and does not induce the states to do anything unconstitutional. Whether the Twenty-first Amendment would bar Congress from setting a national drinking age directly was left undecided, and the threatened loss of 5 percent of certain highway funds was not so coercive as to turn pressure into compulsion.'
+laws: []
+overrules: []
+summary: 'The 1987 decision that upheld the federal law tying highway money to a drinking age of 21, and set out the limits on the conditions Congress may attach to the money it gives the states.'
+body_md: |
+  ## Beer, highways and the Twenty-first Amendment
+
+  South Dakota let people 19 and older buy beer containing up to 3.2 percent alcohol. In 1984 Congress directed the Secretary of Transportation to withhold a percentage of federal highway funds from any state "in which the purchase or public possession ... of any alcoholic beverage by a person who is less than twenty-one years of age is lawful." The law, the National Minimum Drinking Age Amendment, did not order any state to do anything. It made raising the drinking age the price of the full grant.
+
+  South Dakota sued Secretary of Transportation Elizabeth Dole. It argued that the condition exceeded Congress's spending power and violated the Twenty-first Amendment, which ended national [[term:prohibition]] in 1933 and leaves much of the regulation of liquor to the states. If Congress could not set a drinking age directly, the state contended, it could not do so indirectly by attaching strings to money. The federal district court and the Eighth Circuit ruled against the state.
+
+  ## The Court's four limits and a fifth
+
+  Chief Justice William Rehnquist wrote for a 7–2 Court, joined by Justices Byron White, Thurgood Marshall, Harry Blackmun, Lewis Powell, John Paul Stevens and Antonin Scalia. Article I lets Congress spend to "provide for the ... general Welfare," and the Court had held that it may attach conditions to the money it offers. Rehnquist gathered the restrictions on those conditions from earlier cases. The spending must pursue the general welfare, a judgment on which courts defer substantially to Congress. A condition must be stated unambiguously, so that states know the terms when they accept the money. It must relate to the federal interest in the program being funded. And it may not induce the states to do something that would itself be unconstitutional.
+
+  The drinking-age condition passed each test. Differing state drinking ages gave young people an incentive to combine drinking and driving across state lines, and the condition was "directly related to one of the main purposes for which highway funds are expended—safe interstate travel." The Court did not decide whether the Twenty-first Amendment would let Congress set a drinking age directly. It was enough that a state that raised its age to 21 would violate no one's constitutional rights, so the amendment was no "independent constitutional bar" to the condition.
+
+  Then came a caveat. Quoting *Steward Machine Co. v. Davis* (1937), the Court allowed that a financial inducement might be "so coercive as to pass the point at which 'pressure turns into compulsion.'" This one was not: a state that kept a lower drinking age stood to lose 5 percent of the funds from certain highway programs. Congress had offered "relatively mild encouragement," and the choice remained "the prerogative of the States not merely in theory but in fact."
+
+  ## The dissents
+
+  Justice William Brennan, dissenting, would have held that the minimum drinking age lies within the power the Twenty-first Amendment reserves to the states, so Congress could not use a grant to take it away.
+
+  Justice Sandra Day O'Connor, dissenting separately, accepted the Court's principles but not its application of the relatedness test, which she called "cursory and unconvincing." In her view "establishment of a minimum drinking age of 21 is not sufficiently related to interstate highway construction to justify so conditioning funds appropriated for that purpose." As a highway-safety measure, she wrote, the law was both over-inclusive, because it stopped teenagers from drinking even when they were not about to drive on interstate highways, and under-inclusive, because teenagers were only a small part of the drunken-driving problem. The condition was really an attempt to regulate the sale of liquor, which she believed the Twenty-first Amendment left to the states.
+
+  ## What followed
+
+  Faced with the loss of highway money, the states that still allowed drinking below 21 raised their ages to 21 by 1988.
+
+  In [[case:nfib-v-sebelius]] (2012), Chief Justice [[person:john-roberts]] compared the Affordable Care Act's threat to cut off all of a state's existing Medicaid funds with the sum at stake in *Dole*, which he put at "less than half of one percent of South Dakota's budget." The Medicaid threat, over 10 percent of a state's overall budget, was in his words "a gun to the head." Justice Ruth Bader Ginsburg, disagreeing, wrote that the Court had thereby "for the first time ever" found an exercise of the spending power unconstitutionally coercive. Roberts declined to say where between those two sums the line falls, so the boundary *Dole* drew between paying the states and compelling them remains an open question of [[term:federalism|federalism]].
+sources:
+  - type: court-opinion
+    citation: 'South Dakota v. Dole, 483 U.S. 203 (1987).'
+    url: https://www.law.cornell.edu/supremecourt/text/483/203
+  - type: website
+    citation: 'Oyez, "South Dakota v. Dole": argued April 28, 1987, decided June 23, 1987; 7–2.'
+    url: https://www.oyez.org/cases/1986/86-260
+  - type: statute
+    citation: '23 U.S.C. § 158, National minimum drinking age.'
+    url: https://www.law.cornell.edu/uscode/text/23/158
+  - type: statute
+    citation: 'U.S. Const. amend. XXI.'
+    url: https://constitution.congress.gov/constitution/amendment-21/
+  - type: paper
+    citation: 'Toomey, T. L., Rosenfeld, C., and Wagenaar, A. C. (1996), "The Minimum Legal Drinking Age: History, Effectiveness, and Ongoing Debate," Alcohol Health and Research World 20(4): 213–218: the remaining states returned to age 21 by 1988.'
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6876521/
+  - type: court-opinion
+    citation: 'National Federation of Independent Business v. Sebelius, 567 U.S. 519 (2012).'
+    url: https://www.law.cornell.edu/supremecourt/text/11-393

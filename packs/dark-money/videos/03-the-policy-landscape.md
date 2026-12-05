@@ -42,7 +42,7 @@ The action has shifted to the states. In 2022 Arizona voters passed Proposition 
 - Arizona Prop 211: about 72%
 - Traced to the original source
 
-Challengers argue from the Supreme Court's Bonta decision that this burdens associational privacy. Defenders answer that Bonta preserved the electoral-disclosure cases. The merits litigation is pending.
+Challengers argue from the Supreme Court's Bonta decision that this burdens associational privacy. Defenders answer that Bonta left the electoral-disclosure cases standing. In 2026, Arizona's highest court and a federal appeals court both upheld the law.
 
 [check q3]
 

@@ -1,0 +1,63 @@
+slug: learning-resources-v-trump
+name: Learning Resources, Inc. v. Trump
+short_name: Learning Resources
+court: scotus
+argued: 2025-11-05
+decided: 2026-02-20
+citation: 607 U.S. ___ (2026)
+docket: No. 24-1287 (consolidated with No. 25-250, Trump v. V.O.S. Selections, Inc.)
+holding: 'The International Emergency Economic Powers Act does not authorize the President to impose tariffs. The Court affirmed the Federal Circuit''s judgment against the tariffs in the companion case, Trump v. V.O.S. Selections, and vacated the District Court''s ruling in Learning Resources with instructions to dismiss it, because challenges of this kind belong to the Court of International Trade alone.'
+laws: []
+overrules: []
+summary: 'The 2026 decision, 6–3, that the emergency-powers law President Trump used for his 2025 tariffs does not let a President impose tariffs at all. It ended those tariffs and said nothing about tariffs under other trade laws.'
+body_md: |
+  ## The tariffs and the question
+
+  Early in 2025, President [[person:donald-trump|Donald Trump]] declared national emergencies over two threats he traced to other countries: illegal drugs crossing from Canada, Mexico and China, and trade deficits he called "large and persistent." To answer them he used the International Emergency Economic Powers Act of 1977 (IEEPA), a sanctions law that lets a President "regulate . . . importation" during a declared emergency. He imposed [[term:tariff|tariffs]]: 25 percent on most goods from Canada and Mexico and 10 percent on most from China, then a duty of at least 10 percent on imports from every trading partner, with higher rates for dozens of countries. No President before him had used IEEPA to impose a tariff.
+
+  Importers sued: two small businesses, led by Learning Resources, in federal court in Washington, D.C., and five more, with twelve states, in the Court of International Trade. Both trial courts ruled for them, and the Federal Circuit, sitting en banc, affirmed. The Supreme Court took the cases together and asked one question: does IEEPA authorize the President to impose tariffs?
+
+  ## What the Court held
+
+  The Court said no, 6–3. [[person:john-roberts|Chief Justice John Roberts]] wrote the opinion, and Justices Sotomayor, Kagan, Gorsuch, Barrett and Jackson joined its central parts. The opinion began with Article I, which gives Congress the power to "lay and collect Taxes, Duties, Imposts and Excises." Tariffs are a branch of that taxing power, and the government conceded that a President has no inherent power to impose them in peacetime. IEEPA's long list of powers never mentions tariffs or duties, and the government could not name any statute in which the power to "regulate" includes the power to tax. Reading it that way would also make IEEPA partly unconstitutional, because the same clause reaches exports, and the Constitution forbids taxes on exports. Of the two words the government relied on, Roberts wrote, "Those words cannot bear such weight."
+
+  Because suits like these belong in the Court of International Trade alone, the Court decided the merits in the companion case, Trump v. V.O.S. Selections, and sent Learning Resources back to be dismissed. It did not address tariffs under other trade laws.
+
+  ## The separate opinions
+
+  Two parts of Roberts's opinion spoke only for himself and Justices Gorsuch and Barrett. They applied the major questions doctrine of [[case:west-virginia-v-epa|West Virginia v. EPA]]: the President must "point to clear congressional authorization" for a power this large, and "There is no major questions exception to the major questions doctrine." Emergency statutes get no exemption, they wrote, quoting Justice Jackson in [[case:youngstown-sheet-and-tube-co-v-sawyer|Youngstown]] that emergency powers "tend to kindle emergencies." Gorsuch, concurring, defended the doctrine as a guard on Congress's lawmaking power and predicted that people disappointed by the ruling would one day value "the legislative process for the bulwark of liberty it is." Barrett answered him, describing the doctrine as ordinary textualism, which "situates text in context."
+
+  [[person:elena-kagan|Justice Elena Kagan]], joined by Sotomayor and Jackson, agreed with the result but not with the major questions part, because "the ordinary tools of statutory interpretation amply support today's result." Jackson added that, in her reading, IEEPA's legislative history showed Congress did not mean it to authorize tariffs.
+
+  [[person:brett-kavanaugh|Justice Brett Kavanaugh]], joined by Justices Thomas and Alito, dissented: "Like quotas and embargoes, tariffs are a traditional and common tool to regulate importation." He pointed to President Nixon's 1971 tariffs under IEEPA's predecessor, the Trading with the Enemy Act, which courts upheld, and argued that Congress in 1977 would have understood "regulate . . . importation" to include tariffs. In essence, he wrote, the Court held that the President "checked the wrong statutory box," since other laws still authorize tariffs, and he predicted that refunding the money would be a "mess." Thomas also wrote alone, arguing that the power to impose duties on imports is one Congress may delegate.
+
+  ## What followed
+
+  The same day, the President proclaimed a temporary 10 percent surcharge on most imports under Section 122 of the Trade Act of 1974, for the 150 days that law allows, from February 24 to July 24, 2026. A divided Court of International Trade held it unlawful on May 7, with relief for the plaintiffs only. On July 23 the U.S. Trade Representative announced tariffs of 10 or 12.5 percent on goods from 60 economies under Section 301 of the same Act, on findings that each had failed to ban and enforce a ban on imports made with forced labor.
+
+  Then came the refunds. By the count of Customs and Border Protection, as of March 4, 2026, more than 330,000 importers had paid about $166 billion in IEEPA duties and deposits. The agency opened an electronic refund process, with interest, on April 20, 2026. As of its guidance updated November 2, 2026, entries liquidated more than 80 days earlier were not yet eligible.
+sources:
+  - type: court-opinion
+    citation: 'Learning Resources, Inc. v. Trump, 607 U.S. ___ (2026), decided together with Trump v. V.O.S. Selections, Inc., No. 25-250. Slip opinion, including the syllabus and all separate opinions.'
+    url: https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf
+  - type: crs-report
+    citation: 'Congressional Research Service, "Supreme Court Rules Against Tariffs Imposed Under the International Emergency Economic Powers Act (IEEPA)," Legal Sidebar LSB11398, February 23, 2026.'
+    url: https://www.congress.gov/crs-product/LSB11398
+  - type: website
+    citation: 'Proclamation 11012, "Imposing a Temporary Import Surcharge To Address Fundamental International Payments Problems," February 20, 2026, 91 Fed. Reg. 9339: a 10 percent surcharge for 150 days, from February 24 through July 24, 2026.'
+    url: https://www.whitehouse.gov/presidential-actions/2026/02/imposing-a-temporary-import-surcharge-to-address-fundamental-international-payments-problems/
+  - type: website
+    citation: 'Skadden, Arps, Slate, Meagher & Flom, "US Trade Court Strikes Down Section 122 Tariffs, but Ruling''s Fate Is Uncertain and Practical Impact Is Limited," May 20, 2026: the 2–1 decision of May 7, 2026 in Oregon v. United States and Burlap and Barrel, Inc. v. United States, relief limited to the importer plaintiffs, and the government''s appeal.'
+    url: https://www.skadden.com/insights/publications/2026/05/us-trade-court-strikes-down-section-122-tariffs
+  - type: website
+    citation: 'Office of the United States Trade Representative, "USTR Takes Action in Forced Labor Section 301 Investigations," press release, July 23, 2026.'
+    url: https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations
+  - type: pdf
+    citation: 'Declaration of Brandon Lord, U.S. Customs and Border Protection, Atmus Filtration, Inc. v. United States, No. 26-01259 (Ct. Int''l Trade, filed March 6, 2026), paragraph 12: importers, entries and IEEPA duties collected as of March 4, 2026.'
+    url: https://storage.courtlistener.com/recap/gov.uscourts.cit.19346/gov.uscourts.cit.19346.31.0_2.pdf
+  - type: website
+    citation: 'U.S. Customs and Border Protection, "IEEPA Duty Refunds" (page last modified November 2, 2026): the refund process, interest, and entries not yet eligible.'
+    url: https://www.cbp.gov/trade/programs-administration/trade-remedies/ieepa-duty-refunds
+  - type: website
+    citation: 'U.S. Customs and Border Protection, CSMS # 68340863, "Consolidated Administration and Processing of Entries (CAPE) for IEEPA Refunds, April 20, 2026, Deployment," April 13, 2026.'
+    url: https://content.govdelivery.com/accounts/USDHSCBP/bulletins/412cc7f

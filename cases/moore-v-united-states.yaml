@@ -1,0 +1,42 @@
+slug: moore-v-united-states
+name: Moore v. United States
+short_name: Moore
+court: scotus
+argued: 2023-12-05
+decided: 2024-06-20
+citation: 602 U.S. 572 (2024)
+docket: No. 22-800
+holding: 'The Mandatory Repatriation Tax, which attributes the realized but undistributed income of an American-controlled foreign corporation to its American shareholders and taxes them on their shares of it, does not exceed Congress''s constitutional power to tax. The Court did not decide whether income must be realized by the taxpayer before Congress may tax it without apportionment.'
+laws: []
+overrules: []
+summary: 'The 2024 decision, 7–2, that upheld the 2017 tax on American shareholders of American-controlled foreign corporations that had built up untaxed income abroad. The Court ruled narrowly, leaving open whether the Constitution allows Congress to tax gains that have not been realized.'
+body_md: |
+  ## The tax and the question
+
+  The Constitution lets Congress tax in two ways. Direct taxes must be apportioned among the states by population; other taxes need only be uniform across the country. In 1895, in Pollock v. Farmers' Loan & Trust Co., the Court struck down a federal income tax, holding that a tax on income from property was a direct tax that had to be apportioned. The Sixteenth Amendment, ratified in 1913, answered that Congress may tax "incomes, from whatever source derived, without apportionment among the several States." What counts as "income" was the question in Moore.
+
+  The Tax Cuts and Jobs Act of 2017 moved the taxation of American companies' foreign income toward a more territorial system. For the transition, it imposed the Mandatory Repatriation Tax (MRT): a one-time tax, at rates of 8 to 15.5 percent, on American shareholders of American-controlled foreign corporations, levied on their shares of those corporations' accumulated, undistributed income. For decades, the Court noted, such corporations "had earned and accumulated trillions of dollars in income abroad that went almost entirely untaxed by the United States."
+
+  In 2006 Charles and Kathleen Moore invested $40,000 for a 13 percent stake in KisanKraft, an American-controlled company a friend had started in India. It earned a great deal of income but had not distributed it to its American shareholders. Under the MRT, the Moores' share of KisanKraft's income from 2006 to 2017 came to about $508,000, and after a deduction they owed $14,729. They paid and sued for a refund, arguing that they had never realized any income, so the MRT taxed their property, their shares, and was unconstitutional because it was not apportioned. The District Court dismissed the suit and the Ninth Circuit affirmed.
+
+  ## What the Court held
+
+  The Court affirmed, 7–2. [[person:brett-kavanaugh|Justice Brett Kavanaugh]] wrote the opinion of the Court, joined by Chief Justice Roberts and Justices Sotomayor, Kagan and Jackson. It did not decide whether income must be realized. The MRT, it held, does tax realized income: income KisanKraft realized, which Congress attributed to its shareholders. Congress has long done the same with partnerships, S corporations and the "subpart F" rules for foreign corporations' passive income, and the Court's precedents, "reflected in and reinforced by Congress's longstanding practice," allow it. Taken to its logical conclusion, Kavanaugh wrote, the Moores' argument "could render vast swaths of the Internal Revenue Code unconstitutional" and cost the government "trillions in lost tax revenue."
+
+  The opinion then marked its limits. Its holding "applies when Congress treats the entity as a pass-through." It does not address taxing both an entity and its owners on the same income, "taxes on holdings, wealth, or net worth," or "taxes on appreciation." And it left the central dispute alone: "To decide this case, we need not resolve that disagreement over realization."
+
+  ## The separate opinions
+
+  [[person:ketanji-brown-jackson|Justice Ketanji Brown Jackson]], concurring, stressed Congress's "plenary power" over taxation. A realization requirement, she wrote, "appears nowhere in the text of the Sixteenth Amendment"; it traces to Eisner v. Macomber (1920), which the Court later confined.
+
+  [[person:amy-coney-barrett|Justice Amy Coney Barrett]], joined by Justice Alito, concurred only in the judgment. In her view the Sixteenth Amendment "encompasses a requirement that income, to be taxed without apportionment, must be realized," and the Moores had realized nothing. They lost, she wrote, only because they had conceded that subpart F is constitutional and failed to show that the MRT differs from it. She added that "a tax on shareholders of a widely held or domestic corporation" would "present a different case."
+
+  [[person:clarence-thomas|Justice Clarence Thomas]], joined by Justice Gorsuch, dissented. The Moores, he wrote, "paid $14,729 in taxes on an investment that never yielded them a penny," and "Sixteenth Amendment 'incomes' include only income realized by the taxpayer." He called the majority's attribution reasoning "a new invention," and said that if the Court would not enforce limits on the taxing power in expensive cases, "cheap dicta will make no difference."
+
+  ## What followed
+
+  The case mattered beyond the Moores because of what it left undecided. Four justices (Barrett, Alito, Thomas and Gorsuch) wrote or joined opinions saying that the Sixteenth Amendment requires realization; Jackson questioned that view; the five-justice majority set the question aside. In the majority opinion's account, the government itself had suggested in its brief and at argument that an unapportioned tax on a person's wealth or net worth "might be considered a tax on property, not income." Whether a federal [[term:wealth-tax|wealth tax]], or a tax on unrealized gains, would survive a challenge is therefore still open: the decision neither approved nor forbade one.
+sources:
+  - type: court-opinion
+    citation: 'Moore v. United States, 602 U.S. 572 (2024). Slip opinion, including the syllabus, the concurrence of Justice Jackson, the opinion of Justice Barrett concurring in the judgment and the dissent of Justice Thomas.'
+    url: https://www.supremecourt.gov/opinions/23pdf/22-800_jg6o.pdf

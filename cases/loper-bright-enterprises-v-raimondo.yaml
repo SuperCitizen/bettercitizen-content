@@ -1,0 +1,44 @@
+slug: loper-bright-enterprises-v-raimondo
+name: Loper Bright Enterprises v. Raimondo
+short_name: Loper Bright
+court: scotus
+argued: 2024-01-17
+decided: 2024-06-28
+citation: 603 U.S. 369 (2024)
+docket: No. 22-451 (decided with No. 22-1219, Relentless, Inc. v. Department of Commerce)
+holding: 'The Administrative Procedure Act requires courts to exercise their independent judgment in deciding whether an agency has acted within its statutory authority, and courts may not defer to an agency''s interpretation of the law simply because a statute is ambiguous. Chevron U.S.A. Inc. v. Natural Resources Defense Council (1984) is overruled, but the holdings of earlier cases decided under it remain binding precedent.'
+laws: []
+overrules: []
+summary: 'The 2024 decision that overruled Chevron deference. Courts must decide for themselves what a statute means, and may no longer accept an agency''s reading just because the statute is ambiguous.'
+body_md: |
+  ## Forty years of deference
+
+  For forty years, a federal court reviewing an agency's reading of a statute followed Chevron U.S.A. Inc. v. Natural Resources Defense Council (1984). The court first asked whether Congress had spoken directly to the question. If the statute was silent or ambiguous, the court accepted any "permissible" interpretation the agency offered, even one the judges would not have chosen. Defenders saw [[issue:chevron-deference-doctrine|Chevron deference]] as what Congress would want: when its instructions run out, the expert, politically accountable agency should fill the gap. Critics saw judges handing the [[term:administrative-state|administrative state]] a task that belongs to the courts: saying what the law is.
+
+  The case that ended it began with herring. The Magnuson-Stevens Act lets the National Marine Fisheries Service, part of the [[org:us-department-of-commerce|Commerce Department]], require fishing boats to carry federal observers, and in some fisheries it expressly makes the industry pay for them. For the Atlantic herring fishery it says nothing about who pays. A 2020 rule required herring boats to hire and pay an observer when the government did not supply one, at a cost the agency estimated at up to $710 a day, which could cut a vessel owner's annual returns by up to 20 percent. Family fishing companies sued in Washington, D.C., and the owners of two vessels sued in Rhode Island. Both appeals courts upheld the rule by deferring to the agency under Chevron. The Supreme Court agreed to decide one question: whether Chevron should be overruled or clarified.
+
+  ## What the Court held
+
+  [[person:john-roberts|Chief Justice John Roberts]] wrote for the Court, joined by Justices Thomas, Alito, Gorsuch, Kavanaugh and Barrett. The vote was 6–3 in the Relentless case and 6–2 in Loper Bright, where Justice Jackson did not take part. The Court rested its decision on the Administrative Procedure Act of 1946, which tells "the reviewing court" to "decide all relevant questions of law" and "interpret . . . statutory provisions." Even in an ambiguous statute, Roberts wrote, "there is a best reading all the same," and finding it is the court's job. An agency's view can still inform the court, with the "power to persuade, if lacking power to control" that Skidmore v. Swift & Co. (1944) described. And when a statute expressly delegates discretion to an agency, courts must respect the delegation while ensuring the agency stays within it.
+
+  The Court then weighed [[term:stare-decisis|stare decisis]] and found that the quality of Chevron's reasoning, its workability and reliance on it "all weigh in favor of letting Chevron go." It called Chevron "fundamentally misguided" and unworkable, because no one could say when a statute was ambiguous enough to trigger it. But it did not unsettle the cases decided under Chevron: their holdings, "including the Clean Air Act holding of Chevron itself," remain precedent, and the fact that a past case relied on Chevron is not, by itself, a reason to overrule it. The judgments were vacated and the cases sent back.
+
+  ## The separate opinions
+
+  Justice Thomas, concurring, wrote that Chevron also violated the Constitution's separation of powers in two ways: it "curbs the judicial power afforded to courts, and simultaneously expands agencies' executive power beyond constitutional limits." [[person:neil-gorsuch|Justice Neil Gorsuch]], concurring, argued that the doctrine of precedent did not require keeping Chevron: "Today, the Court places a tombstone on Chevron no one can miss."
+
+  [[person:elena-kagan|Justice Elena Kagan]], joined by Justices Sotomayor and Jackson, dissented. Congress cannot write perfectly complete statutes, she wrote, and it would usually prefer that the agency, not a court, resolve the gaps, because agencies have scientific and technical expertise and answer to a President who answers to the public. Chevron had become "part of the warp and woof of modern government," used by the Court itself to uphold agency readings at least 70 times and applied by lower courts "thousands upon thousands" of times. In her view the majority had turned "a rule of judicial humility" into "a rule of judicial hubris," and made itself "the country's administrative czar." "The majority disdains restraint, and grasps for power," she wrote.
+
+  ## What followed
+
+  Loper Bright works alongside [[case:west-virginia-v-epa|West Virginia v. EPA]] (2022): one decides who reads an unclear statute, the other requires clear authority from Congress for the largest agency claims. The executive branch drew on both. In April 2025 a presidential memorandum directed agencies to repeal regulations that "clearly exceed" their statutory authority and to give priority to those in conflict with ten Supreme Court decisions, with Loper Bright listed first. In September 2026 the Environmental Protection Agency cited Loper Bright in proposing that Section 111 of the Clean Air Act never gave it authority to regulate power-plant emissions to address climate change. Whether judges reading statutes for themselves will produce better regulation or only different regulation is a question the decision could not settle.
+sources:
+  - type: court-opinion
+    citation: 'Loper Bright Enterprises v. Raimondo, 603 U.S. 369 (2024), decided together with Relentless, Inc. v. Department of Commerce, No. 22-1219. Slip opinion, including the syllabus, the concurrences of Justices Thomas and Gorsuch and the dissent of Justice Kagan.'
+    url: https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf
+  - type: website
+    citation: 'The White House, "Directing the Repeal of Unlawful Regulations," presidential memorandum, April 9, 2025.'
+    url: https://www.whitehouse.gov/presidential-actions/2025/04/directing-the-repeal-of-unlawful-regulations/
+  - type: pdf
+    citation: 'U.S. Environmental Protection Agency, fact sheet on the final repeal of most of the 2024 Carbon Pollution Standards and the supplemental proposal to repeal the remaining power-plant greenhouse gas standards, September 2026.'
+    url: https://www.epa.gov/system/files/documents/2026-09/fact-sheet_final-and-supp_general_september2026_1.pdf

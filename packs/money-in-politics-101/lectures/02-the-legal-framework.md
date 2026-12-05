@@ -219,9 +219,11 @@ Does the Constitution let Congress regulate that, and not only exchanges that lo
 
 Two facts frame the next round.
 
-First, a pending case, NRSC v. FEC. It asks the Supreme Court to strike FECA's limits on what parties may spend in coordination with their candidates. The Court upheld those limits in 2001. The new challenge was argued in December 2025, and as of mid-2026 the decision is pending.
+First, a decided case, NRSC v. FEC. It asked the Supreme Court to strike FECA's limits on what parties may spend in coordination with their candidates. The Court had upheld those limits in 2001. On June 30, 2026, it struck them down, six to three.
 
-If those limits fall, the world La Raja and Schaffner prefer comes nearer, and Buckley's framework loses another wall.
+The majority held that the limits on giving to candidates, together with disclosure, already stop donors from routing money to candidates through the parties. The dissent warned that a party can now serve as an alternative checking account for a campaign.
+
+With those limits gone, the world La Raja and Schaffner prefer comes nearer, and Buckley's framework has lost another wall.
 
 Second, the referee is absent. On May 1, 2025, the FEC dropped below its voting quorum of four members. As of mid-2026, it has been unable to issue rules or resolve enforcement cases for over a year. Two replacement commissioners were nominated in February 2026, and they have not yet been confirmed.
 
