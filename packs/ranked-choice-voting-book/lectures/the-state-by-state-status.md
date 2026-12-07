@@ -109,6 +109,8 @@ So in June, D.C. voters rank up to five candidates for mayor and council. The ot
 
 Half a loaf, delivered late, is still a precedent. The nation's capital now ranks its ballots.
 
+And the debut is now on the record. In the June 16 primary, the race for mayor never needed a second round. Janeese Lewis George took 54.1 percent of first choices. The at-large council race ran eight rounds, and the first-round leader, Oye Owolewa, finished with 50.9 percent. In November, the District ranked its general election too.
+
 Here is a question on that. Nearly 73 percent of D.C. voters approved the initiative, and only half of it is operating. Why?
 
 [long pause]

@@ -55,13 +55,13 @@ So what has been delivered? As of December 2026, after one year, the evidence is
 
 The first delivery is childcare. In January 2026, Mamdani and Governor Kathy Hochul announced a state-funded partnership. It phases in free childcare for the city's two-year-olds, starting in high-need neighborhoods. Hochul is a centrist Democrat, who needed his voters as much as he needed her budget. The program opened in September 2026, with more than 2,000 children. That is the first installment of the universal-childcare pledge.
 
-The second delivery is the rent freeze. It hung on the Rent Guidelines Board, where Mamdani named six of the nine members. A preliminary vote in May kept rent increases on the table. Then, on June 25, 2026, the board set the increase at zero, for one-year leases and for two-year leases alike.
+The second delivery is the rent freeze. It hung on the Rent Guidelines Board, where Mamdani named six of the nine members. A preliminary vote in May kept rent increases on the table. Then, on June 25, 2026, the board voted 7 to 1 to set the increase at zero, for one-year leases and for two-year leases alike.
 
 That freeze covers leases that begin within a single year, and the board votes again every year.
 
 The stall is the buses. Fare-free buses require state action, and they did not survive their first budget season in Albany. In April 2026, Mamdani conceded that the pledge would not be met in year one. He pointed to pilot language in legislative budget proposals: fifteen fare-free routes, not the whole system. And he reframed full delivery as a goal for the end of his term.
 
-The budget agreed in Albany that May raised neither income taxes nor statewide business taxes. So the taxes meant to pay for the program were left out of it.
+The budget agreed in Albany that May raised neither income taxes nor statewide business taxes. So the taxes meant to pay for the program were left out of it. And none of the budget bills enacted that spring set up the fare-free pilot routes.
 
 One plank is pending. The first grocery sites have been announced, but no store has opened. In July 2026, the city said the first would open by the end of 2027.
 

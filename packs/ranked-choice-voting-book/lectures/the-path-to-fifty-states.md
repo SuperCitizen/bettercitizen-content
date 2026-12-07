@@ -171,6 +171,8 @@ It held. On November 3, Alaskans rejected repeal, by 53.8 percent to 46.2.
 
 Two. Implement well where we've won. D.C.'s rollout, in 2026, is the next national demonstration.
 
+It ran. D.C. ranked its June primary and its November general, and the Board of Elections certified both.
+
 [beat]
 
 Three. Rebuild the city ladder in the states that skipped it. In 2025, Greenbelt, Maryland adopted ranked choice voting with 67 percent, and Skokie, Illinois did the same with 58. Wins like those are not consolation prizes. They are the supply chain of future statewide wins.

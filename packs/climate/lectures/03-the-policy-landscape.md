@@ -71,7 +71,7 @@ The second landmark is from 2022: West Virginia v. EPA. It capped how far that a
 
 So redesigning the whole system by agency rule did not survive. Whether the act limits the EPA to measures at each individual plant, the Court left open.
 
-The third landmark is the deregulatory turn of 2025 and 2026, which went to the wall itself. In February 2026, the EPA finalized the rescission of the endangerment finding, together with every federal greenhouse-gas standard for vehicles built on it. The agency billed it as the largest deregulatory action in American history. Petitions for review were filed the day the rule was published.
+The third landmark is the deregulatory turn of 2025 and 2026, which went to the wall itself. In February 2026, the EPA finalized the rescission of the endangerment finding, together with every federal greenhouse-gas standard for vehicles built on it. The agency billed it as the largest deregulatory action in American history. Petitions for review were filed the day the rule was published. In October 2026, the D.C. Circuit refused to suspend the rule while the case is heard.
 
 Notice what changed, and what did not. Massachusetts v. EPA still stands. What changed is the agency's answer to the question that case ordered it to ask. The litigation now underway will decide whether that answer survives. Until it concludes, federal climate regulation is not rolled back so much as contested at the foundation.
 

@@ -167,7 +167,7 @@ Alaska was voting on this system, for the third time, on November 3, 2026. I sai
 
 The other assignments stand, wherever you are.
 
-Washington, D.C. is running its first ranked elections. A smooth rollout there is the next national proof point.
+Washington, D.C. ran its first ranked elections in 2026: a June primary, and a November general. How that rollout is judged is the next national proof point.
 
 Nineteen statehouses hold bans that will someday face repeal bills. Yours may be one of them.
 

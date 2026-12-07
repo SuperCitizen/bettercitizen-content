@@ -35,7 +35,7 @@ I call that the laboratory being padlocked. That is my reading, not a count.
 
 ## What 2026 decides
 
-Two votes test the map. D.C. is the debut, and only half of its initiative is running: the Council funded the ranked ballots and left the semi-open primaries unfunded. Alaska is the other. On November 3, 2026, Alaskans voted on the system for a third time. They had kept it in 2024 by 743 votes. This time they rejected repeal 53.8 percent to 46.2.
+Two votes test the map. D.C. is the debut, and only half of its initiative is running: the Council funded the ranked ballots and left the semi-open primaries unfunded. D.C. ranked its June primary and its November general. Alaska is the other. On November 3, 2026, Alaskans voted on the system for a third time. They had kept it in 2024 by 743 votes. This time they rejected repeal 53.8 percent to 46.2.
 
 - D.C.: half funded
 - Alaska: repeal rejected, 53.8% to 46.2%
