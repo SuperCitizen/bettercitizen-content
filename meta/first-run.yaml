@@ -1,0 +1,49 @@
+# What a newcomer's first run opens on: bettercitizen.ai's /welcome (its ADR 0030)
+# and the apps' first run (bettercitizen-core#1). Editorial, so change it freely;
+# the app's `validate-content` checks that every goal and every category is
+# listed and that each pack and issue exists, with each issue in its category.
+#
+# goals: one per answer to "What brings you here?". The ids are the app's (its
+# wording lives there). `pack` is where the "start with a lesson" link goes;
+# `category` is what the first conversation is about when the person picked no
+# issue they care about.
+goals:
+  news:
+    pack: media-literacy
+    category: media-and-information
+  decide:
+    pack: reading-the-numbers
+    category: economy-and-taxation
+  vote:
+    pack: voter-id-and-mail-ballots
+    category: elections-and-voting
+  talk:
+    pack: political-psychology
+    category: civil-rights-and-liberties
+  study:
+    pack: three-branches
+    category: governance-and-institutions
+  local:
+    pack: city-councils
+    category: housing
+
+# featured_issues: for each issue category, the one issue the first
+# conversation opens on. Pick one that is well covered, live, and answerable by
+# someone new to it: the Coach asks which of its perspectives is closest to
+# theirs, so it needs at least two good ones.
+featured_issues:
+  elections-and-voting: ranked-choice-voting
+  money-in-politics: citizens-united
+  governance-and-institutions: term-limits-congress
+  economy-and-taxation: minimum-wage
+  healthcare: drug-price-negotiation
+  education: school-choice
+  housing: zoning-reform
+  labor-and-welfare: social-security-solvency
+  immigration: legal-immigration-levels
+  criminal-justice: cash-bail
+  civil-rights-and-liberties: free-speech-on-campus
+  environment-and-energy: nuclear-power
+  foreign-policy: nato-and-alliances
+  technology-and-data: ai-regulation
+  media-and-information: social-media-algorithms
