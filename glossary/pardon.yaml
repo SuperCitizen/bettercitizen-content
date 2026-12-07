@@ -1,0 +1,19 @@
+slug: pardon
+name: Pardon
+short_definition: Forgiveness of a crime by an executive. The president may grant "Reprieves and Pardons for Offences against the United States, except in Cases of Impeachment", which covers full pardons and commutations that shorten a sentence.
+body_md: ""
+category: rights-and-law
+difficulty: foundational
+status: active
+etymology: "Old French pardoner, from Late Latin perdonare, to grant freely."
+why_it_matters: The power reaches only federal crimes and never impeachment, but within those limits the Supreme Court has called it unlimited and outside Congress's control (Ex parte Garland, 1867). Pardons of associates and family by presidents of both parties have led to proposed constitutional amendments, none of which had passed a chamber as of December 2026.
+context_example: The president commuted the prisoner's sentence to time served, which ended the punishment but did not erase the conviction as a full pardon would.
+related_term_slugs:
+  - executive-branch
+  - impeachment
+tags: []
+aliases:
+  - pardons
+  - pardon power
+  - clemency
+  - commutation

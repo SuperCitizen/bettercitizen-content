@@ -1,0 +1,72 @@
+schema: bettercitizen.assessment/v1
+lesson: the-veto-and-the-purse
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: "A vetoed bill returns to the House, where 420 members vote on overriding it: 260 yes, 160 no. What happens?"
+    choices:
+      - id: a
+        text: "The bill becomes law, because a majority of the House voted to override"
+      - id: b
+        text: "The bill goes to the Senate, where a simple majority can finish the override"
+      - id: c
+        text: "The veto stands, because 260 is short of two-thirds of the 420 voting"
+      - id: d
+        text: "The bill becomes law if the Senate later reaches two-thirds by itself"
+    correct_choice_id: c
+    explanation: "Article I, Section 7 lets two-thirds of each house pass a bill over the president's objections, and two-thirds of 420 is 280, so 260 falls short. A majority is not enough (a): on January 8, 2026 the House voted 248 to 177 in favor of overriding, a clear majority, and the veto stood. The Senate cannot finish the job with a simple majority (b), and it cannot carry the bill alone (d): each house must reach two-thirds."
+    concepts: [veto-power]
+
+  - id: q2
+    kind: multiple-choice
+    text: "Congress sends a bill to the president and, five days later, adjourns at the end of its first session; the adjournment prevents the president from returning the bill. The Congress itself has not ended. The president neither signs nor returns the bill. What becomes of it?"
+    choices:
+      - id: a
+        text: "It becomes law after ten days, because this Congress has not ended"
+      - id: b
+        text: "It dies by pocket veto, and Congress has nothing it can override"
+      - id: c
+        text: "It dies for now, but Congress can override it when it returns"
+      - id: d
+        text: "It waits unsigned until Congress returns and the ten days resume"
+    correct_choice_id: b
+    explanation: "The ten-day rule makes an unsigned bill law unless Congress's adjournment prevents its return, and The Pocket Veto Case (1929) held that an adjournment at the end of a session, not only at the end of a Congress, can do that. Here the adjournment does prevent the return, so (a) misreads the rule and (d) invents a pause the Constitution does not have. The bill dies, and because no veto is returned there is no vote to take: a pocket veto cannot be overridden, which is why (c) fails."
+    concepts: [pocket-veto, veto-power]
+
+  - id: q3
+    kind: multiple-choice
+    text: "In March, a president sends Congress a special message proposing to rescind $2 billion from a program, and holds the money. Congress takes no action at all during the 45 days. Under the Impoundment Control Act, what happens next?"
+    choices:
+      - id: a
+        text: "The money is cancelled, since Congress did not object in time"
+      - id: b
+        text: "The president may keep holding it until the fiscal year ends"
+      - id: c
+        text: "Unclear until a court rules on whether the Act is valid"
+      - id: d
+        text: "The money must be made available for the program to spend"
+    correct_choice_id: d
+    explanation: "The Act requires the money to be made available unless, within the 45-day period, Congress has completed action on a rescission bill. Silence is not approval, so (a) has the rule backwards: cancelling appropriated money takes a law. Holding it to the end of the fiscal year (b) is what a pocket rescission achieves only when the money would expire before the 45 days run out; here the 45 days have run, and GAO has said since 2018 that the Act does not permit withholding funds through their expiration. The rule itself is settled text (c): whether a president has a constitutional power to decline to spend is argued, but no court has held the Act unconstitutional."
+    concepts: [impoundment, appropriations]
+
+  - id: q4
+    kind: multiple-choice
+    text: "A headline reads: \"Supreme Court rules pocket rescissions legal (September 2025).\" What is wrong with it?"
+    choices:
+      - id: a
+        text: "It was an interim stay on whether the grantees could bring this suit, not a merits ruling"
+      - id: b
+        text: "The Court held pocket rescissions unlawful but let the August money lapse anyway"
+      - id: c
+        text: "Nothing is wrong: the 6 to 3 order held the August 2025 rescission lawful"
+      - id: d
+        text: "The ruling held the Impoundment Control Act valid and left pocket rescissions for GAO to judge"
+    correct_choice_id: a
+    explanation: "On September 26, 2025 the Court stayed a lower court's injunction because the government had made a sufficient showing, at this early stage, that the Impoundment Control Act precluded the grantees' suit under the Administrative Procedure Act. It said the order 'should not be read as a final determination on the merits.' It decided neither whether pocket rescissions are lawful (b, c) nor whether the Act is constitutional (d). As of December 2026, no court has held the Act unconstitutional or decided on the merits whether pocket rescissions are lawful."
+    concepts: [impoundment, separation-of-powers]
+
+  - id: q5
+    kind: free-response
+    text: "A president signs an appropriations act that includes $300 million for a regional rail grant program. In March he announces that the money will not be spent, because he judges the program wasteful, and he sends Congress no special message. First, answer the pack's four questions for withholding appropriated money, using this lesson's record: where the power comes from, who can undo it, how often it has been used, and one use from each party. Then say how each of the three positions in this lesson (unitary executive, congressional primacy, pragmatic functionalism) would judge this withholding, and name the evidence or ruling that would change your own mind."
+    socratic_seed: "Grade on four things. (1) The four questions, answered for withholding from the lesson's record: where it comes from (no clause names it; its defenders find it in Article II; the Appropriations Clause and the 1974 Act govern it), who can undo it (Congress, by letting 45 days pass without a rescission bill; GAO, by suing; the courts, by a route still unsettled), how often (1,212 rescissions proposed and 461 accepted, 1974 to 2020), and one use from each party (GAO found a violation in Trump's Ukraine hold in 2020 and none in Biden's border-barrier pause in 2021; each finding was disputed). Does the answer put all four questions to the power, with a dated count and a matched pair? (2) Each position is stated in its own terms and named by at least one holder from the lesson: Paoletta and Shapiro, or Vought, for the unitary executive; GAO, Rehnquist or Kavanaugh for congressional primacy; Justice Robert Jackson's method, the Train Court or Cameron for pragmatic functionalism. A strong answer sees that the new case is a hold for a policy reason with no special message, the kind GAO found unlawful over Ukraine; that the unitary position answers that Article II includes authority to decline to spend; and that the pragmatic position asks first what the 1974 Act requires. (3) Any mention of the September 26, 2025 order describes it as an interim stay that decided neither whether pocket rescissions are lawful nor whether the Act is constitutional. (4) The learner names evidence or a ruling that would move them. Follow-up probes: for the unitary case, ask how a 'ceiling, not a floor' reading fits the 45-day rule, and how it answers Rehnquist's 'neither reason nor precedent.' For congressional primacy, ask what to do with Rehnquist's own line that an appropriation 'permits but does not require' spending, and with Kavanaugh's footnote that a president who concludes a mandate is unconstitutional 'generally may decline to expend funds on that unconstitutional program.' For pragmatic functionalism, put Vought's challenge: what is the 1974 bargain worth once the official who directs the budget office says the Act is unconstitutional? If the learner cites Kavanaugh as rejecting every refusal to spend, point out that his line covers a president with policy reasons, and his footnote leaves room for constitutional ones. Last, ask whether the answer would change if the president's party were reversed, and test it on the two matched GAO decisions. Never say which position is right."
+    concepts: [impoundment, appropriations, take-care-clause, separation-of-powers]

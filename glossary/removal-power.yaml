@@ -1,0 +1,17 @@
+slug: removal-power
+name: Removal power
+short_definition: The power to fire an executive officer. The Constitution says nothing about it except impeachment, so its limits have been set by Congress and the Supreme Court, from Myers v. United States (1926) to Trump v. Slaughter (2026).
+body_md: ""
+category: government
+difficulty: advanced
+status: active
+why_it_matters: Whether Congress may protect officials from being fired at will decides how independent agencies can be. In 2026 the Supreme Court held the Federal Trade Commission's protection unconstitutional and overruled Humphrey's Executor (1935), while saying in a separate decision that the Federal Reserve's governors may still be removed only for cause.
+context_example: The statute let the president remove a commissioner only for inefficiency, neglect of duty or malfeasance, but the president fired her over policy and the case turned on the removal power.
+related_term_slugs:
+  - unitary-executive
+  - advice-and-consent
+  - impeachment
+tags: []
+aliases:
+  - power of removal
+  - for-cause removal

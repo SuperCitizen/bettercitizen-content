@@ -1,0 +1,72 @@
+schema: bettercitizen.assessment/v1
+lesson: what-article-two-gives
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: "A classmate summarizes Article II for a study guide. Which of these summaries matches the text of the original Constitution?"
+    choices:
+      - id: a
+        text: "Most of its words set out the powers of the office"
+      - id: b
+        text: "Choosing a president takes more words than the listed powers"
+      - id: c
+        text: "A separate section sets out the president's war powers"
+      - id: d
+        text: "It has a clause on removing the officers a president appoints"
+    correct_choice_id: b
+    explanation: "Of Article II's 1,014 words, the rules for choosing a president (Section 1, clauses 2 to 4) take 376, while every power and duty listed in Sections 2 and 3 takes 320. So (a) has the proportions backwards. Article II never uses the word \"war\", so (c) is wrong: the contrast Hamilton drew in Federalist 69 was that the king could declare war and the president could not. And Article II never says whether a president may fire the officers he appoints, so (d) describes a clause that is not there."
+    concepts: [vesting-clause, executive-branch]
+
+  - id: q2
+    kind: multiple-choice
+    text: "A historian argues that in the founding era \"executive power\" meant only the power to carry out laws, so the Vesting Clause grants that power and nothing beyond it. Which reading of the Vesting Clause does this argument support?"
+    choices:
+      - id: a
+        text: "The unitary executive reading"
+      - id: b
+        text: "The pragmatic functionalist reading"
+      - id: c
+        text: "Theodore Roosevelt's stewardship theory"
+      - id: d
+        text: "The congressional primacy reading"
+    correct_choice_id: d
+    explanation: "This is Mortenson's argument, and Madison's as Helvidius: the executive's \"natural province\" is to execute laws, and Congress makes them. The unitary reading (a) runs the other way, treating the first sentence as a grant of all the executive power, as Hamilton did as Pacificus. The pragmatic reading (b) does not rest on what the words meant in 1787; it looks to the arrangements Congress and presidents have agreed to and lived with. Roosevelt's stewardship theory (c) let a president do anything the nation needed unless the Constitution or the laws forbade it, far beyond a clause that grants only the power to carry out the laws."
+    concepts: [vesting-clause, unitary-executive, separation-of-powers]
+
+  - id: q3
+    kind: multiple-choice
+    text: "Which of these may a president do under Article II without the Senate's consent at any point?"
+    choices:
+      - id: a
+        text: "Grant a pardon for a federal offense"
+      - id: b
+        text: "Make a treaty with another nation"
+      - id: c
+        text: "Appoint a justice of the Supreme Court"
+      - id: d
+        text: "Keep a recess appointee in office indefinitely"
+    correct_choice_id: a
+    explanation: "The pardon power is the president's alone, limited by the text only to \"Offences against the United States\" and by the exception for impeachment. Treaties (b) need two-thirds of the senators present. Supreme Court justices (c) are appointed with the Senate's advice and consent. A president can fill a vacancy alone during the Senate's recess, but the text says such commissions \"expire at the End of their next Session\", so (d) fails on the word indefinitely."
+    concepts: [advice-and-consent, executive-branch]
+
+  - id: q4
+    kind: multiple-choice
+    text: "In 1916, after leaving the presidency, William Howard Taft denied that a president holds any \"undefined residuum\" of power. As Chief Justice, he wrote in Myers v. United States (1926) that the president has \"the general administrative control of those executing the laws\". What does the lesson conclude from the two positions taken together?"
+    choices:
+      - id: a
+        text: "Taft changed his view of the office after he joined the Supreme Court"
+      - id: b
+        text: "Myers settled how far the power reaches beyond Article II's list"
+      - id: c
+        text: "How far the power reaches and who directs it are separate questions"
+      - id: d
+        text: "A president who controls officers must also claim an undefined residuum"
+    correct_choice_id: c
+    explanation: "The lesson reads the two positions as answers to different questions, so one person can hold both: the executive power can be narrow in reach, traced to specific grants, and still be under the president's control within that reach. The lesson does not rest on whether Taft changed his mind, so (a) is not its conclusion. Choice (b) gives Myers the wrong question: the lesson quotes it on control of those executing the laws, not on how far the power reaches past the list. And (d) is the very link Taft's two positions break: control of those who execute the laws does not require a residuum of power beyond the text, which is also why Prakash can argue for a presidency unitary inside its sphere and narrow over war, lawmaking and treaties."
+    concepts: [vesting-clause, unitary-executive, removal-power]
+
+  - id: q5
+    kind: free-response
+    text: "A friend says: \"Article II is short, so the president's power must be small.\" Using this lesson, explain what your friend gets right and what the argument misses. Bring in at least two of the three readings of the Vesting Clause, each stated as its own advocates would put it, and at least one of the four questions."
+    socratic_seed: "Start by asking what the friend gets right, and look for the arithmetic: 1,014 words, 376 of them on choosing a president, 320 on every listed power and duty, and strings attached to many of those powers (treaties need two-thirds of the senators present, appointments need the Senate and an office created by law). A strong answer then names what the length leaves out on three counts. (1) The first sentence is disputed: Hamilton as Pacificus read it as a general grant, Madison as Helvidius as the power to execute laws, and the unitary, congressional-primacy and pragmatic readings still divide over it, so the length of the list does not settle the size of the power. (2) Much of the office was built outside the text: fifteen departments and about two million civilian employees by statute, the bully pulpit by practice. (3) One of the four questions applied correctly, for example that \"where does it come from?\" can be answered by a statute or by practice, not only the text. Check that each reading is stated in its own strongest terms: what it protects (accountability; lawmaking by the legislature; a government that works) and its evidence. If the answer treats one reading as obviously right, ask the learner to state the best case for the one they find least convincing. If it treats the pragmatic reading as the safe middle, ask where Howell and Moe's use of the same method leads. Follow-up probes: \"If the list is short, where did fifteen departments come from?\" \"How would Hamilton in 1793 answer your friend, and how would Madison?\" \"Taft denied any undefined residuum but affirmed control of those executing the laws; does a short list mean a weak president on both questions?\" \"Which of the four questions can the text not answer at all, and where would you look instead?\""
+    concepts: [vesting-clause, unitary-executive, bully-pulpit, executive-branch]

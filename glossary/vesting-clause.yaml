@@ -1,0 +1,18 @@
+slug: vesting-clause
+name: Vesting Clause
+short_definition: The opening sentence of each of the Constitution's first three articles, which places one kind of power in one branch. Article II's reads "The executive Power shall be vested in a President of the United States of America."
+body_md: ""
+category: government
+difficulty: intermediate
+status: active
+etymology: "From \"vest\", to place power or property in someone's hands. The word comes from Latin vestire, to clothe."
+why_it_matters: Article I gives Congress the legislative powers "herein granted", while Article II's clause has no such limiting phrase. Since 1793 people have argued over whether Article II's clause grants the president powers beyond the ones the article goes on to list.
+context_example: The dispute over the 1793 Neutrality Proclamation turned on the Vesting Clause, with Hamilton reading it as a general grant of executive power and Madison as a title for the powers listed after it.
+related_term_slugs:
+  - separation-of-powers
+  - executive-branch
+  - unitary-executive
+tags: []
+aliases:
+  - Vesting Clauses
+  - vesting clauses

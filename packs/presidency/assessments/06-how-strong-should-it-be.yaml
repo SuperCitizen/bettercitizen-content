@@ -1,0 +1,162 @@
+schema: bettercitizen.assessment/v1
+lesson: how-strong-should-it-be
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: >-
+      Pew asks Americans whether giving presidents more power to deal directly
+      with the country's problems would be too risky. Suppose the White House
+      changes party in 2029 and Pew asks the same question that year. If the
+      pattern in this lesson holds, which result would you expect?
+    choices:
+      - id: a
+        text: "Both parties grow less worried, since a new president brings a fresh start"
+      - id: b
+        text: "The new president's party grows less worried; the other party, more worried"
+      - id: c
+        text: "Under half of all Americans say too risky, since the two parties trade places"
+      - id: d
+        text: "No change at all, since the earlier flips came from Pew's move to online surveys"
+    correct_choice_id: b
+    explanation: >-
+      At each of the three changes of party the lesson shows (2016 to 2017,
+      2020 to 2021, 2024 to 2025), the incoming president's party grew less
+      worried and the other party more, by 13 to 21 points. (a) fails because
+      the two parties moved in opposite directions every time, never together.
+      (c) fails because the public as a whole held steady while the parties
+      traded places: from 2019 to 2025, 73 to 78 percent said too risky every
+      time. (d) fails because Pew's change of method came in 2019, and the
+      flip appears within each pair of years on either side of it.
+    concepts: [separation-of-powers, checks-and-balances]
+
+  - id: q2
+    kind: multiple-choice
+    text: >-
+      A member of Congress argues: "Article I lets Congress make the laws
+      needed to carry out the powers of any department or officer. So when we
+      decide that a board's members may be removed only for cause, we are not
+      taking the president's power. We are deciding how it is carried out."
+      Which position does this argument belong to?
+    choices:
+      - id: a
+        text: "Congressional primacy, since it rests the board's design on a power given to Congress"
+      - id: b
+        text: "Pragmatic functionalism, since it accepts the arrangement Congress chose for the board"
+      - id: c
+        text: "Unitary executive, since it treats removal as part of carrying the law into execution"
+      - id: d
+        text: "A bridge like McConnell's, since it pairs a strong president with a strong Congress"
+    correct_choice_id: a
+    explanation: >-
+      The argument rests on the Necessary and Proper Clause, which is
+      congressional primacy's textual case: in Caleb Nelson's words, the clause
+      "lets Congress make these judgment calls as it enacts particular statutes
+      that structure particular agencies." (b) is the near miss: pragmatists
+      ask whether an arrangement works and what Congress and the president have
+      both accepted over time, not what Congress's own clause allows it to
+      decide alone. (c) turns the unitary camp around: it holds that because
+      officers carry out the law, the president must be able to remove them.
+      (d) misplaces the argument: McConnell describes "a powerful, unitary,
+      independent chief executive officer" inside a system where Congress holds
+      most governing authority, while this argument rests wholly on Congress's
+      clause and gives the president no special role.
+    concepts: [removal-power, separation-of-powers, unitary-executive]
+
+  - id: q3
+    kind: multiple-choice
+    text: >-
+      Suppose that in 2028 the Supreme Court, in a final decision, upholds the
+      Fed governors' protection from removal at will because the Fed follows a
+      long tradition of central bank independence. Which reading of that
+      decision fits the camp it names?
+    choices:
+      - id: a
+        text: "Unitary executive: a vindication, since the Court applied one clear rule to the Fed"
+      - id: b
+        text: "Congressional primacy: a warning, since the Court and not Congress made the choice"
+      - id: c
+        text: "Pragmatic functionalism: a vindication, since it rests on a long-accepted practice"
+      - id: d
+        text: "All three camps: a vindication, since each accepts that the Fed is a special case"
+    correct_choice_id: c
+    explanation: >-
+      Pragmatic functionalism read Cook as a vindication because Kavanaugh
+      rested the Fed's protection on "a distinct historical tradition of
+      central bank independence," and a final decision on the same ground
+      would be read the same way. (a) fails because the unitary camp read Cook
+      as a warning, and Barrett asked how history can "support both a
+      categorical rule and a carveout": a Fed exception is the opposite of one
+      clear rule. (b) fails because the decision would uphold a protection
+      Congress wrote, which congressional primacy reads as at least a partial
+      vindication, as it read Cook. (d) fails because Thomas, dissenting in
+      Cook, would hold that "the President may remove executive officers at
+      will," so the unitary camp does not accept the Fed as a special case.
+    concepts: [removal-power, federal-reserve, unitary-executive]
+
+  - id: q4
+    kind: multiple-choice
+    text: >-
+      A new study compares twenty countries and finds that where the head of
+      government can fire the chief statistician at will, official inflation
+      figures are revised more often. Which limit that the lesson names for an
+      earlier study applies to this one?
+    choices:
+      - id: a
+        text: "Like Lewis's, it rests on management scores and surveys, not on what voters chose"
+      - id: b
+        text: "It studies one country's agencies, so it cannot speak to how other countries fare"
+      - id: c
+        text: "It measures only what control costs, so no camp would give it any weight at all"
+      - id: d
+        text: "Like Alesina and Summers's, it shows a cross-country pattern, not proof of cause"
+    correct_choice_id: d
+    explanation: >-
+      Like Alesina and Summers's comparison of sixteen countries, the study
+      finds a correlation across countries; it does not show that the power to
+      fire causes the revisions. (a) misdescribes the study: that limit belongs
+      to Lewis's management scores and employee surveys, which this study does
+      not use. (b) misreads it: it compares twenty countries. (c) goes too far:
+      pragmatists weigh evidence of what control costs directly, and the other
+      two camps discount such evidence in a constitutional argument without
+      denying the finding.
+    concepts: [separation-of-powers, removal-power]
+
+  - id: q5
+    kind: free-response
+    text: >-
+      Choose the position you find least convincing: the unitary executive,
+      congressional primacy or pragmatic functionalism. Make the strongest case
+      for it, as one of its own holders would. Then answer that case from one
+      of the other two positions, and say which of the 2024 to 2026 decisions
+      each side would point to, and how it would read that decision.
+    socratic_seed: >-
+      Hold the answer to three tests before discussing which side is right,
+      and never say which side is. First, does the case name a real holder and
+      use that holder's kind of argument? Unitary: Hamilton, Taft, Scalia,
+      Roberts, Calabresi, Prakash or Bamzai, arguing from the Vesting Clause
+      and accountability to voters. Primacy: Madison as Helvidius, Brandeis,
+      Black, Mortenson, Shugerman, Chabot, Nelson or Sotomayor, arguing from
+      the Necessary and Proper Clause and Congress's power to design offices.
+      Pragmatic: Robert Jackson, White, Rehnquist, Kagan or Kavanaugh, arguing
+      from workability and the practice both branches have accepted. Second,
+      does it meet the strongest objection the lesson gives that position,
+      rather than a weaker one? Unitary must answer Shugerman's count of the
+      1789 House and Kagan's point about the Fed and interest rates, which
+      both Executive Order 14215, for monetary policy, and the Slaughter
+      majority set aside. Primacy must answer the Slaughter majority's point,
+      in Kagan's 2001 words, that insulation tends to enhance Congress's own
+      authority, and Lessig and Sunstein's point that changed circumstances
+      can justify more presidential control than the founding gave. Pragmatic
+      must answer Scalia's "ad hoc judgment", Thomas's charge that policy
+      arguments are arguments against the Constitution, and Brandeis's point
+      that the separation of powers was not meant to promote efficiency.
+      Third, does it read the decisions accurately: Slaughter as a final
+      decision, Cook as an interim ruling on a stay, Trump v. United States as
+      leaving open where official acts end? Then probe. Would the learner give
+      the same answer if the other party held the White House, the test the
+      Pew numbers set? If unitary, how can history support a categorical rule
+      and a Fed exception, Barrett's question? If primacy, what follows if, as
+      Gorsuch wrote, delegated powers now run to the president? If pragmatic,
+      would a new board with the Fed's function but not its history be
+      protected, and who decides?
+    concepts: [unitary-executive, removal-power, vesting-clause, take-care-clause, separation-of-powers, checks-and-balances]

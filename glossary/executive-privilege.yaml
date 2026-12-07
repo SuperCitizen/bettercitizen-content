@@ -1,0 +1,14 @@
+slug: executive-privilege
+name: Executive privilege
+short_definition: A president's qualified right to keep confidential communications with advisers from Congress or the courts. The Supreme Court recognized it in United States v. Nixon (1974) but held that it yields to a specific need for evidence in a criminal trial.
+body_md: ""
+category: government
+difficulty: intermediate
+status: active
+why_it_matters: Presidents of both parties have claimed it against congressional subpoenas, and those fights have led the House to hold attorneys general in contempt. Nixon resigned sixteen days after the Court ruled that he must hand over the White House tapes.
+context_example: The White House cited executive privilege to refuse the committee's request for the adviser's notes, and the committee voted to go to court to enforce its subpoena.
+related_term_slugs:
+  - separation-of-powers
+  - checks-and-balances
+  - presidential-immunity
+tags: []

@@ -5,13 +5,13 @@
     "dangling_teaches": 0,
     "dangling_term_links": 0,
     "dangling_topic_tags": 253,
-    "glossary_terms": 314,
-    "lessons": 198,
-    "orphan_glossary_terms": 108,
-    "packs": 54,
+    "glossary_terms": 326,
+    "lessons": 204,
+    "orphan_glossary_terms": 110,
+    "packs": 55,
     "packs_with_explicit_teaches": 1,
     "prerequisite_edges": 4,
-    "terms_referenced": 206
+    "terms_referenced": 216
   },
   "packs": {
     "america-in-the-world": {
@@ -4407,6 +4407,205 @@
         "steel-man"
       ]
     },
+    "presidency": {
+      "assumes": [],
+      "lessons": [
+        {
+          "concepts": [
+            "bully-pulpit",
+            "executive-branch",
+            "separation-of-powers",
+            "take-care-clause",
+            "unitary-executive",
+            "vesting-clause"
+          ],
+          "effective": [
+            "take-care-clause",
+            "vesting-clause"
+          ],
+          "links": [
+            "take-care-clause",
+            "vesting-clause"
+          ],
+          "slug": "what-article-two-gives",
+          "teaches": [],
+          "teaches_source": "links",
+          "title": "What does Article II actually give the president?"
+        },
+        {
+          "concepts": [
+            "executive-order",
+            "judicial-review",
+            "separation-of-powers",
+            "take-care-clause",
+            "unitary-executive",
+            "vesting-clause"
+          ],
+          "effective": [],
+          "links": [],
+          "slug": "executive-orders",
+          "teaches": [],
+          "teaches_source": "links",
+          "title": "How much can a president do with an executive order?"
+        },
+        {
+          "concepts": [
+            "appropriations",
+            "impoundment",
+            "pocket-veto",
+            "separation-of-powers",
+            "signing-statement",
+            "take-care-clause",
+            "veto-power"
+          ],
+          "effective": [],
+          "links": [],
+          "slug": "the-veto-and-the-purse",
+          "teaches": [],
+          "teaches_source": "links",
+          "title": "How does a president fight Congress over laws and money?"
+        },
+        {
+          "concepts": [
+            "advice-and-consent",
+            "federal-reserve",
+            "pardon",
+            "precedent",
+            "recess-appointment",
+            "removal-power",
+            "separation-of-powers",
+            "unitary-executive"
+          ],
+          "effective": [
+            "advice-and-consent",
+            "pardon",
+            "recess-appointment",
+            "removal-power",
+            "unitary-executive"
+          ],
+          "links": [
+            "advice-and-consent",
+            "pardon",
+            "recess-appointment",
+            "removal-power",
+            "unitary-executive"
+          ],
+          "slug": "hire-fire-pardon",
+          "teaches": [],
+          "teaches_source": "links",
+          "title": "Whom can a president hire, fire and pardon?"
+        },
+        {
+          "concepts": [
+            "bully-pulpit",
+            "checks-and-balances",
+            "executive-privilege",
+            "impeachment",
+            "midterm-elections",
+            "presidential-immunity",
+            "separation-of-powers"
+          ],
+          "effective": [
+            "bully-pulpit",
+            "executive-privilege",
+            "impeachment",
+            "midterm-elections",
+            "presidential-immunity"
+          ],
+          "links": [
+            "bully-pulpit",
+            "executive-privilege",
+            "impeachment",
+            "midterm-elections",
+            "presidential-immunity"
+          ],
+          "slug": "what-stops-a-president",
+          "teaches": [],
+          "teaches_source": "links",
+          "title": "What can stop a president?"
+        },
+        {
+          "concepts": [
+            "checks-and-balances",
+            "federal-reserve",
+            "removal-power",
+            "separation-of-powers",
+            "take-care-clause",
+            "unitary-executive",
+            "vesting-clause"
+          ],
+          "effective": [
+            "take-care-clause",
+            "vesting-clause"
+          ],
+          "links": [
+            "take-care-clause",
+            "vesting-clause"
+          ],
+          "slug": "how-strong-should-it-be",
+          "teaches": [],
+          "teaches_source": "links",
+          "title": "How strong should the presidency be?"
+        }
+      ],
+      "level": "intermediate",
+      "references": [
+        "advice-and-consent",
+        "bully-pulpit",
+        "executive-privilege",
+        "impeachment",
+        "midterm-elections",
+        "pardon",
+        "presidential-immunity",
+        "recess-appointment",
+        "removal-power",
+        "take-care-clause",
+        "unitary-executive",
+        "vesting-clause"
+      ],
+      "teaches": [
+        "advice-and-consent",
+        "bully-pulpit",
+        "executive-privilege",
+        "impeachment",
+        "midterm-elections",
+        "pardon",
+        "presidential-immunity",
+        "recess-appointment",
+        "removal-power",
+        "take-care-clause",
+        "unitary-executive",
+        "vesting-clause"
+      ],
+      "teaches_source": "links",
+      "title": "The Presidency",
+      "topics": [
+        "advice-and-consent",
+        "appropriations",
+        "bully-pulpit",
+        "checks-and-balances",
+        "executive-branch",
+        "executive-order",
+        "executive-privilege",
+        "federal-reserve",
+        "impeachment",
+        "impoundment",
+        "judicial-review",
+        "midterm-elections",
+        "pardon",
+        "pocket-veto",
+        "precedent",
+        "presidential-immunity",
+        "recess-appointment",
+        "removal-power",
+        "separation-of-powers",
+        "signing-statement",
+        "take-care-clause",
+        "unitary-executive",
+        "vesting-clause",
+        "veto-power"
+      ]
+    },
     "primaries-and-caucuses": {
       "assumes": [],
       "lessons": [
@@ -7125,6 +7324,7 @@
       "glossary": true,
       "packs": [
         "congress",
+        "presidency",
         "three-branches",
         "three-branches-2"
       ],
@@ -7132,6 +7332,10 @@
         {
           "lesson": "two-chambers",
           "pack": "congress"
+        },
+        {
+          "lesson": "hire-fire-pardon",
+          "pack": "presidency"
         },
         {
           "lesson": "how-one-branch-stops-another",
@@ -7146,6 +7350,10 @@
         {
           "lesson": "two-chambers",
           "pack": "congress"
+        },
+        {
+          "lesson": "hire-fire-pardon",
+          "pack": "presidency"
         },
         {
           "lesson": "how-one-branch-stops-another",
@@ -7814,6 +8022,24 @@
         {
           "lesson": "judicial-review-and-its-critics",
           "pack": "supreme-court"
+        }
+      ]
+    },
+    "bully-pulpit": {
+      "glossary": true,
+      "packs": [
+        "presidency"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "what-stops-a-president",
+          "pack": "presidency"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "what-stops-a-president",
+          "pack": "presidency"
         }
       ]
     },
@@ -9504,6 +9730,24 @@
         }
       ]
     },
+    "executive-privilege": {
+      "glossary": true,
+      "packs": [
+        "presidency"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "what-stops-a-president",
+          "pack": "presidency"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "what-stops-a-president",
+          "pack": "presidency"
+        }
+      ]
+    },
     "exit-poll": {
       "glossary": true,
       "packs": [
@@ -10903,6 +11147,7 @@
       "glossary": true,
       "packs": [
         "congress",
+        "presidency",
         "three-branches",
         "three-branches-2"
       ],
@@ -10910,6 +11155,10 @@
         {
           "lesson": "two-chambers",
           "pack": "congress"
+        },
+        {
+          "lesson": "what-stops-a-president",
+          "pack": "presidency"
         },
         {
           "lesson": "how-one-branch-stops-another",
@@ -10928,6 +11177,10 @@
         {
           "lesson": "two-chambers",
           "pack": "congress"
+        },
+        {
+          "lesson": "what-stops-a-president",
+          "pack": "presidency"
         },
         {
           "lesson": "how-one-branch-stops-another",
@@ -11629,6 +11882,24 @@
         }
       ]
     },
+    "midterm-elections": {
+      "glossary": true,
+      "packs": [
+        "presidency"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "what-stops-a-president",
+          "pack": "presidency"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "what-stops-a-president",
+          "pack": "presidency"
+        }
+      ]
+    },
     "military-industrial-complex": {
       "glossary": true,
       "packs": [
@@ -12094,6 +12365,24 @@
         {
           "lesson": "how-it-works",
           "pack": "pacs-and-super-pacs"
+        }
+      ]
+    },
+    "pardon": {
+      "glossary": true,
+      "packs": [
+        "presidency"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "hire-fire-pardon",
+          "pack": "presidency"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "hire-fire-pardon",
+          "pack": "presidency"
         }
       ]
     },
@@ -12653,6 +12942,24 @@
         }
       ]
     },
+    "presidential-immunity": {
+      "glossary": true,
+      "packs": [
+        "presidency"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "what-stops-a-president",
+          "pack": "presidency"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "what-stops-a-president",
+          "pack": "presidency"
+        }
+      ]
+    },
     "primary": {
       "glossary": true,
       "packs": [
@@ -13112,6 +13419,24 @@
         }
       ]
     },
+    "recess-appointment": {
+      "glossary": true,
+      "packs": [
+        "presidency"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "hire-fire-pardon",
+          "pack": "presidency"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "hire-fire-pardon",
+          "pack": "presidency"
+        }
+      ]
+    },
     "reconciliation": {
       "glossary": true,
       "packs": [
@@ -13391,6 +13716,24 @@
         {
           "lesson": "does-wealth-actually-rule",
           "pack": "wealth-and-power"
+        }
+      ]
+    },
+    "removal-power": {
+      "glossary": true,
+      "packs": [
+        "presidency"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "hire-fire-pardon",
+          "pack": "presidency"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "hire-fire-pardon",
+          "pack": "presidency"
         }
       ]
     },
@@ -14521,6 +14864,32 @@
         }
       ]
     },
+    "take-care-clause": {
+      "glossary": true,
+      "packs": [
+        "presidency"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "how-strong-should-it-be",
+          "pack": "presidency"
+        },
+        {
+          "lesson": "what-article-two-gives",
+          "pack": "presidency"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "how-strong-should-it-be",
+          "pack": "presidency"
+        },
+        {
+          "lesson": "what-article-two-gives",
+          "pack": "presidency"
+        }
+      ]
+    },
     "tammany-hall": {
       "glossary": true,
       "packs": [
@@ -14794,6 +15163,24 @@
         }
       ]
     },
+    "unitary-executive": {
+      "glossary": true,
+      "packs": [
+        "presidency"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "hire-fire-pardon",
+          "pack": "presidency"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "hire-fire-pardon",
+          "pack": "presidency"
+        }
+      ]
+    },
     "universal-basic-income": {
       "glossary": true,
       "packs": [
@@ -14818,6 +15205,32 @@
         {
           "lesson": "cross-spectrum",
           "pack": "socialism"
+        }
+      ]
+    },
+    "vesting-clause": {
+      "glossary": true,
+      "packs": [
+        "presidency"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "how-strong-should-it-be",
+          "pack": "presidency"
+        },
+        {
+          "lesson": "what-article-two-gives",
+          "pack": "presidency"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "how-strong-should-it-be",
+          "pack": "presidency"
+        },
+        {
+          "lesson": "what-article-two-gives",
+          "pack": "presidency"
         }
       ]
     },
@@ -16508,6 +16921,7 @@
       "geopolitics",
       "human-shields",
       "iaea",
+      "impoundment",
       "inflation-target",
       "insurgency",
       "interventionism",
@@ -16521,7 +16935,6 @@
       "maga",
       "manhattan-project",
       "mercenary",
-      "midterm-elections",
       "miranda-rights",
       "monroe-doctrine",
       "moral-panic",
@@ -16536,6 +16949,7 @@
       "overton-window",
       "party-whip",
       "plea-bargain",
+      "pocket-veto",
       "probable-cause",
       "progressivism-political",
       "proxy-war",
@@ -16549,6 +16963,7 @@
       "rules-of-engagement",
       "safe-seat",
       "secularism",
+      "signing-statement",
       "slippery-slope",
       "sovereign-immunity",
       "sphere-of-influence",

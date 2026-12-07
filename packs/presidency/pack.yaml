@@ -1,0 +1,30 @@
+schema: bettercitizen.content/v1
+slug: presidency
+title: The Presidency
+summary: >-
+  What the office of president is, what it can do and what can stop it.
+  Article II is short and leaves its largest questions open, so the pack
+  begins with the text and its silences. Then the tools presidents use:
+  executive orders, the veto and the power of the purse, and the power to
+  hire, fire and pardon, each with where it comes from, who can undo it and
+  how often it has been used. Then the limits: Congress, the courts,
+  impeachment and immunity, and the voters. It ends with the argument that
+  has run since 1789 over how strong the executive should be, giving the
+  unitary-executive, congressional-primacy and pragmatic positions their
+  strongest case, and reads the Supreme Court's 2024 to 2026 decisions on
+  immunity, removal and the Federal Reserve against the opinions themselves.
+author: SuperCitizen Editorial
+license: CC-BY-SA-4.0
+version: 1.0.0
+tags: [presidency, executive-power, constitution, separation-of-powers, civics-201]
+level: intermediate
+official: true
+contested: true
+languages: [en]
+lessons:
+  - 01-what-article-two-gives.mdx
+  - 02-executive-orders.mdx
+  - 03-the-veto-and-the-purse.mdx
+  - 04-hire-fire-pardon.mdx
+  - 05-what-stops-a-president.mdx
+  - 06-how-strong-should-it-be.mdx

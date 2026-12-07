@@ -1,0 +1,15 @@
+slug: signing-statement
+name: Signing statement
+short_definition: A statement a president issues when signing a bill into law, sometimes objecting to provisions as unconstitutional or saying how the executive branch will read them.
+body_md: ""
+category: government
+difficulty: advanced
+status: active
+why_it_matters: Presidents of both parties have used signing statements to object to parts of laws they signed rather than veto the whole bill. Critics say this works like a line-item veto, which the Supreme Court struck down in 1998; defenders say a president must say when a provision conflicts with the Constitution.
+context_example: The president signed the defense bill but issued a signing statement objecting that two of its sections intruded on his authority as commander in chief.
+related_term_slugs:
+  - veto
+  - executive-order
+tags: []
+aliases:
+  - signing statements

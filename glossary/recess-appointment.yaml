@@ -1,0 +1,16 @@
+slug: recess-appointment
+name: Recess appointment
+short_definition: An appointment the president makes without Senate confirmation while the Senate is in recess, under Article II's Recess Appointments Clause. It lasts until the end of the Senate's next session.
+body_md: ""
+category: government
+difficulty: intermediate
+status: active
+why_it_matters: In NLRB v. Noel Canning (2014) the Supreme Court held that a recess of fewer than ten days is presumptively too short and that the Senate is in session when it says it is, so a Senate that holds brief pro forma sessions can block recess appointments.
+context_example: Because the Senate met every three days in brief pro forma sessions, the president could not make a recess appointment during the holiday break.
+related_term_slugs:
+  - advice-and-consent
+  - executive-branch
+tags: []
+aliases:
+  - recess appointments
+  - Recess Appointments Clause

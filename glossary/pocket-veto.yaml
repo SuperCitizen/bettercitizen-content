@@ -1,0 +1,17 @@
+slug: pocket-veto
+name: Pocket veto
+short_definition: The death of a bill the president neither signs nor returns, when Congress's adjournment prevents its return within ten days (Sundays excepted). Unlike a regular veto, it cannot be overridden.
+body_md: ""
+category: government
+difficulty: intermediate
+status: active
+why_it_matters: The Constitution's ten-day rule normally makes an unsigned bill law, so the pocket veto exists only when Congress is not there to receive a returned bill. By the Senate's count, 1,066 of the 2,599 vetoes from 1789 to December 2026 were pocket vetoes, most of them before the 1990s.
+context_example: Congress adjourned at the end of its session two days after sending the bill, and when the president left it unsigned it died by pocket veto.
+related_term_slugs:
+  - veto
+  - veto-power
+  - supermajority
+tags: []
+aliases:
+  - pocket vetoes
+  - pocket-veto

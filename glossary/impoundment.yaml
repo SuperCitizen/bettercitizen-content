@@ -1,0 +1,18 @@
+slug: impoundment
+name: Impoundment
+short_definition: A president's withholding of money Congress has appropriated. Since 1974 the Impoundment Control Act has required the president to ask Congress to cancel such funds (a rescission) and has limited delays (deferrals).
+body_md: ""
+category: government
+difficulty: advanced
+status: active
+why_it_matters: Under the Act, Congress has 45 days of continuous session to approve a requested rescission, or the money must be spent. Whether the Act is constitutional, and whether a president may wait until funds are about to expire to request a rescission (a "pocket rescission"), were unresolved by any court as of December 2026.
+context_example: The Government Accountability Office found that withholding the grant money without sending Congress a special message was an impoundment the law did not allow.
+related_term_slugs:
+  - appropriations
+  - take-care-clause
+  - separation-of-powers
+tags: []
+aliases:
+  - impoundments
+  - Impoundment Control Act
+  - pocket rescission

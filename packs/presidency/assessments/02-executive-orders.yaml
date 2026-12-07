@@ -1,0 +1,158 @@
+schema: bettercitizen.assessment/v1
+lesson: executive-orders
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: >-
+      A president sets a policy by presidential memorandum. Two years later a
+      successor from the other party wants the policy gone. What does the
+      successor need?
+    choices:
+      - id: a
+        text: "A law from Congress, since only a statute can undo a memorandum"
+      - id: b
+        text: "A court ruling that the first memorandum lacked a legal source"
+      - id: c
+        text: "Only a new presidential document revoking the earlier one"
+      - id: d
+        text: "A proclamation, since only a proclamation can undo a memorandum"
+    correct_choice_id: c
+    explanation: >-
+      A later president can, generally, revoke or modify an earlier
+      president's directive, and memoranda work like orders here: CRS finds no
+      clear substantive distinction among orders, proclamations and memoranda
+      beyond the title. The Mexico City policy is the proof: six reversals from
+      1993 to 2025, each by presidential memorandum and none by law. Congress
+      (a) can also undo a directive by statute, but the successor does not need
+      Congress. A court (b) rules only when someone brings a challenge, and the
+      successor does not need one. Nothing (d) requires one form to be undone
+      by another form.
+    concepts: [executive-order]
+
+  - id: q2
+    kind: multiple-choice
+    text: >-
+      A report written in December 2026 calls the 225 executive orders signed
+      in calendar 2025 "a record." Which statement about them is accurate?
+    choices:
+      - id: a
+        text: "They were the most signed in any year in U.S. history"
+      - id: b
+        text: "They were the most signed in any calendar year since 1942"
+      - id: c
+        text: "They beat Franklin Roosevelt's yearly average in his first term"
+      - id: d
+        text: "They exceeded every earlier president's total for a full term"
+    correct_choice_id: b
+    explanation: >-
+      No calendar year from 1943 to 2024 reached 225, and 1942 had about 290,
+      so 2025 had the most orders of any year since 1942. It was not an
+      all-time record (a), because Roosevelt's first term averaged 440 orders
+      a year, which is also why (c) fails. And (d) fails against the term
+      totals as of December 2026: Roosevelt signed 3,726 and Reagan 381,
+      though 225 does exceed Biden's 162 and Trump's own first-term 220. The
+      fair comparisons are the dated ones, such as 2.9 times the 77 orders
+      Biden signed in 2021.
+    concepts: [executive-order]
+
+  - id: q3
+    kind: multiple-choice
+    text: >-
+      A president orders an agency to move its headquarters out of
+      Washington within a year. A majority in Congress wants to stop the move
+      without going to court. Which step, of the kind Congress used in 2011,
+      would do it?
+    choices:
+      - id: a
+        text: "Pass a resolution against the move that never goes to the president"
+      - id: b
+        text: "Override the order by a two-thirds vote in each chamber"
+      - id: c
+        text: "Wait for the next president to revoke the order on taking office"
+      - id: d
+        text: "Bar funds for the move in an enacted law, such as a defense bill"
+    correct_choice_id: d
+    explanation: >-
+      Obama's EO 13492 of January 22, 2009 ordered the Guantánamo detention
+      facilities closed within a year. The defense authorization for fiscal
+      2011, enacted January 7, 2011, barred that year's funds for moving
+      detainees into the United States and for building facilities to hold
+      them. A funding bar in an enacted law (d) is that kind of step. Congress
+      acts by law, which takes both chambers and the president's signature or
+      a veto override, so a resolution that never reaches the president (a)
+      undoes nothing. Choice b borrows the language of a veto override, but
+      Congress has no vote that overrides an order directly: it must pass a
+      law. Waiting for a successor (c) is the third route, not Congress's own.
+    concepts: [executive-order, checks-and-balances, separation-of-powers]
+
+  - id: q4
+    kind: multiple-choice
+    text: "Which of these was an executive order?"
+    choices:
+      - id: a
+        text: "Truman's seizure of the steel mills in April 1952"
+      - id: b
+        text: "DACA, issued by Homeland Security in June 2012"
+      - id: c
+        text: "The 2022 student-loan cancellation under the HEROES Act"
+      - id: d
+        text: "The 2025 reinstatement of the Mexico City policy"
+    correct_choice_id: a
+    explanation: >-
+      Truman's EO 10340 of April 8, 1952 directed the Secretary of Commerce to
+      seize and run the steel mills, and the Court struck it down in
+      Youngstown. DACA (b) was a Homeland Security memorandum of June 15, 2012.
+      The student-loan cancellation (c) was the Education Secretary's action
+      under the HEROES Act, struck down in Biden v. Nebraska. The Mexico City
+      policy (d) has been set and reversed by presidential memoranda at every
+      step since 1993. The label tells you who acted and in what form; the
+      question a court asks is still where the power came from.
+    concepts: [executive-order, judicial-review]
+
+  - id: q5
+    kind: free-response
+    text: >-
+      Congress has passed no law on the subject, for or against. A president
+      signs an executive order requiring every company with a federal contract
+      to keep its records in a single national database. First, put the
+      pack's four questions to this order: where its force would have to come
+      from, who could undo it and how, what the lesson's counts say about how
+      often presidents use orders, and which order in the lesson, from either
+      party, it most resembles. Then explain how each of the lesson's three
+      positions (unitary executive, congressional primacy, pragmatic
+      functionalism) would judge whether the president may act alone here,
+      and which piece of the lesson's evidence each would lean on hardest.
+    socratic_seed: >-
+      Grade on four things. First, the four questions. Does the answer find
+      the source in Article II or a statute, and see that Congress has neither
+      granted nor refused it, so this is Robert Jackson's middle situation?
+      Does it name all three undoers (a court, Congress by a law the president
+      signs or a veto override, the next president by revocation), give a
+      dated count (such as 225 orders in 2025, or Roosevelt's 3,726), and find
+      a match, such as Lyndon Johnson's EO 11246, which set
+      equal-employment-opportunity duties for federal contractors and was
+      revoked by Trump's EO 14173 in 2025? Second, accuracy on each position.
+      The unitary executive view (Hamilton, Calabresi and Prakash, Calabresi
+      and Yoo) holds that the executive power is the president's alone, so
+      inside the executive branch no statute is needed. Congressional primacy
+      (Madison as Helvidius, Black in Youngstown, Mortenson) holds that
+      executive power is the power to carry out laws already made, an "empty
+      vessel" until there are laws to execute. Pragmatic functionalism
+      (Robert Jackson, Kagan, Howell and Moe) holds that the answer depends on
+      what Congress has granted, refused or left alone, and on what the
+      branches have lived with. Third, evidence: does each position get its
+      own, such as Federalist 70 or EO 14215 for the unitary view, Youngstown
+      for congressional primacy, and the 4 percent estimate or Kagan's reading
+      of delegations for the pragmatists? Fourth, does the answer say the
+      middle case is not settled? Press every position, not only one. Unitary:
+      is a contractor, a private company, inside the executive branch at all,
+      and does the answer change if it is not? Recall Prakash's limit on
+      lawmaking. Congressional primacy: by the National Archives' account,
+      Truman's EO 9981 used his executive powers when Southern senators
+      threatened a filibuster; does "nothing to execute" leave room for an
+      order like that? Pragmatic functionalism: if the answer depends on what
+      Congress has done, how should Congress's silence here be read, and what
+      keeps that reading from becoming a judge's own policy choice? Then ask:
+      would the answer change if the president who signed the order were from
+      the other party? Never tell the learner which position is right.
+    concepts: [executive-order, unitary-executive, separation-of-powers, vesting-clause]

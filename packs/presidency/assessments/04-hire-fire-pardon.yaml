@@ -1,0 +1,72 @@
+schema: bettercitizen.assessment/v1
+lesson: hire-fire-pardon
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: "Congress creates a chief hearing examiner at the Department of Labor. The Secretary of Labor, who was confirmed by the Senate, can review and reverse every ruling the examiner makes, and the statute lets the Secretary appoint the examiner. Does that fit the Appointments Clause?"
+    choices:
+      - id: a
+        text: "No: every officer of the United States must have Senate consent"
+      - id: b
+        text: "No: only the president may appoint an officer of any rank"
+      - id: c
+        text: "Yes: Congress may let department heads name inferior officers"
+      - id: d
+        text: "Yes, but only while the Senate is away on a recess"
+    correct_choice_id: c
+    explanation: "The clause lets Congress vest the appointment of \"inferior Officers\" in \"the President alone, in the Courts of Law, or in the Heads of Departments,\" and Edmond v. United States (1997) defines inferior officers as those supervised by Senate-confirmed appointees, which a Secretary who can reverse every ruling is. (a) describes principal officers only. (b) ignores the clause's own list, which names courts and department heads. (d) confuses ordinary appointment with a recess appointment, a separate clause for filling vacancies without the Senate."
+    concepts: [advice-and-consent, recess-appointment]
+
+  - id: q2
+    kind: multiple-choice
+    text: "Which statement describes what Trump v. Slaughter, decided June 29, 2026, held?"
+    choices:
+      - id: a
+        text: "It struck the FTC's protection and overruled Humphrey's Executor"
+      - id: b
+        text: "Fed governors may now be removed at will, like other officers"
+      - id: c
+        text: "The president must give FTC commissioners notice before firing"
+      - id: d
+        text: "Congress may protect commissioners only with the Senate's consent"
+    correct_choice_id: a
+    explanation: "Slaughter held the FTC's protection \"contrary to the separation of powers enshrined in the Constitution\" and said: \"If anything more is left of Humphrey's, we overrule it.\" (b) is wrong because the majority said its opinion \"should not be read\" to decide the Federal Reserve's status, and Trump v. Cook, the same day, kept a Fed governor in her seat. (c) borrows the notice point from Cook, a ruling about a Fed governor, not FTC commissioners. (d) gets Myers backwards: in 1926 the Court struck down a statute that required the Senate's consent to a removal."
+    concepts: [removal-power, unitary-executive, precedent]
+
+  - id: q3
+    kind: multiple-choice
+    text: "Suppose that in 2027 the president gives a Federal Reserve governor notice and a chance to respond, then removes her, citing cause. Which question did Justice Kavanaugh write that Trump v. Cook (2026) had not decided?"
+    choices:
+      - id: a
+        text: "Whether a governor is owed notice and a chance to respond first"
+      - id: b
+        text: "Whether the governors' protection fits the Constitution as now built"
+      - id: c
+        text: "Whether the government's application for a stay should be granted"
+      - id: d
+        text: "Whether a removal for cause like this one would be lawful"
+    correct_choice_id: d
+    explanation: "Justice Kavanaugh wrote that \"today's interim ruling does not decide whether the President may lawfully remove Governor Cook for cause,\" which is (d). The Court did answer (a): Cook was owed notice and a chance to respond. It called the governors' protection constitutional for \"the Federal Reserve as currently structured\" (b), though only in an interim ruling. And it decided the stay application itself (c), by denying it."
+    concepts: [removal-power, federal-reserve]
+
+  - id: q4
+    kind: multiple-choice
+    text: "Congress passes, and the president signs, a law letting two-thirds of both houses cancel any pardon within 90 days. A man pardoned the next month challenges the law. Under the cases in this lesson, is it valid?"
+    choices:
+      - id: a
+        text: "No: Garland put the power \"not subject to legislative control\""
+      - id: b
+        text: "Yes: two-thirds of both houses can override the president"
+      - id: c
+        text: "Yes: the president signed it, and so consented to the limit"
+      - id: d
+        text: "Only for pardons granted before charges, which Garland left open"
+    correct_choice_id: a
+    explanation: "Ex parte Garland held that the pardon power is \"not subject to legislative control,\" so a statute cannot cancel a pardon. The bipartisan proposal in the lesson to let two-thirds of both houses nullify a pardon is a proposed constitutional amendment, not a statute. (b) borrows the veto override, which applies to bills, not pardons. (c) fails because Garland's rule limits Congress whether or not the president signs the law. (d) misreads Garland, which allowed a pardon before charges, during a case or after conviction, and put all of it beyond Congress's control."
+    concepts: [pardon, separation-of-powers]
+
+  - id: q5
+    kind: free-response
+    text: "Pick one office from the lesson: an FTC commissioner, a Federal Reserve governor, or a member of the National Labor Relations Board. First, put the four questions to the president's power to remove that official: where does it come from, who can undo a removal, how often has it been used, and have presidents of both parties used it? Then argue whether Congress should be able to protect that official from being fired at will, and answer the strongest objection the lesson gives to your view. Say whether your answer rests on what the Court decided in 2026 or on what you think the Constitution should allow."
+    socratic_seed: "Grade on five things. First, the four questions. Does the answer put all four questions to the power, with a dated count and a matched pair? Where it comes from: not the text, but the Decision of 1789 and the cases. Who can undo a removal: the courts, where a protection holds; not for the FTC after Slaughter; for the Fed, so far, only on Cook's interim ruling. How often: removals Congress had limited reached the Court in 1926, 1935 and 1958, and in 2025 alone they reached four boards and commissions and 17 inspectors general. A matched pair: Wilson or Franklin Roosevelt beside Eisenhower or Trump, or the Office of Legal Counsel's 2021 advice to Biden beside Trump's 2025 removals. Second, each position is stated in its own terms: who holds it and what it protects (accountability through one elected person for the unitary executive; protection against arbitrary power for congressional primacy; a government that works, built from arrangements both branches accepted, for pragmatic functionalism), not as a straw man. Third, each side's evidence is real and from the lesson: Madison's chain of dependence and Bamzai and Prakash for the unitary view; Shugerman's reading of 1789, Chabot's First Congress statutes, Brandeis or Nelson for congressional primacy; the Morrison question and Kavanaugh's distinct historical tradition of central bank independence for pragmatic functionalism. Fourth, the objection is met, whichever view the student holds: for the unitary view, Shugerman's count of the 1789 House; for congressional primacy, Kagan's 2001 point, quoted by the Slaughter majority, that insulation tends to enhance Congress's own authority; for pragmatic functionalism, Justice Barrett's question, how history can support both a categorical rule and a carveout. Fifth, the law and the argument are kept apart: Slaughter settled the FTC question on June 29, 2026; Cook was an interim ruling that does not decide whether Governor Cook may be removed for cause; the NLRB removal stands because the Court denied review, not because it ruled on the merits. Probes: if you chose the FTC, does Slaughter end the argument or only the case? If you chose the Fed, how would you answer Justice Barrett? If you chose the NLRB, which perspective explains why its members and the Fed's governors now stand differently? Which single fact in your answer, if it turned out to be wrong, would change your view? If the student treats one side as a party position, ask who pressed the removal power: Wilson, Franklin Roosevelt, Eisenhower, Biden's Office of Legal Counsel and Trump. Never say which position is right."
+    concepts: [removal-power, unitary-executive, separation-of-powers]

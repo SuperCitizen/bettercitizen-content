@@ -1,0 +1,72 @@
+schema: bettercitizen.assessment/v1
+lesson: what-stops-a-president
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: "In a president's impeachment trial, 98 senators are present and vote. Sixty-five vote guilty and 33 vote not guilty. What is the result?"
+    choices:
+      - id: a
+        text: "Convicted: 65 is well over half of the senators present"
+      - id: b
+        text: "Acquitted: two-thirds of 98 is over 65, so 66 were needed"
+      - id: c
+        text: "Convicted: 65 votes is two-thirds of the 98 senators present"
+      - id: d
+        text: "Acquitted: conviction takes 67 votes, however many are present"
+    correct_choice_id: b
+    explanation: "The Constitution says no one is convicted 'without the Concurrence of two thirds of the Members present.' Two-thirds of 98 is about 65.3, so 65 falls short and 66 were needed. A simple majority (a) is enough for the House to impeach, not for the Senate to convict. Choice (c) gets the arithmetic wrong: 65 is just under two-thirds of 98. Choice (d) ignores the word 'present': 67 is the bar only when all 100 senators vote, as at the trials of 1999 and 2021."
+    concepts: [impeachment, checks-and-balances]
+
+  - id: q2
+    kind: multiple-choice
+    text: "Prosecutors charge a former president over an official order he gave a federal agency while in office. They argue the order should count as unofficial because he gave it to help his own reelection campaign. Under Trump v. United States (2024), how must the court treat that argument?"
+    choices:
+      - id: a
+        text: "Accept it if the motive is proved, which leaves no immunity"
+      - id: b
+        text: "Treat every order to a federal agency as a core power, so immunity is absolute"
+      - id: c
+        text: "Set motive aside; as an official act, immunity is at least presumptive"
+      - id: d
+        text: "Weigh the motive as one factor in deciding which tier applies"
+    correct_choice_id: c
+    explanation: "The Court held that in sorting official from unofficial acts, courts may not look into the president's motives, so neither proving the motive (a) nor weighing it as a factor (d) is allowed. An official act outside the core gets at least presumptive immunity: the prosecution goes forward only if the government shows it would not intrude on the executive branch's authority and functions. Absolute immunity (b) is reserved for the top tier, the president's 'conclusive and preclusive' authority, such as the pardon, and not every order to an agency is in it."
+    concepts: [presidential-immunity, separation-of-powers]
+
+  - id: q3
+    kind: multiple-choice
+    text: "A president refuses a trial subpoena for recordings of his meetings with aides, saying in general terms that such talks must stay confidential. The prosecutor shows that three specific recordings are needed as evidence in a pending criminal trial. Which result fits United States v. Nixon (1974)?"
+    choices:
+      - id: a
+        text: "The privilege exists but yields here, so he must produce them"
+      - id: b
+        text: "No such privilege exists, so all his recordings are open to subpoena"
+      - id: c
+        text: "The privilege is absolute for talks with aides, so he may refuse"
+      - id: d
+        text: "He is immune from every subpoena while in office, so the trial waits"
+    correct_choice_id: a
+    explanation: "The Court held both halves at once. Executive privilege is real, 'fundamental to the operation of Government,' so (b) is wrong. But 'The generalized assertion of privilege must yield to the demonstrated, specific need for evidence in a pending criminal trial,' so (c) is wrong: a general claim of confidentiality loses to a shown, specific need. Choice (d) confuses subpoenas with indictment: the Justice Department's position is that a sitting president cannot be indicted, and Trump v. Vance (2020) denied a sitting president absolute immunity from a state criminal subpoena."
+    concepts: [executive-privilege, separation-of-powers]
+
+  - id: q4
+    kind: multiple-choice
+    text: "Two years into a first term, a president gives a prime-time address to rally the public behind his main bill. A midterm election follows a few months later. Based on the record in this lesson, what should you expect?"
+    choices:
+      - id: a
+        text: "Support for the bill rises, and his party gains House seats"
+      - id: b
+        text: "Support for the bill rises, but his party still loses House seats"
+      - id: c
+        text: "Support barely moves, and his party probably gains House seats"
+      - id: d
+        text: "Support barely moves, and his party probably loses House seats"
+    correct_choice_id: d
+    explanation: "George C. Edwards III's study of the polls, in its publisher's words, finds that going to the public 'usually fails', and both parties' cases fit: Pew found support for George W. Bush's Social Security accounts fell to 46 percent after his 2005 campaign, and Gallup found Obama's 2009 health-care address did not materially increase support. That rules out (a) and (b). At the midterm, the president's party gained House seats only three times in 23 elections from 1934 to 2022, with an average loss of 27, so a gain (c) would be the exception, not the expectation."
+    concepts: [midterm-elections, bully-pulpit]
+
+  - id: q5
+    kind: free-response
+    text: "Pick the check on a president you think should count most: impeachment by Congress, the courts, or the voters. First answer the pack's four questions for it, asking 'who can block it?' in place of 'who can undo it?'. Then say whether a president should be immune from prosecution for official acts, and give the best answer that a perspective you do not hold would make, in its own terms."
+    socratic_seed: "Grade on four things, and never say which side is right. First, the four questions put to the chosen check, with a dated count and a matched pair, as the lesson's figure gives them: impeachment (Articles I and II; blocked by more than a third of the senators present; four impeachments of three presidents, no conviction; Clinton acquitted in 1999, Trump in 2020 and 2021); a court ruling (the judicial power of Article III; blocked by a higher court or a president who will not comply; rulings against a sitting president in 1952, 1974, 1997 and 2020; Truman returned the mills in 1952, Nixon complied in 1974); the voters (elections; blocked by the calendar and the two-term limit; six presidents defeated since 1900, and House losses for the president's party in 20 of 23 midterms from 1934 to 2022; Carter lost in 1980, George H. W. Bush in 1992). Does the answer put all four questions to the check, with a dated count and a matched pair? Second, the record used accurately: the House impeaches by a simple majority and the Senate convicts only by two-thirds of those present; Nixon resigned with committee articles pending; the three tiers of Trump v. United States (absolute immunity for 'conclusive and preclusive' powers such as the pardon, at least presumptive immunity for other official acts, none for unofficial acts). Third, a fair statement of another position's best answer, with its holders and its own argument: unitary executive (Hamilton, Roberts: impeachment and 'regular elections' are the checks, and core acts are beyond prosecutors); congressional primacy (Madison as Helvidius, Justices Sotomayor and Ketanji Brown Jackson in their 2024 dissents: the law Congress writes binds the president, and 'America has traditionally relied on the law to keep its Presidents in line'); pragmatic functionalism (Justice Robert Jackson, Neustadt, Goldsmith: weigh a real executive interest against a specific need, as the Court did with the tapes in 1974 and the subpoenas in Mazars). Fourth, an answer to the strongest objection to the reader's own view. Probes to use: If impeachment is the right check, why has it never removed a president, and does Hamilton's warning about 'the comparative strength of parties' help or hurt your case? If the courts are, what does a ruling need from a president to take effect, and how far may a court go to enforce it, a question the undecided J.G.G. case leaves open? If the voters are, what reaches a second-term president? If you favor weighing case by case, how do you answer Scalia's charge that balancing 'is not analysis; it is ad hoc judgment'? If you oppose immunity, how do you answer the majority's line that 'Congress may not criminalize the President's conduct in carrying out the responsibilities of the Executive Branch under the Constitution'? If you favor it, how do you answer Justice Sotomayor's charge that the president is now 'a king above the law'? Would your answer change if the president were of the other party?"
+    concepts: [impeachment, presidential-immunity, checks-and-balances, midterm-elections]
