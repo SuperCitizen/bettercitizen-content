@@ -42,38 +42,39 @@ questions:
   - id: q2
     kind: multiple-choice
     text: >-
-      As of mid-June 2026, what is the precise status of Humphrey's
-      Executor v. United States (1935)?
+      After the Supreme Court's 2025–26 term, what is the status of
+      Humphrey's Executor v. United States (1935)?
     choices:
       - id: a
         text: >-
           Overruled by Trump v. Wilcox in May 2025
       - id: b
         text: >-
-          Not overruled — but narrowed by Seila Law to multimember expert
-          bodies, with Trump v. Slaughter (argued December 2025) pending on
-          whether to overrule it, while interim orders let contested
-          removals stand
+          Overruled by Trump v. Slaughter (June 29, 2026), which held the
+          FTC's for-cause removal protection unconstitutional and left the
+          Federal Reserve and non-Article III courts for another day
       - id: c
         text: >-
           Reaffirmed in full by FCC v. Consumers' Research (2025)
       - id: d
         text: >-
-          Overruled as to every agency except the Federal Trade Commission
+          Still good law for the Federal Reserve, which Trump v. Cook
+          (2026) protected under Humphrey's Executor
     correct_choice_id: b
     explanation: >-
       Precision is the entire point of this question. Wilcox was a stay —
       an interim order, not a merits ruling — though it signaled the
-      likely direction and pointedly carved out the Federal Reserve as "a
+      likely direction and pointedly set apart the Federal Reserve as "a
       uniquely structured, quasi-private entity." Consumers' Research was a
       nondelegation case about the universal-service fund; it said nothing
-      about removal (choice c crosses doctrinal fronts). The merits
-      question — whether the FTC's for-cause protections violate the
-      separation of powers "and, if so, whether Humphrey's Executor should
-      be overruled" — is exactly what Trump v. Slaughter presents, argued
-      December 8, 2025 and undecided as of mid-June 2026. Choice d inverts
-      the case: the FTC is the agency whose protections are ON the block,
-      since Humphrey's itself was an FTC case.
+      about removal (choice c crosses doctrinal fronts). The merits ruling
+      came in Trump v. Slaughter, decided June 29, 2026, by 6 to 3: the
+      FTC's for-cause protection violates the separation of powers, and
+      "If anything more is left of Humphrey's, we overrule it." Choice d
+      misreads Trump v. Cook, decided the same day by 5 to 4: it kept the
+      Fed's Governors protected because of the Fed's descent from the
+      First and Second Banks of the United States, not because of
+      Humphrey's Executor, which Slaughter had just overruled.
     concepts: [precedent, separation-of-powers]
 
   - id: q3
@@ -177,11 +178,13 @@ questions:
       delegation indirectly, by shrinking what ambiguity yields and
       requiring clear text for big claims. Insulation half: Seila Law,
       Collins, the Wilcox stay, and Slaughter dismantle removal
-      protections — and if Humphrey's falls, insulation goes while broad
-      delegation remains, yielding presidential government: vast delegated
-      power, unitary control (with the Federal Reserve carve-out as the
-      doctrinally awkward exception worth probing — is it principle or
-      prudence?). The alternative coherent regime — narrow delegation
+      protections — and with Humphrey's overruled in Slaughter (2026),
+      insulation goes while broad delegation remains, yielding
+      presidential government: vast delegated power, unitary control (with
+      the Federal Reserve, kept independent the same day in Trump v. Cook,
+      as the doctrinally awkward exception worth probing — Justice
+      Barrett's dissent asks how history can support both a categorical
+      rule and a carveout; is it principle or prudence?). The alternative coherent regime — narrow delegation
       forcing Congress to legislate specifics — is what Gorsuch's
       nondelegation revival and the REINS-style reforms of Lesson 3 point
       toward. The sharpest students will notice the two halves are

@@ -41,11 +41,11 @@ Once Congress appropriates, must the President spend? A 1974 law says yes, unles
 
 - Rescission: Congress has 45 days
 
-On August 28, 2025, the administration sent a rescission message so close to September 30 that 4.9 billion dollars in foreign-aid funds would expire before the clock ran. That is a pocket rescission: spending canceled without congressional approval.
+On August 28, 2025, the administration sent a rescission message so close to September 30 that 4.9 billion dollars in foreign-aid funds would expire before the clock ran. That is a pocket rescission: spending canceled without congressional approval. On September 25, 2026, it sent another, for 810 million dollars.
 
 - Pocket rescission: the funds expire first
 
-GAO's position is that pocket rescissions are illegal. The administration's position is that the 1974 law unconstitutionally invades executive authority. As of mid-2026, the fight remains unresolved on the merits.
+GAO's position is that pocket rescissions are illegal, and in 9 of its 14 impoundment decisions since May 2025 it found at least one violation. The administration's position is that the 1974 law unconstitutionally invades executive authority. The Supreme Court's 2025 order was not a ruling on the merits.
 
 - GAO: illegal
 - Administration: the law is unconstitutional

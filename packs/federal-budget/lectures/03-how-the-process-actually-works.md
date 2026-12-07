@@ -185,19 +185,17 @@ The 1974 act was supposed to be the final answer. It requires the president to s
 
 In July 2025, that route worked as designed, for the first time in more than three decades. Congress enacted a rescissions package of 9 billion dollars.
 
-What happened next is the constitutional story of 2025 and 2026.
-
-The administration asserted broad authority to withhold spending it opposed. By September 2025, the Government Accountability Office, the GAO, had found six violations of the Impoundment Control Act, and had opened dozens more inquiries.
+The administration withheld spending it opposed. In 9 of its 14 decisions from May 2025 to October 2026, the Government Accountability Office, the GAO, found violations of the Impoundment Control Act.
 
 Then came the escalation. On August 28, 2025, the administration sent a "pocket rescission." That is a rescission message sent so close to the end of September that the money expires before the 45-day clock runs out. The spending is canceled without Congress's approval. This one targeted 4.9 billion dollars in foreign-aid funds.
-
-Two positions now stand against each other.
 
 The GAO's position is that pocket rescissions are flatly illegal: a unilateral repeal of duly enacted law. On this view, it is the same defect that doomed the line-item veto in 1998, in Clinton v. City of New York.
 
 The administration's position is that the Impoundment Control Act is itself unconstitutional: an invasion of inherent executive authority.
 
-The courts now hold the question. In September 2025, the Supreme Court let the administration keep withholding roughly 4 billion dollars of the disputed funds while the litigation proceeded. The money lapsed on schedule. And as of mid-2026, the broader fight remains unresolved on the merits.
+In September 2025, the Supreme Court let the administration keep withholding roughly 4 billion dollars of the disputed funds while the litigation proceeded. The money lapsed on schedule. As of mid-2026, the fight remained unresolved on the merits.
+
+In September 2026, the administration did it again, with 810 million dollars. The GAO answered: "The President may not force the expiration of budget authority Congress has already enacted and did not rescind."
 
 > Must a president spend what Congress appropriates? The courts have not yet decided.
 

@@ -99,7 +99,7 @@ So on this view the administrative state is not a policy choice to debate. It is
 
 Beside Hamburger's indictment runs a second strand, the unitary executive, associated above all with Steven Calabresi and Christopher Yoo. Article Two vests all executive power in one president. So every officer who exercises it must answer to him, and removal protections are unconstitutional, whether the official is an expert or not.
 
-The evidence it points to is history, text and a line of cases. The history is the seventeenth-century settlement. The text is the first sentence of Article Two. And the cases run from Scalia's lone dissent to Seila Law, to the Wilcox stay, to the pending Slaughter case.
+The evidence it points to is history, text and a line of cases. The history is the seventeenth-century settlement. The text is the first sentence of Article Two. And the cases run from Scalia's lone dissent to Seila Law, to the Wilcox stay, to Slaughter, which overruled Humphrey's Executor in June 2026.
 
 The position ends on a remedy. Congress should legislate the hard choices itself, and what it cannot legislate, it should not empower others to impose. On this view the Court of 2024 to 2026 is not revolutionizing. It is restoring: interpretation to judges, major choices to Congress, and the executive branch to the executive.
 
@@ -213,7 +213,7 @@ And five. Lewis found that programs run by career executives outscored those run
 
 What has this series not settled? Almost everything, and that is the point of stating each case at its strongest.
 
-From mid-June 2026, Trump v. Slaughter was due within weeks to say which theory owns the removal question. But no opinion can settle what lies beneath the doctrine. Every camp agrees that the administrative state must answer to the people. They disagree about which intermediary counts as the people's voice: a profession, the president, or Congress.
+In June 2026, Trump v. Slaughter answered the removal question for the law, on the president's side, and Trump v. Cook set the Federal Reserve apart the same day. But no opinion can settle what lies beneath the doctrine. Every camp agrees that the administrative state must answer to the people. They disagree about which intermediary counts as the people's voice: a profession, the president, or Congress.
 
 The evidence cannot settle it either. A democrat may rationally pay a competence price for responsiveness. An institutionalist may accept a responsiveness deficit, for the FDA's sake.
 

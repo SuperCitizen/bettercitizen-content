@@ -36,12 +36,12 @@ For forty years, under a 1984 case called Chevron, courts had to accept any perm
 
 ## Who controls the people?
 
-On Humphrey's Executor, the independent agencies were built. In 2020, in Seila Law, the Court recast it as a narrow exception for multimember expert agencies. In 2025 President Trump removed commission members without cause, and interim orders have let every contested removal stand.
+On Humphrey's Executor, the independent agencies were built. In 2020, in Seila Law, the Court recast it as a narrow exception for multimember expert agencies. In 2025 President Trump removed commission members without cause.
 
-Humphrey's Executor has not been overruled. But Trump v. Slaughter, which asks whether it should be, was argued in December 2025, and was undecided as of mid-June 2026.
+On June 29, 2026, in Trump v. Slaughter, the Court overruled Humphrey's Executor, six votes to three. The same day, in Trump v. Cook, it kept a Federal Reserve governor in office and left the Fed's protection standing.
 
-- Humphrey's Executor: narrowed, not overruled
-- Trump v. Slaughter: argued, undecided
+- Humphrey's Executor: overruled in 2026
+- The Federal Reserve: set apart
 
 [check q2]
 

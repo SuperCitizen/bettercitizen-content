@@ -17,7 +17,7 @@ Put those two cases side by side, and they draw a deal. After Schechter, the lim
 
 > The 1935 deal: broad delegation, and some agencies the president does not fully command.
 
-That deal governed for ninety years. This lecture speaks from mid-June 2026, and at that moment both halves of the deal are on the operating table at once.
+That deal governed for ninety years. By the summer of 2026, both halves of it had been reopened, and one of them had fallen.
 
 By the end, you should be able to say where each half stands, and to file each famous case where it belongs. We will walk three fronts, and each front is a question.
 
@@ -171,17 +171,23 @@ It also set one institution apart: the Federal Reserve. The Fed, the Court said,
 
 Justice Kagan's dissent called that carve-out a tell: a "bespoke" exception, for the one agency whose independence the markets would punish the Court for ending.
 
-So where does the law stand? Take this part carefully, because it is the part that will change.
+So where does the law stand? Take this part carefully.
 
-> As of mid-June 2026, Humphrey's Executor has not been overruled.
+In September 2025, the Court took up Trump v. Slaughter, the suit of a fired FTC commissioner whom a district court had ordered reinstated. It directed briefing on whether the FTC's removal protections violate the separation of powers. And, if so, whether Humphrey's Executor should be overruled.
 
-But in September 2025, the Court took up Trump v. Slaughter, the suit of a fired FTC commissioner whom a district court had ordered reinstated. It directed briefing on whether the FTC's removal protections violate the separation of powers. And, if so, whether Humphrey's Executor should be overruled.
+The case was argued in December 2025, and decided on June 29, 2026, by six votes to three. Chief Justice Roberts wrote for the Court. When an agency carries out a congressional mandate against private parties, he wrote, "it exercises executive power—no ifs, ands, or quasis about it."
 
-The case was argued in December 2025. Most observers took the majority to be ready to overrule the precedent, or to narrow it drastically. As of mid-June 2026, the decision had not come down.
+> "If anything more is left of Humphrey's, we overrule it."
 
-Meanwhile, interim orders have settled the practical question in the president's favor. Every contested removal has been allowed to stand. So for fifteen months, the independent agencies have operated, functionally, as if Humphrey's Executor were already gone.
+Justice Sotomayor dissented, joined by Justices Kagan and Jackson. The majority, she wrote, "decides that it knows better" than the founding generation and the Congresses since.
 
-Not overruled on paper. [beat] And not operating in practice.
+[pause]
+
+The opinion left the Federal Reserve for another day. That day came the same morning, in Trump v. Cook. In August 2025, the president had tried to fire Fed Governor Lisa Cook for cause. By five votes to four, the Court kept her in office while her suit goes on: she was owed notice and a chance to respond, and had neither. And it upheld the governors' protection, resting it on the Fed's descent from the First and Second Banks.
+
+Justice Barrett, dissenting, named the puzzle: "How can history support both a categorical rule and a carveout?"
+
+Overruled, then. [beat] With one exception, written down the same day.
 
 ## Filing the cases
 
@@ -193,13 +199,13 @@ Can Congress give the power away? Who says what the statutes mean? And who contr
 
 > Three fronts: what Congress may give away, who interprets, who controls personnel.
 
-Now file the cases. Schechter, Gundy and Consumers' Research are delegation cases. Chevron and Loper Bright are deference cases. West Virginia v. EPA sits between those two fronts, as a rule about how clearly Congress must speak. And Myers, Humphrey's Executor, Seila Law, Wilcox and Slaughter are removal cases.
+Now file the cases. Schechter, Gundy and Consumers' Research are delegation cases. Chevron and Loper Bright are deference cases. West Virginia v. EPA sits between those two fronts, as a rule about how clearly Congress must speak. And Myers, Humphrey's Executor, Seila Law, Wilcox, Slaughter and Cook are removal cases.
 
 ## What to keep
 
 Let's gather it up. Five things to keep.
 
-One. The 1935 deal: broad delegation, and some agencies the president does not fully command. One morning built both halves, and by mid-2026 both were under challenge.
+One. The 1935 deal: broad delegation, and some agencies the president does not fully command. One morning built both halves, and by the summer of 2026 one of them had fallen.
 
 [beat]
 
@@ -215,13 +221,13 @@ Four. Extraordinary claims of agency power need clear congressional authorizatio
 
 [beat]
 
-And five. As of mid-June 2026, Humphrey's Executor has not been overruled. But every contested removal has been allowed to stand.
+And five. On June 29, 2026, Trump v. Slaughter overruled Humphrey's Executor. The same day, Trump v. Cook set the Federal Reserve apart.
 
 [pause]
 
 Here is what this lecture has not settled. Three things, in rising order of consequence.
 
-First, the doctrine is in motion. From mid-June 2026, Trump v. Slaughter was expected within weeks. When you look for it, go to the opinion itself, and not to any summary written before it. Does the Court overrule Humphrey's Executor, or only narrow it to its facts? And what does it say about the Federal Reserve? That footnote will be the next decade's litigation.
+First, the edges of the doctrine. Slaughter overruled Humphrey's Executor, and Cook kept the Fed independent. But neither says which other bodies, if any, share the Fed's footing. Justice Barrett asked it directly: is the Fed unique, "or might history sanction other exceptions too?" Read the two opinions themselves, and not a summary of them. Those edges will be the next decade's litigation.
 
 Second, a question of evidence. When judges decide what statutes mean, is the regulation that results better, or merely different? Political scientists are only beginning to measure.
 

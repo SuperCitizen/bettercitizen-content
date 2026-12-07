@@ -82,14 +82,15 @@ questions:
   - id: q3
     kind: multiple-choice
     text: >-
-      Suppose Trump v. Slaughter overrules Humphrey's Executor outright,
-      making every commissioner of every agency removable at will. Which
-      camp's program is FULLY achieved by that outcome?
+      In June 2026, Trump v. Slaughter overruled Humphrey's Executor, so
+      commissioners who exercise executive power are removable at will
+      (the Federal Reserve set apart in Trump v. Cook). Which camp's
+      program does that outcome FULLY achieve?
     choices:
       - id: a
         text: >-
           The constitutionalist critique in its entirety — the
-          administrative state would now be constitutional
+          administrative state is now constitutional
       - id: b
         text: >-
           No camp's: the unitary-executive strand wins its point, but the
@@ -175,12 +176,13 @@ questions:
     socratic_seed: >-
       There is no right architecture; grade the trade-offs and the legal
       realism. Insulation: after Seila Law, Collins, Wilcox, and
-      (depending on the outcome) Slaughter, for-cause protection — above
-      all for a single director — may simply be unavailable, so a student
-      choosing independence should hedge with structures courts have
-      tolerated (multimember, staggered terms, budget autonomy) and
-      acknowledge the Federal Reserve carve-out cuts against everyone
-      else. Expertise: the Lewis data argue for career depth in a domain
+      Slaughter (2026), for-cause protection for officers who exercise
+      executive power is unavailable, so a student choosing independence
+      must lean on structures that do not depend on removal protection
+      (multimember, staggered terms, budget autonomy) and acknowledge that
+      Trump v. Cook rested the Federal Reserve's exception on the Fed's
+      descent from the First and Second Banks of the United States, a
+      history a new agency cannot claim. Expertise: the Lewis data argue for career depth in a domain
       this technical; the responsiveness counter is that frontier-AI
       judgment calls are precisely the "major questions" voters should
       reach through elections — and the major questions doctrine itself
