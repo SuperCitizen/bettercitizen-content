@@ -167,7 +167,7 @@ So state the result precisely. The Court ruled against the order, six to three, 
 
 [pause]
 
-Two more cases to watch.
+That case is decided. Two more are still to watch.
 
 One is DACA, the program of deferred action for childhood arrivals. In January 2025, the Fifth Circuit ruled that the DACA regulation is unlawful. But it narrowed the relief to Texas, and it left renewals running nationwide. A final round at the Supreme Court is widely expected.
 
@@ -175,7 +175,7 @@ Roughly 600,000 people held DACA as of 2023. They have now spent fourteen years 
 
 It is the clearest single illustration of what policy by executive action costs the people living under it.
 
-The other is the asylum backlog. It peaked at roughly 3.75 million cases in December 2024, and stood around 3.3 million in spring 2026.
+The other is the asylum backlog. It peaked at roughly 3.75 million cases in December 2024, and stood around 3.3 million in spring 2026. By the end of October 2026, it had fallen just below 3 million.
 
 It did not fall because cases were decided faster. It fell because new border cases collapsed, and because the government moved to dismiss or close large numbers of pending ones.
 

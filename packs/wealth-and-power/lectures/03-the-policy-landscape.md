@@ -101,7 +101,7 @@ The estate tax falls on the slice of an estate above the exclusion, on the way o
 
 [pause]
 
-Taxing the rich is one lever. Limiting concentration is another. Three structural tools advanced in these years, and then partly retreated.
+Taxing the rich is one lever. Limiting concentration is another. Three structural tools advanced in these years. Then the executive branch narrowed two of them, and chose to keep the third.
 
 First, a global minimum tax, known as Pillar Two. It sets a minimum effective rate of 15 percent on large multinational groups. If one country undertaxes a group's profits, another country can top the rate up, which drains the incentive to shift profit to tax havens.
 
@@ -111,15 +111,17 @@ Second, ownership transparency. The Corporate Transparency Act, enacted in 2021,
 
 Then, in March 2025, the agency that keeps the registry issued a rule exempting all U.S.-formed entities and U.S. persons. Reporting narrowed to foreign-formed companies.
 
-Third, antitrust: the body of law restraining monopoly and concentrated market power. Under Chair Lina Khan, the Federal Trade Commission and the Justice Department issued new Merger Guidelines in December 2023. They revived an approach skeptical of mergers that entrench dominant firms. That was a sharp turn from the consumer-welfare framework that had governed since the 1980s. How long it lasts depends on who leads the agencies.
+Third, antitrust: the body of law restraining monopoly and concentrated market power. Under Chair Lina Khan, the Federal Trade Commission and the Justice Department issued new Merger Guidelines in December 2023. They revived an approach skeptical of mergers that entrench dominant firms. That was a sharp turn from the consumer-welfare framework that had governed since the 1980s.
 
-Now a question about all three. Pillar Two, the transparency registry, the Merger Guidelines. Each advanced, and then partly retreated. What do those retreats have in common about where the rollback happened? Think it through.
+Unlike the first two tools, the guidelines were not narrowed. In February 2025 the new chairman of the commission announced that they remain in effect, and the Justice Department said it would keep using them. But they are agency guidance, not statute. How long they last depends on who leads the agencies.
+
+Now a question about all three. Pillar Two, the transparency registry, the Merger Guidelines. Each advanced. Two were then narrowed, and one was kept. What do those three outcomes have in common about where each was decided? Think it through.
 
 [long pause]
 
-None was reversed by Congress. None was struck down on the merits by a court.
+None was decided by Congress. None was decided by a court ruling on the merits.
 
-The carve-out from Pillar Two came from a negotiation by the executive branch. The registry's exemption came from an agency rule. And the future of the Merger Guidelines turns on who chairs the agencies.
+The carve-out from Pillar Two came from a negotiation by the executive branch. The registry's exemption came from an agency rule. And the Merger Guidelines were kept by the agencies' new leaders, so their future turns on who chairs the agencies.
 
 Concentration-limiting policy is unusually reversible, because so much lives in agency discretion.
 
@@ -207,7 +209,7 @@ Two. Moore neither blessed a wealth tax nor killed one. The Court upheld a diffe
 
 [beat]
 
-Three. An estate tax is levied once, at death, and its exclusion is now permanent at 15 million dollars per person. Three structural tools, the global minimum tax, the ownership registry and the merger guidelines, advanced and then partly retreated. Concentration-limiting policy is unusually reversible, because so much lives in agency discretion.
+Three. An estate tax is levied once, at death, and its exclusion is now permanent at 15 million dollars per person. Three structural tools advanced: the global minimum tax, the ownership registry and the merger guidelines. Two were then narrowed by the executive branch, and the third stands at its discretion. Concentration-limiting policy is unusually reversible, because so much lives in agency discretion.
 
 [beat]
 

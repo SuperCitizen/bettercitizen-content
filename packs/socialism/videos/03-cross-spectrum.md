@@ -27,7 +27,7 @@ Almost none of this transfers the means of production. The buses and childcare a
 
 ## Two readings
 
-As of mid-2026 the record is mixed: one delivery, one stall, and two pendings. One reading calls that vindication: material wins, delivered democratically. The other calls it dilution: social democracy with a bolder label.
+After one year the record is mixed: two deliveries, one stall, and one pending. Free care for two-year-olds has begun, and the rent board froze rents for a year. The buses stalled in Albany, and no grocery store has opened. One reading calls that vindication: material wins, delivered democratically. The other calls it dilution: social democracy with a bolder label.
 
 - Vindication: wins, delivered democratically
 - Dilution: social democracy, bolder label

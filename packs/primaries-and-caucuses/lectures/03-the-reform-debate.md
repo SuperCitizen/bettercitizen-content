@@ -9,9 +9,9 @@ The margin is 743 votes. [beat] Out of more than 320,000 cast.
 
 [pause]
 
-Now put that margin in its sequence. Alaska adopted the system in 2020, by a margin under 4,000 votes. The system survived repeal in 2024, by a margin under 800. And within a year, opponents had gathered enough signatures to put repeal on the ballot again: a third ballot fight, set for November 2026.
+Now put that margin in its sequence. Alaska adopted the system in 2020, by a margin under 4,000 votes. The system survived repeal in 2024, by a margin under 800. And within a year, opponents had gathered enough signatures to put repeal on the ballot again: a third ballot fight, in November 2026. The system survived that one by a wider margin, 53.8 percent to 46.2.
 
-That is what the American debate over primary reform looks like, up close. It is not a tide moving in one direction. It is trench warfare, fought state by state, initiative by initiative, in margins a strong wind could flip.
+That is what the American debate over primary reform looks like, up close. It is not a tide moving in one direction. It is trench warfare, fought state by state, initiative by initiative, often in margins a strong wind could flip.
 
 [pause]
 
@@ -57,13 +57,13 @@ The hard case is presidential nominations, which run through party processes and
 
 ## The scoreboard
 
-Now the record, corrected to mid-2026. It rewards close attention, because almost every line cuts against some camp's preferred narrative. I will give you three honest readings of it, with the entries behind each one.
+Now the record, corrected to mid-2026, with one later result added: Alaska's vote that November. It rewards close attention, because almost every line cuts against some camp's preferred narrative. I will give you three honest readings of it, with the entries behind each one.
 
 Reading one.
 
 > The all-candidate model is resilient where it exists, and stalled where it doesn't.
 
-Resilient, because Alaska's system has twice survived razor-thin statewide votes: adoption in 2020, and the attempted repeal in 2024. And the top-two systems of California and Washington are politically settled.
+Resilient, because Alaska's system has survived three statewide votes. Two were razor-thin: adoption in 2020, and the attempted repeal in 2024. The third, a second repeal attempt in 2026, failed by more than seven points. And the top-two systems of California and Washington are politically settled.
 
 Stalled, because no new state has joined them since 2020. Nevada tried. Its voters passed a top-five primary with a ranked-choice general in 2022, with 53 percent. But the measure required a second vote, and in 2024 it failed. That failure killed the movement's flagship expansion.
 
@@ -83,7 +83,7 @@ Reading three. The direction is not uniform, even within a party coalition.
 
 Deep-blue Washington, D.C., adopted ranked-choice voting in 2024, by initiative, with about 73 percent of the vote. It did so over the objection of its own Democratic Party organization. The same initiative called for semi-open primaries, but the Council funded only the ranked-choice half.
 
-Louisiana went the other way. Under a Republican governor, it moved away from its open, all-comers system, toward closed party primaries for certain offices. That is the rare recent reform in the closing direction.
+Louisiana went the other way. Under a Republican governor, it moved away from its open, all-comers system, toward party primaries for certain offices. The state calls them closed. They shut out members of other parties, though unaffiliated voters may take part. That is the rare recent reform in the closing direction.
 
 Now test the scoreboard. A columnist writes: "Since 2020, America has been steadily moving toward ranked-choice voting."
 
@@ -91,7 +91,7 @@ From what you have just heard, what are the two strongest points for that claim?
 
 [pause 5s]
 
-For the claim. D.C. adopted with 73 percent. And Alaska's system survived both its adoption vote and the repeal attempt, which failed by 743 votes.
+For the claim. D.C. adopted with 73 percent. And Alaska's system survived its adoption vote and two repeal attempts, the first of which failed by 743 votes.
 
 [beat]
 
@@ -157,7 +157,7 @@ Step back from all of it, and you can hear that this is not one argument.
 
 > The reform debate is three arguments, running on different clocks.
 
-The fight over counting rules is the fast one: ranked-choice, approval voting, top-two and top-four. It moves state by state, and it is now sharply coded by party. As of mid-2026, the forecast was more bans, more initiative fights, and a decisive rubber match in Alaska that November.
+The fight over counting rules is the fast one: ranked-choice, approval voting, top-two and top-four. It moves state by state, and it is now sharply coded by party. As of mid-2026, the forecast was more bans, more initiative fights, and a third vote in Alaska that November, which the system went on to survive.
 
 [beat]
 
@@ -197,7 +197,7 @@ One. Every proposal moves through one of three doors: state law, party rules, fe
 
 [beat]
 
-Two. The all-candidate model is resilient where it exists, and stalled where it doesn't. Alaska kept its system by 743 votes. Nevada's expansion failed. Nineteen states have banned ranked-choice voting. The accurate claim is polarization of the reform itself.
+Two. The all-candidate model is resilient where it exists, and stalled where it doesn't. Alaska kept its system by 743 votes in 2024, and by a wider margin in 2026. Nevada's expansion failed. Nineteen states have banned ranked-choice voting. The accurate claim is polarization of the reform itself.
 
 [beat]
 

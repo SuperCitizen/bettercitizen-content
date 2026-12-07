@@ -75,7 +75,7 @@ Five. Implement like a public-works project. Education budgets. Equipment certif
 
 [beat]
 
-And six. Defend it, twice if necessary. Maine beat a legislative repeal with its people's veto. Alaska beat repeal in 2024, and it faces another repeal initiative in November 2026. Budget for the defense before you celebrate the win. No defense organization, no reform.
+And six. Defend it, twice if necessary. Maine beat a legislative repeal with its people's veto. Alaska beat repeal in 2024, by 743 votes. It beat a second repeal initiative in November 2026, by 53.8 percent to 46.2. Budget for the defense before you celebrate the win. No defense organization, no reform.
 
 [pause]
 

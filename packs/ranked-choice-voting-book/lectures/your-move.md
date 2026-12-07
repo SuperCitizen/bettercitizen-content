@@ -161,9 +161,11 @@ And if you run where it hasn't won, run the way the reform teaches anyway. Ask t
 
 [pause]
 
-And 2026 hands you specific assignments, wherever you are.
+When I wrote this chapter, in mid-2026, the year was handing out specific assignments.
 
-Alaska votes on this system, for the third time, on November 3, 2026. If you know Alaskans, they will decide this with a margin made of conversations.
+Alaska was voting on this system, for the third time, on November 3, 2026. I said the margin would be made of conversations. Alaskans answered. Repeal failed, by 53.8 percent to 46.2.
+
+The other assignments stand, wherever you are.
 
 Washington, D.C. is running its first ranked elections. A smooth rollout there is the next national proof point.
 
@@ -197,7 +199,7 @@ Four. The dare. Consider running. And wherever you run, ask to be people's secon
 
 [pause]
 
-Here is what this chapter cannot settle, and what this book cannot settle. Whether any of it happens. Alaska's repeal vote is still ahead as I write. The bans stand. Statewide voters said no five times in 2024. A book can make the argument. It cannot do the work.
+Here is what this chapter cannot settle, and what this book cannot settle. Whether any of it happens. Alaska kept its system in November 2026. But the bans stand, and statewide voters said no five times in 2024. A book can make the argument. It cannot do the work.
 
 [pause]
 

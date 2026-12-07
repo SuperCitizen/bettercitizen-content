@@ -39,7 +39,7 @@ In Moore, the Court upheld a 2017 tax, seven to two, on deliberately narrow grou
 
 ## Three readings of one map
 
-Other tools for limiting concentration each advanced, then partly retreated: a global minimum tax, an ownership registry, new merger guidelines.
+Three other tools for limiting concentration advanced: a global minimum tax, an ownership registry, new merger guidelines. The executive branch then narrowed the first two and kept the third.
 
 Oligarchy realists read the map as confirmation: a policy apparatus that bends every such instrument toward the rich.
 

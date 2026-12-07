@@ -58,6 +58,6 @@ Centrists point to a test still running: with the border controlled, their theor
 
 ## In the courts
 
-On June 30, 2026, the Supreme Court ruled against the birthright citizenship order, six to three. The lesson keeps a scorecard of which executive actions survived in court, follows three cases to watch, and marks what states can and cannot do.
+On June 30, 2026, the Supreme Court ruled against the birthright citizenship order, six to three. The lesson keeps a scorecard of which executive actions survived in court, follows two cases still to watch, and marks what states can and cannot do.
 
 - Birthright citizenship order: rejected, 6–3

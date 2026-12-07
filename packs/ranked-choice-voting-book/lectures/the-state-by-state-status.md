@@ -97,7 +97,7 @@ There are two honest ways to read this whole map. One says a reform that reaches
 
 ## The 2026 ballot
 
-Keep both readings in mind, because 2026 moves the map again, in two places. One is a debut. The other is a rubber match.
+Keep both readings in mind, because 2026 moves the map again, in two places. One is a debut. The other is a rematch.
 
 The debut is Washington, D.C. Its measure, Initiative 83, passed in November 2024. Along the way it survived two lawsuits from the D.C. Democratic Party.
 
@@ -121,11 +121,13 @@ That is the last chapter's lesson again. A yes vote is the middle of the campaig
 
 [pause]
 
-Now Alaska, the rubber match. On December 31, 2025, the lieutenant governor certified a new repeal initiative, for the ballot of November 3, 2026. It carried nearly 43,000 verified signatures, comfortably more than the law requires.
+Now Alaska, the rematch. On December 31, 2025, the lieutenant governor certified a new repeal initiative, for the ballot of November 3, 2026. It carried nearly 43,000 verified signatures, comfortably more than the law requires.
 
-Alaskans have voted on this system twice. In 2020 they adopted it, with 50.55 percent. In 2024 they declined to repeal it, by 743 votes, confirmed by a recount.
+Alaskans had voted on this system twice. In 2020 they adopted it, with 50.55 percent. In 2024 they declined to repeal it, by 743 votes, confirmed by a recount.
 
-Now they vote a third time, with six years of lived experience. I will not predict it. I will only note what repeal would restore: partisan primaries, and general elections won by plurality. And that would happen in a state where more voters register nonpartisan than with both major parties combined.
+When I wrote this chapter, in mid-2026, they were set to vote a third time, with six years of lived experience. I would not predict it. I noted only what repeal would restore: partisan primaries, and general elections won by plurality. And that would happen in a state where more voters register nonpartisan than with both major parties combined.
+
+The result is in. On November 3, 2026, Alaskans rejected repeal, by 53.8 percent to 46.2. The margin was 21,014 votes.
 
 [pause]
 
@@ -137,7 +139,9 @@ Utah. Its pilot for cities is gone. It expired on January 1, 2026, and its citie
 
 And the states that voted no in 2024. Nevada, Oregon, Colorado, Idaho and Arizona remain "no" states.
 
-> As of mid-2026, statewide expansion runs through one place: defending Alaska.
+> As of mid-2026, statewide expansion ran through one place: defending Alaska.
+
+That defense held.
 
 ## Ten years on the map
 
@@ -153,11 +157,11 @@ One question before we gather up. Earlier, I took the number 49 apart. How many 
 
 [long pause]
 
-Two. Maine and Alaska. And one of the two is voting on repeal.
+Two. Maine and Alaska. And one of the two has just voted on repeal, and kept its system.
 
 ## What to keep
 
-Let's gather it up. Five things to keep, all of them as of mid-2026.
+Let's gather it up. Five things to keep. The first four are as of mid-2026.
 
 One. Forty-nine jurisdictions, not forty-nine states. They reach nearly 14 million voters. Most are cities and counties, and only two states use ranked ballots statewide.
 
@@ -175,7 +179,7 @@ Four. D.C. is the year's debut, and it is half a loaf. A supermajority passed th
 
 [beat]
 
-And five. Alaska votes a third time, on November 3, 2026. Statewide expansion runs through one place: defending Alaska.
+And five. Alaska voted a third time, on November 3, 2026, and rejected repeal again. Statewide expansion ran through one place, defending Alaska, and that defense held.
 
 [pause]
 

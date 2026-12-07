@@ -109,7 +109,7 @@ And I'll tell you the other half, because you should hear it from me first. The 
 
 Nineteen states have passed laws banning ranked choice voting, most recently Ohio, in March 2026. They acted before most of their cities could try it.
 
-Alaska's opponents lost a repeal vote in 2024, by 743 votes. They then qualified another repeal, for the ballot of November 2026.
+Alaska's opponents lost a repeal vote in 2024, by 743 votes. They then qualified another repeal, for the ballot of November 2026. And on November 3, 2026, they lost again, by 53.8 percent to 46.2.
 
 And in April 2026, Maine's highest court advised that the state constitution still blocks ranked ballots from general elections for governor.
 

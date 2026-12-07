@@ -127,7 +127,7 @@ Nobody surrenders a duopoly gracefully.
 
 In 2024, opponents put repeal on the ballot. It failed by 743 votes, out of more than 321,000 cast, confirmed by a recount. That is the closest ballot-measure result in Alaska history.
 
-Twice now, Alaskans have voted for this system, both times narrowly. That is not a mandate anyone can coast on. It is, however, two consecutive verdicts from the only jury that counts. And the second came after the system had actually been used, with full knowledge of everything the critics had said.
+That made twice that Alaskans had voted for this system, both times narrowly. That is not a mandate anyone can coast on. It was, however, two consecutive verdicts from the only jury that counts. And the second came after the system had actually been used, with full knowledge of everything the critics had said.
 
 On that same 2024 ballot, the system's opponents won under it. Nick Begich, eliminated first in the 2022 special election, came back and beat Peltola for the House seat. He won the final ranked-choice round with 51.3 percent.
 
@@ -135,9 +135,15 @@ Whatever this system is, it is not a machine for electing Democrats.
 
 [pause]
 
-And the fight is happening as I write. On December 31, 2025, the lieutenant governor certified a third ranked-choice ballot measure. Repeal goes back before voters in November 2026. Governor Dunleavy signed the petition. So did Congressman Begich, who holds his seat because ranked ballots gathered him a final-round majority. A coalition called Protect Alaska's Elections, backed by unions and Alaska Native organizations, is organizing the defense.
+Then came round three. On December 31, 2025, the lieutenant governor certified a third ranked-choice ballot measure. Repeal went back before voters in November 2026. Governor Dunleavy signed the petition. So did Congressman Begich, who won his seat because ranked ballots gathered him a final-round majority. A coalition called Protect Alaska's Elections, backed by unions and Alaska Native organizations, organized the defense.
 
-I won't predict the outcome. After margins like those, anyone who predicts Alaska ballot measures is guessing.
+When I first wrote this chapter, in mid-2026, I declined to predict the outcome. After margins like those, anyone who predicted Alaska ballot measures was guessing.
+
+Here is the third answer. On November 3, 2026, Alaskans rejected repeal, by 53.8 percent to 46.2. The margin was 21,014 votes, where the last one was 743.
+
+Read it as carefully as the narrow ones. It came from a smaller, midterm electorate. And it does not prove the fight is over, because opponents have come back after every loss so far.
+
+> Alaskans voted to keep it by the widest margin of the three.
 
 One question before we gather up. Near the start, I said Measure 2 bundled two reforms that cannot be separated. Can you still name them, and say what each one does for the other?
 
@@ -165,11 +171,11 @@ Four. Murkowski survived a censure because the whole electorate got to decide. A
 
 [beat]
 
-And five. Repeal failed in 2024 by 743 votes. It is on the ballot again in November 2026.
+And five. Repeal failed in 2024 by 743 votes. It failed again in November 2026, by 21,014.
 
 [pause]
 
-Here is what Alaska settles. It settles feasibility. "It can't work here" is no longer an argument anyone can make with a straight face. "It won't be allowed to keep working" remains a real threat.
+Here is what Alaska settles. It settles feasibility. "It can't work here" is no longer an argument anyone can make with a straight face. "It won't be allowed to keep working" is a threat Alaskans have now turned back twice. I won't pretend it has gone away for good.
 
 And here is what it doesn't settle. Whether one state's experience generalizes. Whether the center squeeze will recur often enough to matter. Whether the civility is durable, or a honeymoon. I'll take those up with data, not anecdotes, in the research chapter.
 
@@ -179,8 +185,8 @@ First, credit where it's owed. Alaska was the first state to run its entire gene
 
 For now, go back to that ballot with forty-eight names on it, and Santa Claus in sixth place.
 
-The opponents have asked Alaskans the same question again and again. The answer, so far, has been stubborn, narrow, and twice repeated: keep it.
+The opponents have asked Alaskans the same question again and again. Three times in six years, the answer has been the same.
 
 [beat]
 
-If you live in Alaska, the third answer is yours to give.
+Keep it.

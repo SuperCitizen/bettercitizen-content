@@ -93,13 +93,15 @@ No cap. No per-country limit. No queue beyond processing time.
 
 That is the machine as it stands. Now, how it was built.
 
-Five laws carry most of the story, so hold on to five years.
+Six laws carry most of the story, so hold on to six years.
 
-1924. 1965. 1986. 1990. And 1996.
+1924. 1952. 1965. 1986. 1990. And 1996.
 
 Start in 1924. The Johnson-Reed Act built the first comprehensive system: quotas by national origin, keyed to the census of 1890.
 
 The quotas were deliberately engineered to freeze the country's ethnic composition, and to nearly zero out southern and eastern Europeans and Asians.
+
+In 1952, the McCarran-Walter Act consolidated the law into the Immigration and Nationality Act. That act is still the statutory skeleton today. But it kept the quotas.
 
 Then 1965, and the bill Johnson signed at the Statue of Liberty. Hart-Celler abolished the quotas. In their place it put two principles for choosing immigrants: family reunification, and skills.
 

@@ -165,6 +165,8 @@ So here is the path as I see it from mid-2026, stripped of prophecy. Five tasks.
 
 One. Defend the beachheads. Alaska votes on repeal again, in November 2026, and holding it matters more than any new acquisition.
 
+It held. On November 3, Alaskans rejected repeal, by 53.8 percent to 46.2.
+
 [beat]
 
 Two. Implement well where we've won. D.C.'s rollout, in 2026, is the next national demonstration.

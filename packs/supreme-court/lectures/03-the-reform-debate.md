@@ -35,7 +35,7 @@ And last, the three postures.
 
 Reform of the Court had lived on law-review pages for decades. Four collisions moved it to the front page.
 
-First, the appointments wars. In 2016 the Senate majority declined, for nearly a year, to act on the nomination of Merrick Garland. In 2020 Amy Coney Barrett was confirmed eight days before the presidential election. Whatever one thinks of either episode, together they taught both parties the same thing: the rules of the confirmation game are whatever the Senate majority says they are.
+First, the appointments wars. In 2016 the Senate majority declined to act on the nomination of Merrick Garland, and after 293 days it lapsed. In 2020 Amy Coney Barrett was confirmed eight days before the presidential election. Whatever one thinks of either episode, together they taught both parties the same thing: the rules of the confirmation game are whatever the Senate majority says they are.
 
 [pause]
 

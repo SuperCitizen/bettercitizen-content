@@ -30,7 +30,7 @@ questions:
       - id: d
         text: "North Dakota's 2025 law expanded Fargo's approval voting statewide."
     correct_choice_id: b
-    explanation: "The record cuts against every tidy narrative: Alaska's system survived 2024 by 743 votes out of more than 320,000 (and, as of mid-2026, faced a third statewide vote that November); Nevada's flagship expansion passed in 2022 but failed its constitutionally required second vote in 2024; nineteen states — Ohio the nineteenth, in March 2026 — have banned RCV; and North Dakota's HB 1297 (2025) erased Fargo's approval voting rather than expanding it. The fight is intensifying in both directions at once."
+    explanation: "The record cuts against every tidy narrative: Alaska's system survived 2024 by 743 votes out of more than 320,000 (and survived a third statewide vote in November 2026, 53.8 percent to 46.2); Nevada's flagship expansion passed in 2022 but failed its constitutionally required second vote in 2024; nineteen states — Ohio the nineteenth, in March 2026 — have banned RCV; and North Dakota's HB 1297 (2025) erased Fargo's approval voting rather than expanding it. The fight is intensifying in both directions at once."
     concepts: [ranked-choice-voting, primaries]
 
   - id: q3
@@ -44,7 +44,7 @@ questions:
       - id: c
         text: "Alaska's top-four all-candidate primary."
       - id: d
-        text: "Louisiana's move from its all-comers 'jungle' ballot to closed party primaries for Congress and certain state offices."
+        text: "Louisiana's move from its all-comers 'jungle' ballot to party primaries for Congress and certain state offices."
     correct_choice_id: d
     explanation: "Louisiana is the rare recent reform in the closing direction: offices that all voters once decided together on a single ballot moved to party primaries from 2026 (open to party members and unaffiliated voters, but not to members of other parties). D.C. (a) and Maine (b) opened participation — D.C. adopting RCV plus semi-open primaries (though its Council funded only the RCV half), Maine admitting unenrolled voters from 2024. Alaska (c) is the fully open all-candidate model. Reform is not moving uniformly in either direction, even within one party's territory."
     concepts: [primaries]
@@ -68,5 +68,5 @@ questions:
   - id: q5
     kind: free-response
     text: "This lesson describes the reform debate as three fights running on different clocks. Name the three, and for each, identify where its next decisive event is likely to come as of mid-2026 — and which lever (state law, party rules, or federal law) controls it."
-    socratic_seed: "The counting-rule fight (RCV, approval, top-N) is fast-moving and now partisan-coded; lever: state law and initiatives; decisive events as of mid-2026: Alaska's second repeal vote, set for November 2026 (the system's third statewide vote), D.C.'s first ranked primary in June 2026, and a continuing wave of legislative bans (nineteen states through Ohio, March 2026). The calendar fight is slow and intra-party; lever: national party rules enforced through delegate seating; next event: the DNC's 2028 calendar decision, with South Carolina's first slot genuinely unsettled. The structural fight over who votes in the decisive round is slowest, running through constitutional doctrine (Jones to Grange) and each party's self-interest; lever: state law within the Grange lane; it just moved in both directions at once — D.C. voting to open (semi-open half still unfunded), Louisiana closing. Strong answers note the federal lever exists on paper (Voter Choice Act, Fair Representation Act) but has no path to passage."
+    socratic_seed: "The counting-rule fight (RCV, approval, top-N) is fast-moving and now partisan-coded; lever: state law and initiatives; decisive events of 2026: Alaska's second repeal vote in November (the system's third statewide vote, which it survived 53.8 percent to 46.2), D.C.'s first ranked primary in June, and a continuing wave of legislative bans (nineteen states through Ohio, March 2026). The calendar fight is slow and intra-party; lever: national party rules enforced through delegate seating; next event: the DNC's 2028 calendar decision, with South Carolina's first slot genuinely unsettled. The structural fight over who votes in the decisive round is slowest, running through constitutional doctrine (Jones to Grange) and each party's self-interest; lever: state law within the Grange lane; it just moved in both directions at once — D.C. voting to open (semi-open half still unfunded), Louisiana closing. Strong answers note the federal lever exists on paper (Voter Choice Act, Fair Representation Act) but has no path to passage."
     concepts: [primaries, ranked-choice-voting]

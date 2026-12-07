@@ -47,9 +47,9 @@ In 2024, opponents put repeal on the ballot. It failed by 743 votes, confirmed b
 
 - 2024 repeal failed by 743 votes
 
-On December 31, 2025, a third measure was certified. Repeal goes back before voters in November 2026, and I will not predict the outcome.
+On December 31, 2025, a third measure was certified, and repeal went back before voters. On November 3, 2026, they rejected it again, 53.8 percent to 46.2, a margin of 21,014 votes.
 
-- Repeal on the ballot again, November 2026
+- 2026 repeal failed by 21,014 votes
 
 [check q4]
 

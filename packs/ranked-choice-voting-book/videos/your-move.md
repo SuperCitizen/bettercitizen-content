@@ -35,9 +35,9 @@ Then concede what must be conceded. The center squeeze is real. The money eviden
 
 ## What is still being decided
 
-None of this is finished. Alaska votes on its system for a third time on November 3, 2026. Washington, D.C., is running its first ranked elections. Nineteen statehouses hold bans.
+None of this is finished. On November 3, 2026, Alaska voted on its system for a third time and rejected repeal, 53.8 percent to 46.2. Washington, D.C., is running its first ranked elections. Nineteen statehouses hold bans.
 
-- Alaska: third vote on the system
+- Alaska: repeal rejected, November 2026
 
 The chapter ends on a dare I meant: consider running. School board, library board, city council.
 

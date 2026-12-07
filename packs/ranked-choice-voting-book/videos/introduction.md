@@ -45,10 +45,10 @@ The experiment has been run. Maine's voters adopted ranked choice voting in 2016
 
 - 49 jurisdictions, nearly 14 million voters
 
-And you should hear the other half from me first. The backlash is just as real. Nineteen states have passed laws banning it, most recently Ohio in March 2026. Alaska's opponents lost a repeal vote by 743 votes in 2024. They have qualified another for the November 2026 ballot.
+And you should hear the other half from me first. The backlash is just as real. Nineteen states have passed laws banning it, most recently Ohio in March 2026. Alaska's opponents lost a repeal vote by 743 votes in 2024. They qualified another for the November 2026 ballot, and lost again, 53.8 percent to 46.2.
 
 - 19 states have banned it
-- Alaska votes on repeal again, November 2026
+- Alaska rejected repeal again, November 2026
 
 Anyone who tells you this reform is inevitable is selling something.
 

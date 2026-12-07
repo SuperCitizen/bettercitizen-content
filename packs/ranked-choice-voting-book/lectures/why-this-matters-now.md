@@ -97,7 +97,9 @@ A former chair of the Utah Republican Party, Stan Lockhart, gave the honest epit
 
 [pause]
 
-In April 2026, Trump himself called for Alaskans to repeal their system, at the November election. That is round three. And in the same month, Maine's high court reaffirmed that the state constitution's plurality clause walls off any expansion to state general elections.
+In April 2026, Trump himself called for Alaskans to repeal their system, at the November election. That was round three. Alaskans declined. On November 3, 2026, they rejected repeal, by 53.8 percent to 46.2.
+
+And that April, Maine's high court reaffirmed that the state constitution's plurality clause walls off any expansion to state general elections.
 
 I want to be fair about what the ban wave is not. It is not evidence that ranked choice voting fails voters. Utah's cities and Alaska's electorate kept choosing it when asked.
 

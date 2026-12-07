@@ -51,15 +51,21 @@ Regulation of private markets: the rent freeze and the minimum wage. Private own
 
 In substance, it is the sewer-socialist playbook of Milwaukee in 1910, at New York scale. Prove that the label governs competently, by delivering visible material goods.
 
-So what has been delivered? As of mid-2026, the evidence is instructively mixed. One delivery. One stall. Two pending.
+So what has been delivered? As of December 2026, after one year, the evidence is instructively mixed. Two deliveries. One stall. One pending.
 
-The delivery is childcare. In January 2026, Mamdani and Governor Kathy Hochul announced a state-funded partnership. It phases in free childcare for the city's two-year-olds, starting in high-need neighborhoods. Hochul is a centrist Democrat, who needed his voters as much as he needed her budget. And that partnership is the first installment of the universal-childcare pledge.
+The first delivery is childcare. In January 2026, Mamdani and Governor Kathy Hochul announced a state-funded partnership. It phases in free childcare for the city's two-year-olds, starting in high-need neighborhoods. Hochul is a centrist Democrat, who needed his voters as much as he needed her budget. The program opened in September 2026, with more than 2,000 children. That is the first installment of the universal-childcare pledge.
+
+The second delivery is the rent freeze. It hung on the Rent Guidelines Board, where Mamdani named six of the nine members. A preliminary vote in May kept rent increases on the table. Then, on June 25, 2026, the board set the increase at zero, for one-year leases and for two-year leases alike.
+
+That freeze covers leases that begin within a single year, and the board votes again every year.
 
 The stall is the buses. Fare-free buses require state action, and they did not survive their first budget season in Albany. In April 2026, Mamdani conceded that the pledge would not be met in year one. He pointed to pilot language in legislative budget proposals: fifteen fare-free routes, not the whole system. And he reframed full delivery as a goal for the end of his term.
 
-Two planks are pending. The first grocery sites have been announced, but no store has opened. And the rent freeze hangs on the Rent Guidelines Board, where Mamdani named six of the nine members. They face a binding vote, scheduled for June 25, 2026. A preliminary vote in May kept rent increases on the table.
+The budget agreed in Albany that May raised neither income taxes nor statewide business taxes. So the taxes meant to pay for the program were left out of it.
 
-Characterize all of that cautiously. Nothing has failed. One major plank has partially shipped.
+One plank is pending. The first grocery sites have been announced, but no store has opened. In July 2026, the city said the first would open by the end of 2027.
+
+Characterize all of that cautiously. Two planks have shipped in part. One is stalled. One is not yet built.
 
 > Every remaining plank depends on institutions the mayor does not control.
 
@@ -177,7 +183,7 @@ And the label is off regardless. The Nordic countries are market economies with 
 
 Let's gather it up. Five things to keep.
 
-One. Mamdani ran on affordability, not abolition. His program is overwhelmingly social-democratic in mechanism. As of mid-2026: one delivery, one stall, two pending. And every remaining plank depends on institutions the mayor does not control.
+One. Mamdani ran on affordability, not abolition. His program is overwhelmingly social-democratic in mechanism. After one year: two deliveries, one stall, one pending. And every remaining plank depends on institutions the mayor does not control.
 
 [beat]
 
@@ -203,7 +209,7 @@ A defensible position on this tradition, whether yours is inside it or against i
 
 Which stream, if any, fits current conditions. Where you place the evidence of the Mamdani experiment, as it accumulates. Where the strongest critiques bite, and where they miss: Mises and Hayek on calculation, the historical record, Przeworski's dilemma. And what evidence would change your mind. [beat] A rent-board vote. A grocery store's books. A union-density trendline.
 
-Here is what this lecture has not settled: the experiment it opened with. As of mid-2026, the rent-freeze vote is scheduled, the pilot stores are unopened, and the fate of the bus plan rests with Albany. Durable conclusions about Mamdani's mayoralty are not yet available, and this series will not pretend otherwise.
+Here is what this lecture has not settled: the experiment it opened with. As of December 2026, one year's rent freeze is in place, the pilot stores are unopened, and the fate of the bus plan rests with Albany. That is one year of a four-year term. Durable conclusions about Mamdani's mayoralty are not yet available, and this series will not pretend otherwise.
 
 So the argument goes where the evidence goes. When you are back at a screen, the app has a place to declare a position of your own. It also has a steel-man drill, to run on the view you reject. Constructing the strongest version of the other side is where a defended position becomes a refined one.
 

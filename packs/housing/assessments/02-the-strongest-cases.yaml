@@ -46,7 +46,7 @@ questions:
       - id: d
         text: "The study sampled mostly luxury buildings in Texas and mostly subsidized buildings in D.C."
     correct_choice_id: b
-    explanation: "The Urban Institute's denial rates lined up with legal regimes: 78 percent (Fort Worth), 76 percent (Los Angeles), 67 percent (Philadelphia) where refusal was legal, versus 31 percent (Newark) and 15 percent (D.C.) under source-of-income laws with teeth. Two dozen states now ban the practice, covering over 57 percent of voucher holders. Choice (c) is a real design issue in some markets (the Collinson-Ganong payment-standard work), but it is not what the paired-testing contrast tracked — and refusals ran highest in low-poverty neighborhoods, exactly where the program's mobility promise points."
+    explanation: "The Urban Institute's denial rates: 78 percent (Fort Worth) and 76 percent (Los Angeles), where no law barred refusal; 67 percent in Philadelphia, which had a source-of-income law on its books; and 31 percent (Newark) and 15 percent (D.C.) under source-of-income laws with teeth. Two dozen states now ban the practice, covering over 57 percent of voucher holders. Choice (c) is a real design issue in some markets (the Collinson-Ganong payment-standard work), but it is not what the paired-testing contrast tracked — and refusals ran highest in low-poverty neighborhoods, exactly where the program's mobility promise points."
     concepts: [housing, section-8]
 
   - id: q4

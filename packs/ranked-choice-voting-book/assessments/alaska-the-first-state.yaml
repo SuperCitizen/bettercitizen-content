@@ -110,17 +110,16 @@ questions:
   - id: q4
     kind: multiple-choice
     text: >-
-      As of mid-2026, what is the status of Alaska's top-four ranked-choice
-      system?
+      After the November 2026 election, what is the status of Alaska's
+      top-four ranked-choice system?
     choices:
       - id: a
         text: >-
-          It was repealed by voters in November 2024 and is no longer in use.
+          It was repealed by voters in November 2026 and is no longer in use.
       - id: b
         text: >-
-          It survived a 2024 repeal initiative by 743 votes, confirmed by
-          recount — and a third ballot measure, certified in December 2025,
-          puts repeal before voters again in November 2026.
+          It has survived two repeal initiatives: by 743 votes in 2024,
+          confirmed by recount, and by 21,014 votes in November 2026.
       - id: c
         text: >-
           The Alaska Supreme Court struck it down as unconstitutional in
@@ -133,23 +132,24 @@ questions:
     explanation: >-
       The 2024 repeal failed 160,973 to 160,230 — the closest ballot-measure
       result in state history — and opponents qualified a third measure with
-      42,837 verified signatures, certified December 31, 2025. The fight is
-      live. (c) is backwards: Kohlhaas v. State (2022) *upheld* the system
+      42,837 verified signatures, certified December 31, 2025. On November 3,
+      2026, voters rejected that one too, 148,104 to 127,090 (53.8 percent to
+      46.2). (c) is backwards: Kohlhaas v. State (2022) *upheld* the system
       against constitutional challenge. (d) invents a federal preemption that
       doesn't exist — Alaska's ranked ballots elected its U.S. senator and
-      representative. (a) is what the 743 votes prevented.
+      representative. (a) is what those two votes prevented.
     concepts: [ranked-choice-voting, ballot-initiative]
 
   - id: q5
     kind: free-response
     text: >-
-      You are advising the campaign defending Alaska's system in the November
-      2026 repeal vote. Repeal advocates lead with two facts: the 2022
-      special election passed over Begich, the head-to-head favorite, and the
-      system has twice survived only narrowly, by about a point in 2020 and
-      about a quarter of a point in 2024. Draft the campaign's
-      strongest honest argument — one that concedes what must be conceded and
-      still makes the case for keeping the system.
+      It is the summer of 2026, and you are advising the campaign defending
+      Alaska's system in that November's repeal vote. Repeal advocates lead
+      with two facts: the 2022 special election passed over Begich, the
+      head-to-head favorite, and the system has twice survived only narrowly,
+      by about a point in 2020 and about a quarter of a point in 2024. Draft
+      the campaign's strongest honest argument — one that concedes what must
+      be conceded and still makes the case for keeping the system.
     socratic_seed: >-
       Press for honesty before advocacy: what exactly should the campaign
       concede about the center squeeze, and why does conceding it beat

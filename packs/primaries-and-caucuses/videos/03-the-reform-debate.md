@@ -5,7 +5,7 @@ lesson: the-reform-debate
 
 ## 743 votes
 
-In December 2024, election workers in Juneau finished a hand recount. Alaska would keep its top-four primary and its ranked-choice general election, by 743 votes out of more than 320,000 cast. The system had been adopted in 2020 by a margin under 4,000 votes. By mid-2026, repeal had qualified for the ballot again, for that November.
+In December 2024, election workers in Juneau finished a hand recount. Alaska would keep its top-four primary and its ranked-choice general election, by 743 votes out of more than 320,000 cast. The system had been adopted in 2020 by a margin under 4,000 votes. Repeal qualified for the ballot again in November 2026, and failed again, 53.8 percent to 46.2.
 
 - Alaska, 2024: kept by 743 votes
 
@@ -18,10 +18,10 @@ The record since 2020 cuts against every tidy story. Nevada passed a top-five pr
 - Nevada: passed 2022, failed 2024
 - Ranked-choice bans: 19 states
 
-Yet Washington, D.C. adopted it with about 73 percent. And Louisiana moved away from its all-comers ballot toward closed party primaries, the rare recent reform in the closing direction.
+Yet Washington, D.C. adopted it with about 73 percent. And Louisiana moved away from its all-comers ballot toward party primaries that shut out members of other parties, the rare recent reform in the closing direction.
 
 - Washington, D.C.: adopted, about 73%
-- Louisiana: toward closed primaries
+- Louisiana: all-comers ballot to party primaries
 
 [check q2]
 
