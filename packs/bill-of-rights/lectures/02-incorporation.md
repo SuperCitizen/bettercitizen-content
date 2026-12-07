@@ -209,7 +209,7 @@ Justice Thomas provided the fifth vote in McDonald, and he refused to join the d
 
 On the history, scholars across the spectrum substantially agree.
 
-The Court has so far declined. Due process is an awkward text for the job: one word, liberty, doing the work of an entire bill of rights. But it carries ninety years of precedent.
+The Court has so far declined. Due process is an awkward text for the job: one word, liberty, doing the work of an entire bill of rights. But it carries a century of precedent, counting from Gitlow.
 
 > Due process, not privileges or immunities, carried the Bill of Rights to the states.
 

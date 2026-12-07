@@ -35,7 +35,7 @@ I call that the laboratory being padlocked. That is my reading, not a count.
 
 ## What 2026 decides
 
-Two votes move the map. D.C. is the debut, and only half of its initiative is running: the Council funded the ranked ballots and left the semi-open primaries unfunded. Alaska is the other. On November 3, 2026, Alaskans vote on repeal for a third time. They kept the system in 2024 by 743 votes. I won't predict it.
+Two votes move the map. D.C. is the debut, and only half of its initiative is running: the Council funded the ranked ballots and left the semi-open primaries unfunded. Alaska is the other. On November 3, 2026, Alaskans vote on the system for a third time. They kept the system in 2024 by 743 votes. I won't predict it.
 
 - D.C.: half funded
 - Alaska: third vote, November 3, 2026

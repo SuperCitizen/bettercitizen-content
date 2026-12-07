@@ -35,7 +35,7 @@ The promise Gideon wrote about is in the Bill of Rights. Last time, we took the 
 
 ## The rights of the accused
 
-Gideon's promise came from the Sixth Amendment. And the Sixth has company. Half of the Bill of Rights is about how the government must treat people it suspects of a crime. Those are the Fourth through the Eighth Amendments.
+Gideon's promise came from the Sixth Amendment. And the Sixth has company. Half of the Bill of Rights is about the police and the courts. Those are the Fourth through the Eighth Amendments. Four of them protect people suspected of a crime.
 
 But why protect people who may have broken the law? Think about Gideon, and take a moment.
 
@@ -115,7 +115,7 @@ And Florida had to obey it because of the change that came after the Civil War. 
 
 Let's gather it up. Three things to keep, and then the whole list.
 
-One. Half of the Bill of Rights protects people the government suspects of a crime. Being accused is not the same as being guilty.
+One. Four amendments protect people the government suspects of a crime. Being accused is not the same as being guilty.
 
 [beat]
 

@@ -26,7 +26,7 @@ Everything else is state law: what ID counts, who may vote by mail, whether a ba
 
 ## The voter without the document
 
-36 states now request or require some document at the polls, and 23 of them ask for a photo ID. What matters most is what happens to a voter who does not have it.
+36 states now request or require some document at the polls, and 24 of them ask for a photo ID. What matters most is what happens to a voter who does not have it.
 
 - 36 states ask for a document
 

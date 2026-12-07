@@ -35,7 +35,7 @@ STAR-first is the Equal Vote Coalition's position. It argues that approval makes
 
 - STAR-first: scores, then an automatic runoff
 
-Score now is this book's position. It argues that the destination is a 0 to 10 scale. It points to what approval voting is: score voting on a two-point scale, so every approval adoption adopts the principle.
+Score now is this book's position. It argues that the destination is a graded scale. It points to what approval voting is: score voting on a two-point scale, so every approval adoption adopts the principle.
 
 - Score now: approval adopts the principle
 

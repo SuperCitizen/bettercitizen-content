@@ -123,7 +123,7 @@ Three. Make candidates answer. City council candidates in plurality cities have 
 
 [beat]
 
-Four. Teach the pitch. Here it is: rate every candidate, zero to ten, like you'd rate anything else. Highest average wins.
+Four. Teach the pitch. Here it is: rate every candidate, zero to five, like you'd rate anything else. Highest total wins.
 
 One sentence is all it takes. The gap is reach, and reach is made of people repeating sentences.
 

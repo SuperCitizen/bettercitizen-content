@@ -163,7 +163,7 @@ And if you run where it hasn't won, run the way the reform teaches anyway. Ask t
 
 And 2026 hands you specific assignments, wherever you are.
 
-Alaska votes on repeal, for the third time, on November 3, 2026. If you know Alaskans, they will decide this with a margin made of conversations.
+Alaska votes on this system, for the third time, on November 3, 2026. If you know Alaskans, they will decide this with a margin made of conversations.
 
 Washington, D.C. is running its first ranked elections. A smooth rollout there is the next national proof point.
 

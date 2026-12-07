@@ -7,7 +7,7 @@ Hold two numbers side by side.
 
 The first comes from Rome. Cincinnatus was handed the most absolute power Rome could confer, with a lawful term of six months. He resigned it, Livy says, on the sixteenth day. The emergency was over.
 
-The second is American. The oldest national emergency of the United States was declared on November 14, 1979, over the seizure of an embassy in Tehran. It has outlived the Soviet Union, and every hostage it was declared about. In November 2025 it turned forty-six. And it was renewed again, on schedule, by a notice in the Federal Register.
+The second is American. The oldest national emergency of the United States was declared on November 14, 1979, over the seizure of an embassy in Tehran. It has outlived the Soviet Union, and the captivity of every hostage it was declared about. In November 2025 it turned forty-six. And it was renewed again, on schedule, by a notice in the Federal Register.
 
 [pause]
 

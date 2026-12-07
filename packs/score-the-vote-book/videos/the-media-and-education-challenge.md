@@ -26,7 +26,7 @@ The error was human, not mathematical. Ranked ballots did not miscount anything;
 
 ## Our weakness
 
-The diagnosis cuts against us before it cuts for us. Political journalism runs on the horse race, and ranked-choice voting is great copy: elimination rounds, transfers, leads that shrink. Score voting offers nothing like that. Highest average wins is the whole story, so there is no free publicity attached to the method.
+The diagnosis cuts against us before it cuts for us. Political journalism runs on the horse race, and ranked-choice voting is great copy: elimination rounds, transfers, leads that shrink. Score voting offers nothing like that. Highest total wins is the whole story, so there is no free publicity attached to the method.
 
 - No rounds, no drama, no free publicity
 
@@ -36,7 +36,7 @@ The same dullness starves our opponents of chaos stories. Nobody has ever waited
 
 ## Reach, not comprehension
 
-Most Americans have never heard of score voting. The method takes one breath to teach: rate every candidate, zero to ten, like you would rate a restaurant. Highest average wins.
+Most Americans have never heard of score voting. The method takes one breath to teach: rate every candidate, zero to five, like you would rate a restaurant. Highest total wins.
 
 > The gap is a reach problem, not a comprehension problem.
 

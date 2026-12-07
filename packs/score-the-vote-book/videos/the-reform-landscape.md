@@ -48,7 +48,7 @@ Now my strategic claim, stated plainly so you can hold me to it. Approval voting
 
 > Approval voting deletes one rule: vote for only one.
 
-The destination is the 0 to 10 ballot this book defends. The path, I argue, runs through approval.
+The destination is the score ballot this book defends. The path, I argue, runs through approval.
 
 ## What is not settled
 

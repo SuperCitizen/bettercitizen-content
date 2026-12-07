@@ -171,7 +171,7 @@ First, each wave institutionalizes. The first left constitutional amendments and
 
 > Each wave left institutions that the next wave built on, and fought over.
 
-Second, the breaks matter as much as the building. The very success of the civil rights movement helped fracture the coalition that produced it. And progressives still argue over the Third Way turn of the 1990s: whether that decade was a betrayal of the tradition, or an adaptation of it. The next lecture takes that argument up.
+Second, the breaks matter as much as the building. The very success of the civil rights movement helped fracture the coalition that produced it. And progressives still argue over the Third Way turn of the 1990s: whether that decade was a betrayal of the tradition, or an adaptation of it. That argument resurfaces in the streams the next lecture maps.
 
 ## The argument with conservatism
 

@@ -17,7 +17,7 @@ This is a chapter of Score the Vote. It is an argument, and the "I" in it is the
 
 ## The napkin test
 
-Here is score voting's complete instruction set. Score every candidate from 0 to 5. Highest total wins. Approval voting's is shorter. Vote for every candidate you approve of. Most votes wins.
+Here is score voting's complete instruction set. Score every candidate from 0 to 5. Highest total wins. Approval voting's is just as short. Vote for every candidate you approve of. Most votes wins.
 
 - Score: rate everyone, highest total wins
 - Approval: mark all you approve

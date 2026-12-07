@@ -62,7 +62,7 @@ questions:
       - id: d
         text: "Libertarianism has won across the board — including on surveillance, spending, and executive power."
     correct_choice_id: a
-    explanation: "The electoral scoreboard and the policy scoreboard can diverge for decades: libertarians supplied arguments (Friedman's 1955 voucher essay, the Gates Commission, the LP's 1972 victimless-crime plank) that other coalitions later enacted. Option (c) ignores the documented advocacy pipelines (Friedman on the draft, Koch-network groups on the First Step Act); option (d) is the overclaim the record refutes — the same decades saw expansions of surveillance, debt, and executive power that libertarians opposed and lost. Honest evaluation separates the two scoreboards."
+    explanation: "The electoral scoreboard and the policy scoreboard can diverge for decades: libertarians supplied arguments (Milton Friedman's 1955 voucher essay, the Gates Commission, the LP's 1972 victimless-crime plank) that other coalitions later enacted. Option (c) ignores the documented advocacy pipelines (Friedman on the draft, Koch-network groups on the First Step Act); option (d) is the overclaim the record refutes — the same decades saw expansions of surveillance, debt, and executive power that libertarians opposed and lost. Honest evaluation separates the two scoreboards."
     concepts: [libertarianism]
 
   - id: q5

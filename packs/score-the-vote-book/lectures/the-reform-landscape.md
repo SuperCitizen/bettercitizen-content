@@ -153,7 +153,7 @@ They can see the beachhead too.
 
 [pause]
 
-A beachhead is not a destination. The destination is fuller expressiveness: the 0-to-10 ballot this book defends. It captures not just whether you accept a candidate, but how much.
+A beachhead is not a destination. The destination is fuller expressiveness: the score ballot this book defends. It captures not just whether you accept a candidate, but how much.
 
 The path runs through approval, because every approval win normalizes the family's core idea. Count every opinion a voter has, all at once, with no eliminations. St. Louis is the working proof, and the chapter on primaries will show what its model does to candidate incentives.
 

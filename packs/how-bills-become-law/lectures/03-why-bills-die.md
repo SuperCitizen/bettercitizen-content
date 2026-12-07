@@ -33,7 +33,7 @@ Put another way: a gate where one keeper's no is enough.
 
 The Constitution built the first three. It created a legislature of two chambers, and it requires a bill to be presented to the President. So the House, the Senate and the White House can each say no.
 
-Everything else is the chambers' own construction. Subcommittees. Committee chairs. The Speaker's monopoly over the schedule. The Rules Committee. The Senate's sixty-vote threshold for cloture. The requirement of identical text.
+Everything else is the chambers' own construction. Subcommittees. Committee chairs. The Speaker's monopoly over the schedule. The Rules Committee. The Senate's sixty-vote threshold for cloture.
 
 Each gate has a keeper. And each keeper has interests of their own.
 

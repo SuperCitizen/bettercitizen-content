@@ -40,13 +40,13 @@ questions:
       - id: a
         text: "It is federal law, in effect for the 2026 midterms."
       - id: b
-        text: "It passed the House repeatedly (2024, 2025, and in expanded 'SAVE America' form in Feb. 2026) but has not passed the Senate, where it failed to advance in March 2026 — so attestation, not documentation, remains the federal registration standard."
+        text: "It passed the House repeatedly (2024, 2025, and in expanded 'SAVE America' form in Feb. 2026) but has not passed the Senate, where it stalled short of 60 votes in March 2026 — so attestation, not documentation, remains the federal registration standard."
       - id: c
         text: "The Supreme Court struck it down in 2025."
       - id: d
         text: "It was enacted through the budget reconciliation process."
     correct_choice_id: b
-    explanation: "Status questions reward precision: House passage three times is real momentum and real signal, but the 60-vote Senate threshold has held — the March 17, 2026 motion to take up the bill drew just 51 votes, with Murkowski the lone Republican opposed, and an April bid to attach it to a reconciliation package failed too. A parallel executive order attempting similar requirements was preliminarily enjoined in 2025, with appeals pending. Meanwhile the policy advances at the state level (Arizona since 2004, New Hampshire, Wyoming, and others). Overstating a bill into a law — in either direction — is the most common factual error in this debate."
+    explanation: "Status questions reward precision: House passage three times is real momentum and real signal, but the 60-vote Senate threshold has held — the Senate voted 51–48 on March 17, 2026 to take up the bill, with Murkowski the lone Republican opposed, but a March 26 motion to end debate on its photo-ID amendment drew only 53 votes, and an April bid to attach it to a reconciliation package failed too. A parallel executive order attempting similar requirements was preliminarily enjoined in 2025, with appeals pending. Meanwhile the policy advances at the state level (Arizona since 2004, New Hampshire, Wyoming, and others). Overstating a bill into a law — in either direction — is the most common factual error in this debate."
     concepts: [voter-id]
 
   - id: q4

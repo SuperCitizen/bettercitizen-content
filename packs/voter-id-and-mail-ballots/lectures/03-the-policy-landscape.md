@@ -135,7 +135,7 @@ Now the Republican package: the SAVE Act. It would require documentary proof of 
 
 The SAVE Act passed the House in July 2024, and again in April 2025. A broader successor, the SAVE America Act, added a federal photo-ID mandate. It passed the House in February 2026.
 
-In the Senate, it met the same wall. On March 17, 2026, the motion to take it up drew 51 votes. [beat] It needed 60. An attempt in early April to fold the bill into a budget-reconciliation package failed as well. As of mid-2026, it is not law.
+In the Senate, it met the same wall. On March 17, 2026, senators voted 51 to 48 to take it up. That step needs only a simple majority. Ending debate takes 60. [beat] On March 26, the motion to end debate on the bill's photo-ID amendment drew 53. An attempt in early April to fold the bill into a budget-reconciliation package failed as well. As of mid-2026, it is not law.
 
 [pause]
 

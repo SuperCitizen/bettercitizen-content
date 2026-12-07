@@ -93,7 +93,7 @@ And Nevada's Question 3 had passed in 2022. Nevada's constitution required a sec
 
 [pause]
 
-Montana ran the movement's most informative experiment. It split its package into two measures on the same ballot. The open-primary half drew 48.9 percent. The majority-winner half drew 39.6.
+Montana, a sixth state, sits outside that count of five. Neither of its two measures named ranked ballots. But it ran the movement's most informative experiment. It split its package into two measures on the same ballot. The open-primary half drew 48.9 percent. The majority-winner half drew 39.6.
 
 Same electorate. Same night. Nine points apart.
 

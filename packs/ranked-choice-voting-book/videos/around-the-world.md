@@ -5,7 +5,7 @@ lesson: around-the-world
 
 ## Corangamite, 1918
 
-On December 14, 1918, voters in the Australian district of Corangamite ranked their candidates. No national electorate had done that before. James Scullin led the first count with about 42 percent. Then the trailing candidates were eliminated, and a farmer named William Gibson overtook him. Gibson won with about 56 percent of the final count.
+On December 14, 1918, voters in the Australian district of Corangamite ranked their candidates. No voters in an Australian federal election had done that before. James Scullin led the first count with about 42 percent. Then the trailing candidates were eliminated, and a farmer named William Gibson overtook him. Gibson won with about 56 percent of the final count.
 
 - First count: Scullin, about 42%
 - Final count: Gibson, about 56%

@@ -175,7 +175,7 @@ So for a corporation's treasury money, the before and after is short. Contributi
 
 Two things people believe about this case are not in it.
 
-The first is that the Court ruled that corporations are people. It did not. Corporate personhood is the doctrine that corporations hold legal rights, such as contract and property. It runs back through a case called Santa Clara County v. Southern Pacific, in 1886. That is a century before Citizens United, and the doctrine does most of its work far from election law.
+The first is that the Court ruled that corporations are people. It did not. Corporate personhood is the doctrine that corporations hold legal rights, such as contract and property. It runs back through a case called Santa Clara County v. Southern Pacific, in 1886. That is more than a century before Citizens United, and the doctrine does most of its work far from election law.
 
 The majority's claim was about speech, not personhood. The First Amendment protects political speech. And that speech, the opinion said, "does not lose First Amendment protection simply because its source is a corporation."
 

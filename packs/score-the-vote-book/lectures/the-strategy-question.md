@@ -67,7 +67,7 @@ For evidence, it points to that design, and it makes an honest concession. No pu
 
 [pause]
 
-The third position is score now, and it is this book's. What I want to protect is the full instrument: a scale from 0 to 10, which lets you say how much you support every candidate, not merely whether you would tolerate them.
+The third position is score now, and it is this book's. What I want to protect is the full instrument: a graded scale, which lets you say how much you support every candidate, not merely whether you would tolerate them.
 
 My argument starts with what approval voting is. It is score voting on a two-point scale. So every approval adoption is an adoption of the cardinal principle, with the resolution turned down. Rate everyone. Sum the ratings. Highest total wins.
 
@@ -119,7 +119,7 @@ Now the nineteen ban states. Nearly all of the bans are drafted to outlaw rankin
 
 > Where a ban outlaws ranking, approval voting remains legal.
 
-Seventeen of those nineteen states are an empty lane, and it is cardinal-shaped. Nobody has to lose a Seattle for the reform movement to contest them.
+Seventeen of those nineteen states are an empty lane, and it is cardinal-shaped. The two exceptions are Missouri and North Dakota, whose bans reach approval voting too. Nobody has to lose a Seattle for the reform movement to contest them.
 
 Let's put the lanes to work. You are organizing in a state whose statute bans methods in which "voters rank candidates in order of preference." A FairVote affiliate asks you to help repeal the ban. An organizer from the Center for Election Science asks you to launch an approval-voting campaign in your city. Which do you choose? Think it through.
 

@@ -27,7 +27,7 @@ The first is at the United Nations. In mid-2026, the Security Council began choo
 
 When the stakes are real, and the diplomats are voting on each other, they do not pick one. [beat] They rate everyone. They have done it that way for decades.
 
-The second scene is Fargo, North Dakota. In 2018, with 64 percent of the vote, Fargo's own citizens adopted a system called approval voting. They used it happily, three times, and never voted to repeal it. Then the state legislature banned it. In June 2026, Fargo held its first city election since the ban.
+The second scene is Fargo, North Dakota. In 2018, with 63.5 percent of the vote, Fargo's own citizens adopted a system called approval voting. They used it happily, three times, and never voted to repeal it. Then the state legislature banned it. In June 2026, Fargo held its first city election since the ban.
 
 Back to pick-one. [beat] By law.
 
@@ -107,7 +107,7 @@ The second concession.
 
 > Score and approval voting have a short, bruised real-world track record.
 
-Fargo's approval voting is dead. Its state legislature banned it in 2025, over the city's objections. And in Missouri, voters constitutionally barred any new city from following St. Louis. I will tell those stories straight, defeats included, because the pattern they reveal is itself part of the argument. Adopted from below. [beat] Removed from above.
+Fargo's approval voting is dead. Its state legislature banned it in 2025, over the city's objections. And in Missouri, a statewide vote constitutionally barred any new city from following St. Louis. I will tell those stories straight, defeats included, because the pattern they reveal is itself part of the argument. Adopted from below, by cities. [beat] Removed from above, by states.
 
 The third concession.
 

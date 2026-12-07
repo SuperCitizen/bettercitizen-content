@@ -151,7 +151,7 @@ Now the limit, and it takes us back to the purse. The president may not treat th
 
 Richard Nixon tried. Congress had appropriated billions of dollars for clean-water grants and other programs, and Nixon refused to spend them. That refusal has a name: impoundment.
 
-The Supreme Court ruled, unanimously, that the statute gave him no such discretion. And Congress passed the Impoundment Control Act of 1974. It requires the president to spend what Congress appropriates, unless Congress itself approves a cancellation.
+Congress passed the Impoundment Control Act of 1974. It requires the president to spend what Congress appropriates, unless Congress itself approves a cancellation. And the next year the Supreme Court ruled, unanimously, that the clean-water statute had given him no such discretion.
 
 Fifty years later, the fight reignited. In 2025, the second Trump administration froze or withheld funds across dozens of programs, and twice the dispute reached the Supreme Court's emergency docket.
 

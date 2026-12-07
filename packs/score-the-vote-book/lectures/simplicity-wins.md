@@ -37,7 +37,7 @@ We will take it in four steps. First, the instructions and the count. Second, th
 
 Here is score voting's complete instruction set. "Score every candidate from 0 to 5. Highest total wins."
 
-Approval voting's is shorter. "Vote for every candidate you approve of. Most votes wins."
+Approval voting's is just as short. "Vote for every candidate you approve of. Most votes wins."
 
 [beat]
 
@@ -105,7 +105,7 @@ Let's test the structure. A county clerk asks you for two lists. One is the comp
 
 [long pause]
 
-The instruction is two sentences. "Vote for every candidate you approve of. The candidate with the most votes wins."
+The instruction is two sentences. "Vote for every candidate you approve of. Most votes wins."
 
 The second list is nearly as short. Stray marks the scanner cannot interpret. Or skipping the race entirely. Those are the leftover errors every voting system shares. The big one, marking too many, is gone, because there is no such thing.
 

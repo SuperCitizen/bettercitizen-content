@@ -135,7 +135,7 @@ For decades, FARA sat nearly dormant. Then it roared back, when the special-coun
 
 So, three laws. Registration and disclosure, in 1995. A scandal's reforms, in 2007. And foreign agents, from 1938.
 
-Around them sit the executive orders. Every administration since Clinton's has imposed its own ethics pledge on its appointees. That is a moving target, and the third lecture in this series takes it up.
+Around them sit the executive orders. Four administrations since 1993 have each imposed their own ethics pledge on appointees: Clinton's, Obama's, Trump's first, and Biden's. That is a moving target, and the third lecture in this series takes it up.
 
 ## The revolving door
 

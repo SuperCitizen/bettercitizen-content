@@ -29,7 +29,7 @@ And last, the places where the traditions are converging right now.
 
 ## Conservatism
 
-Start with the neighbor you might expect to share the least. In fact, progressivism shares a surprising amount with conservatism, especially with the civic-republican and traditionalist conservative streams. Four overlaps.
+Start with the neighbor you might expect to share the least. In fact, progressivism shares a surprising amount with conservatism, especially with conservatism's traditionalist and national-conservative streams. Four overlaps.
 
 First, civic institutions. Take Sandel's communitarian progressivism, and Reich's progressivism of the common good. Set beside them the traditionalist conservatism of Yuval Levin. All three hold that civic institutions matter, that individualism is corrosive, and that public-spirited deliberation requires a shared identity. The vocabularies differ. The substantive overlap is real.
 

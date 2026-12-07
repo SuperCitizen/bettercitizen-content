@@ -5,7 +5,7 @@ lesson: the-policy-landscape
 
 ## Two numbers, no new law
 
-In December 2023, Customs and Border Protection logged 302,034 encounters at the southwest border, the highest monthly total ever recorded. In September 2025, the Border Patrol made 8,386 apprehensions there.
+In December 2023, Customs and Border Protection logged 302,034 encounters at the southwest border, the highest monthly total ever recorded. Of those, 249,785 were Border Patrol apprehensions. In September 2025, the Border Patrol made 8,386 apprehensions there.
 
 - Dec. 2023: 302,034 encounters
 - Sept. 2025: 8,386 apprehensions
@@ -56,8 +56,8 @@ Centrists point to a test still running: with the border controlled, their theor
 
 - Centrist: does control unlock legalization?
 
-## Still open
+## In the courts
 
-As of mid-2026, the Supreme Court had heard the birthright citizenship case and not yet decided it. The lesson keeps a scorecard of which executive actions survived in court, follows three cases to watch, and marks what states can and cannot do.
+On June 30, 2026, the Supreme Court ruled against the birthright citizenship order, six to three. The lesson keeps a scorecard of which executive actions survived in court, follows three cases to watch, and marks what states can and cannot do.
 
-- Birthright citizenship: awaiting decision
+- Birthright citizenship order: rejected, 6–3

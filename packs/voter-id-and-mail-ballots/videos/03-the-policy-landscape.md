@@ -37,9 +37,9 @@ Before 2013, covered states needed federal sign-off before changing voting rules
 
 ## Short of sixty
 
-Each party has a signature federal bill, and each has failed the same way: in the Senate, short of sixty votes. The Republican bill, the SAVE Act, would require documentary proof of citizenship to register. It has passed the House more than once. In March 2026, the motion to take it up drew 51 of the 60 votes needed.
+Each party has a signature federal bill, and each has failed the same way: in the Senate, short of sixty votes. The Republican bill, the SAVE Act, would require documentary proof of citizenship to register. It has passed the House more than once. In March 2026 the Senate voted to take it up, but the motion to end debate on its photo-ID amendment drew 53 of the 60 votes needed.
 
-- SAVE Act: 51 of 60 votes needed
+- SAVE Act: 53 of 60 votes needed
 
 > As of mid-2026, the SAVE Act is not law.
 

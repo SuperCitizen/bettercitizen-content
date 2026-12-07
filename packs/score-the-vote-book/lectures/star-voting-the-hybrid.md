@@ -25,7 +25,7 @@ We will take it in four steps. First, the mechanics, and what the runoff is for.
 
 A STAR ballot asks you to score every candidate from 0 to 5. Five stars, exactly like every rating interface you have used this week.
 
-Not 0 to 10. Pure score voting can use any range, and I have argued elsewhere for finer scales. But STAR, as actually proposed and balloted, is 0 to 5. Get this right. Opponents pounce on advocates who can't describe their own reform.
+Not 0 to 10. Pure score voting can use any range. But STAR, as actually proposed and balloted, is 0 to 5. Get this right. Opponents pounce on advocates who can't describe their own reform.
 
 Then the count runs in two stages, and the second stage is the entire point.
 

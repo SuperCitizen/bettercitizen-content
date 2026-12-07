@@ -42,7 +42,7 @@ What the report cannot tell you is who stands behind a donor that is itself a no
 
 ## Every cap reroutes
 
-The PAC itself began as a workaround, built in 1943 after Congress barred union treasury contributions. Two scholars, La Raja and Schaffner, add a caution: squeezing the regulated channels redirected money into outside groups. Every cap reroutes, and nothing evaporates.
+The PAC itself began as a workaround, built in 1943 after Congress barred union treasury contributions. Two scholars, La Raja and Schaffner, add a caution: squeezing the regulated channels redirected money into outside groups. On their account, every cap reroutes, and nothing evaporates.
 
 - Every cap reroutes
 

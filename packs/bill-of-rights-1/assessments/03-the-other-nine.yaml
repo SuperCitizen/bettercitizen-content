@@ -67,6 +67,6 @@ questions:
 
   - id: q5
     kind: free-response
-    text: "Half of the Bill of Rights protects people who are accused of crimes. Explain why the writers thought those people needed protecting. Use Clarence Gideon's story in your answer."
+    text: "Four of the ten amendments in the Bill of Rights protect people who are accused of crimes. Explain why the writers thought those people needed protecting. Use Clarence Gideon's story in your answer."
     concepts: [bill-of-rights, due-process]
     socratic_seed: "How well do you think you could defend yourself in a courtroom, with no lawyer, against a trained one on the other side?"

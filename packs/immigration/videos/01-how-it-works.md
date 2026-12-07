@@ -65,4 +65,4 @@ Whether that machine admits too many people or too few, and what to do about the
 
 - Too many or too few: contested
 
-The lesson shows the five statutes that built the machine, the asylum pipeline and its court backlog, and who controls which lever. The next lesson gives the strongest case for three positions: restrictionist, expansionist, and comprehensive-reform centrist.
+The lesson shows the six statutes that built the machine, the asylum pipeline and its court backlog, and who controls which lever. The next lesson gives the strongest case for three positions: restrictionist, expansionist, and comprehensive-reform centrist.

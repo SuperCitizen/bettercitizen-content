@@ -5,7 +5,7 @@ lesson: the-reform-debate
 
 ## 743 votes
 
-In December 2024, election workers in Juneau finished a hand recount. Alaska would keep its top-four primary and its ranked-choice general election, by 743 votes out of more than 320,000 cast. The system had been adopted in 2020 by a margin under 4,000 votes. Repeal is on the ballot a third time, in November 2026.
+In December 2024, election workers in Juneau finished a hand recount. Alaska would keep its top-four primary and its ranked-choice general election, by 743 votes out of more than 320,000 cast. The system had been adopted in 2020 by a margin under 4,000 votes. By mid-2026, repeal had qualified for the ballot again, for that November.
 
 - Alaska, 2024: kept by 743 votes
 

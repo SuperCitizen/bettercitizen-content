@@ -71,9 +71,9 @@ Congress holds a second tool, and this one sits in the Senate. Article Two, sect
 
 Advice and consent. That is the name the power goes by. Confirming a judge takes a majority of the Senate. And the power has been used in more than one way.
 
-Ronald Reagan, a Republican president, had nominated Robert Bork. In 1987, a Senate with a Democratic majority voted Bork down, by 42 to 58.
+Ronald Reagan, a Republican president, had nominated Robert Bork to the Supreme Court. In 1987, a Senate with a Democratic majority voted Bork down, by 42 to 58.
 
-Barack Obama, a Democratic president, nominated Merrick Garland in March of 2016. A Senate with a Republican majority took no action at all. The seat remained open until 2017, when the Senate confirmed a new president's nominee, by 54 to 45.
+Barack Obama, a Democratic president, nominated Merrick Garland to the same court in March of 2016. A Senate with a Republican majority took no action at all. The seat remained open until 2017, when the Senate confirmed a new president's nominee, by 54 to 45.
 
 One Senate said no. [beat] The other said nothing. And each side insisted that its own case was principled, and that the other was not.
 

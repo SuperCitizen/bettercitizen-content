@@ -97,7 +97,7 @@ One dataset, two end-states. [beat] Agreement on the diagnosis. A sharp split on
 
 The second border holds the strangest convergence of the 2020s. National conservatives and democratic socialists have voted together: on industrial policy, on antitrust, on trade with China, on child benefits.
 
-That was predicted, in structure, eighty years ago. Karl Polanyi, in a book of 1944 called The Great Transformation, argued that land, labor and money are "fictitious commodities." Treat them as pure market goods, and society itself starts to tear apart. So a market society always generates what he called a double movement: a protective counter-thrust rises against it, demanding shelter from commodification.
+That was predicted, in structure, eighty years ago. Karl Polanyi, in a book of 1944 called The Great Transformation, argued that land, labor and money are "fictitious commodities." Treat them as pure market goods, and society itself starts to tear apart. So a market society always generates what he called a double movement: the market pushes outward, and a protective counter-thrust rises against it, demanding shelter from commodification.
 
 Here is the part that is easy to miss.
 

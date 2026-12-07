@@ -71,7 +71,7 @@ Riders are old. The Hyde Amendment, which restricts federal funding of abortion,
 
 But the modern omnibus turned the practice industrial. Go back to December 2022. The electoral-count reform, the retirement overhaul, the TikTok ban: all three were riders. Each was serious legislation that lacked a realistic path to floor time alone. So the leadership attached them to the one train guaranteed to leave the station.
 
-Why do riders work? Because of a constitutional fact from last time. A bill goes to the President whole. It is all or nothing. The President cannot sign the spending and veto the rider.
+Why do riders work? Because of a constitutional fact. A bill goes to the President whole. It is all or nothing. The President cannot sign the spending and veto the rider.
 
 Congress briefly tried to change that. The Line Item Veto Act of 1996 let the President cancel individual spending items. In 1998, in a case called Clinton v. City of New York, the Supreme Court struck it down. Its reasoning: a President who could cut pieces out of a bill would be signing a law that Congress never passed.
 

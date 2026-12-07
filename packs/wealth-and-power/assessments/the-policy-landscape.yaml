@@ -62,7 +62,7 @@ questions:
       - id: d
         text: "Each was a purely symbolic measure that never took legal effect anywhere, so 'retreat' is a misnomer."
     correct_choice_id: c
-    explanation: "None of the three was reversed by Congress or struck down on the merits, so (a) and (b) misidentify the venue. The shared feature is that each rollback happened through the executive branch: Pillar Two's U.S. carve-out came from the June 2025 G7 statement, the CTA's domestic exemption from a FinCEN interim final rule, and the Merger Guidelines' fate turns on agency leadership. That is the lesson's veto-point echo — concentration-limiting policy is unusually reversible because so much of it sits in agency discretion. And (d) is wrong because these tools did take effect (Pillar Two's income-inclusion rule applied abroad from 2024; the CTA registry existed; the guidelines issued) before being narrowed."
+    explanation: "None of the three was reversed by Congress or struck down on the merits, so (a) and (b) misidentify the venue. The shared feature is that each rollback happened through the executive branch: Pillar Two's U.S. carve-out came from the June 2025 G7 statement, the CTA's domestic exemption from a FinCEN interim final rule, and the Merger Guidelines' fate turns on agency leadership. That is the lesson's point: concentration-limiting policy is unusually reversible because so much of it sits in agency discretion. And (d) is wrong because these tools did take effect (Pillar Two's income-inclusion rule applied abroad from 2024; the CTA registry existed; the guidelines issued) before being narrowed."
     concepts: [antitrust, capitalism]
 
   - id: q5

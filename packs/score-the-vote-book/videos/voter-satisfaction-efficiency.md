@@ -53,7 +53,7 @@ The measure also builds in a moral assumption: the right winner maximizes averag
 
 What never reshuffles, across two researchers, seventeen years apart, with independent code? Plurality at the bottom, elimination-based ranking in the middle, cardinal methods at the top.
 
-> A one-point gap is noise. The twenty-point gap is the signal.
+> A two-point gap is noise. The twenty-point gap is the signal.
 
 [check q4]
 

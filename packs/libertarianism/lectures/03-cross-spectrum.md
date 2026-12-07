@@ -125,7 +125,7 @@ Run down the scoreboard as it stood in mid-2026. Five lines.
 
 The drug war. The Libertarian Party's platform called for retreat in 1972. Since then, 24 states have legalized adult-use cannabis, along with two territories and D.C.
 
-School choice. Friedman, the author of Capitalism and Freedom, wrote his voucher essay in 1955. By the end of 2025, 19 states had private-choice programs with universal eligibility.
+School choice. Milton Friedman, the author of Capitalism and Freedom, wrote his voucher essay in 1955. By the end of 2025, 19 states had private-choice programs with universal eligibility.
 
 Occupational licensing. Friedman made that case in the book itself, in 1962. Now 28 states recognize licenses from other states, in a wave that Arizona started in 2019.
 

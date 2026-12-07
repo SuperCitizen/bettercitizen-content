@@ -153,7 +153,7 @@ Would the budget have balanced? Think it through.
 
 [long pause]
 
-Nowhere near. The deficit was about 1.8 trillion dollars. Remove all 917 billion of defense, and a hole of roughly 860 billion remains. In nominal terms, that is still a larger deficit than the United States ran in any year before 2009.
+Nowhere near. The deficit was about 1,775 billion dollars. Remove all 917 billion of defense, and a hole of roughly 860 billion remains. In nominal terms, that is still a larger deficit than the United States ran in any year before 2009.
 
 > The deficit is bigger than the entire defense budget.
 

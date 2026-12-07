@@ -49,7 +49,7 @@ Put another way, both sides hold that inheritance matters. They part over which 
 
 Now progressivism. Here the overlap is substantial with the civic-republican stream of progressivism, and smaller with identity-justice progressivism.
 
-Again there are four points of contact. The first is direct: Sandel, Reich and Walzer are progressive communitarians, so the overlap with mainstream liberal-progressive politics is large. The second is universal social provision: both traditions support universal healthcare, free public education, public infrastructure, and shared social goods.
+Again there are four points of contact. The first is direct: Sandel, Reich and Walzer are communitarians of the left, so the overlap with mainstream liberal-progressive politics is large. The second is universal social provision: both traditions support universal healthcare, free public education, public infrastructure, and shared social goods.
 
 The third is a concern about meritocratic individualism, about the dignity of work and the limits of sorting people by credentials. And the fourth is support for public schools, libraries, parks, and the civil service.
 

@@ -39,7 +39,7 @@ Political journalism runs on the horse race. Who's up, who's down, what just cha
 
 Alaska's special election in 2022 got wall-to-wall national attention, partly because the count itself was a cliffhanger.
 
-Score voting offers journalism nothing like that. "Highest average wins" is the whole story. The result arrives finished, like a box score. There is no round-by-round drama to narrate, and so there is no free publicity machine attached to the method.
+Score voting offers journalism nothing like that. "Highest total wins" is the whole story. The result arrives finished, like a box score. There is no round-by-round drama to narrate, and so there is no free publicity machine attached to the method.
 
 > Ranked choice is great copy. Score voting arrives finished, like a box score.
 
@@ -85,7 +85,7 @@ And voters used it. They averaged 2.3 approvals per ballot, and the results were
 
 [beat]
 
-Then St. Louis, in March 2021. In the mayoral primary, 44,571 voters cast 69,661 approvals. That is 1.6 per ballot.
+Then St. Louis, in March 2021. In the mayoral primary, 44,571 voters cast 69,661 approvals. That is about 1.6 per ballot.
 
 These were voters facing the method for the first time, in the middle of a pandemic. They did not all vote for a single candidate, and they did not melt down. A majority used the new freedom immediately.
 
@@ -121,7 +121,7 @@ But notice what kind of problem that is.
 
 The method itself needs no teaching beyond one breath. Here is the pitch.
 
-"Rate every candidate, zero to ten, like you'd rate a restaurant. Highest average wins."
+"Rate every candidate, zero to five, like you'd rate a restaurant. Highest total wins."
 
 [beat]
 

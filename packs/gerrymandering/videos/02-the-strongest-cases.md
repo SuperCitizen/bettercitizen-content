@@ -5,7 +5,7 @@ lesson: the-strongest-cases
 
 ## A map war between censuses
 
-In August 2025, the Texas legislature redrew its congressional map four years early, in open pursuit of five more Republican seats. Two months later, California's voters answered. Proposition 50 passed with 64 percent, shelving the state's independent commission map for one drawn by the legislature, worth roughly five Democratic seats. The override is temporary: the commission resumes after the 2030 census.
+In August 2025, the Texas legislature redrew its congressional map four years early, in open pursuit of five more Republican seats. That November, California's voters answered. Proposition 50 passed with 64 percent, shelving the state's independent commission map for one drawn by the legislature, worth roughly five Democratic seats. The override is temporary: the commission resumes after the 2030 census.
 
 - Texas: 5 more Republican seats sought
 - California: roughly 5 Democratic seats

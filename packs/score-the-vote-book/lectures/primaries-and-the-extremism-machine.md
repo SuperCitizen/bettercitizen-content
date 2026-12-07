@@ -35,9 +35,9 @@ For the same year, a group called Unite America found that 83 percent of House s
 
 Multiply low turnout by safe seats, and you get the machine's output.
 
-> In 2022, about 8 percent of Americans effectively chose 83 percent of the House.
+> In 2022, 8 percent of eligible voters effectively chose 83 percent of the House.
 
-Those numbers don't belong in the same democracy. And by Unite America's update for the 2024 cycle, the squeeze was tighter still: 87 percent of the seats, chosen by 7 percent of Americans.
+Those numbers don't belong in the same democracy. And by Unite America's update for the 2024 cycle, the squeeze was tighter still: 87 percent of the seats, chosen by 7 percent of eligible voters.
 
 [pause]
 
@@ -161,7 +161,7 @@ Keep that case in mind.
 
 Let's gather it up. Four things to keep.
 
-One. For most American offices, the primary is the real election. In 2022, about 8 percent of Americans effectively chose 83 percent of the House.
+One. For most American offices, the primary is the real election. In 2022, about 8 percent of eligible voters effectively chose 83 percent of the House.
 
 [beat]
 

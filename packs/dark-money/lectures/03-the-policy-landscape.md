@@ -37,7 +37,7 @@ Now the history. In 2010, the bill passed the House and failed in the Senate. It
 
 There is a pattern in that history.
 
-> Every floor defeat came from the 60-vote threshold, not from losing a majority.
+> Every floor defeat came from the 60-vote threshold, never from being outvoted.
 
 That teaches a structural lesson, and it reaches well beyond this bill. Disclosure polls well across parties. It commands majorities. And it still cannot pass, because under current Senate rules the number that matters is not 50. It is 60.
 
@@ -197,7 +197,7 @@ Four. The perennial return of the DISCLOSE Act. It will not clear sixty votes in
 
 Let's gather it up. Four things to keep.
 
-One. The DISCLOSE Act: introduced in every Congress, enacted never. Every floor defeat came from the 60-vote threshold, not from losing a majority.
+One. The DISCLOSE Act: introduced in every Congress, enacted never. Every floor defeat came from the 60-vote threshold, never from being outvoted.
 
 [beat]
 

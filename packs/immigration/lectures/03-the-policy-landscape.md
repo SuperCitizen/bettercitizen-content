@@ -5,7 +5,7 @@ lesson: the-policy-landscape
 
 Two numbers. Hold them side by side.
 
-December 2023. Customs and Border Protection logs more than 300,000 encounters at the southwest border. It is the highest monthly total ever recorded.
+December 2023. Customs and Border Protection logs more than 300,000 encounters at the southwest border. It is the highest monthly total ever recorded. Nearly 250,000 of them are Border Patrol apprehensions, made between the ports of entry.
 
 September 2025. The Border Patrol makes fewer than 8,400 apprehensions there. And the total for that full fiscal year is the lowest since 1970.
 
@@ -75,7 +75,7 @@ Can all three be accurate at once? Take a moment.
 
 Yes. They measure different things.
 
-Encounters count events at the border, and those are down to the levels of 1970. Removals count formal deportations: about 320,000, which is high but not unprecedented. Whether it is a record depends on which series and which definition you use.
+Encounters count events at the border, and the Border Patrol apprehensions among them are down to the levels of 1970. Removals count formal deportations: about 320,000, which is high but not unprecedented. Whether it is a record depends on which series and which definition you use.
 
 And net migration sets arrivals against all departures, including voluntary ones that no agency counts directly.
 
@@ -139,7 +139,7 @@ The Court required that detainees receive notice, and a chance to seek habeas re
 
 [pause]
 
-And then the big one, still pending: birthright citizenship.
+And then the big one, now decided: birthright citizenship.
 
 An executive order signed on January 20, 2025, asserts that children born here to parents who are unauthorized, or only temporarily present, are not citizens.
 
@@ -161,9 +161,9 @@ The Court decided what kind of order a lower court may issue. It expressly did n
 
 And within weeks, plaintiffs used the avenues the Court had left open, class actions and suits by states, and the order remained blocked.
 
-The merits case is called Trump v. Barbara. The Supreme Court heard it on April 1, 2026, with a decision expected by early July.
+The merits case is called Trump v. Barbara. The Supreme Court heard it on April 1, 2026, and decided it on June 30.
 
-So state the position precisely. As of mid-2026, no court had permitted the order to take effect, and the constitutional question was awaiting the Court's answer.
+So state the result precisely. The Court ruled against the order, six to three, and five justices held that it violates the Fourteenth Amendment. No court ever permitted the order to take effect.
 
 [pause]
 
@@ -271,7 +271,7 @@ Two. The money. Roughly 170 billion dollars for enforcement passed by reconcilia
 
 [beat]
 
-Three. Trump v. CASA decided a question of remedies, not of citizenship. As of mid-2026, no court had let the birthright order take effect, and the merits were before the Supreme Court.
+Three. Trump v. CASA decided a question of remedies, not of citizenship. The merits came in Trump v. Barbara, in June 2026. The Court ruled against the birthright order, which never took effect.
 
 [beat]
 

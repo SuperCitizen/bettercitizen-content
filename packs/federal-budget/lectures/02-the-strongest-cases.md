@@ -87,7 +87,7 @@ The hawk also argues that fiscal space is a national-security asset. The United 
 
 And on this view, every dollar borrowed today, at full employment, is a tax invoice mailed to people too young to vote.
 
-Now the political economy. The 2025 reconciliation act added an estimated 4.7 trillion dollars to projected debt, and it was passed by majorities that once called themselves fiscally conservative. Both parties, the hawk argues, have stopped pretending.
+Now the political economy. The 2025 reconciliation act added an estimated 4.7 trillion dollars to projected debt through 2035, and it was passed by majorities that once called themselves fiscally conservative. Both parties, the hawk argues, have stopped pretending.
 
 So what would the hawk do? Enact a consolidation package now: changes to the entitlement formulas, plus revenue. Now, while it can still be gradual. Because every sovereign-debt episode, the hawk argues, shares one thing.
 

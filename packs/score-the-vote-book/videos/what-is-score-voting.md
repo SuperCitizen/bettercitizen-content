@@ -22,7 +22,7 @@ Five voters score four candidates: Avila, Brooks, Chen and Dimas. Tallying is ad
 - Avila: 11
 - Dimas: 8
 
-Now the shape of that win. Not one voter scored Brooks a 5. Avila and Chen each have two passionate supporters, and two detractors who scored them at the floor. Brooks is the candidate every single voter scored a 3 or a 4.
+Now the shape of that win. Not one voter scored Brooks a 5. Avila and Chen each have two passionate supporters, and detractors who scored them at or near the floor. Brooks is the candidate every single voter scored a 3 or a 4.
 
 > Brooks is nobody's favorite, and the one the whole town can live with.
 

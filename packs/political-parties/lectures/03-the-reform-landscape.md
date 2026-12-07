@@ -37,7 +37,7 @@ Some reforms strengthen the organizations: deregulating party finance, restoring
 
 [beat]
 
-And some reforms add parties: fusion voting, proportional representation. They come from people who think the problem is the two-party duopoly itself, and not the strength dial. Those are the diagnosticians, and with them the structural reformers.
+And some reforms add parties: fusion voting, proportional representation. They come from people who think the problem is the two-party duopoly itself, and not the strength dial. Those are the diagnosticians, and with them the structural reformers. Last time, the diagnosticians' prescription was a direction: rebuild the organizations, drain the hostility. Adding parties is the mechanism some of them propose.
 
 [pause]
 
@@ -171,7 +171,7 @@ The defenders of the limits answer with a prediction of their own. They argue th
 
 > The defenders' case: without coordination limits, candidate contribution limits die.
 
-That argument carried a 2001 case called FEC v. Colorado Republican, and the full Sixth Circuit in 2024. It did not carry the Supreme Court in 2026. The majority held that the limits on giving to candidates, earmarking rules, and disclosure already block that circumvention. The dissent warned that a party can now serve as an alternative checking account for a campaign.
+That argument carried the Supreme Court in 2001, in a case called FEC v. Colorado Republican, and the full Sixth Circuit in 2024. It did not carry the Supreme Court in 2026. The majority held that the limits on giving to candidates, earmarking rules, and disclosure already block that circumvention. The dissent warned that a party can now serve as an alternative checking account for a campaign.
 
 Both predictions cannot be fully right. And now they will be tested.
 

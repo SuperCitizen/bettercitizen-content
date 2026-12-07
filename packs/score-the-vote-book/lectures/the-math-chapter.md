@@ -171,7 +171,7 @@ Tactical scoring pushes every ballot to its endpoints. And a ballot of only 5s a
 
 > Strategic score voting degrades into approval voting.
 
-The concession and the comfort are the same fact. Approval voting is the highest strategic floor ever simulated. And the feared "tyranny of the indifferent majority" evaporates under exactly the strategic behavior that critics insist voters will exhibit.
+The concession and the comfort are the same fact. In Quinn's simulations, approval voting's strategic floor sits ten points above instant runoff's. And the feared "tyranny of the indifferent majority" evaporates under exactly the strategic behavior that critics insist voters will exhibit.
 
 A machine whose failure modes police each other is not a fragile machine.
 
@@ -201,7 +201,7 @@ And five. Score voting fails the majority criterion: a mild majority can lose to
 
 Here is what the math cannot settle. It cannot tell you which trade to value, because that is philosophy wearing a calculator.
 
-So, my cards, face up. A democracy should never punish a voter for telling the truth about her favorite. It should use the intensity information that voters are begging to give. And when it fails, it should fail toward approval voting rather than toward 1992.
+So, my cards, face up. A democracy should never punish a voter for telling the truth about her favorite. It should use the intensity information that voters are begging to give. And when it fails, it should fail toward approval voting rather than toward 1992. That was the pick-one election in which Ross Perot's 18.9 percent of the vote won zero electoral votes.
 
 The theorems don't compel those values.
 

@@ -25,7 +25,7 @@ We will take it in four steps. First, who opposes this. Second, their three best
 
 Three groups. And only one of them is the cartoon you may be expecting.
 
-The first is the organized, institutional opposition. The Heritage Foundation fired the opening shot, in an issue brief in August 2019. Its author, Hans von Spakovsky, called ranked choice voting "a scheme to disconnect elections from issues and allow candidates with marginal support from voters to win elections."
+The first is the organized, institutional opposition. The Heritage Foundation fired the opening shot, in an issue brief in August 2019. Its authors, Hans von Spakovsky and J. Adams, called ranked choice voting "a scheme to disconnect elections from issues and allow candidates with marginal support from voters to win elections."
 
 The Honest Elections Project, led by Jason Snead, has made repealing and banning ranked choice voting a headline priority. It publishes model legislation, and annual reports that celebrate each new ban and declare that "the 2024 election proved that there is no public appetite for RCV."
 

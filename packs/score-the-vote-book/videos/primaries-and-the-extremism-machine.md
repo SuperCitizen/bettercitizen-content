@@ -13,11 +13,11 @@ This is a chapter of Score the Vote. It is an argument for score voting, and the
 
 ## The machine
 
-In 2022, roughly 21 percent of eligible voters took part in the primaries. One analysis found 83 percent of U.S. House seats so safe that the primary was the election. Put those together: about 8 percent of Americans effectively chose 83 percent of the House.
+In 2022, roughly 21 percent of eligible voters took part in the primaries. One analysis found 83 percent of U.S. House seats so safe that the primary was the election. Put those together: about 8 percent of eligible voters effectively chose 83 percent of the House.
 
 - Primary turnout: about 21%
 - Safe House seats: 83%
-- Chosen by about 8% of Americans
+- Chosen by about 8% of eligible voters
 
 The primary is also counted by plurality. In a crowded field, a candidate with a devoted 30 percent faction beats five rivals splitting the other 70.
 

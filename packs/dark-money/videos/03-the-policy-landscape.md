@@ -13,7 +13,7 @@ The first version had passed the House in June 2010, then died in the Senate tha
 
 ## A majority is not enough
 
-Every floor defeat came from failing the Senate's 60-vote threshold, not from losing a majority. Disclosure polls well across parties, and the parties' institutional positions have hardened all the same.
+Every floor defeat came from failing the Senate's 60-vote threshold, never from being outvoted. Disclosure polls well across parties, and the parties' institutional positions have hardened all the same.
 
 - The threshold is 60, not 50
 

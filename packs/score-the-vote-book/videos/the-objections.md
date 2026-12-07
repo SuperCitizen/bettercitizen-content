@@ -5,9 +5,9 @@ lesson: the-objections
 
 ## A hand goes up
 
-Every talk I give ends the same way. A hand goes up, and out comes one of five objections. All five are good. Three I can answer outright. Two I have to concede before I can answer.
+Every talk I give ends the same way. A hand goes up, and out comes one of five objections. All five are good. Two I have to concede formally before I can answer, and two more cost me smaller concessions.
 
-- Five objections, two conceded
+- Five objections, two formal concessions
 
 This is a chapter of Score the Vote. It is an argument for score voting, and the "I" in it is the book's author.
 

@@ -5,7 +5,7 @@ lesson: the-strongest-cases
 
 August 2025. The Texas legislature redraws the state's congressional map. It does so four years early, in open pursuit of five more Republican seats.
 
-Two months later, California's voters answer. They pass a measure called Proposition 50, by roughly 64 percent to 36. It shelves the map drawn by the state's celebrated independent commission. In its place goes a map drawn by the legislature: a counter-gerrymander, worth roughly five Democratic seats.
+That November, California's voters answer. They pass a measure called Proposition 50, by roughly 64 percent to 36. It shelves the map drawn by the state's celebrated independent commission. In its place goes a map drawn by the legislature: a counter-gerrymander, worth roughly five Democratic seats.
 
 [beat]
 

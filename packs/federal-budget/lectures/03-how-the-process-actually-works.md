@@ -145,7 +145,7 @@ Now the stretch. Senate Republicans scored the bill against a novel yardstick, a
 
 So that time, the majority did not go past the rule. It went around the referee.
 
-Against CBO's standard baseline, the law adds about 3.4 trillion dollars to deficits over ten years. With interest, the total is about 4.1 trillion.
+Against CBO's standard baseline, the law adds about 3.4 trillion dollars to deficits over ten years. With interest, the total is about 4.1 trillion. The 4.7 trillion from the last lecture is a different measure: it runs through 2035, and it counts the law's effects on the economy.
 
 Whatever one thinks of the policy, process scholars in both parties noticed the precedent. If current policy is free, any expiring giveaway can be made permanent at an official price of zero. [beat] By either party. Forever.
 

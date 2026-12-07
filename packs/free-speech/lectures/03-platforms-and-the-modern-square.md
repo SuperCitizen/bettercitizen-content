@@ -63,7 +63,7 @@ Forced to carry. Pressured to remove. [beat] Hold on to that pair.
 
 Before either question, you need the statute that built the moderated internet.
 
-Go back to the early 1990s, and to two companies. CompuServe did not police its forums. It was treated like a newsstand, and escaped liability for its users' posts.
+Go back to the first half of the 1990s, and to two companies. CompuServe did not police its forums. It was treated like a newsstand, and escaped liability for its users' posts.
 
 Prodigy advertised family-friendly moderation. In 1995, a New York trial court held that Prodigy was the publisher of a user's defamatory post. It was exposed to ruinous damages, precisely because it moderated.
 

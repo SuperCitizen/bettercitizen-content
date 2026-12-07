@@ -115,11 +115,11 @@ Put another way, the same growth in demand produces homes where supply can respo
 
 That is the supply-side movement's core claim about coastal metros. It is also the baseline that every rival perspective argues against. So hold on to it.
 
-Let's test it. A booming tech metro and a flat Midwestern metro both see 50,000 new high-paying jobs announced. In which one do existing homeowners gain more wealth? And why? Take a moment.
+Let's test it. A booming, tightly zoned tech metro and a flat Midwestern metro where building is easy both see 50,000 new high-paying jobs announced. In which one do existing homeowners gain more wealth? And why? Take a moment.
 
 [long pause]
 
-The tech metro, if it is the tightly zoned one.
+The tech metro, because it is the tightly zoned one.
 
 Where supply cannot respond, new demand cannot become new homes. So it becomes higher prices for the homes that exist, and the owners already there capture the windfall. Where supply can respond, builders absorb the demand, and prices stay near the cost of construction.
 

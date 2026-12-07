@@ -26,7 +26,7 @@ Since then, any person accused of a serious crime who cannot pay for a lawyer mu
 
 ## Half of the list
 
-Gideon's promise came from the Sixth Amendment. Half of the Bill of Rights, the Fourth through the Eighth Amendments, is about how the government must treat people it suspects of a crime.
+Gideon's promise came from the Sixth Amendment. Half of the Bill of Rights, the Fourth through the Eighth Amendments, is about the police and the courts. Four of those five protect people the government suspects of a crime.
 
 Why protect them? Because being accused is not the same as being guilty. Anyone can be accused, including someone who did nothing wrong.
 

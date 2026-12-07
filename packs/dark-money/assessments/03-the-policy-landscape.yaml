@@ -14,7 +14,7 @@ questions:
       - id: d
         text: "Sponsors stopped introducing it after 2014."
     correct_choice_id: c
-    explanation: "The bill has never lost a floor majority; it has lost cloture. H.R. 5175 passed the House 219–206 in June 2010, then fell at 57–41 and 59–39 cloture votes that year, and the September 2022 vote was a party-line 49–49. It has been reintroduced in every Congress since — the current version is S. 3991, the DISCLOSE Act of 2026. Courts have never ruled on it (it never passed), and disclosure continues to poll well. The structural lesson: when an outcome persists for sixteen years against majority support, look for the veto point."
+    explanation: "The bill has never been outvoted on the floor; it has lost cloture. H.R. 5175 passed the House 219–206 in June 2010, then fell at 57–41 and 59–39 cloture votes that year, and the September 2022 vote was a party-line 49–49. It has been reintroduced in every Congress since — the current version is S. 3991, the DISCLOSE Act of 2026. Courts have never ruled on it (it never passed), and disclosure continues to poll well. The structural lesson: when an outcome persists for sixteen years against majority support, look for the veto point."
     concepts: [dark-money, disclose-act]
 
   - id: q2

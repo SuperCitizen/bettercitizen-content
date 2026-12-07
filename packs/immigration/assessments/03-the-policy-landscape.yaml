@@ -46,7 +46,7 @@ questions:
       - id: d
         text: "The administration voluntarily withdrew the order pending the merits litigation."
     correct_choice_id: c
-    explanation: "CASA decided a remedies question only: district courts may not enjoin a policy for non-parties, but the opinion left class actions and state suits available — and within weeks a certified nationwide class kept the order blocked. (a) is the classic misreading: the Court expressly declined to reach the Fourteenth Amendment question, which was argued separately in Trump v. Barbara on April 1, 2026 and remained pending as of mid-2026. (b) and (d) never happened. The episode is a working lesson in the difference between merits and remedies."
+    explanation: "CASA decided a remedies question only: district courts may not enjoin a policy for non-parties, but the opinion left class actions and state suits available — and within weeks a certified nationwide class kept the order blocked. (a) is the classic misreading: in CASA the Court expressly declined to reach the Fourteenth Amendment question. It answered that a year later, not a few weeks: Trump v. Barbara was argued April 1, 2026 and decided against the order on June 30, 2026. (b) and (d) never happened. The episode is a working lesson in the difference between merits and remedies."
     concepts: [immigration]
 
   - id: q4
