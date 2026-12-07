@@ -7,11 +7,11 @@
     "dangling_topic_tags": 253,
     "glossary_terms": 326,
     "lessons": 204,
-    "orphan_glossary_terms": 110,
+    "orphan_glossary_terms": 103,
     "packs": 55,
     "packs_with_explicit_teaches": 1,
     "prerequisite_edges": 4,
-    "terms_referenced": 216
+    "terms_referenced": 223
   },
   "packs": {
     "america-in-the-world": {
@@ -281,8 +281,20 @@
             "recession",
             "tariff"
           ],
-          "effective": [],
-          "links": [],
+          "effective": [
+            "asylum",
+            "partisan",
+            "quantitative-easing",
+            "recession",
+            "tariff"
+          ],
+          "links": [
+            "asylum",
+            "partisan",
+            "quantitative-easing",
+            "recession",
+            "tariff"
+          ],
           "slug": "since-2008",
           "teaches": [],
           "teaches_source": "links",
@@ -293,6 +305,7 @@
       "references": [
         "amicus-brief",
         "antitrust",
+        "asylum",
         "brown-v-board-of-education",
         "capitalism",
         "civil-war-amendments",
@@ -315,8 +328,11 @@
         "military-industrial-complex",
         "nato",
         "new-deal",
+        "partisan",
         "pearl-harbor",
         "popular-sovereignty",
+        "quantitative-easing",
+        "recession",
         "reconstruction",
         "stagflation",
         "subsidy",
@@ -329,6 +345,7 @@
       "teaches": [
         "amicus-brief",
         "antitrust",
+        "asylum",
         "brown-v-board-of-education",
         "capitalism",
         "civil-war-amendments",
@@ -351,8 +368,11 @@
         "military-industrial-complex",
         "nato",
         "new-deal",
+        "partisan",
         "pearl-harbor",
         "popular-sovereignty",
+        "quantitative-easing",
+        "recession",
         "reconstruction",
         "stagflation",
         "subsidy",
@@ -4420,11 +4440,19 @@
             "vesting-clause"
           ],
           "effective": [
+            "advice-and-consent",
+            "bully-pulpit",
+            "federalist-papers",
             "take-care-clause",
+            "unitary-executive",
             "vesting-clause"
           ],
           "links": [
+            "advice-and-consent",
+            "bully-pulpit",
+            "federalist-papers",
             "take-care-clause",
+            "unitary-executive",
             "vesting-clause"
           ],
           "slug": "what-article-two-gives",
@@ -4441,8 +4469,18 @@
             "unitary-executive",
             "vesting-clause"
           ],
-          "effective": [],
-          "links": [],
+          "effective": [
+            "executive-order",
+            "take-care-clause",
+            "unitary-executive",
+            "vesting-clause"
+          ],
+          "links": [
+            "executive-order",
+            "take-care-clause",
+            "unitary-executive",
+            "vesting-clause"
+          ],
           "slug": "executive-orders",
           "teaches": [],
           "teaches_source": "links",
@@ -4458,8 +4496,20 @@
             "take-care-clause",
             "veto-power"
           ],
-          "effective": [],
-          "links": [],
+          "effective": [
+            "appropriations",
+            "impoundment",
+            "pocket-veto",
+            "signing-statement",
+            "take-care-clause"
+          ],
+          "links": [
+            "appropriations",
+            "impoundment",
+            "pocket-veto",
+            "signing-statement",
+            "take-care-clause"
+          ],
           "slug": "the-veto-and-the-purse",
           "teaches": [],
           "teaches_source": "links",
@@ -4535,11 +4585,17 @@
             "vesting-clause"
           ],
           "effective": [
+            "checks-and-balances",
+            "removal-power",
             "take-care-clause",
+            "unitary-executive",
             "vesting-clause"
           ],
           "links": [
+            "checks-and-balances",
+            "removal-power",
             "take-care-clause",
+            "unitary-executive",
             "vesting-clause"
           ],
           "slug": "how-strong-should-it-be",
@@ -4551,28 +4607,42 @@
       "level": "intermediate",
       "references": [
         "advice-and-consent",
+        "appropriations",
         "bully-pulpit",
+        "checks-and-balances",
+        "executive-order",
         "executive-privilege",
+        "federalist-papers",
         "impeachment",
+        "impoundment",
         "midterm-elections",
         "pardon",
+        "pocket-veto",
         "presidential-immunity",
         "recess-appointment",
         "removal-power",
+        "signing-statement",
         "take-care-clause",
         "unitary-executive",
         "vesting-clause"
       ],
       "teaches": [
         "advice-and-consent",
+        "appropriations",
         "bully-pulpit",
+        "checks-and-balances",
+        "executive-order",
         "executive-privilege",
+        "federalist-papers",
         "impeachment",
+        "impoundment",
         "midterm-elections",
         "pardon",
+        "pocket-veto",
         "presidential-immunity",
         "recess-appointment",
         "removal-power",
+        "signing-statement",
         "take-care-clause",
         "unitary-executive",
         "vesting-clause"
@@ -4791,12 +4861,14 @@
             "ballot-initiative",
             "instant-runoff",
             "plurality",
+            "primary-election",
             "ranked-choice-voting"
           ],
           "links": [
             "ballot-initiative",
             "instant-runoff",
             "plurality",
+            "primary-election",
             "ranked-choice-voting"
           ],
           "slug": "alaska-the-first-state",
@@ -5021,12 +5093,14 @@
             "campaign-finance",
             "dark-money",
             "instant-runoff",
+            "runoff-election",
             "super-pac"
           ],
           "links": [
             "campaign-finance",
             "dark-money",
             "instant-runoff",
+            "runoff-election",
             "super-pac"
           ],
           "slug": "money-and-elections",
@@ -5042,9 +5116,13 @@
             "precedent"
           ],
           "effective": [
+            "due-process",
+            "equal-protection",
             "federalism"
           ],
           "links": [
+            "due-process",
+            "equal-protection",
             "federalism"
           ],
           "slug": "constitutional-questions",
@@ -5081,10 +5159,16 @@
             "voter-turnout"
           ],
           "effective": [
-            "partisan"
+            "gerrymandering",
+            "partisan",
+            "primary-election",
+            "voter-turnout"
           ],
           "links": [
-            "partisan"
+            "gerrymandering",
+            "partisan",
+            "primary-election",
+            "voter-turnout"
           ],
           "slug": "why-this-matters-now",
           "teaches": [],
@@ -5110,6 +5194,8 @@
         "ballot-initiative",
         "campaign-finance",
         "dark-money",
+        "due-process",
+        "equal-protection",
         "exit-poll",
         "federalism",
         "fourth-estate",
@@ -5134,6 +5220,8 @@
         "ballot-initiative",
         "campaign-finance",
         "dark-money",
+        "due-process",
+        "equal-protection",
         "exit-poll",
         "federalism",
         "fourth-estate",
@@ -5530,10 +5618,12 @@
           ],
           "effective": [
             "ballot-initiative",
+            "federalism",
             "runoff-election"
           ],
           "links": [
             "ballot-initiative",
+            "federalism",
             "runoff-election"
           ],
           "slug": "where-score-voting-works",
@@ -5780,6 +5870,7 @@
         "dark-money",
         "electoral-college",
         "equal-protection",
+        "federalism",
         "general-election",
         "gerrymandering",
         "instant-runoff",
@@ -5799,6 +5890,7 @@
         "dark-money",
         "electoral-college",
         "equal-protection",
+        "federalism",
         "general-election",
         "gerrymandering",
         "instant-runoff",
@@ -6335,11 +6427,13 @@
           ],
           "effective": [
             "gilded-age",
-            "new-deal"
+            "new-deal",
+            "progressivism-political"
           ],
           "links": [
             "gilded-age",
-            "new-deal"
+            "new-deal",
+            "progressivism-political"
           ],
           "slug": "cities-boarders-and-wages",
           "teaches": [],
@@ -6353,9 +6447,15 @@
             "subsidy"
           ],
           "effective": [
+            "civil-rights",
+            "depression",
+            "new-deal",
             "subsidy"
           ],
           "links": [
+            "civil-rights",
+            "depression",
+            "new-deal",
             "subsidy"
           ],
           "slug": "the-mortgage-and-the-new-deal",
@@ -6458,6 +6558,8 @@
       ],
       "level": "intermediate",
       "references": [
+        "civil-rights",
+        "depression",
         "equal-protection",
         "fdic",
         "federal-reserve",
@@ -6466,6 +6568,7 @@
         "marshall-plan",
         "monetary-policy",
         "new-deal",
+        "progressivism-political",
         "reconstruction",
         "sovereignty",
         "stagflation",
@@ -6476,6 +6579,8 @@
         "veterans-affairs"
       ],
       "teaches": [
+        "civil-rights",
+        "depression",
         "equal-protection",
         "fdic",
         "federal-reserve",
@@ -6484,6 +6589,7 @@
         "marshall-plan",
         "monetary-policy",
         "new-deal",
+        "progressivism-political",
         "reconstruction",
         "sovereignty",
         "stagflation",
@@ -7338,6 +7444,10 @@
           "pack": "presidency"
         },
         {
+          "lesson": "what-article-two-gives",
+          "pack": "presidency"
+        },
+        {
           "lesson": "how-one-branch-stops-another",
           "pack": "three-branches-2"
         },
@@ -7353,6 +7463,10 @@
         },
         {
           "lesson": "hire-fire-pardon",
+          "pack": "presidency"
+        },
+        {
+          "lesson": "what-article-two-gives",
           "pack": "presidency"
         },
         {
@@ -7464,6 +7578,7 @@
       "packs": [
         "federal-budget",
         "how-bills-become-law",
+        "presidency",
         "three-branches"
       ],
       "referenced_in": [
@@ -7482,6 +7597,10 @@
         {
           "lesson": "how-laws-really-get-made",
           "pack": "how-bills-become-law"
+        },
+        {
+          "lesson": "the-veto-and-the-purse",
+          "pack": "presidency"
         },
         {
           "lesson": "checks-and-balances",
@@ -7504,6 +7623,10 @@
         {
           "lesson": "how-laws-really-get-made",
           "pack": "how-bills-become-law"
+        },
+        {
+          "lesson": "the-veto-and-the-purse",
+          "pack": "presidency"
         },
         {
           "lesson": "checks-and-balances",
@@ -7575,15 +7698,24 @@
     "asylum": {
       "glossary": true,
       "packs": [
+        "america-in-the-world",
         "immigration"
       ],
       "referenced_in": [
+        {
+          "lesson": "since-2008",
+          "pack": "america-in-the-world"
+        },
         {
           "lesson": "how-it-works",
           "pack": "immigration"
         }
       ],
       "taught_in": [
+        {
+          "lesson": "since-2008",
+          "pack": "america-in-the-world"
+        },
         {
           "lesson": "how-it-works",
           "pack": "immigration"
@@ -8032,11 +8164,19 @@
       ],
       "referenced_in": [
         {
+          "lesson": "what-article-two-gives",
+          "pack": "presidency"
+        },
+        {
           "lesson": "what-stops-a-president",
           "pack": "presidency"
         }
       ],
       "taught_in": [
+        {
+          "lesson": "what-article-two-gives",
+          "pack": "presidency"
+        },
         {
           "lesson": "what-stops-a-president",
           "pack": "presidency"
@@ -8263,6 +8403,7 @@
       "packs": [
         "constitution-basics",
         "emergency-powers",
+        "presidency",
         "three-branches-1",
         "three-branches-2"
       ],
@@ -8278,6 +8419,10 @@
         {
           "lesson": "the-constitution-of-emergency",
           "pack": "emergency-powers"
+        },
+        {
+          "lesson": "how-strong-should-it-be",
+          "pack": "presidency"
         },
         {
           "lesson": "how-branches-check-each-other",
@@ -8300,6 +8445,10 @@
         {
           "lesson": "the-constitution-of-emergency",
           "pack": "emergency-powers"
+        },
+        {
+          "lesson": "how-strong-should-it-be",
+          "pack": "presidency"
         },
         {
           "lesson": "how-branches-check-each-other",
@@ -8397,6 +8546,7 @@
         "american-progressivism",
         "communitarianism",
         "school-boards",
+        "the-american-home",
         "voting-rights"
       ],
       "referenced_in": [
@@ -8411,6 +8561,10 @@
         {
           "lesson": "how-it-works",
           "pack": "school-boards"
+        },
+        {
+          "lesson": "the-mortgage-and-the-new-deal",
+          "pack": "the-american-home"
         },
         {
           "lesson": "the-voting-rights-act",
@@ -8429,6 +8583,10 @@
         {
           "lesson": "how-it-works",
           "pack": "school-boards"
+        },
+        {
+          "lesson": "the-mortgage-and-the-new-deal",
+          "pack": "the-american-home"
         },
         {
           "lesson": "the-voting-rights-act",
@@ -9066,6 +9224,24 @@
         }
       ]
     },
+    "depression": {
+      "glossary": true,
+      "packs": [
+        "the-american-home"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "the-mortgage-and-the-new-deal",
+          "pack": "the-american-home"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "the-mortgage-and-the-new-deal",
+          "pack": "the-american-home"
+        }
+      ]
+    },
     "descriptive-representation": {
       "glossary": true,
       "packs": [
@@ -9236,7 +9412,8 @@
         "bill-of-rights",
         "bill-of-rights-2",
         "emergency-powers",
-        "immigration"
+        "immigration",
+        "ranked-choice-voting-book"
       ],
       "referenced_in": [
         {
@@ -9258,6 +9435,10 @@
         {
           "lesson": "the-policy-landscape",
           "pack": "immigration"
+        },
+        {
+          "lesson": "constitutional-questions",
+          "pack": "ranked-choice-voting-book"
         }
       ],
       "taught_in": [
@@ -9280,6 +9461,10 @@
         {
           "lesson": "the-policy-landscape",
           "pack": "immigration"
+        },
+        {
+          "lesson": "constitutional-questions",
+          "pack": "ranked-choice-voting-book"
         }
       ]
     },
@@ -9576,6 +9761,7 @@
       "packs": [
         "electoral-college",
         "gerrymandering",
+        "ranked-choice-voting-book",
         "score-the-vote-book",
         "the-american-home"
       ],
@@ -9591,6 +9777,10 @@
         {
           "lesson": "where-the-courts-have-landed",
           "pack": "gerrymandering"
+        },
+        {
+          "lesson": "constitutional-questions",
+          "pack": "ranked-choice-voting-book"
         },
         {
           "lesson": "constitutional-and-legal-questions",
@@ -9617,6 +9807,10 @@
         {
           "lesson": "where-the-courts-have-landed",
           "pack": "gerrymandering"
+        },
+        {
+          "lesson": "constitutional-questions",
+          "pack": "ranked-choice-voting-book"
         },
         {
           "lesson": "constitutional-and-legal-questions",
@@ -9657,6 +9851,7 @@
         "emergency-powers",
         "housing",
         "immigration",
+        "presidency",
         "the-administrative-state",
         "three-branches",
         "voter-id-and-mail-ballots"
@@ -9677,6 +9872,10 @@
         {
           "lesson": "the-policy-landscape",
           "pack": "immigration"
+        },
+        {
+          "lesson": "executive-orders",
+          "pack": "presidency"
         },
         {
           "lesson": "how-rules-actually-get-made",
@@ -9711,6 +9910,10 @@
         {
           "lesson": "the-policy-landscape",
           "pack": "immigration"
+        },
+        {
+          "lesson": "executive-orders",
+          "pack": "presidency"
         },
         {
           "lesson": "how-rules-actually-get-made",
@@ -9934,6 +10137,7 @@
         "lobbying",
         "ranked-choice-voting-book",
         "school-boards",
+        "score-the-vote-book",
         "the-american-home",
         "voter-id-and-mail-ballots"
       ],
@@ -10015,6 +10219,10 @@
           "pack": "school-boards"
         },
         {
+          "lesson": "where-score-voting-works",
+          "pack": "score-the-vote-book"
+        },
+        {
           "lesson": "the-shortage-today",
           "pack": "the-american-home"
         },
@@ -10109,6 +10317,10 @@
           "pack": "school-boards"
         },
         {
+          "lesson": "where-score-voting-works",
+          "pack": "score-the-vote-book"
+        },
+        {
           "lesson": "the-shortage-today",
           "pack": "the-american-home"
         },
@@ -10136,6 +10348,7 @@
         "emergency-powers",
         "federalism",
         "political-parties",
+        "presidency",
         "supreme-court",
         "three-branches"
       ],
@@ -10175,6 +10388,10 @@
         {
           "lesson": "what-parties-actually-are",
           "pack": "political-parties"
+        },
+        {
+          "lesson": "what-article-two-gives",
+          "pack": "presidency"
         },
         {
           "lesson": "judicial-review-and-its-critics",
@@ -10225,6 +10442,10 @@
         {
           "lesson": "what-parties-actually-are",
           "pack": "political-parties"
+        },
+        {
+          "lesson": "what-article-two-gives",
+          "pack": "presidency"
         },
         {
           "lesson": "judicial-review-and-its-critics",
@@ -10872,6 +11093,10 @@
           "pack": "ranked-choice-voting-book"
         },
         {
+          "lesson": "why-this-matters-now",
+          "pack": "ranked-choice-voting-book"
+        },
+        {
           "lesson": "primaries-and-the-extremism-machine",
           "pack": "score-the-vote-book"
         },
@@ -10907,6 +11132,10 @@
         },
         {
           "lesson": "primaries-and-the-extremism-machine",
+          "pack": "ranked-choice-voting-book"
+        },
+        {
+          "lesson": "why-this-matters-now",
           "pack": "ranked-choice-voting-book"
         },
         {
@@ -11193,6 +11422,24 @@
         {
           "lesson": "overview",
           "pack": "three-branches"
+        }
+      ]
+    },
+    "impoundment": {
+      "glossary": true,
+      "packs": [
+        "presidency"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "the-veto-and-the-purse",
+          "pack": "presidency"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "the-veto-and-the-purse",
+          "pack": "presidency"
         }
       ]
     },
@@ -12189,6 +12436,10 @@
           "pack": "the-american-home"
         },
         {
+          "lesson": "the-mortgage-and-the-new-deal",
+          "pack": "the-american-home"
+        },
+        {
           "lesson": "the-postwar-boom",
           "pack": "the-american-home"
         }
@@ -12236,6 +12487,10 @@
         },
         {
           "lesson": "cities-boarders-and-wages",
+          "pack": "the-american-home"
+        },
+        {
+          "lesson": "the-mortgage-and-the-new-deal",
           "pack": "the-american-home"
         },
         {
@@ -12389,11 +12644,16 @@
     "partisan": {
       "glossary": true,
       "packs": [
+        "america-in-the-world",
         "political-parties",
         "political-psychology",
         "ranked-choice-voting-book"
       ],
       "referenced_in": [
+        {
+          "lesson": "since-2008",
+          "pack": "america-in-the-world"
+        },
         {
           "lesson": "what-parties-actually-are",
           "pack": "political-parties"
@@ -12412,6 +12672,10 @@
         }
       ],
       "taught_in": [
+        {
+          "lesson": "since-2008",
+          "pack": "america-in-the-world"
+        },
         {
           "lesson": "what-parties-actually-are",
           "pack": "political-parties"
@@ -12789,6 +13053,24 @@
         }
       ]
     },
+    "pocket-veto": {
+      "glossary": true,
+      "packs": [
+        "presidency"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "the-veto-and-the-purse",
+          "pack": "presidency"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "the-veto-and-the-purse",
+          "pack": "presidency"
+        }
+      ]
+    },
     "popular-sovereignty": {
       "glossary": true,
       "packs": [
@@ -13019,7 +13301,15 @@
       ],
       "referenced_in": [
         {
+          "lesson": "alaska-the-first-state",
+          "pack": "ranked-choice-voting-book"
+        },
+        {
           "lesson": "primaries-and-the-extremism-machine",
+          "pack": "ranked-choice-voting-book"
+        },
+        {
+          "lesson": "why-this-matters-now",
           "pack": "ranked-choice-voting-book"
         },
         {
@@ -13029,7 +13319,15 @@
       ],
       "taught_in": [
         {
+          "lesson": "alaska-the-first-state",
+          "pack": "ranked-choice-voting-book"
+        },
+        {
           "lesson": "primaries-and-the-extremism-machine",
+          "pack": "ranked-choice-voting-book"
+        },
+        {
+          "lesson": "why-this-matters-now",
           "pack": "ranked-choice-voting-book"
         },
         {
@@ -13053,6 +13351,24 @@
         {
           "lesson": "what-it-believes",
           "pack": "american-progressivism"
+        }
+      ]
+    },
+    "progressivism-political": {
+      "glossary": true,
+      "packs": [
+        "the-american-home"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "cities-boarders-and-wages",
+          "pack": "the-american-home"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "cities-boarders-and-wages",
+          "pack": "the-american-home"
         }
       ]
     },
@@ -13110,6 +13426,24 @@
         {
           "lesson": "does-wealth-actually-rule",
           "pack": "wealth-and-power"
+        }
+      ]
+    },
+    "quantitative-easing": {
+      "glossary": true,
+      "packs": [
+        "america-in-the-world"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "since-2008",
+          "pack": "america-in-the-world"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "since-2008",
+          "pack": "america-in-the-world"
         }
       ]
     },
@@ -13437,6 +13771,24 @@
         }
       ]
     },
+    "recession": {
+      "glossary": true,
+      "packs": [
+        "america-in-the-world"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "since-2008",
+          "pack": "america-in-the-world"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "since-2008",
+          "pack": "america-in-the-world"
+        }
+      ]
+    },
     "reconciliation": {
       "glossary": true,
       "packs": [
@@ -13728,11 +14080,19 @@
         {
           "lesson": "hire-fire-pardon",
           "pack": "presidency"
+        },
+        {
+          "lesson": "how-strong-should-it-be",
+          "pack": "presidency"
         }
       ],
       "taught_in": [
         {
           "lesson": "hire-fire-pardon",
+          "pack": "presidency"
+        },
+        {
+          "lesson": "how-strong-should-it-be",
           "pack": "presidency"
         }
       ]
@@ -13809,6 +14169,10 @@
       ],
       "referenced_in": [
         {
+          "lesson": "money-and-elections",
+          "pack": "ranked-choice-voting-book"
+        },
+        {
           "lesson": "the-data",
           "pack": "ranked-choice-voting-book"
         },
@@ -13830,6 +14194,10 @@
         }
       ],
       "taught_in": [
+        {
+          "lesson": "money-and-elections",
+          "pack": "ranked-choice-voting-book"
+        },
         {
           "lesson": "the-data",
           "pack": "ranked-choice-voting-book"
@@ -14133,6 +14501,24 @@
         {
           "lesson": "the-statutory-emergency-state",
           "pack": "emergency-powers"
+        }
+      ]
+    },
+    "signing-statement": {
+      "glossary": true,
+      "packs": [
+        "presidency"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "the-veto-and-the-purse",
+          "pack": "presidency"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "the-veto-and-the-purse",
+          "pack": "presidency"
         }
       ]
     },
@@ -14871,7 +15257,15 @@
       ],
       "referenced_in": [
         {
+          "lesson": "executive-orders",
+          "pack": "presidency"
+        },
+        {
           "lesson": "how-strong-should-it-be",
+          "pack": "presidency"
+        },
+        {
+          "lesson": "the-veto-and-the-purse",
           "pack": "presidency"
         },
         {
@@ -14881,7 +15275,15 @@
       ],
       "taught_in": [
         {
+          "lesson": "executive-orders",
+          "pack": "presidency"
+        },
+        {
           "lesson": "how-strong-should-it-be",
+          "pack": "presidency"
+        },
+        {
+          "lesson": "the-veto-and-the-purse",
           "pack": "presidency"
         },
         {
@@ -14944,6 +15346,10 @@
           "pack": "america-in-the-world"
         },
         {
+          "lesson": "since-2008",
+          "pack": "america-in-the-world"
+        },
+        {
           "lesson": "war-boom-and-depression",
           "pack": "america-in-the-world"
         },
@@ -14983,6 +15389,10 @@
         },
         {
           "lesson": "industrial-rise",
+          "pack": "america-in-the-world"
+        },
+        {
+          "lesson": "since-2008",
           "pack": "america-in-the-world"
         },
         {
@@ -15170,13 +15580,37 @@
       ],
       "referenced_in": [
         {
+          "lesson": "executive-orders",
+          "pack": "presidency"
+        },
+        {
           "lesson": "hire-fire-pardon",
+          "pack": "presidency"
+        },
+        {
+          "lesson": "how-strong-should-it-be",
+          "pack": "presidency"
+        },
+        {
+          "lesson": "what-article-two-gives",
           "pack": "presidency"
         }
       ],
       "taught_in": [
         {
+          "lesson": "executive-orders",
+          "pack": "presidency"
+        },
+        {
           "lesson": "hire-fire-pardon",
+          "pack": "presidency"
+        },
+        {
+          "lesson": "how-strong-should-it-be",
+          "pack": "presidency"
+        },
+        {
+          "lesson": "what-article-two-gives",
           "pack": "presidency"
         }
       ]
@@ -15215,6 +15649,10 @@
       ],
       "referenced_in": [
         {
+          "lesson": "executive-orders",
+          "pack": "presidency"
+        },
+        {
           "lesson": "how-strong-should-it-be",
           "pack": "presidency"
         },
@@ -15224,6 +15662,10 @@
         }
       ],
       "taught_in": [
+        {
+          "lesson": "executive-orders",
+          "pack": "presidency"
+        },
         {
           "lesson": "how-strong-should-it-be",
           "pack": "presidency"
@@ -15387,6 +15829,10 @@
           "pack": "ranked-choice-voting-book"
         },
         {
+          "lesson": "why-this-matters-now",
+          "pack": "ranked-choice-voting-book"
+        },
+        {
           "lesson": "correlation-causation-and-the-study-behind-the-headline",
           "pack": "reading-the-numbers"
         },
@@ -15426,6 +15872,10 @@
         },
         {
           "lesson": "the-data",
+          "pack": "ranked-choice-voting-book"
+        },
+        {
+          "lesson": "why-this-matters-now",
           "pack": "ranked-choice-voting-book"
         },
         {
@@ -16907,7 +17357,6 @@
       "dei",
       "delegate-model",
       "democratic-restoration",
-      "depression",
       "discharge-petition",
       "dog-whistle",
       "doge",
@@ -16921,7 +17370,6 @@
       "geopolitics",
       "human-shields",
       "iaea",
-      "impoundment",
       "inflation-target",
       "insurgency",
       "interventionism",
@@ -16949,21 +17397,16 @@
       "overton-window",
       "party-whip",
       "plea-bargain",
-      "pocket-veto",
       "probable-cause",
-      "progressivism-political",
       "proxy-war",
       "qualified-immunity",
-      "quantitative-easing",
       "rare-earths",
-      "recession",
       "red-herring",
       "regime-change",
       "republic",
       "rules-of-engagement",
       "safe-seat",
       "secularism",
-      "signing-statement",
       "slippery-slope",
       "sovereign-immunity",
       "sphere-of-influence",

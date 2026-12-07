@@ -69,7 +69,8 @@ function listField(fm, key) {
   }
   return [];
 }
-const termLinks = (body) => [...stripCode(body).matchAll(/\[\[term:([a-z0-9-]+)\]\]/g)].map((m) => m[1]);
+// Matches both [[term:slug]] and the labelled [[term:slug|label]]; returns the slug.
+const termLinks = (body) => [...stripCode(body).matchAll(/\[\[term:([a-z0-9-]+)(?:\|[^\]]*)?\]\]/g)].map((m) => m[1]);
 
 const glossarySlugs = new Set(
   readdirSync(join(root, 'glossary')).filter((f) => f.endsWith('.yaml')).map((f) => f.slice(0, -5)),
