@@ -68,7 +68,8 @@ export function proseOf(body) {
       .replace(/^#{1,6}\s+/, '')
       .replace(/^>\s?/, '')
       .replace(/^([-*+]|\d+\.)\s+/, '')
-      .replace(/\[\[[a-z]+:([a-z0-9-]+)(?:\|[^\]]*)?\]\]/g, (_, slug) => slug.replace(/-/g, ' '))
+      // A link reads as its label when it has one ([[case:buckley-v-valeo|Buckley]] → "Buckley"), else as its slug's words.
+      .replace(/\[\[[a-z]+:([a-z0-9-]+)(?:\|([^\]]*))?\]\]/g, (_, slug, label) => label?.trim() || slug.replace(/-/g, ' '))
       .replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1')
       .replace(/[*_~]+/g, '')
       .replace(/&nbsp;/g, ' ');
