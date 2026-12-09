@@ -1,0 +1,52 @@
+slug: trump-v-hawaii
+name: Trump v. Hawaii
+short_name: Trump v. Hawaii
+court: scotus
+argued: 2018-04-25
+decided: 2018-06-26
+citation: 585 U.S. 667 (2018)
+docket: No. 17-965
+holding: 'Presidential Proclamation 9645, which restricted entry by nationals of eight countries, was a lawful use of the President''s power under 8 U.S.C. §1182(f) to suspend the entry of any class of aliens whose entry he finds would be detrimental to the interests of the United States, and the challengers had not shown that they were likely to succeed on their claim that it violated the Establishment Clause. The Ninth Circuit''s judgment upholding a nationwide preliminary injunction was reversed.'
+laws: []
+overrules: []
+summary: 'The 2018 decision, 5–4, that upheld the third version of President Trump''s entry restrictions on nationals of several countries, most with Muslim-majority populations. The majority read the immigration statute as a broad grant of power and found a legitimate security purpose; the dissents read the record as showing religious animus.'
+body_md: |
+  ## The orders
+
+  A week after taking office, President [[person:donald-trump|Donald Trump]] signed [[term:executive-order|Executive Order]] 13769, on January 27, 2017. It suspended entry from seven countries for 90 days and the refugee program for 120 days. Courts blocked it. A second order, EO 13780, replaced it in March 2017 and was challenged too. After a review of every country's information-sharing by the Department of Homeland Security and other agencies, the President issued Proclamation 9645 on September 24, 2017. It placed restrictions of varying kinds on nationals of eight countries whose systems for sharing information about their nationals he judged inadequate. Most of the countries covered had Muslim-majority populations.
+
+  The State of Hawaii, three people with relatives abroad affected by the ban and the Muslim Association of Hawaii sued. They argued that the proclamation exceeded the President's power under the Immigration and Nationality Act and violated the Establishment Clause, because its real purpose was to exclude Muslims. They pointed to statements by the President and his advisers during the 2016 campaign and after, including his call for a "total and complete shutdown of Muslims entering the United States." The District Court blocked the proclamation nationwide, and the Ninth Circuit affirmed on statutory grounds. The Supreme Court heard argument on April 25, 2018.
+
+  ## What the Court held
+
+  By 5–4 the Court reversed. [[person:john-roberts|Chief Justice John Roberts]] wrote for the Court, joined by Justices Kennedy, Thomas, Alito and Gorsuch. On the statute: "The President has lawfully exercised the broad discretion granted to him under §1182(f) to suspend the entry of aliens into the United States." The section, the Court said, "exudes deference to the President in every clause," and the proclamation was more detailed than any earlier order under it.
+
+  On religion, the Court did not ignore the President's statements but asked what weight they carry when a court reviews an order neutral on its face. "But the issue before us is not whether to denounce the statements. It is instead the significance of those statements in reviewing a Presidential directive, neutral on its face, addressing a matter within the core of executive responsibility. In doing so, we must consider not only the statements of a particular President, but also the authority of the Presidency itself." Admitting and excluding foreigners is largely a matter for the political branches, so the Court applied rational-basis review: whether the policy is plausibly related to a legitimate purpose. The proclamation was. It said nothing about religion and rested on a worldwide review by several agencies. Five of the seven countries then covered had Muslim-majority populations, but the policy covered "just 8% of the world's Muslim population," three Muslim-majority countries had been dropped from earlier lists, and the proclamation included exceptions and a waiver program. "We cannot substitute our own assessment for the Executive's predictive judgments on such matters." Justices Kennedy and Thomas each wrote concurrences.
+
+  The dissent had compared the case to *Korematsu v. United States* (1944), which upheld the wartime exclusion of Japanese Americans. The Court called that comparison "wholly inapt": *Korematsu* concerned "The forcible relocation of U. S. citizens to concentration camps, solely and explicitly on the basis of race," and this was "a facially neutral policy denying certain foreign nationals the privilege of admission." It then said what it called already obvious: "Korematsu was gravely wrong the day it was decided, has been overruled in the court of history, and—to be clear—'has no place in law under the Constitution.'"
+
+  ## The dissents
+
+  [[person:sonia-sotomayor|Justice Sonia Sotomayor]], joined by Justice Ruth Bader Ginsburg, began: "The United States of America is a Nation built upon the promise of religious liberty." The policy, she wrote, was "first advertised openly and unequivocally as a 'total and complete shutdown of Muslims entering the United States'" and "now masquerades behind a façade of national-security concerns." She set out the President's statements at length and concluded: "Based on the evidence in the record, a reasonable observer would conclude that the Proclamation was motivated by anti-Muslim animus." She saw the *Korematsu* parallel as the majority's own: "By blindly accepting the Government's misguided invitation to sanction a discriminatory policy motivated by animosity toward a disfavored group, all in the name of a superficial claim of national security, the Court redeploys the same dangerous logic underlying Korematsu and merely replaces one 'gravely wrong' decision with another."
+
+  Justice Stephen Breyer, joined by [[person:elena-kagan|Justice Elena Kagan]], framed the case as one question: "If its promulgation or content was significantly affected by religious animus against Muslims, it would violate the relevant statute or the First Amendment itself," but if its only basis was national security, it would likely be lawful. He thought the answer turned on whether the proclamation's exemptions and waivers were actually being granted, and would have sent the case back to find out, because if they were not, "the claim that the Proclamation is a 'Muslim ban,' rather than a 'security-based' ban, becomes much stronger."
+
+  ## What followed
+
+  President [[person:joe-biden|Joe Biden]] revoked Proclamation 9645, its successors and EO 13780 on his first day in office, January 20, 2021, by Proclamation 10141, "Ending Discriminatory Bans on Entry to the United States." On June 4, 2025, President Trump again suspended or limited entry for nationals of a list of countries under the same section of the immigration law, by Proclamation 10949.
+sources:
+  - type: court-opinion
+    citation: 'Trump v. Hawaii, No. 17-965, 585 U.S. 667 (2018), with the syllabus, the concurrences of Kennedy, J., and Thomas, J., and the dissents of Breyer, J. (joined by Kagan, J.), and Sotomayor, J. (joined by Ginsburg, J.).'
+    url: https://www.law.cornell.edu/supremecourt/text/17-965
+  - type: website
+    citation: 'Executive Order 13769, "Protecting the Nation From Foreign Terrorist Entry Into the United States," January 27, 2017, 82 Fed. Reg. 8977.'
+    url: https://www.govinfo.gov/content/pkg/FR-2017-02-01/pdf/2017-02281.pdf
+  - type: website
+    citation: 'Proclamation 9645, "Enhancing Vetting Capabilities and Processes for Detecting Attempted Entry Into the United States by Terrorists or Other Public-Safety Threats," September 24, 2017, 82 Fed. Reg. 45161.'
+    url: https://www.govinfo.gov/content/pkg/FR-2017-09-27/pdf/2017-20899.pdf
+  - type: website
+    citation: 'Proclamation 10141, "Ending Discriminatory Bans on Entry to the United States," January 20, 2021, 86 Fed. Reg. 7005, section 1 (revoking Executive Order 13780 and Proclamations 9645, 9723 and 9983).'
+    url: https://www.federalregister.gov/documents/2021/01/25/2021-01749/ending-discriminatory-bans-on-entry-to-the-united-states
+  - type: website
+    citation: 'Proclamation 10949, "Restricting the Entry of Foreign Nationals To Protect the United States From Foreign Terrorists and Other National Security and Public Safety Threats," June 4, 2025, 90 Fed. Reg. 24497.'
+    url: https://www.federalregister.gov/documents/2025/06/10/2025-10669/restricting-the-entry-of-foreign-nationals-to-protect-the-united-states-from-foreign-terrorists-and

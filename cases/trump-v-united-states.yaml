@@ -1,0 +1,54 @@
+slug: trump-v-united-states
+name: Trump v. United States
+short_name: Trump v. United States
+court: scotus
+argued: 2024-04-25
+decided: 2024-07-01
+citation: 603 U.S. 593 (2024)
+docket: No. 23-939
+holding: 'A former President has absolute immunity from criminal prosecution for actions within his conclusive and preclusive constitutional authority, at least presumptive immunity for all his other official acts, and no immunity for unofficial acts. Former President Trump was absolutely immune for his alleged discussions with Justice Department officials; the Court vacated the court of appeals'' judgment and sent the rest of the case back for the lower courts to sort official from unofficial conduct.'
+laws: []
+overrules: []
+summary: 'The 2024 decision, 6–3, that a former President may not be prosecuted for exercising his core constitutional powers, is presumptively immune for his other official acts, and has no immunity for unofficial acts. It arose from the federal indictment over the 2020 election.'
+body_md: |
+  ## The indictment
+
+  A federal grand jury indicted former President [[person:donald-trump|Donald Trump]] on four counts. The indictment alleged that after losing the November 2020 election he conspired to overturn it by spreading knowingly false claims of election fraud to obstruct the collecting, counting and certifying of the results. It was the first criminal prosecution of a former President for actions taken while in office. Trump moved to dismiss, claiming [[term:presidential-immunity|presidential immunity]] for acts within the outer perimeter of his official responsibilities. The District Court and the D.C. Circuit held that former Presidents have no federal criminal immunity, without deciding which charged acts were official. The Supreme Court heard argument on April 25, 2024.
+
+  ## What the Court held
+
+  By 6–3 the Court vacated the judgment. [[person:john-roberts|Chief Justice John Roberts]] wrote for the Court, joined by Justices Thomas, Alito, Gorsuch and Kavanaugh, and by [[person:amy-coney-barrett|Justice Amy Coney Barrett]] except for Part III-C. The Reporter's syllabus, which is not part of the opinion, sums up the holding in three tiers: absolute immunity "for actions within his conclusive and preclusive constitutional authority," "at least presumptive immunity from prosecution for all his official acts," and "no immunity for unofficial acts."
+
+  The opinion grounded the immunity in the [[term:separation-of-powers|separation of powers]]. The Framers wanted a "vigorous" and "energetic" executive, and a President deciding under the threat of later prosecution might hesitate to act. "Congress cannot act on, and courts cannot examine, the President's actions on subjects within his 'conclusive and preclusive' constitutional authority." For other official acts, the President "must therefore be immune from prosecution for an official act unless the Government can show that applying a criminal prohibition to that act would pose no 'dangers of intrusion on the authority and functions of the Executive Branch.'" And "In dividing official from unofficial conduct, courts may not inquire into the President's motives." Applying this, the Court held Trump "absolutely immune from prosecution for the alleged conduct involving his discussions with Justice Department officials," and left the rest to the lower courts.
+
+  The Court answered its critics directly: "The President enjoys no immunity for his unofficial acts, and not everything the President does is official. The President is not above the law. But Congress may not criminalize the President's conduct in carrying out the responsibilities of the Executive Branch under the Constitution." The dissents, it said, "strike a tone of chilling doom that is wholly disproportionate to what the Court actually does today." The immunity, it ended, "applies equally to all occupants of the Oval Office, regardless of politics, policy, or party."
+
+  ## The separate opinions
+
+  Justice Barrett agreed that Congress may not criminalize a President's exercise of core Article II powers, but did not join Part III-C, which limits evidence of official acts at trial: "The Constitution does not require blinding juries to the circumstances surrounding conduct for which Presidents can be held liable." [[person:clarence-thomas|Justice Clarence Thomas]] concurred to add that he was "not sure that any office for the Special Counsel has been 'established by Law,' as the Constitution requires."
+
+  ## The dissents
+
+  [[person:sonia-sotomayor|Justice Sonia Sotomayor]], joined by Justices [[person:elena-kagan|Elena Kagan]] and [[person:ketanji-brown-jackson|Ketanji Brown Jackson]], wrote that the decision reshapes the office: "In every use of official power, the President is now a king above the law." She argued from the text and history that no such immunity exists. "The Framers clearly knew how to provide for immunity from prosecution": they gave legislators a narrow one in the Speech or Debate Clause and gave the President none. And "Never in the history of our Republic has a President had reason to believe that he would be immune from criminal prosecution if he used the trappings of his office to violate the criminal law." The ruling, she wrote, "makes a mockery of the principle, foundational to our Constitution and system of Government, that no man is above the law." She offered examples of what she read the majority to allow: "Orders the Navy's Seal Team 6 to assassinate a political rival? Immune. Organizes a military coup to hold onto power? Immune. Takes a bribe in exchange for a pardon? Immune." If a President misuses official power for personal gain, she wrote, "the criminal law that the rest of us must abide will not provide a backstop. With fear for our democracy, I dissent." Justice Jackson, agreeing with every word of that dissent, wrote separately to describe what she saw as a new paradigm of accountability for Presidents, in which immunity replaces the law's ordinary rules: "In short, America has traditionally relied on the law to keep its Presidents in line."
+
+  ## What followed
+
+  After Trump won the 2024 election, the federal case was dismissed on November 25, 2024, at the Special Counsel's request, "because of the Department of Justice's longstanding position that the Constitution forbids the federal indictment and prosecution of a sitting President." That position comes from the Justice Department's Office of Legal Counsel; no court has ruled on it. As of December 2026 the Court has before it a petition (No. 26-141) asking whether a sitting President's 2019 statements denying E. Jean Carroll's allegations were official acts immune under this decision.
+
+  The case extends [[case:united-states-v-nixon|United States v. Nixon]] (1974), which held that a President's privilege must yield to the needs of a criminal trial, and *Nixon v. Fitzgerald* (1982), which gave Presidents absolute immunity from civil damages for official acts.
+sources:
+  - type: court-opinion
+    citation: 'Trump v. United States, No. 23-939, 603 U.S. 593 (2024), slip opinion, including the syllabus, the concurrences of Thomas, J., and Barrett, J., and the dissents of Sotomayor, J. (joined by Kagan and Jackson, JJ.), and Jackson, J.'
+    url: https://www.supremecourt.gov/opinions/23pdf/23-939_e2pg.pdf
+  - type: pdf
+    citation: 'Report of Special Counsel Jack Smith, vol. 1 (January 7, 2025): the dismissal of November 25, 2024.'
+    url: https://www.justice.gov/storage/Report-of-Special-Counsel-Smith-Volume-1-January-2025.pdf
+  - type: website
+    citation: 'Office of Legal Counsel, "A Sitting President''s Amenability to Indictment and Criminal Prosecution," 24 Op. O.L.C. 222 (October 16, 2000).'
+    url: https://www.justice.gov/olc/opinion/sitting-president%E2%80%99s-amenability-indictment-and-criminal-prosecution
+  - type: website
+    citation: 'Supreme Court docket No. 26-141, Trump v. Carroll.'
+    url: https://www.supremecourt.gov/docket/docketfiles/html/public/26-141.html
+  - type: court-opinion
+    citation: 'Nixon v. Fitzgerald, 457 U.S. 731 (1982).'
+    url: https://www.law.cornell.edu/supremecourt/text/457/731

@@ -1,0 +1,50 @@
+slug: trump-v-cook
+name: Trump v. Cook
+short_name: Cook
+court: scotus
+argued: 2026-01-21
+decided: 2026-06-29
+citation: 609 U.S. 528 (2026)
+docket: No. 25A312
+holding: 'The Court denied the government''s application to stay a preliminary injunction that keeps Lisa Cook on the Federal Reserve Board while her lawsuit continues. The government was unlikely to win on appeal because the President "failed to afford Cook the procedural protections to which she was entitled by statute": notice and some chance to respond before removal. The Court did not decide whether the President may remove her for cause.'
+laws: []
+overrules: []
+summary: 'The 2026 ruling, 5–4, that kept Federal Reserve Governor Lisa Cook in office while her case goes on, because she was not given notice and a chance to respond before the President tried to fire her. It was an interim order on a stay, not a final decision on whether she may be removed.'
+body_md: |
+  ## The attempted firing
+
+  The seven governors of the [[org:federal-reserve-system|Federal Reserve]] Board serve staggered 14-year terms, and the Federal Reserve Act lets the President remove one only "for cause." Lisa Cook, appointed by President [[person:joe-biden|Joe Biden]] in 2022, had a term running to 2038. In August 2025 the director of the Federal Housing Finance Agency accused her of mortgage fraud. President [[person:donald-trump|Donald Trump]] then sent her a letter removing her for cause. He wrote that he had "reason to believe" she "may have made false statements on one or more mortgage agreements" and that he lacked "confidence in [her] integrity." In the Court's words, "for the first time in the Federal Reserve's 111-year history, the President attempted to fire one of its Governors."
+
+  Cook sued, arguing that the charge was not "cause" and that she had a right to answer it first. The District Court issued a preliminary injunction keeping her in office, the court of appeals refused to stay it, and the government asked the Supreme Court to. The Court heard argument on the application on January 21, 2026. The government did not challenge the constitutionality of the Board's removal protection; it argued that the President's finding of cause could not be reviewed by courts, or that "cause" was a low bar he had cleared.
+
+  ## What the Court held
+
+  By 5–4 the Court denied the application. [[person:john-roberts|Chief Justice John Roberts]] wrote for the Court, joined by Justices Sotomayor, Kagan, Kavanaugh and Jackson. It rested on a narrow ground: "the President failed to afford Cook the procedural protections to which she was entitled by statute." When Congress gave governors a fixed term with removal only for cause, that kind of tenure carried a settled meaning, which the Court had adopted in 1901: an officer is owed notice and some opportunity to respond before removal. The Court did not reach Cook's argument under the Due Process Clause.
+
+  The opinion went further on several points the government had raised. The President's finding of cause is open to review in the courts. "Cause" sets "a substantial threshold," because "Not only the fact of independence but also the appearance of independence is key to the Federal Reserve's design." Whether a charge counts will depend on how serious it is and how closely it touches the governor's duties. The Court also said that the governors' removal protection is consistent with the Constitution, tracing the Fed to a long American tradition of central banks kept apart from politics, and limited that statement in a footnote to "the Federal Reserve as currently structured and with its existing enforcement authorities."
+
+  ## The concurrences
+
+  [[person:brett-kavanaugh|Justice Brett Kavanaugh]] stressed the limits of the ruling: "today's interim ruling does not decide whether the President may lawfully remove Governor Cook for cause." He wrote that "the Federal Reserve follows in a distinct historical tradition of central bank independence that has long coexisted with Article II," and that "If the Federal Reserve's for-cause removal protections are to be eliminated, that change must occur through the legislative process." [[person:ketanji-brown-jackson|Justice Ketanji Brown Jackson]] also concurred.
+
+  ## The dissents
+
+  Four justices dissented in three opinions. [[person:clarence-thomas|Justice Clarence Thomas]] treated the Board as a federal executive agency that regulates much of the economy and its governors as principal executive officers, and wrote that "the President may remove executive officers at will." Of the majority's reasons he wrote: "The Court makes many policy arguments for an 'independent' banking agency that exercises executive power free from accountability, ante, at 5, but those are ultimately arguments against the Constitution."
+
+  [[person:samuel-alito|Justice Samuel Alito]], joined by [[person:neil-gorsuch|Justice Neil Gorsuch]], objected to the Court's reach. The case raised many hard questions, among them what "cause" means for a governor, how far courts may review the President's finding and whether courts may undo the removal of a principal officer at all, and the lower courts had passed on few of them "in a preliminary and rushed fashion." The Court, he wrote, "should have granted or denied that application in a brief order last fall," and he would have decided only the issues the District Court addressed, which in his view it resolved incorrectly.
+
+  [[person:amy-coney-barrett|Justice Amy Coney Barrett]] objected that the government had expressly waived any challenge to the constitutionality of the removal protection, so the parties never briefed it, yet the Court spoke to it anyway. She saw the result as "in serious tension" with *Slaughter*, decided the same day, which announced a categorical rule for agencies that enforce the law: "How can history support both a categorical rule and a carveout?"
+
+  ## What followed
+
+  The same day, in [[case:trump-v-slaughter|Trump v. Slaughter]], the Court held that members of the Federal Trade Commission may be fired at will, while leaving the Federal Reserve aside. On October 7, 2026, the President set up a White House "committee of inquiry" to report "whether there is 'cause' for Governor Cook's removal." As of December 2026 no removal decision had been made and Cook remained on the Board.
+sources:
+  - type: court-opinion
+    citation: 'Trump v. Cook, No. 25A312, 609 U.S. 528 (2026), on application for stay, slip opinion, including the syllabus, the concurrences of Kavanaugh and Jackson, JJ., and the dissents of Thomas, J., Alito, J. (joined by Gorsuch, J.), and Barrett, J.'
+    url: https://www.supremecourt.gov/opinions/25pdf/25a312_5468.pdf
+  - type: website
+    citation: 'Presidential memorandum establishing a committee of inquiry concerning Governor Lisa Cook, October 7, 2026, 91 Fed. Reg. 65435 (October 14, 2026).'
+    url: https://www.federalregister.gov/documents/2026/10/14/2026-21061/establishment-of-a-committee-of-inquiry-to-investigate-allegations-of-false-statements-by-lisa
+  - type: website
+    citation: 'Board of Governors of the Federal Reserve System, Board members page and press releases of May 2026.'
+    url: https://www.federalreserve.gov/newsevents/pressreleases/other20260522a.htm

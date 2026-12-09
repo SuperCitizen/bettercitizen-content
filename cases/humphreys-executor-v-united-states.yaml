@@ -1,0 +1,51 @@
+slug: humphreys-executor-v-united-states
+name: Humphrey's Executor v. United States
+short_name: Humphrey's Executor
+court: scotus
+argued: 1935-05-01
+decided: 1935-05-27
+citation: 295 U.S. 602 (1935)
+holding: 'Answering two questions certified by the Court of Claims, the Court held that the Federal Trade Commission Act limits the President''s power to remove a commissioner to the causes it names (inefficiency, neglect of duty or malfeasance in office), and that the limit is constitutional, because the commission is a "quasi legislative or quasi judicial" body rather than an arm of the executive. President Franklin Roosevelt could not remove Commissioner William Humphrey over policy. Overruled by Trump v. Slaughter (2026).'
+laws: []
+overrules: []
+summary: 'The unanimous 1935 decision that let Congress shield members of independent commissions like the Federal Trade Commission from being fired over policy. It confined Myers v. United States to "purely executive officers" and stood until Trump v. Slaughter overruled it in 2026.'
+body_md: |
+  ## The removal
+
+  William Humphrey was a member of the [[org:federal-trade-commission|Federal Trade Commission]] (FTC). President Herbert Hoover renominated him on December 10, 1931, and the Senate confirmed him to a seven-year term. The FTC Act allowed a commissioner to be removed "for inefficiency, neglect of duty, or malfeasance in office." On July 25, 1933, President Franklin Roosevelt asked Humphrey to resign, saying the administration's aims "can be carried out most effectively with personnel of my own selection." On August 31 he wrote again: "You will, I know, realize that I do not feel that your mind and my mind go along together on either the policies or the administering of the Federal Trade Commission." Roosevelt's letters gave policy reasons and disclaimed "any reflection upon the commissioner personally or upon his services." Humphrey declined to resign, and on October 7, 1933, Roosevelt removed him. Humphrey never accepted the removal. He died on February 14, 1934, and his executor sued for his salary from the removal to his death.
+
+  The government relied on [[case:myers-v-united-states|Myers v. United States]] (1926), which had held that the President may remove the executive officers he appoints.
+
+  ## What the Court held
+
+  The Court ruled for Humphrey's estate without dissent. Justice George Sutherland wrote the opinion. First, the statute meant what it said: Congress had limited removal to the listed causes, to give the commission independence. Second, that limit was constitutional. *Myers*, the Court said, decided only that the President could remove a postmaster, and its broader statements went "beyond the point involved"; "In so far as they are out of harmony with the views here set forth, these expressions are disapproved." *Myers* reached "all purely executive officers," but the FTC was different. It was a body of experts meant to act with independent judgment, and "Such a body cannot in any proper sense be characterized as an arm or an eye of the executive." To the extent it exercised executive functions, it did so "in the discharge and effectuation of its quasi legislative or quasi judicial powers."
+
+  The central sentence: "The authority of Congress, in creating quasi legislative or quasi judicial agencies, to require them to act in discharge of their duties independently of executive control cannot well be doubted; and that authority includes, as an appropriate incident, power to fix the period during which they shall continue, and to forbid their removal except for cause in the meantime." Whether the President's removal power prevails, the Court held, "will depend upon the character of the office." Cases between *Myers* and this one were left "for future consideration and determination as they may arise."
+
+  ## The argument over the decision
+
+  The Court was unanimous, but the decision became the most argued-over precedent in the law of the [[term:removal-power|removal power]], and the two sides of that argument are set out here in their own words.
+
+  Its critics, who hold the [[term:unitary-executive|unitary executive]] view, say an agency that enforces the law exercises executive power whatever it is called. *Seila Law v. CFPB* (2020) confined the decision to the FTC as the Court saw it in 1935: "Rightly or wrongly, the Court viewed the FTC (as it existed in 1935) as exercising 'no part of the executive power.'" And in [[case:trump-v-slaughter|Trump v. Slaughter]] (2026) the Court wrote: "Humphrey's has for decades been a result in search of a rationale," and "When an agency 'executes' a congressional mandate against private parties, it exercises executive power—no ifs, ands, or quasis about it."
+
+  Its defenders say Congress may create agencies that work at a distance from partisan control, as it has done since the founding. Dissenting in *Slaughter*, Justice Sonia Sotomayor wrote that "Congress and more than a dozen Presidents have relied on Humphrey's to construct a workable Government," and that the Court "undoes centuries of political practice." Justice Elena Kagan, dissenting in part in *Seila Law*, wrote: "Throughout the Nation's history, this Court has left most decisions about how to structure the Executive Branch to Congress and the President, acting through legislation they both agree to."
+
+  ## What followed
+
+  Congress modeled many agencies on the FTC, with multimember boards removable only for cause. *Wiener v. United States* (1958) applied the decision to a member of the War Claims Commission whom President Eisenhower had removed. *Seila Law* (2020) declined to extend it to an agency run by a single director. On June 29, 2026, *Trump v. Slaughter* held the FTC's removal protection unconstitutional: "If anything more is left of Humphrey's, we overrule it."
+sources:
+  - type: court-opinion
+    citation: 'Humphrey''s Executor v. United States, 295 U.S. 602 (1935).'
+    url: https://www.law.cornell.edu/supremecourt/text/295/602
+  - type: court-opinion
+    citation: 'Myers v. United States, 272 U.S. 52 (1926).'
+    url: https://www.law.cornell.edu/supremecourt/text/272/52
+  - type: court-opinion
+    citation: 'Wiener v. United States, 357 U.S. 349 (1958).'
+    url: https://www.law.cornell.edu/supremecourt/text/357/349
+  - type: court-opinion
+    citation: 'Seila Law LLC v. Consumer Financial Protection Bureau, 591 U.S. 197 (2020), opinion of the Court and opinion of Kagan, J., dissenting in part.'
+    url: https://www.supremecourt.gov/opinions/19pdf/19-7_n6io.pdf
+  - type: court-opinion
+    citation: 'Trump v. Slaughter, No. 25-332, 609 U.S. 422 (2026), opinion of the Court and dissent of Sotomayor, J.'
+    url: https://www.supremecourt.gov/opinions/25pdf/25-332_qn12.pdf

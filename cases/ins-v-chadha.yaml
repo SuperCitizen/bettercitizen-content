@@ -1,0 +1,49 @@
+slug: ins-v-chadha
+name: Immigration and Naturalization Service v. Chadha
+short_name: Chadha
+court: scotus
+argued: 1982-02-22
+decided: 1983-06-23
+citation: 462 U.S. 919 (1983)
+docket: No. 80-1832 (with Nos. 80-2170 and 80-2171)
+holding: 'The provision of the Immigration and Nationality Act that let either house of Congress, by resolution, overturn the Attorney General''s decision to let a deportable alien remain in the United States is unconstitutional. The House''s resolution was legislative action, and legislative action must pass both houses and be presented to the President under Article I. The provision is severable from the rest of the Act, and the Court of Appeals'' judgment for Chadha was affirmed.'
+laws: []
+overrules: []
+summary: 'The 1983 decision, 7–2, that struck down the one-house legislative veto, holding that Congress may change legal rights only by passing a bill through both houses and presenting it to the President. The dissent counted nearly 200 statutes that had reserved such a veto.'
+body_md: |
+  ## The student and the veto
+
+  Jagdish Rai Chadha, in the Court's words "an East Indian who was born in Kenya and holds a British passport," came to the United States in 1966 on a student visa. It expired in 1972, and the Immigration and Naturalization Service began deportation proceedings. Chadha applied to have his deportation suspended, and on June 25, 1974, an immigration judge, acting for the Attorney General, granted the request: Chadha had lived in the country more than seven years, was of good moral character and would suffer "extreme hardship" if deported.
+
+  The statute that allowed the suspension also let either house of Congress veto it by resolution. On December 16, 1975, the House voted on a resolution, introduced four days earlier, opposing permanent residence for Chadha and five others. Representative Eilberg, chairman of the Judiciary Subcommittee on Immigration, Citizenship, and International Law, told the House that the committee had reviewed 340 cases and found that the six "did not meet these statutory requirements, particularly as it relates to hardship." The resolution had not been printed or shared with members beforehand, and it "was passed without debate or recorded vote." It was not sent to the Senate or to the President. Chadha was ordered deported, and he challenged the veto. The Immigration and Naturalization Service agreed with him that it was unconstitutional, and the House and Senate defended it in court. The Ninth Circuit ruled for Chadha, and the Supreme Court heard argument twice, in 1982.
+
+  ## What the Court held
+
+  By 7–2 the Court held the one-house veto unconstitutional. Chief Justice Warren Burger wrote for the Court, joined by Justices Brennan, Marshall, Blackmun, Stevens and O'Connor. Article I vests the legislative power in a Congress of two houses and requires every bill to pass both and be presented to the President before it becomes law. Those clauses, the Court held, represent "the Framers' decision that the legislative power of the Federal Government be exercised in accord with a single, finely wrought and exhaustively considered, procedure." Whether an act of one house is legislative depends on "whether they contain matter which is properly to be regarded as legislative in its character and effect." The House's resolution was: it changed Chadha's legal rights, and only a statute could have done that. Where the Framers meant one house to act alone, as with impeachment or the Senate's approval of treaties and nominations, they said so explicitly.
+
+  The Court did not doubt that the veto was useful: "the fact that a given law or procedure is efficient, convenient, and useful in facilitating functions of government, standing alone, will not save it if it is contrary to the Constitution." And it closed: "With all the obvious flaws of delay, untidiness, and potential for abuse, we have not yet found a better way to preserve freedom than by making the exercise of power subject to the carefully crafted restraints spelled out in the Constitution."
+
+  Justice Lewis Powell concurred only in the judgment. He would have decided the case on narrower ground: by deciding that one person did not meet the law's criteria, the House "has assumed a judicial function in violation of the principle of separation of powers."
+
+  ## The dissents
+
+  Justice Byron White dissented at length. The Court, he wrote, "sounds the death knell for nearly 200 other statutory provisions in which Congress has reserved a 'legislative veto.'" The Constitution, in his view, "does not directly authorize or prohibit the legislative veto," so the question was whether the device fit the purposes of Article I. It did. As Congress delegated more power to agencies, the veto let it keep a check on how that power was used. Without it, "Congress is faced with a Hobson's choice: either to refrain from delegating the necessary authority, leaving itself with a hopeless task of writing laws with the requisite specificity to cover endless special circumstances across the entire policy landscape, or in the alternative, to abdicate its law-making function to the executive branch and independent agencies." He called it "an important if not indispensable political invention that allows the President and Congress to resolve major constitutional and policy differences, assures the accountability of independent regulatory agencies, and preserves Congress' control over lawmaking." The ruling, he wrote, "strikes down in one fell swoop provisions in more laws enacted by Congress than the Court has cumulatively invalidated in its history."
+
+  Justice William Rehnquist, joined by White, dissented on a narrower point: Congress, he argued, would not have given the Attorney General the power to suspend deportations without keeping the veto, so the two should fall together.
+
+  ## What followed
+
+  The decision is the basis for treating other legislative vetoes as invalid. The War Powers Resolution of 1973 lets Congress direct the President to withdraw forces by concurrent resolution, which does not go to the President; the Congressional Research Service calls that provision "constitutionally suspect" under *Chadha*'s reasoning. When the House and Senate passed such a resolution on hostilities with Iran in June 2026, the administration answered that concurrent resolutions like it "lack the force of law and should be deemed unconstitutional legislative vetoes under controlling Supreme Court precedent, I.N.S. v. Chadha." In [[case:clinton-v-city-of-new-york|Clinton v. City of New York]] (1998) the Court applied the same reading of Article I, Section 7 to strike down the line-item veto.
+sources:
+  - type: court-opinion
+    citation: 'Immigration and Naturalization Service v. Chadha, 462 U.S. 919 (1983), with the concurrence of Powell, J., and the dissents of White, J., and Rehnquist, J. (joined by White, J.). Cornell LII text and U.S. Reports (Library of Congress).'
+    url: https://www.law.cornell.edu/supremecourt/text/462/919
+  - type: crs-report
+    citation: 'Congressional Research Service, The War Powers Resolution: Concepts and Practice, R42699 (updated March 8, 2019), p. 7.'
+    url: https://www.congress.gov/crs_external_products/R/PDF/R42699/R42699.17.pdf
+  - type: pdf
+    citation: 'Statement of Administration Policy on H. Con. Res. 86 (June 23, 2026).'
+    url: https://www.whitehouse.gov/wp-content/uploads/2026/06/SAP-Senate-HCR86.pdf
+  - type: court-opinion
+    citation: 'Clinton v. City of New York, 524 U.S. 417 (1998).'
+    url: https://www.law.cornell.edu/supct/html/97-1374.ZO.html

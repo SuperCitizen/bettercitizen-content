@@ -1,0 +1,51 @@
+slug: myers-v-united-states
+name: Myers v. United States
+short_name: Myers
+court: scotus
+argued: 1923-12-05
+decided: 1926-10-25
+citation: 272 U.S. 52 (1926)
+holding: 'The President may remove a postmaster of the first class whom he appointed with the Senate''s consent without asking the Senate to consent to the removal. The 1876 statute that required that consent is "in violation of the Constitution, and invalid," because Article II gives the President the power to remove the executive officers he appoints. The Court of Claims'' judgment against Myers''s claim for back pay was affirmed.'
+laws: []
+overrules: []
+summary: 'The 1926 decision, 6–3, written by Chief Justice and former President William Howard Taft, that Congress cannot require the Senate''s consent before the President fires an executive officer he appointed. It is the starting point of the modern law of the removal power.'
+body_md: |
+  ## The postmaster
+
+  On July 21, 1917, President Woodrow Wilson appointed Frank Myers, with the Senate's consent, postmaster of the first class at Portland, Oregon, for a four-year term. A statute of 1876 said such postmasters "may be removed by the President by and with the advice and consent of the Senate." In January 1920 Myers was asked to resign and refused. On February 2, 1920, he was removed by order of the Postmaster General, acting at the President's direction. The Senate never consented. Myers protested to the end of his term and sued in the Court of Claims for the salary he would have earned. He lost, and the appeal to the Supreme Court was carried on by the administratrix of his estate. The case was argued in December 1923 and again in April 1925.
+
+  The question was the [[term:removal-power|removal power]]. Article II says how officers are appointed, with the Senate's advice and consent, but says nothing about how they are removed, except by impeachment.
+
+  ## What the Court held
+
+  By 6–3 the Court held the statute's consent requirement "in violation of the Constitution, and invalid." Chief Justice William Howard Taft, who had been President from 1909 to 1913, wrote for the Court. He leaned on the Decision of 1789, when the First Congress, writing the law for a Secretary of Foreign Affairs, framed it in words that assumed the President could remove him alone. Taft quoted James Madison's speech in that debate: "If the President should possess alone the power of removal from office, those who are employed in the execution of the law will be in their proper situation, and the chain of dependence be preserved; the lowest officers, the middle grade, and the highest, will depend, as they ought, on the President, and the President on the community."
+
+  From the grant of "the executive Power" and the duty to "take Care that the Laws be faithfully executed," Taft concluded that Article II gives the President "the general administrative control of those executing the laws, including the power of appointment and removal of executive officers." The Senate's part in appointments did not make it a partner in removals. The opinion went further than the postmaster: it said the Tenure of Office Act of 1867, which had required the Senate's approval for dismissals as well as appointments and over which President Andrew Johnson was impeached, had also been invalid.
+
+  ## The dissents
+
+  Three justices dissented. Justice Oliver Wendell Holmes wrote that the office "owes its existence to Congress" and that Congress, which could abolish it, could also set the terms of its tenure. The arguments from the President's executive power and his duty to execute the laws, he wrote, "seem to me spiders' webs inadequate to control the dominant facts," and "The duty of the President to see that the laws be executed is a duty that does not go beyond the laws or require him to achieve more than Congress sees fit to leave within his power."
+
+  Justice Louis Brandeis reviewed the statutes by which Congress had limited removals from inferior offices, and noted that neither chamber had ever given up its claim to that power. He argued that the Senate's check was part of the Constitution's design: "The doctrine of the separation of powers was adopted by the Convention of 1787, not to promote efficiency but to preclude the exercise of arbitrary power. The purpose was, not to avoid friction, but, by means of the inevitable friction incident to the distribution of the governmental powers among three departments, to save the people from autocracy." Justice James McReynolds, in a long separate dissent, would have held that the President could not remove at will a postmaster appointed for a fixed term under a statute that forbade it. The supposed necessity for an unlimited removal power, he wrote, was "only vapors."
+
+  ## What followed
+
+  Nine years later, in [[case:humphreys-executor-v-united-states|Humphrey's Executor v. United States]] (1935), the Court confined *Myers* to "purely executive officers" and let Congress protect members of commissions like the Federal Trade Commission from removal over policy. The line between the two cases held for about ninety years. In [[case:seila-law-v-cfpb|Seila Law v. CFPB]] (2020) the Court built on *Myers* to hold that an agency run by a single director must have a head the President can remove at will, and in [[case:trump-v-slaughter|Trump v. Slaughter]] (2026) it overruled *Humphrey's Executor*, saying it recognized "what has been clear for a century—that those who fall within the President's 'general administrative control' must be removable by the President at will."
+
+  What the Decision of 1789 actually decided is still disputed. The scholar Saikrishna Prakash reads it as affirming a constitutional removal power; Jed Shugerman argues that "the First Congress was undecided on any constitutional theory and retreated to ambiguity in order to compromise".
+sources:
+  - type: court-opinion
+    citation: 'Myers v. United States, 272 U.S. 52 (1926), with the dissents of Justices McReynolds, Brandeis and Holmes. U.S. Reports (Library of Congress) and Cornell LII text.'
+    url: https://www.law.cornell.edu/supremecourt/text/272/52
+  - type: court-opinion
+    citation: 'Humphrey''s Executor v. United States, 295 U.S. 602 (1935).'
+    url: https://www.law.cornell.edu/supremecourt/text/295/602
+  - type: court-opinion
+    citation: 'Trump v. Slaughter, No. 25-332, 609 U.S. 422 (2026), slip opinion.'
+    url: https://www.supremecourt.gov/opinions/25pdf/25-332_qn12.pdf
+  - type: paper
+    citation: 'Saikrishna Prakash, "New Light on the Decision of 1789," 91 Cornell Law Review 1021 (2006).'
+    url: https://scholarship.law.cornell.edu/clr/vol91/iss5/2
+  - type: paper
+    citation: 'Jed H. Shugerman, "The Indecisions of 1789: Inconstant Originalism and Strategic Ambiguity," 171 University of Pennsylvania Law Review 753 (2023).'
+    url: https://ir.lawnet.fordham.edu/faculty_scholarship/1298

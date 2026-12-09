@@ -1,0 +1,44 @@
+slug: seila-law-v-cfpb
+name: Seila Law LLC v. Consumer Financial Protection Bureau
+short_name: Seila Law
+court: scotus
+argued: 2020-03-03
+decided: 2020-06-29
+citation: 591 U.S. 197 (2020)
+docket: No. 19-7
+holding: 'The Consumer Financial Protection Bureau''s leadership by a single Director whom the President may remove only for "inefficiency, neglect, or malfeasance" violates the separation of powers. The removal protection is severable from the rest of the law, so the agency may keep operating with a Director the President can remove at will. The Ninth Circuit''s judgment enforcing the agency''s demand against the law firm was vacated and the case sent back.'
+laws: []
+overrules: []
+summary: 'The 2020 decision, 5–4, that the head of an agency run by a single director, here the Consumer Financial Protection Bureau, must be removable by the President at will. The agency survived with its Director no longer protected from removal.'
+body_md: |
+  ## The agency and the demand
+
+  After the 2008 financial crisis, the Dodd-Frank Act of 2010 created the [[org:consumer-financial-protection-bureau|Consumer Financial Protection Bureau]] (CFPB) to make consumer debt products safe and transparent. Congress gave it the power to write rules under 19 consumer-protection statutes, to investigate, to bring cases in its own proceedings and in federal court, and to seek large civil penalties. Unlike most independent agencies, run by boards of several members, the CFPB was put under a single Director, appointed for five years and removable by the President only for "inefficiency, neglect of duty, or malfeasance in office." It is funded through the Federal Reserve rather than by annual appropriations from Congress.
+
+  In 2017 the CFPB served a civil investigative demand, essentially a subpoena, on Seila Law LLC, a California law firm that provided debt-related legal services. The firm refused to comply, arguing that the agency's structure violated the separation of powers. The District Court and the Ninth Circuit ordered it to comply, holding that [[case:humphreys-executor-v-united-states|Humphrey's Executor v. United States]] (1935) and *Morrison v. Olson* (1988) settled the question. Before the Supreme Court, the government agreed with the firm that the removal protection was unconstitutional, so the Court appointed a lawyer, Paul Clement, to defend the judgment below. It heard argument on March 3, 2020.
+
+  ## What the Court held
+
+  By 5–4 the Court held the removal protection unconstitutional. [[person:john-roberts|Chief Justice John Roberts]] wrote for the Court, joined by Justices Thomas, Alito, Gorsuch and Kavanaugh. "The entire 'executive Power' belongs to the President alone," and the President's power to supervise the officers who help him includes the power to remove them, as the First Congress recognized in 1789 and the Court held in [[case:myers-v-united-states|Myers v. United States]] (1926). The Court had allowed two exceptions: *Humphrey's Executor*, for a multimember expert commission balanced between the parties and said to exercise no executive power, and *Morrison*, for an inferior officer with limited duties. The CFPB fit neither. Its Director "wields significant executive power," and the Court declined to extend those precedents to "a new configuration."
+
+  The structure was also, the Court held, foreign to the Constitution's design: "The resulting constitutional strategy is straightforward: divide power everywhere except for the Presidency, and render the President directly accountable to the people through regular elections." A single Director "accountable to no one" breaks that chain: "The Director is neither elected by the people nor meaningfully controlled (through the threat of removal) by someone who is." On the remedy, a separate part joined by three justices, and agreed to in the result by four more, held the removal protection severable, so the agency survives and its Director serves at the President's pleasure.
+
+  [[person:clarence-thomas|Justice Clarence Thomas]], joined by [[person:neil-gorsuch|Justice Neil Gorsuch]], joined the constitutional holding and would have gone further: "The decision in Humphrey's Executor poses a direct threat to our constitutional structure and, as a result, the liberty of the American people." In a future case he would "repudiate what is left of this erroneous precedent." He dissented from the severability ruling, which he would not have reached.
+
+  ## The dissent
+
+  [[person:elena-kagan|Justice Elena Kagan]], joined by Justices Ginsburg, Breyer and Sotomayor, dissented from the constitutional holding. "Throughout the Nation's history, this Court has left most decisions about how to structure the Executive Branch to Congress and the President, acting through legislation they both agree to." The Constitution's text says nothing of removal, and it lets Congress organize the government so long as the President can perform his own duties. From the first, she wrote, Congress set up parts of the administration, especially in financial affairs, apart from direct presidential control, and the CFPB's removal clause copied the wording of statutes for the Federal Reserve Board, the FTC and the National Labor Relations Board that the Court had repeatedly approved. Independence has real uses: "(Consider, for example, how the Federal Reserve's independence stops a President trying to win a second term from manipulating interest rates.)" How much independence to allow is a judgment for Congress and the President: "No mathematical formula governs institutional design; trade-offs are endemic to the enterprise." That, she wrote, is "precisely why the issue is one for the political branches to debate—and then debate again as times change." She agreed with the majority that, if the protection fell, it was severable.
+
+  ## What followed
+
+  The CFPB continued with a Director removable at will. In *Collins v. Yellen* (2021) the Court applied the same rule to the single director of the Federal Housing Finance Agency. In [[case:trump-v-slaughter|Trump v. Slaughter]] (2026) it went the rest of the way Thomas had urged and overruled *Humphrey's Executor*, holding that members of the Federal Trade Commission may also be removed at will.
+sources:
+  - type: court-opinion
+    citation: 'Seila Law LLC v. Consumer Financial Protection Bureau, No. 19-7, 591 U.S. 197 (2020), slip opinion, including the syllabus, the opinion of Thomas, J., concurring in part and dissenting in part, and the opinion of Kagan, J., concurring in the judgment with respect to severability and dissenting in part.'
+    url: https://www.supremecourt.gov/opinions/19pdf/19-7_n6io.pdf
+  - type: court-opinion
+    citation: 'Collins v. Yellen, 594 U.S. 220 (2021).'
+    url: https://www.supremecourt.gov/opinions/20pdf/19-422_k537.pdf
+  - type: court-opinion
+    citation: 'Trump v. Slaughter, No. 25-332, 609 U.S. 422 (2026), slip opinion.'
+    url: https://www.supremecourt.gov/opinions/25pdf/25-332_qn12.pdf

@@ -1,0 +1,41 @@
+slug: united-states-v-nixon
+name: United States v. Nixon
+short_name: Nixon
+court: scotus
+argued: 1974-07-08
+decided: 1974-07-24
+citation: 418 U.S. 683 (1974)
+holding: 'A President has a privilege to keep his confidential communications private, rooted in the separation of powers, but it is not absolute. A generalized claim of confidentiality, not based on military, diplomatic or national security secrets, must yield to the demonstrated, specific need for evidence in a pending criminal trial, so President Nixon had to produce the subpoenaed tapes and documents for the trial court to examine in private.'
+laws: []
+overrules: []
+summary: 'The 1974 decision, 8–0, that President Richard Nixon had to turn over the White House tapes a Watergate criminal trial needed. It recognized executive privilege and held that it yields to the specific needs of a criminal trial. Nixon resigned sixteen days later.'
+body_md: |
+  ## The subpoena
+
+  On March 1, 1974, a federal grand jury in Washington indicted seven people on charges arising from the Watergate affair, including conspiracy to defraud the United States and to obstruct justice. It also named President Richard Nixon as an unindicted coconspirator. On April 18 the Special Prosecutor obtained a subpoena directing the President to produce tapes, memoranda and other records of precisely identified meetings between the President and others, for use at the trial set for September. Nixon released edited transcripts of 43 conversations on April 30 and asked the court to quash the subpoena, with a formal claim of [[term:executive-privilege|executive privilege]]. The District Court refused on May 20. Because of the case's importance, the Supreme Court took it before the court of appeals ruled and heard argument on July 8, 1974.
+
+  The President's lawyers made two arguments. First, this was a dispute inside the executive branch, between the President and a prosecutor who worked for him, so no court could decide it. Second, the separation of powers gave the President an absolute privilege over confidential communications: each branch is independent within its own sphere, and a President who must reveal his advisers' words cannot get candid advice.
+
+  ## What the Court held
+
+  The Court ruled against the President, 8–0. Chief Justice Warren Burger wrote for the Court; Justice William Rehnquist took no part. On the first argument, the Court pointed to the regulation by which the Attorney General had given the Special Prosecutor independent tenure and explicit power to contest claims of privilege. "So long as this regulation is extant it has the force of law," so the dispute was one a court could decide. And it is "emphatically the province and duty of the judicial department to say what the law is," which includes the scope of a President's privilege.
+
+  On the second, the Court gave the President much of his premise. "Human experience teaches that those who expect public dissemination of their remarks may well temper candor with a concern for appearances and for their own interests to the detriment of the decisionmaking process." The privilege is real: "The privilege is fundamental to the operation of Government and inextricably rooted in the separation of powers under the Constitution." But it is not absolute. "Neither the doctrine of separation of powers, nor the need for confidentiality of high-level communications, without more, can sustain an absolute, unqualified Presidential privilege of immunity from judicial process under all circumstances." A criminal trial depends on all the relevant evidence: "The ends of criminal justice would be defeated if judgments were to be founded on a partial or speculative presentation of the facts." The Court weighed the two interests and held: "The generalized assertion of privilege must yield to the demonstrated, specific need for evidence in a pending criminal trial." The District Court was to examine the materials in private and release only what the trial needed. The Court noted that a claim to protect military, diplomatic or national security secrets would stand on different ground.
+
+  The Court was unanimous, so there is no dissent. The case has two halves, and later readers lean on each. One half holds that no President's privilege defeats a specific criminal subpoena; the other recognizes a privilege grounded in the Constitution and leaves it in place for military, diplomatic and national security secrets and wherever no specific need is shown.
+
+  ## What followed
+
+  Nixon complied with the ruling. The House Judiciary Committee approved three articles of [[term:impeachment|impeachment]] between July 27 and July 30, 1974, and on August 9, sixteen days after the decision, Nixon resigned. The full House never voted to impeach him; on August 20 it accepted the committee's report, 412 to 3.
+
+  Later cases built on both halves. In *Trump v. Vance* (2020), 7–2, the Court held that a sitting President has no absolute immunity from a state criminal subpoena for his private papers: "the public has a right to every man's evidence." And [[case:trump-v-united-states|Trump v. United States]] (2024) took up the question the 1974 case had not: whether a former President can be prosecuted for his official acts.
+sources:
+  - type: court-opinion
+    citation: 'United States v. Nixon, 418 U.S. 683 (1974).'
+    url: https://www.law.cornell.edu/supremecourt/text/418/683
+  - type: court-opinion
+    citation: 'Trump v. Vance, 591 U.S. 786 (2020).'
+    url: https://www.supremecourt.gov/opinions/19pdf/19-635_o7jq.pdf
+  - type: website
+    citation: 'Deschler''s Precedents of the United States House of Representatives, vol. 3, ch. 14, §15: the Judiciary Committee''s articles against President Nixon and the House''s acceptance of its report.'
+    url: https://www.govinfo.gov/content/pkg/GPO-HPREC-DESCHLERS-V3/html/GPO-HPREC-DESCHLERS-V3-5-5-2.htm

@@ -1989,7 +1989,6 @@
             "martial-law"
           ],
           "effective": [
-            "checks-and-balances",
             "civil-liberties",
             "due-process",
             "federalist-papers",
@@ -1999,7 +1998,6 @@
             "sovereignty"
           ],
           "links": [
-            "checks-and-balances",
             "civil-liberties",
             "due-process",
             "federalist-papers",
@@ -2022,7 +2020,6 @@
           ],
           "effective": [
             "executive-order",
-            "martial-law",
             "sanctions",
             "september-11",
             "supermajority",
@@ -2030,7 +2027,6 @@
           ],
           "links": [
             "executive-order",
-            "martial-law",
             "sanctions",
             "september-11",
             "supermajority",
@@ -2074,7 +2070,6 @@
       ],
       "level": "scholar",
       "references": [
-        "checks-and-balances",
         "civil-liberties",
         "due-process",
         "executive-order",
@@ -2093,7 +2088,6 @@
         "war-powers-act"
       ],
       "teaches": [
-        "checks-and-balances",
         "civil-liberties",
         "due-process",
         "executive-order",
@@ -2203,7 +2197,6 @@
             "appropriations",
             "continuing-resolution",
             "earmark",
-            "entitlement-program",
             "filibuster",
             "omnibus-bill",
             "pork-barrel",
@@ -2213,7 +2206,6 @@
             "appropriations",
             "continuing-resolution",
             "earmark",
-            "entitlement-program",
             "filibuster",
             "omnibus-bill",
             "pork-barrel",
@@ -4471,13 +4463,11 @@
           ],
           "effective": [
             "executive-order",
-            "take-care-clause",
             "unitary-executive",
             "vesting-clause"
           ],
           "links": [
             "executive-order",
-            "take-care-clause",
             "unitary-executive",
             "vesting-clause"
           ],
@@ -4527,18 +4517,14 @@
             "unitary-executive"
           ],
           "effective": [
-            "advice-and-consent",
             "pardon",
             "recess-appointment",
-            "removal-power",
-            "unitary-executive"
+            "removal-power"
           ],
           "links": [
-            "advice-and-consent",
             "pardon",
             "recess-appointment",
-            "removal-power",
-            "unitary-executive"
+            "removal-power"
           ],
           "slug": "hire-fire-pardon",
           "teaches": [],
@@ -4556,14 +4542,12 @@
             "separation-of-powers"
           ],
           "effective": [
-            "bully-pulpit",
             "executive-privilege",
             "impeachment",
             "midterm-elections",
             "presidential-immunity"
           ],
           "links": [
-            "bully-pulpit",
             "executive-privilege",
             "impeachment",
             "midterm-elections",
@@ -4587,16 +4571,12 @@
           "effective": [
             "checks-and-balances",
             "removal-power",
-            "take-care-clause",
-            "unitary-executive",
-            "vesting-clause"
+            "unitary-executive"
           ],
           "links": [
             "checks-and-balances",
             "removal-power",
-            "take-care-clause",
-            "unitary-executive",
-            "vesting-clause"
+            "unitary-executive"
           ],
           "slug": "how-strong-should-it-be",
           "teaches": [],
@@ -6307,16 +6287,10 @@
             "separation-of-powers"
           ],
           "effective": [
-            "administrative-state",
-            "new-deal",
-            "precedent",
             "separation-of-powers",
             "stare-decisis"
           ],
           "links": [
-            "administrative-state",
-            "new-deal",
-            "precedent",
             "separation-of-powers",
             "stare-decisis"
           ],
@@ -6363,7 +6337,6 @@
         "judicial-review",
         "new-deal",
         "patronage-system",
-        "precedent",
         "separation-of-powers",
         "stare-decisis"
       ],
@@ -6375,7 +6348,6 @@
         "judicial-review",
         "new-deal",
         "patronage-system",
-        "precedent",
         "separation-of-powers",
         "stare-decisis"
       ],
@@ -6665,16 +6637,12 @@
           "effective": [
             "advice-and-consent",
             "appropriations",
-            "executive-order",
-            "federalist-papers",
             "impeachment",
             "judicial-review"
           ],
           "links": [
             "advice-and-consent",
             "appropriations",
-            "executive-order",
-            "federalist-papers",
             "impeachment",
             "judicial-review"
           ],
@@ -6690,7 +6658,6 @@
         "advice-and-consent",
         "appropriations",
         "bicameral",
-        "executive-order",
         "federalist-papers",
         "impeachment",
         "judicial-review",
@@ -6701,7 +6668,6 @@
         "advice-and-consent",
         "appropriations",
         "bicameral",
-        "executive-order",
         "federalist-papers",
         "impeachment",
         "judicial-review",
@@ -7399,10 +7365,6 @@
           "pack": "the-administrative-state"
         },
         {
-          "lesson": "the-constitutional-fight",
-          "pack": "the-administrative-state"
-        },
-        {
           "lesson": "overview",
           "pack": "three-branches"
         }
@@ -7414,10 +7376,6 @@
         },
         {
           "lesson": "how-rules-actually-get-made",
-          "pack": "the-administrative-state"
-        },
-        {
-          "lesson": "the-constitutional-fight",
           "pack": "the-administrative-state"
         },
         {
@@ -7440,10 +7398,6 @@
           "pack": "congress"
         },
         {
-          "lesson": "hire-fire-pardon",
-          "pack": "presidency"
-        },
-        {
           "lesson": "what-article-two-gives",
           "pack": "presidency"
         },
@@ -7460,10 +7414,6 @@
         {
           "lesson": "two-chambers",
           "pack": "congress"
-        },
-        {
-          "lesson": "hire-fire-pardon",
-          "pack": "presidency"
         },
         {
           "lesson": "what-article-two-gives",
@@ -8166,19 +8116,11 @@
         {
           "lesson": "what-article-two-gives",
           "pack": "presidency"
-        },
-        {
-          "lesson": "what-stops-a-president",
-          "pack": "presidency"
         }
       ],
       "taught_in": [
         {
           "lesson": "what-article-two-gives",
-          "pack": "presidency"
-        },
-        {
-          "lesson": "what-stops-a-president",
           "pack": "presidency"
         }
       ]
@@ -8402,7 +8344,6 @@
       "glossary": true,
       "packs": [
         "constitution-basics",
-        "emergency-powers",
         "presidency",
         "three-branches-1",
         "three-branches-2"
@@ -8415,10 +8356,6 @@
         {
           "lesson": "the-unwritten-constitution",
           "pack": "constitution-basics"
-        },
-        {
-          "lesson": "the-constitution-of-emergency",
-          "pack": "emergency-powers"
         },
         {
           "lesson": "how-strong-should-it-be",
@@ -8441,10 +8378,6 @@
         {
           "lesson": "the-unwritten-constitution",
           "pack": "constitution-basics"
-        },
-        {
-          "lesson": "the-constitution-of-emergency",
-          "pack": "emergency-powers"
         },
         {
           "lesson": "how-strong-should-it-be",
@@ -9689,10 +9622,6 @@
       ],
       "referenced_in": [
         {
-          "lesson": "how-the-process-actually-works",
-          "pack": "federal-budget"
-        },
-        {
           "lesson": "where-the-money-goes",
           "pack": "federal-budget"
         },
@@ -9722,10 +9651,6 @@
         }
       ],
       "taught_in": [
-        {
-          "lesson": "how-the-process-actually-works",
-          "pack": "federal-budget"
-        },
         {
           "lesson": "where-the-money-goes",
           "pack": "federal-budget"
@@ -9853,7 +9778,6 @@
         "immigration",
         "presidency",
         "the-administrative-state",
-        "three-branches",
         "voter-id-and-mail-ballots"
       ],
       "referenced_in": [
@@ -9884,10 +9808,6 @@
         {
           "lesson": "the-accountability-debate",
           "pack": "the-administrative-state"
-        },
-        {
-          "lesson": "checks-and-balances",
-          "pack": "three-branches"
         },
         {
           "lesson": "the-policy-landscape",
@@ -9922,10 +9842,6 @@
         {
           "lesson": "the-accountability-debate",
           "pack": "the-administrative-state"
-        },
-        {
-          "lesson": "checks-and-balances",
-          "pack": "three-branches"
         },
         {
           "lesson": "the-policy-landscape",
@@ -10398,10 +10314,6 @@
           "pack": "supreme-court"
         },
         {
-          "lesson": "checks-and-balances",
-          "pack": "three-branches"
-        },
-        {
           "lesson": "overview",
           "pack": "three-branches"
         }
@@ -10450,10 +10362,6 @@
         {
           "lesson": "judicial-review-and-its-critics",
           "pack": "supreme-court"
-        },
-        {
-          "lesson": "checks-and-balances",
-          "pack": "three-branches"
         },
         {
           "lesson": "overview",
@@ -12085,19 +11993,11 @@
         {
           "lesson": "the-constitution-of-emergency",
           "pack": "emergency-powers"
-        },
-        {
-          "lesson": "the-statutory-emergency-state",
-          "pack": "emergency-powers"
         }
       ],
       "taught_in": [
         {
           "lesson": "the-constitution-of-emergency",
-          "pack": "emergency-powers"
-        },
-        {
-          "lesson": "the-statutory-emergency-state",
           "pack": "emergency-powers"
         }
       ]
@@ -12428,10 +12328,6 @@
           "pack": "the-administrative-state"
         },
         {
-          "lesson": "the-constitutional-fight",
-          "pack": "the-administrative-state"
-        },
-        {
           "lesson": "cities-boarders-and-wages",
           "pack": "the-american-home"
         },
@@ -12479,10 +12375,6 @@
         },
         {
           "lesson": "how-rules-actually-get-made",
-          "pack": "the-administrative-state"
-        },
-        {
-          "lesson": "the-constitutional-fight",
           "pack": "the-administrative-state"
         },
         {
@@ -13184,8 +13076,7 @@
       "packs": [
         "bill-of-rights",
         "housing",
-        "supreme-court",
-        "the-administrative-state"
+        "supreme-court"
       ],
       "referenced_in": [
         {
@@ -13199,10 +13090,6 @@
         {
           "lesson": "how-the-court-works",
           "pack": "supreme-court"
-        },
-        {
-          "lesson": "the-constitutional-fight",
-          "pack": "the-administrative-state"
         }
       ],
       "taught_in": [
@@ -13217,10 +13104,6 @@
         {
           "lesson": "how-the-court-works",
           "pack": "supreme-court"
-        },
-        {
-          "lesson": "the-constitutional-fight",
-          "pack": "the-administrative-state"
         }
       ]
     },
@@ -15257,14 +15140,6 @@
       ],
       "referenced_in": [
         {
-          "lesson": "executive-orders",
-          "pack": "presidency"
-        },
-        {
-          "lesson": "how-strong-should-it-be",
-          "pack": "presidency"
-        },
-        {
           "lesson": "the-veto-and-the-purse",
           "pack": "presidency"
         },
@@ -15274,14 +15149,6 @@
         }
       ],
       "taught_in": [
-        {
-          "lesson": "executive-orders",
-          "pack": "presidency"
-        },
-        {
-          "lesson": "how-strong-should-it-be",
-          "pack": "presidency"
-        },
         {
           "lesson": "the-veto-and-the-purse",
           "pack": "presidency"
@@ -15584,10 +15451,6 @@
           "pack": "presidency"
         },
         {
-          "lesson": "hire-fire-pardon",
-          "pack": "presidency"
-        },
-        {
           "lesson": "how-strong-should-it-be",
           "pack": "presidency"
         },
@@ -15599,10 +15462,6 @@
       "taught_in": [
         {
           "lesson": "executive-orders",
-          "pack": "presidency"
-        },
-        {
-          "lesson": "hire-fire-pardon",
           "pack": "presidency"
         },
         {
@@ -15653,10 +15512,6 @@
           "pack": "presidency"
         },
         {
-          "lesson": "how-strong-should-it-be",
-          "pack": "presidency"
-        },
-        {
           "lesson": "what-article-two-gives",
           "pack": "presidency"
         }
@@ -15664,10 +15519,6 @@
       "taught_in": [
         {
           "lesson": "executive-orders",
-          "pack": "presidency"
-        },
-        {
-          "lesson": "how-strong-should-it-be",
           "pack": "presidency"
         },
         {

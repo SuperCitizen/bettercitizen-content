@@ -1,0 +1,48 @@
+slug: trump-v-barbara
+name: Trump v. Barbara
+short_name: Barbara
+court: scotus
+argued: 2026-04-01
+decided: 2026-06-30
+citation: 609 U.S. 719 (2026)
+docket: No. 25-365
+holding: 'Children born in the United States to parents who are unlawfully or temporarily present are "subject to the jurisdiction" of the United States and are citizens at birth under the Fourteenth Amendment''s Citizenship Clause. Executive Order 14160, which would have denied them citizenship, is unlawful, and the District Court''s injunction protecting a nationwide class of such children was affirmed.'
+laws: []
+overrules: []
+summary: 'The 2026 decision, 6–3 on the judgment, that struck down President Trump''s executive order on birthright citizenship. Five justices held that the Fourteenth Amendment makes citizens of children born here to parents unlawfully or temporarily present; a sixth agreed the order was unlawful under a federal statute.'
+body_md: |
+  ## The order and the question
+
+  The Fourteenth Amendment, ratified in 1868, begins: "All persons born or naturalized in the United States and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside." On January 20, 2025, President [[person:donald-trump|Donald Trump]] issued [[term:executive-order|Executive Order]] 14160, Protecting the Meaning and Value of American Citizenship. It declared that children born here to parents unlawfully or temporarily present are not "subject to the jurisdiction" of the United States, and so are not citizens under the Amendment or under the federal statute that uses the same words.
+
+  Parents sued, some on behalf of their children. Meanwhile *Trump v. CASA* (2025) held that universal injunctions "likely exceed the equitable authority that Congress has granted to federal courts," without ruling on the order. The District Court in New Hampshire then provisionally certified a nationwide class of the children the order would affect and blocked its enforcement. The Supreme Court took the case before the court of appeals decided it and heard argument on April 1, 2026. The question was the one at the center of the debate over [[issue:birthright-citizenship|birthright citizenship]]: does the Constitution make these children citizens?
+
+  ## What the Court held
+
+  Yes. [[person:john-roberts|Chief Justice John Roberts]] wrote for the Court, joined by Justices Sotomayor, Kagan, Barrett and Jackson: "Children born in the United States to parents unlawfully or temporarily present are 'subject to the jurisdiction' of the United States and are citizens at birth under the Fourteenth Amendment's Citizenship Clause."
+
+  The opinion read the Clause against its history. English common law made a subject of nearly everyone born in the king's dominions, whatever the parents' status, with narrow exceptions such as the children of foreign ambassadors. That rule, called jus soli, or right of the soil, governed the American states after independence. *Dred Scott v. Sandford* (1857) broke with it by holding that the descendants of slaves could not be citizens, and the Civil Rights Act of 1866 and the Fourteenth Amendment restored it. "Subject to the jurisdiction," the Court held, refers to the nation's power to govern those within its territory, which reaches visitors and people here unlawfully. In *United States v. Wong Kim Ark* (1898) the Court had already read the Clause as declaring the common-law rule. The Court rejected the argument that citizenship depends on the parents' domicile, their legal home: the word "domicile" barely appears in the debates, and the words the order turns on, such as "mother," "father," "lawful" and "temporary," are absent from the Clause. Roberts closed: "Where the dissents see feudalism, the Framers of the Fourteenth Amendment saw emancipation." And: "Citizenship, then and now, was the right to have rights—to freely participate in our political community." [[person:ketanji-brown-jackson|Justice Ketanji Brown Jackson]] also wrote a concurrence.
+
+  ## The partial dissent
+
+  [[person:brett-kavanaugh|Justice Brett Kavanaugh]] agreed that the order was unlawful but not that it violated the Constitution: "In my view, the Executive Order does not violate the Fourteenth Amendment. But the Order does contravene a federal statute, 8 U. S. C. §1401(a)." Congress repeated the Amendment's words in the immigration laws of 1940 and 1952, and in doing so, he reasoned, adopted the rule of *Wong Kim Ark*, which allowed only a few narrow exceptions; the order's new exceptions contradict that statute. He would have decided the case on that narrower ground. Congress, he wrote, could amend the statute "consistent with the Fourteenth Amendment," but "Congress has not yet done so." His vote made six for the judgment.
+
+  ## The dissents
+
+  [[person:clarence-thomas|Justice Clarence Thomas]], joined by [[person:neil-gorsuch|Justice Neil Gorsuch]], read the same history to a different end. The Reconstruction Congress overruled *Dred Scott*, and Black Americans were entitled to citizenship, he wrote, because "they were Americans": they had no other homeland and owed allegiance to no foreign power. Both the Civil Rights Act and the Citizenship Clause, he wrote, "guaranteed citizenship to persons born and domiciled in the United States regardless of their race. Neither guaranteed citizenship to persons who were not domiciled in the United States." Republicans of the time spoke of citizens as those "born and domiciled" here. Foreign temporary visitors, by contrast, "were attached to their home country, lacked similar bonds to this country, and would not be called upon in time of war," and the Clause did not make their children citizens.
+
+  [[person:samuel-alito|Justice Samuel Alito]] called it "one of the most important decisions in the history of the Court" and "a serious mistake." Under the majority's reading, he wrote, the Amendment makes citizens of the children of "birth tourists," while in his view it "confers citizenship on only those children who, at birth, owe allegiance solely to this country." He added that his reading would not require uprooting the millions of children already born here to parents unlawfully present. Gorsuch, writing for himself, framed the choice as between the feudal English rule of jus soli and "a distinctly American settler's view of citizenship," and concluded the second "better accords with the Clause's original public meaning." He argued that this reading fits *Wong Kim Ark*, since Wong's parents had made their home here lawfully.
+
+  ## What followed
+
+  The decision left Executive Order 14160 without effect. Because the holding rests on the Constitution, a statute cannot change the rule; under Kavanaugh's reading alone, one could have.
+sources:
+  - type: court-opinion
+    citation: 'Trump v. Barbara, No. 25-365, 609 U.S. 719 (2026), slip opinion, including the syllabus, the concurrence of Jackson, J., the opinion of Kavanaugh, J., concurring in the judgment and dissenting in part, and the dissents of Thomas, J. (joined by Gorsuch, J.), Alito, J., and Gorsuch, J.'
+    url: https://www.supremecourt.gov/opinions/25pdf/25-365_4hdj.pdf
+  - type: website
+    citation: 'Executive Order 14160, "Protecting the Meaning and Value of American Citizenship," January 20, 2025, 90 Fed. Reg. 8449 (January 29, 2025).'
+    url: https://www.govinfo.gov/content/pkg/FR-2025-01-29/pdf/2025-02007.pdf
+  - type: court-opinion
+    citation: 'Trump v. CASA, Inc., 606 U.S. 831 (2025).'
+    url: https://www.supremecourt.gov/opinions/24pdf/606us2r66_j426.pdf

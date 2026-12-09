@@ -1,0 +1,52 @@
+slug: trump-v-slaughter
+name: Trump v. Slaughter
+short_name: Slaughter
+court: scotus
+argued: 2025-12-08
+decided: 2026-06-29
+citation: 609 U.S. 422 (2026)
+docket: No. 25-332
+holding: 'The statute that lets the President remove a member of the Federal Trade Commission only "for inefficiency, neglect of duty, or malfeasance in office" is contrary to the separation of powers, so the President may remove a commissioner at will. The Court overruled whatever was left of Humphrey''s Executor v. United States (1935), reversed the judgment that had restored Commissioner Rebecca Slaughter to office, and sent the case back.'
+laws: []
+overrules:
+  - humphreys-executor-v-united-states
+summary: 'The 2026 decision, 6–3, that the President may fire members of the Federal Trade Commission at will, overruling Humphrey''s Executor. It left open the Federal Reserve and the judges of courts outside Article III.'
+body_md: |
+  ## The firings
+
+  The [[org:federal-trade-commission|Federal Trade Commission]] (FTC) is run by five commissioners, each serving seven years. The FTC Act lets the President remove one only "for inefficiency, neglect of duty, or malfeasance in office." In 1935, in [[case:humphreys-executor-v-united-states|Humphrey's Executor v. United States]], the Supreme Court had upheld that protection, and Congress copied it for many agencies afterward.
+
+  Soon after his second term began in January 2025, President [[person:donald-trump|Donald Trump]] fired the commission's two Democratic members, Rebecca Slaughter and Alvaro Bedoya. He named no cause under the statute. He told them their "continued service on the FTC [was] inconsistent with [his] Administration's priorities" and that he removed them "pursuant to [his] authority under Article II of the Constitution." Slaughter sued. The District Court held that *Humphrey's Executor* still governed the FTC and ordered that she be allowed to keep serving. The Supreme Court stayed that order, took the case before the court of appeals had decided it, and heard argument on December 8, 2025. The question was the [[term:removal-power|removal power]]: may Congress limit the President's power to fire the head of an agency like this one?
+
+  ## What the Court held
+
+  No, by 6–3. [[person:john-roberts|Chief Justice John Roberts]] wrote for the Court, joined by Justices Alito, Gorsuch, Kavanaugh and Barrett, and by [[person:clarence-thomas|Justice Clarence Thomas]] except for one part (III-B). "We hold that such protection from removal is contrary to the separation of powers enshrined in the Constitution."
+
+  The opinion began with Article II, which vests "the executive Power" in one President and tells him to "take Care that the Laws be faithfully executed." Vesting that power in one person, the Court said, was meant "to establish a hierarchy," with a chief magistrate "with whom the buck stops" and below him officers who remain "subject to his superintendence." To answer for those officers, the President must be able to remove them. *Humphrey's Executor* had treated the FTC of 1935 as a "quasi legislative or quasi judicial" body rather than an executive one. The Court rejected that line: "When an agency 'executes' a congressional mandate against private parties, it exercises executive power—no ifs, ands, or quasis about it." As for the precedent: "If anything more is left of Humphrey's, we overrule it. Humphrey's has for decades been a result in search of a rationale." And on the President's choice of the people he works with: "Although it is up to the Senate to decide whether to confirm those with whom the President would prefer to work, neither Congress nor the courts may saddle him with those with whom he cannot work."
+
+  Part III-B said what the Court was not deciding. Its earlier cases, it noted, did not "necessarily implicate the constitutionality" of the [[org:federal-reserve-system|Federal Reserve]]'s arrangement, to the extent that the Fed follows the tradition of the First and Second Banks of the United States. "Our opinion today should not be read to do so either." On tenure protections for the judges of courts outside Article III, such as the Tax Court and the Court of Federal Claims: "We leave those questions for another day."
+
+  ## The concurrence
+
+  [[person:neil-gorsuch|Justice Neil Gorsuch]] agreed and raised a question that follows from the ruling. Independent agencies make rules and decide cases as well as enforce the law, and "after today's decision, the President can effectively exercise all those powers too." He wrote: "But the fourth branch's powers still exist; they have just been reassigned to the President." And of the agencies' courts: "The ability to judge disputes in-house remains, but now the house is white." He asked whether Congress would have delegated so much power had it known the President would control it, and what Congress and the Court would do now.
+
+  ## The dissent
+
+  [[person:sonia-sotomayor|Justice Sonia Sotomayor]], joined by Justices [[person:elena-kagan|Elena Kagan]] and [[person:ketanji-brown-jackson|Ketanji Brown Jackson]], dissented. For most of the nation's history, she wrote, Congress and the President together decided that some functions, among them nuclear energy, the money supply and the safety of workplaces and consumer products, should run at a distance from partisan politics. For more than 90 years Congress and more than a dozen Presidents had built agencies on *Humphrey's Executor*, which said the FTC's protection "cannot well be doubted." The text, history, practice and precedent all showed that Congress may limit the causes for which such commissioners are removed. In holding otherwise, she wrote, "the Court gives the President a power unknown even to the English Crown against which the Founders revolted, elevating him above his once-coequal branches by transforming a duty to take care that the laws be faithfully executed into a license to act in defiance of those very laws." She warned that the reasoning reaches further than agency heads: "Inferior officers (and likely many employees within the civil service) wield some executive power."
+
+  ## What followed
+
+  The same day, in [[case:trump-v-cook|Trump v. Cook]], the Court left a Federal Reserve governor in office while her case continues. The next day it declined to hear the appeal over the removal of a member of the Merit Systems Protection Board, and in October 2026 it did the same for a member of the National Labor Relations Board, leaving both removals in place. As of December 2026 no law answering the decision has been found.
+sources:
+  - type: court-opinion
+    citation: 'Trump v. Slaughter, No. 25-332, 609 U.S. 422 (2026), slip opinion, including the syllabus, the concurrence of Gorsuch, J., and the dissent of Sotomayor, J.'
+    url: https://www.supremecourt.gov/opinions/25pdf/25-332_qn12.pdf
+  - type: court-opinion
+    citation: 'Humphrey''s Executor v. United States, 295 U.S. 602 (1935).'
+    url: https://www.law.cornell.edu/supremecourt/text/295/602
+  - type: website
+    citation: 'Supreme Court dockets No. 25-1110 (Harris v. Bessent, certiorari denied June 30, 2026) and No. 26-5 (Wilcox, certiorari denied October 19, 2026).'
+    url: https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-1110.html
+  - type: crs-report
+    citation: 'Congressional Research Service, "Trump v. Slaughter and the Future of For-Cause Removal Protections," Legal Sidebar LSB11448, July 2, 2026.'
+    url: https://www.congress.gov/crs_external_products/LSB/PDF/LSB11448/LSB11448.3.pdf
