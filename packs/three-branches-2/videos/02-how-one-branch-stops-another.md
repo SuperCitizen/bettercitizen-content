@@ -33,7 +33,7 @@ The courts hold judicial review, the power to measure a law or an official act a
 
 - Hamilton, Federalist No. 78
 
-A court commands no army and controls no budget. Its rulings bind only because the other branches, and the public, treat them as binding. In 1952 the Supreme Court ruled against President Harry Truman, a Democrat, and in 1974 against President Richard Nixon, a Republican. Truman returned the steel mills he had seized, and Nixon released his tape recordings.
+A court commands no army and controls no budget. Its rulings bind only because the other branches, and the public, treat them as binding. In 1952, in a case called Youngstown, the Supreme Court ruled against President Harry Truman, a Democrat. In 1974, in United States v. Nixon, it ruled against President Richard Nixon, a Republican. Truman returned the steel mills he had seized, and Nixon released his tape recordings.
 
 > A court's rulings bind because the other branches treat them as binding.
 

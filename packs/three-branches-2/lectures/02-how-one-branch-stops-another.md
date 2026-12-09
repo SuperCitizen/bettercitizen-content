@@ -115,9 +115,9 @@ A court commands no army and controls no budget. So its rulings bind only becaus
 
 The record shows this check operating against presidents of both parties.
 
-In 1952, President Harry Truman, a Democrat, ordered the government to seize the nation's steel mills, in order to head off a strike during the Korean War. The Supreme Court ruled, 6 to 3, that he had no authority to do so.
+In 1952, President Harry Truman, a Democrat, ordered the government to seize the nation's steel mills, in order to head off a strike during the Korean War. In a case called Youngstown, the Supreme Court ruled, 6 to 3, that he had no authority to do so.
 
-In 1974, the Court ruled, 8 to 0, that President Richard Nixon, a Republican, had to surrender White House tape recordings for use in a criminal trial.
+In 1974 came a case called United States v. Nixon. The Court ruled, 8 to 0, that President Richard Nixon, a Republican, had to surrender White House tape recordings for use in a criminal trial.
 
 [pause]
 
