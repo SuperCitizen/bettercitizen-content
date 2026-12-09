@@ -183,7 +183,7 @@ Justice Sotomayor dissented, joined by Justices Kagan and Jackson. The majority,
 
 [pause]
 
-The opinion left the Federal Reserve for another day. That day came the same morning, in Trump v. Cook. In August 2025, the president had tried to fire Fed Governor Lisa Cook for cause. By five votes to four, the Court kept her in office while her suit goes on: she was owed notice and a chance to respond, and had neither. And it upheld the governors' protection, resting it on the Fed's descent from the First and Second Banks.
+The opinion said it did not reach the Federal Reserve. That question was answered the same morning, in Trump v. Cook. In August 2025, the president had tried to fire Fed Governor Lisa Cook for cause. By five votes to four, the Court kept her in office while her suit goes on: she was owed notice and a chance to respond, and had neither. And it upheld the governors' protection, resting it on the Fed's descent from the First and Second Banks.
 
 Justice Barrett, dissenting, named the puzzle: "How can history support both a categorical rule and a carveout?"
 
