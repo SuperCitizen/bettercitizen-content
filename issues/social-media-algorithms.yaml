@@ -35,6 +35,10 @@ contested:
         - Youth-specific rules
         - Election-specific rules
         - Avoiding horizontal mandates
+shared_issues:
+  - social-media-content-rules
+  - children-and-social-media
+shared_issue_scope: part
 related_lesson_slugs: []
 tags:
   - media

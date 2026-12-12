@@ -32,6 +32,8 @@ contested:
         - Prior-authorization denials and delays
         - Administrative burden on providers
         - Transparency on denial rates
+shared_issues:
+  - medicare-advantage
 related_lesson_slugs: []
 tags:
   - healthcare

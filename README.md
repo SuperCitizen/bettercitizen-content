@@ -18,7 +18,7 @@ public — that is the whole point.
 | `components/` | The interactive lesson component library (the only JSX lessons may use — see [COMPONENTS.md](COMPONENTS.md)). | TypeScript/React |
 | `glossary/` | Glossary terms (definitions the coach and lessons reference). | YAML, one file per term |
 | `ideologies/` | Political traditions used by the steel-man flow. | YAML, one file per ideology |
-| `issues/` | Issue cards + per-issue charitable framings (left/center/right). | YAML, one file per issue |
+| `issues/` | Issue essays + per-issue charitable framings (left/center/right). `shared_issues:` names the SuperCitizen.org shared issues an essay teaches, closest first (`shared_issue_scope: part` when it covers one piece of them). | YAML, one file per issue |
 | `news-sources/` | News outlets the app's news features draw from (feed URL, tier, editorial lean). | YAML, one file per outlet |
 | `organizations/` | Civic, governmental, think-tank, and university organizations. University-hosted policy centers link to their host via `parent_org` + `org_relationship` and carry `partisan_lean`, `ideology_tags`, and `influence_channels`. | YAML, one file per org |
 | `persons/` | **Editorial** people (tier 3/4 commentators, journalists, public figures). | YAML, one file per person |

@@ -26,6 +26,9 @@ contested:
         - Rural economies dependent on multiple use
         - Local input in monument designations
         - Access for grazing, logging, and energy
+shared_issues:
+  - federal-land-conservation
+  - federal-land-sales
 related_lesson_slugs: []
 tags:
   - environment

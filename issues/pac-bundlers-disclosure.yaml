@@ -35,6 +35,9 @@ contested:
         - Lower thresholds and faster reporting are achievable
         - Searchable, machine-readable databases help analysis
         - Avoids overbroad disclosure of volunteers
+shared_issues:
+  - campaign-finance
+shared_issue_scope: part
 related_lesson_slugs: []
 tags:
   - campaign-finance

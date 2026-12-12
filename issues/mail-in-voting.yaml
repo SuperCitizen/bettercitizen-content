@@ -32,6 +32,8 @@ contested:
         - Funding for election administration
         - Voter-facing tracking and curing
         - Risk-limiting audits
+shared_issues:
+  - mail-voting
 related_lesson_slugs:
   - voter-id-and-mail-ballots
 tags:

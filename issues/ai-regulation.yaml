@@ -35,6 +35,9 @@ contested:
         - Sector-specific application
         - Targeting specific harms
         - Avoiding horizontal AI mandates
+shared_issues:
+  - ai-rules
+  - state-ai-laws
 related_lesson_slugs: []
 tags:
   - technology

@@ -26,6 +26,8 @@ contested:
         - Discouraging new construction
         - Long-run housing-stock quality
         - Equity between incumbent and new renters
+shared_issues:
+  - rent-increase-limits
 related_lesson_slugs: []
 tags:
   - housing

@@ -35,6 +35,9 @@ contested:
         - Notice procedures need real reach
         - Same-day registration cures erroneous removals
         - Independent auditing of purge accuracy
+shared_issues:
+  - voter-list-maintenance
+  - voter-list-sharing
 related_lesson_slugs: []
 tags:
   - voting

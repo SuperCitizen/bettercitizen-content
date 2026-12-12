@@ -35,6 +35,8 @@ contested:
         - Debt-to-GDP targets allow growth
         - Independent fiscal councils provide expertise
         - Avoids litigation over constitutional triggers
+shared_issues:
+  - balanced-budget-amendment
 related_lesson_slugs: []
 tags:
   - budget

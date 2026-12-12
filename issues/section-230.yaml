@@ -36,6 +36,8 @@ contested:
         - Platform political bias
         - Free-speech protection on dominant platforms
         - Anti-discrimination in viewpoint
+shared_issues:
+  - social-media-content-rules
 related_lesson_slugs: []
 tags:
   - technology

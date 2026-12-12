@@ -35,6 +35,10 @@ contested:
         - Wealth-building for younger workers
         - Long-term solvency
         - Workforce participation
+shared_issues:
+  - social-security-benefit-levels
+  - social-security-retirement-age
+  - social-security-payroll-tax-cap
 related_lesson_slugs: []
 tags:
   - retirement

@@ -35,6 +35,10 @@ contested:
         - Judicial independence
         - Avoiding partisan retaliation cycles
         - Constitutional stability
+shared_issues:
+  - supreme-court-ethics
+  - supreme-court-term-limits
+  - supreme-court-size
 related_lesson_slugs:
   - three-branches
 tags:

@@ -36,6 +36,8 @@ contested:
         - Throughput of asylum system
         - Decision quality and consistency
         - Reducing perverse incentives from delay
+shared_issues:
+  - asylum-rules
 related_lesson_slugs:
   - immigration
 tags:

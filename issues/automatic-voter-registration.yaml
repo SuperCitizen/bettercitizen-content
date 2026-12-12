@@ -32,6 +32,8 @@ contested:
         - Civic engagement and intentional participation
         - Privacy and cross-agency data sharing
         - Accuracy of self-affirmed eligibility
+shared_issues:
+  - automatic-voter-registration
 related_lesson_slugs: []
 tags:
   - voting-rights

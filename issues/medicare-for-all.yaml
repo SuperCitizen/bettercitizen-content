@@ -32,6 +32,8 @@ contested:
         - Patient choice and provider competition
         - Avoiding government rationing
         - Innovation in care delivery
+shared_issues:
+  - health-insurance-system
 related_lesson_slugs:
   - healthcare
 tags:

@@ -34,6 +34,8 @@ contested:
         - Housing supply and affordability
         - Voucher expansion
         - Eviction prevention
+shared_issues:
+  - homelessness
 related_lesson_slugs:
   - housing
 tags:

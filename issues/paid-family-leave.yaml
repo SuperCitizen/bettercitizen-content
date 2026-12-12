@@ -32,6 +32,8 @@ contested:
         - Wage effects
         - Employment effects on entry-level workers
         - Small-employer competitiveness
+shared_issues:
+  - paid-family-leave
 related_lesson_slugs: []
 tags:
   - labor

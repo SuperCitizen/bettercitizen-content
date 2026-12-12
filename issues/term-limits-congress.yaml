@@ -26,6 +26,8 @@ contested:
         - Loss of legislative expertise
         - Empowerment of unelected staff and lobbyists
         - Reducing voter choice
+shared_issues:
+  - congressional-term-limits
 related_lesson_slugs: []
 tags:
   - congress

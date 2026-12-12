@@ -34,6 +34,8 @@ contested:
         - Approval voting is simpler to implement
         - Score voting better captures intensity of preference
         - RCV requires centralized tabulation
+shared_issues:
+  - ranked-choice-voting
 related_lesson_slugs:
   - ranked-choice-voting-book
   - voting-systems-overview

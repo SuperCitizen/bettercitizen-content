@@ -37,6 +37,8 @@ contested:
         - Sector-specific reform
         - Categorical exclusions for low-impact projects
         - Preserving review for high-impact projects
+shared_issues:
+  - energy-project-permitting
 related_lesson_slugs: []
 tags:
   - environment

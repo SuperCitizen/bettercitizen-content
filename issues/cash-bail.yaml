@@ -34,6 +34,8 @@ contested:
         - Validated risk-assessment tools
         - Algorithmic bias
         - Combined supervision and release options
+shared_issues:
+  - cash-bail
 related_lesson_slugs: []
 tags:
   - criminal-justice

@@ -32,6 +32,8 @@ contested:
         - Structural fix vs procedural fix
         - Compatibility with federal law
         - Political feasibility of multi-member reform
+shared_issues:
+  - redistricting
 related_lesson_slugs:
   - gerrymandering
 tags:

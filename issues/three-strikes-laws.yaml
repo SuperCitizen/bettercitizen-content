@@ -26,6 +26,9 @@ contested:
         - Disproportionate sentences for minor third offenses
         - Prison costs and overcrowding
         - Loss of judicial discretion
+shared_issues:
+  - mandatory-minimum-sentences
+shared_issue_scope: part
 related_lesson_slugs: []
 tags:
   - criminal-justice

@@ -32,6 +32,9 @@ contested:
         - Regional economic differences
         - Avoiding political stalemates over future increases
         - Predictability for employers
+shared_issues:
+  - federal-minimum-wage
+  - state-minimum-wage
 related_lesson_slugs: []
 tags:
   - labor

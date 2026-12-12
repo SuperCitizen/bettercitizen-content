@@ -32,6 +32,10 @@ contested:
         - State-level democratic resolution
         - Avoiding federal one-size-fits-all
         - Compromise on gestational limits
+shared_issues:
+  - abortion-law
+  - who-sets-abortion-law
+  - abortion-medication
 related_lesson_slugs: []
 tags:
   - healthcare

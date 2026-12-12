@@ -26,6 +26,8 @@ contested:
         - International competitiveness
         - Preserving U.S. corporate domicile
         - Protecting capital investment
+shared_issues:
+  - corporate-tax-rate
 related_lesson_slugs:
   - taxes
 tags:

@@ -32,6 +32,9 @@ contested:
         - Maintaining global price differentials
         - Avoiding federal price-fixing
         - Cross-border pharmaceutical economics
+shared_issues:
+  - medicare-drug-price-negotiation
+  - drug-prices-and-other-countries
 related_lesson_slugs:
   - healthcare
 tags:

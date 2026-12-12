@@ -32,6 +32,8 @@ contested:
         - Tax-status balance
         - Cultural and political autonomy
         - Maintaining U.S. citizenship
+shared_issues:
+  - puerto-rico-status
 related_lesson_slugs: []
 tags:
   - representation

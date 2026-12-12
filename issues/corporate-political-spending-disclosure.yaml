@@ -35,6 +35,9 @@ contested:
         - Scope-limited rule could balance interests
         - Materiality thresholds would limit burden
         - Trade-association lobbying is the major gap
+shared_issues:
+  - campaign-finance
+shared_issue_scope: part
 related_lesson_slugs: []
 tags:
   - campaign-finance

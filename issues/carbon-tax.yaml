@@ -34,6 +34,8 @@ contested:
         - Consumer energy costs
         - Manufacturing competitiveness
         - Regressive impact on low-income households
+shared_issues:
+  - carbon-pricing
 related_lesson_slugs:
   - climate
 tags:

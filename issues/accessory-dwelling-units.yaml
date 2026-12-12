@@ -37,6 +37,9 @@ contested:
         - Owner-occupancy maintains accessory purpose
         - Local concentration of absentee landlords
         - Original ADU concept tied to primary residence
+shared_issues:
+  - zoning-and-new-housing
+shared_issue_scope: part
 related_lesson_slugs: []
 tags:
   - housing

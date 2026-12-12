@@ -32,6 +32,8 @@ contested:
         - Donor and ad-spending disclosure
         - Closing 501(c)(4) dark-money loopholes
         - Real-time public access to filings
+shared_issues:
+  - campaign-finance
 related_lesson_slugs:
   - citizens-united
   - money-in-politics-101

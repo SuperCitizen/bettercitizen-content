@@ -32,6 +32,8 @@ contested:
         - Increasing political cost of filibuster
         - Preserving minority voice
         - Reducing routine 60-vote thresholds
+shared_issues:
+  - senate-filibuster
 related_lesson_slugs:
   - three-branches
   - how-bills-become-law

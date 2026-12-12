@@ -26,6 +26,9 @@ contested:
         - Long-lived infrastructure and climate commitments
         - Tribal sovereignty and free, prior, informed consent
         - Eminent domain against private landowners
+shared_issues:
+  - energy-project-permitting
+shared_issue_scope: part
 related_lesson_slugs: []
 tags:
   - environment

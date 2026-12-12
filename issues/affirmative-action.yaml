@@ -32,6 +32,9 @@ contested:
         - Class-based affirmative action
         - Removing legacy and donor preferences
         - Targeting under-resourced communities
+shared_issues:
+  - race-in-college-admissions
+  - dei-programs
 related_lesson_slugs: []
 tags:
   - civil-rights

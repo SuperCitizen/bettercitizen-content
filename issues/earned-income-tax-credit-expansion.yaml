@@ -32,6 +32,9 @@ contested:
         - Timing of household support
         - Administrative simplicity for families
         - Comparative effectiveness vs. cash benefits
+shared_issues:
+  - targeted-individual-tax-breaks
+shared_issue_scope: part
 related_lesson_slugs: []
 tags:
   - eitc

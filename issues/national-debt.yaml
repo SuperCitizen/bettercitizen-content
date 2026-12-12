@@ -33,6 +33,9 @@ contested:
         - Limited government
         - Avoiding tax-rate-driven growth drag
         - Entitlement reform
+shared_issues:
+  - federal-spending
+  - balanced-budget-amendment
 related_lesson_slugs:
   - taxes
 tags:

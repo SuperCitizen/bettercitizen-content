@@ -34,6 +34,8 @@ contested:
         - Climate-financial risk
         - Racial wealth gap
         - Asset-price effects of monetary policy
+shared_issues:
+  - federal-reserve-independence
 related_lesson_slugs: []
 tags:
   - monetary-policy

@@ -32,6 +32,10 @@ contested:
         - State authority over public health
         - Avoiding federal overreach
         - Local democratic accountability
+shared_issues:
+  - school-vaccine-requirements
+  - public-health-emergency-powers
+  - vaccine-recommendations
 related_lesson_slugs: []
 tags:
   - healthcare

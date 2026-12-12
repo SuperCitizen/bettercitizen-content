@@ -26,6 +26,9 @@ contested:
         - Porcupine caribou herd and Gwich'in subsistence
         - Climate commitments
         - Habitat protection in one of America's last wild places
+shared_issues:
+  - federal-oil-gas-leasing
+shared_issue_scope: part
 related_lesson_slugs: []
 tags:
   - environment

@@ -26,6 +26,8 @@ contested:
         - Crowd-out of private insurance
         - Provider participation if rates fall
         - Political slippery slope
+shared_issues:
+  - health-insurance-system
 related_lesson_slugs:
   - healthcare
 tags:

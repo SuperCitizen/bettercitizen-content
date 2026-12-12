@@ -26,6 +26,9 @@ contested:
         - Donor harassment and retaliation
         - Associational privacy rights
         - Government weaponization of donor lists
+shared_issues:
+  - campaign-finance
+shared_issue_scope: part
 related_lesson_slugs:
   - dark-money
   - money-in-politics-101

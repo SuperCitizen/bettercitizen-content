@@ -26,6 +26,9 @@ contested:
         - Catastrophic spill risk
         - Climate commitments and fossil-fuel lock-in
         - Coastal tourism and fisheries economies
+shared_issues:
+  - federal-oil-gas-leasing
+shared_issue_scope: part
 related_lesson_slugs: []
 tags:
   - environment

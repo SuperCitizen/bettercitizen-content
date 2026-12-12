@@ -36,6 +36,8 @@ contested:
         - Existing-fleet preservation
         - Targeted advanced-reactor R&D
         - Realistic deployment timelines
+shared_issues:
+  - nuclear-power
 related_lesson_slugs: []
 tags:
   - energy

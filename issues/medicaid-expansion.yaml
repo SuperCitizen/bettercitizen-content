@@ -32,6 +32,8 @@ contested:
         - Work-incentive design
         - Administrative complexity
         - Coverage continuity for transitioning workers
+shared_issues:
+  - medicaid-expansion
 related_lesson_slugs:
   - healthcare
 tags:

@@ -32,6 +32,8 @@ contested:
         - Reducing the swing-state distortion
         - Preserving state-level federal structure
         - Avoiding a constitutional amendment
+shared_issues:
+  - electoral-college
 related_lesson_slugs:
   - electoral-college
 tags:

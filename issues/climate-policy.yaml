@@ -36,6 +36,11 @@ contested:
         - Energy costs and reliability
         - Manufacturing competitiveness
         - Adaptation over mitigation
+shared_issues:
+  - international-climate-agreements
+  - power-plant-emissions
+  - carbon-pricing
+  - clean-energy-tax-credits
 related_lesson_slugs:
   - climate
 tags:

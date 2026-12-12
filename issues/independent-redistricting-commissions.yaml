@@ -35,6 +35,8 @@ contested:
         - Required criteria (compactness, communities of interest) matter
         - Tiebreaker and deadlock rules are decisive
         - Judicial review remains important as a backstop
+shared_issues:
+  - redistricting
 related_lesson_slugs: []
 tags:
   - redistricting

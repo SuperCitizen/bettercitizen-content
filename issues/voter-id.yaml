@@ -32,6 +32,8 @@ contested:
         - Funding universal ID issuance
         - Implementation complexity
         - Bipartisan acceptability
+shared_issues:
+  - voter-id
 related_lesson_slugs:
   - voter-id-and-mail-ballots
 tags:

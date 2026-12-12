@@ -32,6 +32,9 @@ contested:
         - Parental choice in early childhood
         - Avoiding institutional bias
         - Supporting diverse family arrangements
+shared_issues:
+  - child-care-costs
+shared_issue_scope: part
 related_lesson_slugs: []
 tags:
   - education

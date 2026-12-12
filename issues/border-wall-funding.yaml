@@ -32,6 +32,8 @@ contested:
         - Environmental and property impacts
         - Tribal-land and ecosystem effects
         - Comparative cost-effectiveness
+shared_issues:
+  - border-barriers
 related_lesson_slugs: []
 tags:
   - border

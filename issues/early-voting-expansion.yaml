@@ -35,6 +35,8 @@ contested:
         - Administrative cost of long windows is significant
         - Shared Election Day reinforces civic ritual
         - Security and ballot custody is harder over weeks than one day
+shared_issues:
+  - early-in-person-voting
 related_lesson_slugs: []
 tags:
   - voting

@@ -26,6 +26,9 @@ contested:
         - First Amendment protection
         - Counterweight to incumbent advantage
         - Avoiding government censorship of advocacy
+shared_issues:
+  - campaign-finance
+shared_issue_scope: part
 related_lesson_slugs:
   - pacs-and-super-pacs
   - money-in-politics-101

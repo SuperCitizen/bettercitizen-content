@@ -35,6 +35,9 @@ contested:
         - Legal-immigration reform
         - Source-country investment
         - Work-authorized pathways
+shared_issues:
+  - asylum-rules
+  - border-barriers
 related_lesson_slugs:
   - immigration
 tags:

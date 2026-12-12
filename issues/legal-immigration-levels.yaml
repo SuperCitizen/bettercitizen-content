@@ -35,6 +35,8 @@ contested:
         - Wage effects on native workers
         - Assimilation capacity
         - Public-service strain
+shared_issues:
+  - legal-immigration-levels
 related_lesson_slugs:
   - immigration
 tags:

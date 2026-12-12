@@ -26,6 +26,10 @@ contested:
         - Consumer prices
         - Retaliation and trade-war dynamics
         - Long-term productivity and innovation
+shared_issues:
+  - tariffs
+  - tariff-authority
+  - trade-agreements
 related_lesson_slugs: []
 tags:
   - trade

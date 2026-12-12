@@ -36,6 +36,8 @@ contested:
         - Financial surveillance
         - Government control of personal finance
         - Self-custody rights
+shared_issues:
+  - cryptocurrency-rules
 related_lesson_slugs: []
 tags:
   - finance

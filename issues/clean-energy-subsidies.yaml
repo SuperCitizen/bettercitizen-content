@@ -37,6 +37,8 @@ contested:
         - Targeting credits to early-stage tech
         - Phase-outs for mature tech
         - Cost-effectiveness
+shared_issues:
+  - clean-energy-tax-credits
 related_lesson_slugs:
   - climate
 tags:

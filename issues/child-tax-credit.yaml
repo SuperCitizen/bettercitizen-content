@@ -34,6 +34,8 @@ contested:
         - Birth rates and family formation
         - Parental support across income levels
         - Reducing dependence on day-care subsidies
+shared_issues:
+  - child-tax-credit
 related_lesson_slugs:
   - taxes
 tags:

@@ -26,6 +26,8 @@ contested:
         - Affordability and rural charging gaps
         - Grid capacity for widespread charging
         - ICE-vehicle manufacturing and refining jobs
+shared_issues:
+  - electric-vehicles
 related_lesson_slugs: []
 tags:
   - environment

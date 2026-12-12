@@ -26,6 +26,9 @@ contested:
         - First Amendment and political satire
         - Technical feasibility of watermarking
         - Overreach into legitimate uses
+shared_issues:
+  - ai-rules
+shared_issue_scope: part
 related_lesson_slugs: []
 tags:
   - technology

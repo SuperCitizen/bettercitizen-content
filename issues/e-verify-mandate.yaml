@@ -30,6 +30,8 @@ contested:
         - Combining enforcement and legalization
         - Avoiding permanent shadow workforce
         - Phased implementation
+shared_issues:
+  - e-verify
 related_lesson_slugs:
   - immigration
 tags:

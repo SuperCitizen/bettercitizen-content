@@ -37,6 +37,9 @@ contested:
         - Infrastructure capacity varies by area
         - Blanket reforms produce modest results
         - Phased and targeted changes are more durable
+shared_issues:
+  - zoning-and-new-housing
+shared_issue_scope: part
 related_lesson_slugs: []
 tags:
   - housing

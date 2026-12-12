@@ -29,6 +29,10 @@ contested:
         - Congressional authorization
         - Separation of powers
         - Predictable regulatory environment
+shared_issues:
+  - air-pollution-limits
+  - power-plant-emissions
+  - clean-water-act-coverage
 related_lesson_slugs: []
 tags:
   - environment
