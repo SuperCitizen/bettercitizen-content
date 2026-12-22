@@ -1,13 +1,13 @@
 slug: democratic-socialism
 name: Democratic socialism
-tradition: Western European social-democratic + American labor traditions
+tradition: The democratic, electoral wing of the socialist movement, in Europe and the United States
 core_principles:
-  - Universal social goods — healthcare, education, housing — as rights
-  - Collective democratic control over key economic decisions
-  - Strong labor movement and worker representation
-  - Progressive taxation; redistribution to limit extreme inequality
-  - Aggressive climate action coupled with worker transition
-  - Liberal democracy and electoral politics — not revolutionary overthrow
+  - Public and cooperative ownership of the economy's major industries and services; how much private business should remain is debated within the tradition
+  - Democracy as both the means and the end, with free elections and more than one party
+  - Democratic control of major economic decisions, with workers sharing in how their industry is run
+  - Housing, health care, and education guaranteed to everyone
+  - Welfare programs, strong unions, and progressive taxes as gains to win now, not the final goal
+  - Rejection of one-party rule and Soviet-style central planning
 key_thinkers:
   - name: Eugene V. Debs
     lifespan: 1855–1926
@@ -20,7 +20,7 @@ key_thinkers:
     influence: Civil-rights leader connecting labor and racial justice movements.
   - name: Bernie Sanders
     lifespan: 1941–
-    influence: Brought democratic-socialist policy ideas into mainstream presidential politics.
+    influence: Brought the democratic-socialist label into mainstream presidential politics, though he said in 2015 that he did not believe government should "own the means of production."
 key_orgs:
   - dsa
   - jacobin-magazine
