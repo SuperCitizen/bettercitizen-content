@@ -167,6 +167,14 @@ button, textarea, input { font: inherit; color: inherit; }
 .ill .wash { fill: var(--wash); }
 .ill .au { fill: var(--gold); }
 .ill .aus { fill: none; stroke: var(--gold); stroke-width: 2.2; }
+.ill .pic image { transition: opacity .7s ease; }
+.ill .pic .hi { opacity: 0; }
+.ill .pic.lit .hi { opacity: 1; }
+.ill .pic.lit .rest { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .ill .pic image { transition: none; } }
+.artsw { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; background: var(--surface); }
+.artsw button { border: 0; background: none; padding: 5px 11px; font-size: 13px; font-weight: 500; cursor: pointer; min-height: 30px; }
+.artsw button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
 .ill [data-at] { opacity: 0; transition: opacity .5s; }
 .ill [data-at].on { opacity: 1; }
 .ill [data-at].on.past { opacity: 0; }
@@ -277,6 +285,11 @@ label, .lab2 { display: block; font-size: 13px; font-weight: 600; color: var(--m
 <div class="bar"><div class="wrap">
   <nav class="jump" id="jump" aria-label="Videos"></nav>
   <div class="right">
+    <div class="artsw" role="group" aria-label="Illustration style">
+      <button type="button" id="art-lines" data-style="lines" aria-pressed="false">Lines</button>
+      <button type="button" id="art-pictograms" data-style="pictograms" aria-pressed="false">Pictograms</button>
+      <button type="button" id="art-block-print" data-style="block-print" aria-pressed="false">Block print</button>
+    </div>
     <span id="status" role="status">Loading saved notes</span>
     <button class="toggle" id="soundoff" type="button" aria-pressed="false" title="Hide narration in the script: scene titles, key lines and points only">Sound off</button>
   </div>
@@ -423,7 +436,11 @@ label, .lab2 { display: block; font-size: 13px; font-weight: 600; color: var(--m
   }
 
 /*__ILL__*/
-  try { window.__ILL = ILL; } catch (e) {}
+  try { window.__ILL = ILL; window.__ILLP = ILLP; } catch (e) {}
+  // Which illustration set the stage draws with: the line drawings, or one of the generated sets (lesson 1 so far).
+  let ART = 'pictograms';
+  try { ART = localStorage.getItem('ah-video-art') || ART; } catch (e) {}
+  const artFor = (key) => (ART !== 'lines' && ILLP[key]) ? ILLP[key].replace(/__STYLE__/g, ART) : ILL[key];
 
   /* ---------- The player ---------- */
   let active = null, token = 0, timer = null;
@@ -580,7 +597,7 @@ label, .lab2 { display: block; font-size: 13px; font-weight: 600; color: var(--m
       else return;
       p.wake();
     });
-    root.appendChild(el('p', 'pnote', 'A preview of a motion design, not the apps’ current render. The voice is BetterCitizen’s own narrator (Kokoro, af_heart, clear and paced): the clips the app would play. Every graphic is drawn from the script as written: a point with one figure counts up, a point with “A to B” becomes a before-and-after bar, numbered points become a list, and other points become labels that light up as they are said. Controls follow YouTube: click the picture to play or pause; space, arrows, m and c work too. Illustrations are a first, light pass: all of lesson 1, and the opening scene of the others. Stops are skipped.'));
+    root.appendChild(el('p', 'pnote', 'A preview of a motion design, not the apps’ current render. The voice is BetterCitizen’s own narrator (Kokoro, af_heart, clear and paced): the clips the app would play. Every graphic is drawn from the script as written: a point with one figure counts up, a point with “A to B” becomes a before-and-after bar, numbered points become a list, and other points become labels that light up as they are said. Controls follow YouTube: click the picture to play or pause; space, arrows, m and c work too. Use Lines, Pictograms or Block print at the top to switch the illustration set; lesson 1 is drawn with the generated sets, the other videos stay in lines for now. Stops are skipped.'));
     players.push(p);
     render(p, false);
     return root;
@@ -643,7 +660,7 @@ label, .lab2 { display: block; font-size: 13px; font-weight: 600; color: var(--m
       for (let j = 0; j <= p.i; j++) { const s = p.steps[j]; if (s.scene === si && (s.k === 'narr' || s.k === 'key')) lineIdx++; }
       const body = el('div', 'body dim');
       L.appendChild(body);
-      const art = ILL[v.id + ':' + si];
+      const art = artFor(v.id + ':' + si);
       if (art) {
         const ill = el('div', 'ill');
         ill.innerHTML = art;
@@ -653,6 +670,12 @@ label, .lab2 { display: block; font-size: 13px; font-weight: 600; color: var(--m
           if (lineIdx >= dimAt) g.classList.add('past');
           const freshArt = animate && (!sameScene || prev.lineIdx < at) && lineIdx >= at && lineIdx < dimAt;
           if (freshArt) g.classList.add('enter');
+        });
+        // A picture is lit on its own line: data-lit, or else the line its group appears on.
+        ill.querySelectorAll('.pic').forEach((pic) => {
+          const host = pic.closest('[data-at]');
+          const want = pic.dataset.lit != null ? pic.dataset.lit : (host ? host.dataset.at : 'none');
+          if (want !== 'none' && Number(want) === lineIdx) pic.classList.add('lit');
         });
         body.appendChild(ill);
       }
@@ -934,6 +957,15 @@ label, .lab2 { display: block; font-size: 13px; font-weight: 600; color: var(--m
 
   renderPage();
   paintAll();
+  const artButtons = document.querySelectorAll('.artsw button');
+  const paintArt = () => artButtons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.style === ART)));
+  artButtons.forEach((b) => b.addEventListener('click', () => {
+    ART = b.dataset.style;
+    try { localStorage.setItem('ah-video-art', ART); } catch (e) {}
+    paintArt();
+    players.forEach((q) => { q.prev = null; render(q, false); });
+  }));
+  paintArt();
 
   function connect() {
     if (!window.claude || !window.claude.use) { dbTried = true; settle(); return; }

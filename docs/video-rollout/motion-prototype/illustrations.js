@@ -365,3 +365,44 @@
       G(0, null, soldier(30, 40, 0.95) + AT(186, 50, SECTION, 3) + CAP('January 1, 1863', 232))),
   };
   Object.keys(ILL).forEach((k) => { ILL[k] = keepFill(ILL[k]); });
+
+  /* ---------- Lesson 1 drawn with generated art ----------
+     The same scenes, with the illustration library in place of line drawings. "__STYLE__" becomes the chosen
+     set's folder. A picture lights up (cross-fades to its highlight) on the line given in data-lit, or else on the
+     line its group appears; data-lit="none" keeps it at rest. Facts stay as live text, never in the pictures. */
+  const PIC = (name, x, y, s, lit) => '<g class="pic"' + (lit != null ? ' data-lit="' + lit + '"' : '') + '>' +
+    '<image class="rest" href="art/__STYLE__/' + name + '-rest.webp" x="' + x + '" y="' + y + '" width="' + s + '" height="' + s + '"/>' +
+    '<image class="hi" href="art/__STYLE__/' + name + '-hi.webp" x="' + x + '" y="' + y + '" width="' + s + '" height="' + s + '"/></g>';
+  const ILLP = {
+    '01:0': SVG(
+      G(0, 1, PIC('s1-1a', 6, 34, 160, 'none') + PIC('s4-1a', 178, 30, 166, 0) +
+        T(261, 204, 'one quarter section: 160 acres', { st: 'fill:var(--gold)' }) + CAP('Along Cub Creek, Nebraska, 1863', 232)) +
+      G(1, null, PIC('s5-1a', 100, 20, 160, 1) + CAP('The Otoe and Missouria treaty, 1854', 222))),
+    '01:1': SVG(
+      G(0, 1, PIC('s1-1b', 0, 36, 168, 'none') +
+        T(264, 64, 'Five years on the claim', { c: 'cap' }) +
+        [0, 1, 2, 3, 4].map((i) => POP(0.25 + i * 0.18, '<rect x="' + (186 + i * 32) + '" y="84" width="26" height="26" rx="5" class="ln wash"/>' + T(199 + i * 32, 102, String(i + 1), { st: 'font-weight:600' }))).join('') +
+        '<path class="ln grow" d="M186 124 H342" style="stroke:var(--gold)"/>' +
+        T(264, 150, 'living on it, building a dwelling,') + T(264, 166, 'cultivating the land')) +
+      G(1, null, CAP('Making a farm', 40) +
+        [['s4-2a', 'wagons'], ['s4-2b', 'wells'], ['s4-3a', 'fencing'], ['s4-3b', 'seed'], ['s4-4a', 'horses']].map(([n, l], i) =>
+          POP(0.15 + i * 0.15, PIC(n, i * 72 - 2, 66, 76, 'none') + T(i * 72 + 36, 160, l))).join(''))),
+    '01:2': SVG(
+      G(0, 3, CAP('Three ways sovereignty was ended', 34) +
+        POP(0.15, PIC('s5-1a', 12, 56, 104, 'none') + T(64, 178, 'treaty')) +
+        POP(0.4, PIC('s6-1a', 128, 56, 104, 1) + T(180, 178, 'purchase') + T(180, 192, 'between empires')) +
+        POP(0.65, AT(262, 82, '<path class="ln" d="M4 48 H76" style="stroke-dasharray:6 6"/><path class="ln" d="M12 30 L40 48 L12 66 M34 30 L62 48 L34 66"/>') + T(296, 178, 'force'))) +
+      G(1, 3, T(180, 226, '1803: Louisiana, bought from France', { c: 'cap', st: 'fill:var(--gold)' })) +
+      G(3, null, PIC('s4-3a', 100, 20, 160, 3) + CAP('Shut out by the rules', 186) +
+        T(180, 212, 'Chinese immigrants after 1882') + T(180, 228, 'married women, unless heads of household'))),
+    '01:3': SVG(
+      G(0, null, PIC('s5-1b', 132, 6, 96, 0) + T(180, 116, 'titles to the land', { st: 'fill:var(--lt)' })) +
+      G(1, null, PIC('s1-1b', 28, 126, 104, 1)) +
+      G(2, null, PIC('s4-4b', 128, 126, 104, 2)) +
+      G(3, null, PIC('s5-1a', 228, 126, 104, 3))),
+    '01:4': ILL['01:4'].replace(/<g data-at="1">[\s\S]*$/, '') .replace(/<\/svg>$/, '') +
+      G(1, null, CAP('Land policy remains', 30) + PIC('s3-4a', 104, 34, 152, 1) +
+        T(180, 210, 'Who owns land, what may be built,') + T(180, 226, 'and what is subsidized')) + '</svg>',
+    '01:5': SVG(G(0, null, PIC('s5-4b', 100, 16, 160, 0) + CAP('Why families were large, who lost land, and the evidence', 214))),
+  };
+  Object.keys(ILLP).forEach((k) => { ILLP[k] = keepFill(ILLP[k]); });
