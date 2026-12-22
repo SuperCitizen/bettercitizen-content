@@ -7,7 +7,7 @@ The night of December 31, 2025. A set of tax credits expires, on schedule.
 
 They are the enhanced premium tax credits. They had financed a record 24.3 million enrollments on the insurance marketplaces.
 
-Look at the weeks that led up to that night. Seven weeks earlier, a government shutdown had ended. It ran 43 days, the longest in American history, and it was fought substantially over these credits. Three weeks earlier, the Senate had rejected both parties' rescue bills.
+Look at the weeks that led up to that night. Seven weeks earlier, a government shutdown had ended. It ran 43 days, the longest in American history up to then, and it was fought substantially over these credits. Three weeks earlier, the Senate had rejected both parties' rescue bills.
 
 [beat]
 
@@ -57,19 +57,19 @@ Second, renewals every six months, for the same adults. That doubles how often t
 
 Third, a squeeze on provider taxes.
 
-States finance much of their share of Medicaid by taxing hospitals, and then returning the money as Medicaid payments. That harvests federal matching funds on the round trip. Federal watchdogs have criticized the maneuver for decades. The 2025 law freezes these taxes everywhere, and ratchets them down in expansion states.
+States finance much of their share of Medicaid by taxing hospitals, and then returning the money as Medicaid payments. That draws federal matching funds on the round trip. Federal watchdogs have criticized the arrangement for decades. The 2025 law freezes these taxes everywhere, and ratchets them down in expansion states.
 
-And the law has a sweetener: a 50 billion dollar fund for rural health, aimed at the rural hospitals most exposed to that squeeze.
+And the law creates a 50 billion dollar fund for rural health, aimed at the rural hospitals most exposed to that squeeze.
 
 [pause]
 
-Now look at when all of this takes effect, because the dates tell a story of their own.
+Now look at when all of this takes effect, because the dates can be read two ways.
 
 The political science of it was written three decades ago. In 1994, Paul Pierson published a book comparing how Reagan and Thatcher tried to cut back their welfare states. He argued that cutting a popular program is a fundamentally different game from opposing its creation. The reason is that programs create constituencies.
 
 > Programs create constituencies. Cutting one is a different game from opposing its creation.
 
-So politicians who retrench practice what Pierson called blame avoidance. It has three tools.
+So politicians who cut, he argued, practice blame avoidance. It has three tools.
 
 Obfuscation: cut through the mechanics of eligibility, not through visible benefit levels.
 
@@ -89,13 +89,17 @@ Using Pierson, how would you explain that calendar? And which provision pays out
 
 [long pause]
 
-It is blame avoidance by phase-in.
+On Pierson's reading, it is blame avoidance by phase-in.
 
 The work requirements and the six-month renewals bind only after the midterm elections of November 2026. The provider-tax ratchet spreads its pain across two more election cycles. So no single campaign season meets the full cost.
 
 The early arrival is the rural health fund: 10 billion dollars a year, starting in fiscal 2026. That is Pierson's compensation. Visible money reaches rural hospitals, the most sympathetic potential losers, before the squeeze that endangers them begins.
 
-And the cuts themselves run through eligibility mechanics, not through benefit levels. That is the first tool, obfuscation.
+And the cuts themselves run through eligibility mechanics, not through benefit levels. On his reading, that is the first tool, obfuscation.
+
+The law's defenders read the calendar differently. The aim, says the agency that runs Medicaid, is to connect working-age adults with work. It is paying states 200 million dollars to modernize the systems that will check. And the law's strongest House backers fought to start sooner: the work requirement moved up from 2029.
+
+So a calendar can fit a theory of motive without proving it.
 
 [pause]
 
@@ -173,7 +177,7 @@ Here is the rest of the measured answer. Final plan selections for 2026 came in 
 
 [pause]
 
-One caution, because partisans routinely blur this. The decade has had three coverage shocks, and they run on different clocks.
+One caution. The decade has had three coverage shocks, and they run on different clocks.
 
 The first was the Medicaid unwinding. A pandemic rule that kept people enrolled ended, and states resumed removals. Roughly 25 million people were disenrolled. That shock is complete.
 
@@ -185,7 +189,7 @@ The second is the subsidy expiration. It is hitting now, and one statute could r
 
 The third is the 2025 law. That wave has barely begun.
 
-These streams add together. Combined, they are why every serious projection shows the uninsured rate climbing back toward pre-ACA territory, among the non-elderly poor, by the early 2030s.
+These streams add together. Combined, they are why the CBO projects millions more uninsured people by 2034.
 
 ## Drug pricing
 
@@ -217,7 +221,7 @@ And the three camps read this experiment just as the last lecture would predict.
 
 For the single-payer advocate, it is the proof of concept for a single buyer. The only question is why a price the government can negotiate for a 65-year-old should be unavailable to a 55-year-old.
 
-For the market reformer, it is administered price-fixing. Its costs are delayed launches and deterred research, and they arrive on a ten-year lag, invisible at the victory lap. The honest version concedes that the effect on innovation is genuinely contested.
+For the market reformer, it is administered price-fixing. Its costs are delayed launches and deterred research, and they arrive on a ten-year lag, invisible at the victory lap. How large those costs are is contested.
 
 For the incrementalist, it is exhibit A: a discrete, popular, durable mechanism, that expands round by round without betting the system.
 
@@ -233,7 +237,7 @@ Two: a regular law. In practice, it needs 60 votes in the Senate. That was the s
 
 Three: rules, waivers and enforcement. The health agencies pull this lever with no votes at all, though courts review what they do. The drug-price rounds run this way.
 
-Four: state law, made by legislatures, governors and ballot measures. Here the states diverged, as they always do. The expansion map is frozen at 40 states plus D.C. Meanwhile, Washington, Colorado and Nevada operate public-option plans inside their marketplaces. And several states are racing to implement the new work requirements early.
+Four: state law, made by legislatures, governors and ballot measures. Here the states diverged, as they always do. The expansion map is frozen at 40 states plus D.C. Meanwhile, Washington, Colorado and Nevada operate public-option plans inside their marketplaces. And three states, Nebraska, Montana and Iowa, started the new work requirements early, in 2026.
 
 > When Washington gridlocks, the states become the laboratories, in both directions at once.
 
@@ -247,7 +251,7 @@ Now set the first two levers side by side. The asymmetry between them explains t
 
 > Money can be moved by 51 votes. Program rules, and rescues, need 60.
 
-That is why a Congress that could cut 1.06 trillion dollars could not extend a subsidy that most of its members claim to support in some form.
+That is why a Congress that could cut 1.06 trillion dollars could not extend a subsidy that most of its members say they support in some form.
 
 One last case. The governor of a non-expansion state wants the coverage gap closed, without waiting for Congress. Which levers are open to her? And what catch has been attached to each since 2025? Take a moment.
 
@@ -267,7 +271,7 @@ One. The 2025 law cuts about 1.06 trillion dollars from Medicaid and the marketp
 
 [beat]
 
-Two. The calendar. Programs create constituencies, so cutting one is a different game from opposing its creation. It runs on blame avoidance: obfuscation, long phase-ins, compensation.
+Two. The calendar. Programs create constituencies, so cutting one is a different game from opposing its creation. Pierson says it runs on blame avoidance: obfuscation, long phase-ins, compensation. The law's defenders say the aim is work.
 
 [beat]
 

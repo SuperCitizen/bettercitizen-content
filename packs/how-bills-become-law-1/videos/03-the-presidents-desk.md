@@ -19,10 +19,10 @@ When Congress sends a bill to the President, a clock starts. The President has t
 
 - 10 days, not counting Sundays
 
-The President can sign the bill. Or the President can veto it, which means saying no to the bill and sending it back to Congress with the reasons written down. Congress can still win, but it takes two-thirds of the House and two-thirds of the Senate. That almost never happens. Presidents have vetoed bills 2,599 times since 1789, and Congress has overridden only 112 of those vetoes.
+The President can sign the bill. Or the President can veto it, which means saying no to the bill and sending it back to Congress with the reasons written down. Congress can still win, but it takes two-thirds of the House and two-thirds of the Senate. That almost never happens. By late December 2026, Presidents had vetoed bills 2,600 times since 1789, and Congress had overridden only 113 of those vetoes.
 
-- Vetoes since 1789: 2,599
-- Overridden by Congress: 112
+- Vetoes since 1789: 2,600
+- Overridden by Congress: 113
 
 [check q1]
 

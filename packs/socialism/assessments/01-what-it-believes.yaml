@@ -3,50 +3,50 @@ lesson: what-it-believes
 questions:
   - id: q1
     kind: multiple-choice
-    text: "What is the most important conceptual distinction for understanding contemporary 'socialism' in U.S. political discourse?"
+    text: "A candidate calls herself a democratic socialist. Her platform keeps firms privately owned and competing in markets, raises taxes sharply, and pays for universal health care and child care. On this lesson's map, where does that platform sit?"
     choices:
       - id: a
-        text: "There's no meaningful distinction; all socialism is the same."
+        text: "Democratic socialism, because she would do it all through elections"
       - id: b
-        text: "The distinction between democratic socialism (markets + extensive social provision + worker rights) and 20th-century state socialism (state ownership + single-party rule)."
+        text: "State socialism, because the state would take far more of the national income"
       - id: c
-        text: "The distinction between pre-1917 and post-1917 socialism."
+        text: "Social democracy, because production stays in private hands"
       - id: d
-        text: "The distinction between European and American socialism."
-    correct_choice_id: b
-    explanation: "Democratic socialism (Sanders, DSA, European social democrats) and state socialism (Soviet, Chinese, Cuban) are substantively different traditions. Democratic socialists generally reject command economies, single-party rule, and abolition of all market exchange. They share some intellectual heritage with early state-socialist aspirations but explicitly view 20th-century state-socialist regimes as failed. The conflation of the two is the dominant misunderstanding in contemporary U.S. discourse."
-    concepts: [socialism, democratic-socialism]
+        text: "Off the map, because nothing on it keeps a private market economy"
+    correct_choice_id: c
+    explanation: "The map asks two things: how much of production is socially owned, and by what political means. This platform changes who pays for services, not who owns the firms, so it is social democracy. (a) reads only the second question. Democratic socialism does insist on elections, but it also seeks substantial social ownership, and this platform has none. (b) counts taxes as ownership. Taxes like these socialize consumption, such as health care and child care, and leave production private. (d) overlooks two of the four families: social democracy and the Nordic model both keep a mostly private market economy. She may want more later, as a democratic socialist would, but the map places the platform she is running on, not the name she gives it."
+    concepts: [socialism, democratic-socialism, social-democracy]
 
   - id: q2
     kind: multiple-choice
-    text: "Eduard Bernstein's Evolutionary Socialism (1899) argued for what?"
+    text: "Two parties want the same thing: public ownership of the banks, the railways and all large industry. The first will pass it by law if it wins a majority, and will leave office if it loses the next election. The second will take power once and allow no rival party afterward. Where do they sit on this lesson's map?"
     choices:
       - id: a
-        text: "Revolutionary overthrow of capitalist states."
+        text: "Democratic socialism and state socialism: only the means differ"
       - id: b
-        text: "Achieving socialism through democratic political action and gradual reform."
+        text: "State socialism, both of them: each puts industry in public hands"
       - id: c
-        text: "Abolishing all private property."
+        text: "Social democracy and state socialism: the first party relies on elections"
       - id: d
-        text: "Replacing markets with central planning."
-    correct_choice_id: b
-    explanation: "Bernstein's revisionist socialism argued that the achievements of democratic politics (universal suffrage, labor rights, social insurance) could deliver socialism gradually without revolutionary upheaval. This was a major theoretical battle in pre-WWI European Marxism and underpins most contemporary democratic-socialist thought. The 1914 split + Russian Revolution divided socialist parties between revolutionary (Communist) and reformist (social-democratic) streams."
-    concepts: [socialism, social-democracy]
+        text: "Democratic socialism, both of them: each acts in the name of the workers"
+    correct_choice_id: a
+    explanation: "On ownership the two parties sit in the same place. The other axis separates them. The first would win public ownership, and keep it, only through democratic politics, which is democratic socialism. The second joins it to single-party rule, which is Marxist–Leninist state socialism. (b) stops at the ownership axis. (c) is an easy slip, because after 1917 the branch committed to parliaments was the social-democratic one. On the map, though, social democracy leaves most production in private hands, and this party would not. (d) goes by whom a party says it speaks for, which is not one of the map's two questions. The map records what each party proposes. Whether ownership on that scale can stay democratic is a separate question that critics press, and Lesson 2 takes it up."
+    concepts: [socialism, democratic-socialism, social-democracy]
 
   - id: q3
     kind: multiple-choice
-    text: "Which best describes contemporary American 'democratic socialism' as embodied by Bernie Sanders' policy program?"
+    text: "Picture a country like Denmark: free elections, mostly private firms, and generous public services paid for by high taxes. Suppose one thing changes. Which change would move the country into democratic socialism on this lesson's map?"
     choices:
       - id: a
-        text: "State ownership of all major industries with central planning."
+        text: "Taxes rise by a third, and the money pays for more free public services"
       - id: b
-        text: "Universal healthcare, free public college, expanded Social Security, robust labor rights, progressive taxation — essentially European social democracy in American context."
+        text: "Voters elect a government whose leaders call themselves democratic socialists"
       - id: c
-        text: "Soviet-style command economy."
+        text: "One party takes power, bans its rivals and nationalizes the largest firms"
       - id: d
-        text: "Anarchist communalism."
-    correct_choice_id: b
-    explanation: "Sanders' policy program — Medicare for All, free public college, expanded Social Security, $15 minimum wage, robust labor rights, progressive taxation — is essentially European social democracy. It does not propose state ownership of major industries, command-economy planning, or abolition of markets. The 'democratic socialism' label has been adopted as generational reclamation; the substantive policy is social-democratic."
+        text: "Parliament votes to put most large firms under worker or public ownership"
+    correct_choice_id: d
+    explanation: "To reach democratic socialism the country has to move on ownership and stay where it is on political means. Only (d) does both. (a) turns a different dial: more taxes and services socialize more consumption, but the firms keep their owners. (b) changes who governs and what they call themselves, and the country moves only if ownership then changes too. (c) moves ownership but ends competitive elections, which puts the country with Marxist–Leninist state socialism. The same test explains why DSA-style socialists say Denmark is not their end state: it leaves the ownership of capital untouched."
     concepts: [socialism, democratic-socialism, social-democracy]
 
   - id: q4

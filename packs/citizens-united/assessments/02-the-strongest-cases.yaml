@@ -46,7 +46,7 @@ questions:
       - id: d
         text: "Citizens United should be overruled and replaced with full public financing."
     correct_choice_id: c
-    explanation: "Their fifty-state evidence associates party-centered finance with less polarized legislatures: parties rationally fund electable moderates, while ideological donors fund purists. They agree with reformers that the post-2010 system is pathological and with maximalists that the remedy is less restriction — for parties. That is why the pending party-coordination case, NRSC v. FEC, is effectively their literature's day in court."
+    explanation: "Their fifty-state evidence associates party-centered finance with less polarized legislatures: parties rationally fund electable moderates, while ideological donors fund purists. They agree with reformers that the post-2010 system is pathological and with maximalists that the remedy is less restriction — for parties. That is why NRSC v. FEC, the party-coordination case, was effectively their literature's day in court. On June 30, 2026, the Supreme Court struck down the limits on what parties may spend in coordination with their candidates, 6 to 3."
     concepts: [campaign-finance, citizens-united]
 
   - id: q4

@@ -35,7 +35,7 @@ That exception is the pocket veto. If Congress's adjournment prevents the presid
 
 Put another way, a pocket veto leaves Congress nothing to vote on, so nothing can be overridden.
 
-Now the record. As of December 2026, the Senate counts 2,599 vetoes since 1789. Congress has overridden 112 of them. That is about 7 percent of the regular vetoes, the ones returned to Congress. [beat] The rest stood.
+Now the record. As of late December 2026, the Senate counts 2,600 vetoes since 1789. Congress has overridden 113 of them. That is about 7 percent of the regular vetoes, the ones returned to Congress. [beat] The rest stood.
 
 [pause]
 
@@ -223,7 +223,7 @@ Now the four questions from the first lecture, put to both tools. Where does it 
 
 [beat]
 
-The veto comes from Article One. Two-thirds of each house can undo it, but nothing undoes a pocket veto. Congress has overridden 112 of 2,599. Biden's veto in 2023 stood; Trump's in 2020 was overridden.
+The veto comes from Article One. Two-thirds of each house can undo it, but nothing undoes a pocket veto. Congress has overridden 113 of 2,600. Biden's veto in 2023 stood; Trump's in 2020 was overridden.
 
 [beat]
 

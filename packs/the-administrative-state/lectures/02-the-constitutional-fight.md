@@ -169,7 +169,7 @@ In May 2025, in Trump v. Wilcox, the Court stayed the lower-court orders that ha
 
 It also set one institution apart: the Federal Reserve. The Fed, the Court said, "is a uniquely structured, quasi-private entity," in the tradition of the First and Second Banks of the United States.
 
-Justice Kagan's dissent called that carve-out a tell: a "bespoke" exception, for the one agency whose independence the markets would punish the Court for ending.
+Justice Kagan's dissent called that a "bespoke" exception.
 
 So where does the law stand? Take this part carefully.
 
@@ -183,7 +183,13 @@ Justice Sotomayor dissented, joined by Justices Kagan and Jackson. The majority,
 
 [pause]
 
-The opinion said it did not reach the Federal Reserve. That question was answered the same morning, in Trump v. Cook. In August 2025, the president had tried to fire Fed Governor Lisa Cook for cause. By five votes to four, the Court kept her in office while her suit goes on: she was owed notice and a chance to respond, and had neither. And it upheld the governors' protection, resting it on the Fed's descent from the First and Second Banks.
+The rule, then: officers who exercise executive power must be removable at will. The opinion said it did not reach the Federal Reserve. But the same morning, in Trump v. Cook, the Court had to answer that question too.
+
+In August 2025, the president had tried to fire Fed Governor Lisa Cook for cause. What does the rule predict for her? And what reason could the Court give for a different answer?
+
+[long pause]
+
+The rule predicts that she goes. By five votes to four, the Court kept her in office while her suit goes on. One reason was the statute: she was owed notice and a chance to respond, and had neither. The other was history: the Court upheld the governors' protection on the Fed's descent from the First and Second Banks.
 
 Justice Barrett, dissenting, named the puzzle: "How can history support both a categorical rule and a carveout?"
 

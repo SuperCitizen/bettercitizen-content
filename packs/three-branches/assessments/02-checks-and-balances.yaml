@@ -14,7 +14,7 @@ questions:
       - id: d
         text: "Refer the bill to the Supreme Court for review"
     correct_choice_id: b
-    explanation: "Art. I, §7 lets Congress enact a returned bill over the President's objections with two-thirds in each chamber — and Missouri Pacific Railway v. Kansas (1919) settled that this means two-thirds of members present and voting, not of total membership. It is steep either way: only 112 of 1,533 regular vetoes in U.S. history (about 7%) have been overridden."
+    explanation: "Art. I, §7 lets Congress enact a returned bill over the President's objections with two-thirds in each chamber — and Missouri Pacific Railway v. Kansas (1919) settled that this means two-thirds of members present and voting, not of total membership. It is steep either way: as of late December 2026, only 113 of 1,534 regular vetoes in U.S. history (about 7%) had been overridden."
     concepts: [veto-power, checks-and-balances]
 
   - id: q2

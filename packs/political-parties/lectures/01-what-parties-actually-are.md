@@ -71,6 +71,8 @@ Because Madison's own analysis ruled it out. The causes of faction are sown in t
 
 Now the harder question. Why did a design against parties fail so fast?
 
+[long pause]
+
 Hold on to the answer the political scientist John Aldrich gives, because it organizes everything that follows.
 
 The Constitution created offices worth winning. And it created decisions that required assembling a majority, again and again: on the national bank, on the debts of the states, on Britain against France. Ambitious politicians kept facing the same fights, and they found it easier to keep one coalition standing than to build a new one for every vote.
@@ -185,7 +187,7 @@ The classic explanation is called Duverger's law, after the French political sci
 
 In plainer words: elect one winner per district, on a single ballot, and two parties tend to dominate. Two engines drive it.
 
-The first is the mechanical effect. Picture a party that wins 15 percent of the vote in every district in the country. How many seats does it hold? [beat] None. Support that is spread out converts to zero seats.
+The first is the mechanical effect. Picture a party that wins 15 percent of the vote in every district in the country. How many seats does it hold? [pause] None. Support that is spread out converts to zero seats.
 
 > In a winner-take-all district, 15 percent everywhere wins nothing anywhere.
 

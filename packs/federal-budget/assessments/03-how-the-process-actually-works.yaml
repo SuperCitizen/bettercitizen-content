@@ -86,7 +86,7 @@ questions:
     kind: multiple-choice
     text: >-
       In a 'pocket rescission,' the timing of the President's message to
-      Congress is the entire trick. Why?
+      Congress is what makes it work. Why?
     choices:
       - id: a
         text: "Messages sent in September receive expedited floor consideration"
@@ -100,8 +100,8 @@ questions:
     explanation: >-
       Under the 1974 Act, a President proposing a rescission may withhold the
       funds for up to 45 days of continuous session while Congress decides;
-      if Congress does not approve, the money must be spent. The pocket
-      maneuver exploits expiring appropriations — send the message in late
+      if Congress does not approve, the money must be spent. A pocket
+      rescission uses expiring appropriations — send the message in late
       August or September (as with the $4.9 billion foreign-aid message of
       August 28, 2025, and the $810 million message of September 25, 2026),
       run out the clock, and the funds lapse at the fiscal year's end
@@ -109,7 +109,7 @@ questions:
       illegal end-run that effectively repeals enacted law without
       bicameralism and presentment — the defect that doomed the line-item
       veto in Clinton v. City of New York (1998); the administration argues
-      the ICA itself intrudes on executive power. As of mid-2026 the courts
+      that the ICA permits it, and that the ICA itself intrudes on executive power. As of mid-2026 the courts
       had not finally resolved it — which is why this question's answer
       describes the mechanism, not a settled constitutional verdict.
     concepts: [appropriations]

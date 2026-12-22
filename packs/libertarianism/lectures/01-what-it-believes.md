@@ -41,7 +41,7 @@ Second, the canon: six moves, each a different kind of argument.
 
 Third, the streams: how the family divides over a single question.
 
-And last, what libertarianism is not.
+And last, what libertarians say it is not.
 
 ## The core
 
@@ -191,11 +191,11 @@ Three answers to one question. Choose the one you find least convincing, and sta
 
 The next lecture gives each stream its full case.
 
-## What libertarianism is not
+## What libertarians say it is not
 
-That is the family. Now clear away four mistakes about it.
+That is the family. Now take four descriptions of it that libertarians reject, with their answers.
 
-It is not selfishness. The argument is about the moral difference between chosen and coerced cooperation, plus an empirical bet on which institutions produce flourishing. And the tradition's history runs through anti-slavery and anti-conscription causes.
+It is not selfishness. Critics such as Peter Corning argue that it "rejects any responsibility for our mutual right to life." Libertarians answer that their argument is about the moral difference between chosen and coerced cooperation. To that they add an empirical bet, on which institutions produce flourishing. And they point to the tradition's anti-slavery and anti-conscription history.
 
 It is not Republican economics. The Republican coalition includes social conservatives and national conservatives who favor tariffs, industrial policy, immigration restriction and morals legislation. Libertarians reject all four. And where civil liberties or war powers are at stake, libertarians frequently vote and litigate alongside progressives.
 
@@ -215,9 +215,9 @@ On economics. Libertarians oppose tariffs and industrial policy, which much of t
 
 And here is the deeper point.
 
-> Libertarianism is a principle applied consistently, not a partisan bundle.
+> Libertarians say theirs is a principle applied consistently, not a partisan bundle.
 
-The principle is to minimize coercion. Applied consistently, it keeps cutting across both parties' platforms.
+The principle is to minimize coercion. Applied consistently, they say, it keeps cutting across both parties' platforms.
 
 ## What to keep
 
@@ -239,7 +239,7 @@ Four. One question divides the family: how much state, if any? The minarchist an
 
 [beat]
 
-And five. Libertarianism is a principle applied consistently, not a partisan bundle. That is why it is not Republican economics.
+And five. Libertarians say theirs is a principle applied consistently, not a partisan bundle. That is their answer to the Republican label.
 
 [pause]
 

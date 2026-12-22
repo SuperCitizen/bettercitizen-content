@@ -111,6 +111,8 @@ A federal law tried to hold up the price of wheat by limiting how much each farm
 
 Part of his wheat never left the farm. He fed some of it to his animals, and he ground some into flour for his own household. Wheat like that, he argued, was not commerce among the states.
 
+Was he right? [long pause]
+
 The Court disagreed. His own effect on the demand for wheat "may be trivial by itself," it said. But his contribution, "taken together with that of many others similarly situated, is far from trivial."
 
 > Wickard: small local acts count when their combined effect is large.

@@ -21,19 +21,19 @@ Every floor defeat came from failing the Senate's 60-vote threshold, never from 
 
 [check q1]
 
-## The regulators who can't
+## Why not the agencies?
 
-Why not the agencies? The tax rule says a 501(c)(4) nonprofit must be "primarily engaged" in social welfare, and nobody has defined "primarily". In 2025 a federal district court held that standard unconstitutionally vague. Since fiscal year 2016, Congress has barred the IRS from spending any funds to clarify it.
+Start with the IRS. The tax rule says a 501(c)(4) nonprofit must be "primarily engaged" in social welfare, and nobody has defined "primarily". In 2025 a federal district court held that standard unconstitutionally vague. Since fiscal year 2016, Congress has barred the IRS from spending any funds to clarify it.
 
 - IRS: too vague to enforce, forbidden to clarify
 
 [check q2]
 
-The Federal Election Commission has six commissioners, no more than three per party, and needs four votes to act. That arithmetic invites three-to-three ties.
+The Federal Election Commission has six commissioners, no more than three per party, and needs four votes to act. That arithmetic invites three-to-three ties. Reformers say that a disclosure obligation without an enforcer is a suggestion. Defenders of the structure say that the even split keeps either party from turning enforcement on the other.
 
 - FEC: six seats, four votes to act
 
-> A disclosure obligation without an enforcer is a suggestion.
+> Reformers see a missing enforcer. Defenders see a safeguard.
 
 ## Where it is moving anyway
 

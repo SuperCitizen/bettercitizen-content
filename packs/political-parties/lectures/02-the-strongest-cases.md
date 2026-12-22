@@ -13,15 +13,15 @@ The prescription: make the parties more programmatic, more disciplined, more dis
 
 [pause]
 
-Seventy-five years later, the wish has been granted, beyond the committee's dreams. The parties are more ideologically sorted, and more unified as legislators, than at any point in living memory.
+Seventy-five years later, the parties are more ideologically sorted, and more unified as legislators, than at any point in living memory.
 
-And the public's verdict is in. A record 45 percent of American adults now refuse to identify with either one.
+And in 2025, a record 45 percent of American adults called themselves independents.
 
 [pause]
 
-So either the best political scientists of 1950 misdiagnosed the disease. [beat] Or the operation succeeded, and the patient got sicker anyway.
+What those two facts mean together is disputed. Perhaps the scholars of 1950 misdiagnosed the disease. [beat] Or perhaps only half their prescription was filled. The parties grew more distinct, while their organizations grew weaker.
 
-Sorting out which is the argument of this lecture. And it has three sides, not two.
+This lecture gives three answers, not two.
 
 Last time, how the parties work. This time, what is wrong with them. By the end, you should be able to state each of three positions the way its smartest advocates state it, and to say what each one has to concede.
 
@@ -99,7 +99,7 @@ What does this position point to? Celebrity outsiders capturing nominations, ove
 
 So the prescription follows. Let parties control more of the nomination, and more of the money. Then judge them by results.
 
-And what does it concede? Strong parties are less internally democratic. Its advocates answer that internal democracy was never the point. Accountability of the whole team to the whole electorate is. Even so, this camp must defend party elites to a public that despises them.
+And what does it concede? Strong parties are less internally democratic. Its advocates answer that internal democracy was never the point. Accountability of the whole team to the whole electorate is. Even so, this camp must defend party leaders to a public in which 45 percent call themselves independents.
 
 ## The anti-party reformer
 
@@ -131,7 +131,7 @@ Nobody serious proposes abolishing parties. Madison's logic still holds. But the
 
 So the prescription follows. Open the primaries. Neutralize the gerrymander. Lower the walls around the ballot. Take election administration out of partisan hands. Then let the duopoly earn its dominance, under fair rules.
 
-And what does it concede? Its own standing. It is the most popular position with the public, and the least popular with political scientists. Its advocates answer that the discipline is mistaking the parties' interests for democracy's. Even so, this camp must explain why the weakest-party era in American history coincided with the angriest politics, and not the calmest.
+And what does it concede? Its own standing. It is the most popular position with the public, and the least popular with political scientists. Its advocates answer that the discipline is mistaking the parties' interests for democracy's. Even so, this camp must answer a charge: that politics has grown angrier, not calmer, as party organizations have weakened.
 
 ## The diagnostician
 
@@ -223,7 +223,7 @@ Two. The responsible-party case, from Schattschneider to Rosenbluth and Shapiro:
 
 [beat]
 
-Three. The anti-party case, with Katz and Mair's word, cartel: the parties' privileges are a policy choice. It must explain why the weakest-party era was also the angriest.
+Three. The anti-party case, with Katz and Mair's word, cartel: the parties' privileges are a policy choice. It must answer the charge that politics grew angrier as the organizations weakened.
 
 [beat]
 
@@ -235,12 +235,12 @@ And five. Aldrich's lens, under all three. Politicians build parties to solve th
 
 [pause]
 
-Here is what this lecture is not. It is not a verdict. The three cases are not equally fashionable. The responsible-party view dominates among political scientists. The anti-party view dominates among voters. And the diagnosis dominates among the people who write about the other two. But fashion is not evidence, and each camp's bet is still open.
+Here is what this lecture is not. It is not a verdict. The three cases are not equally popular. But popularity is not evidence, and each camp's bet is still open.
 
 [pause]
 
 Each diagnosis implies a different prescription, and the prescriptions conflict. So the next lecture walks the actual menu of reforms. Of each one, it asks which diagnosis the reform is betting on, and what the evidence says about the bet.
 
-For now, go back to 1950, and to the choice we started with. Either the committee misdiagnosed the disease, or the operation succeeded and the patient got sicker anyway. [beat] You have now heard three answers to that, each at full strength. A defensible position takes one of them seriously.
+For now, go back to 1950, and to the choice we started with. Did the committee misdiagnose the disease, or was only half its prescription filled? [beat] You have now heard three answers to that, each at full strength. A defensible position takes one of them seriously.
 
 > A defensible position states what it concedes, and what evidence would change it.

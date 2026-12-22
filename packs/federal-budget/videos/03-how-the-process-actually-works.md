@@ -45,21 +45,21 @@ On August 28, 2025, the administration sent a rescission message so close to Sep
 
 - Pocket rescission: the funds expire first
 
-GAO's position is that pocket rescissions are illegal, and in 9 of its 14 impoundment decisions since May 2025 it found at least one violation. The administration's position is that the 1974 law unconstitutionally invades executive authority. The Supreme Court's 2025 order was not a ruling on the merits.
+GAO's position is that pocket rescissions are illegal, and in 9 of its 14 impoundment decisions since May 2025 it found at least one violation. The administration's position is that the 1974 law permits them, since nothing in it bars a message late in the year, and that the law itself invades executive authority. In 2025 the Supreme Court let the administration keep withholding most of the money while the case went on. That order was not a ruling on the merits.
 
 - GAO: illegal
-- Administration: the law is unconstitutional
+- Administration: the 1974 law permits it
 
-> Does the power of the purse describe the Constitution, or a custom?
+> What exactly does an appropriations law mean?
 
 [check q4]
 
 ## Process is power
 
-How to read all this depends partly on the previous lesson's camps. A hawk sees institutions doing what unconstrained incentives predict, and wants harder rules. A dove sees procedural fetishism distracting from outcomes. An investment advocate sees a process that cannot distinguish what borrowing buys.
+How to read all this depends partly on the previous lesson's camps. A hawk sees institutions doing what unconstrained incentives predict, and wants harder rules. A dove sees fights over procedure distracting from outcomes. An investment advocate sees a process that cannot distinguish what borrowing buys.
 
 - Hawk: harder rules
 - Dove: outcomes over procedure
 - Investment advocate: what borrowing buys
 
-The lesson walks the pipeline step by step, follows fiscal 2026 lapse by lapse, and explains reconciliation, the Byrd rule and the baseline maneuver of 2025.
+The lesson walks the pipeline step by step, follows fiscal 2026 lapse by lapse, and explains reconciliation, the Byrd rule and the baseline dispute of 2025.

@@ -45,11 +45,10 @@ questions:
     explanation: >-
       The lesson gives two structural reasons. First, the budget window: a
       reconciliation bill needs only 51 Senate votes but must fit an agreed deficit
-      number over ten years, so a deduction that lasts four years costs a quarter as
-      much on paper as a permanent one — Congress buys the headline now and books
-      the cost as someone else's problem. Second, sunsets manufacture leverage:
+      number over ten years, so a deduction that lasts four years costs, on paper, a
+      fraction of what a permanent one costs. Second, sunsets manufacture leverage:
       every expiration is a future must-pass vehicle, which is why OBBBA's own
-      deductions lapse in a presidential election year by design. Choice (a)
+      deductions, which lapse after 2028, will be back on the agenda. Choice (a)
       misstates the Byrd Rule — it bars raising deficits beyond the window without
       offsets, and OBBBA made its core permanent through reconciliation anyway. And
       temporary provisions are scored, just briefly: CBO separately estimated that
@@ -94,7 +93,7 @@ questions:
       - id: c
         text: "Restoring monthly advance delivery of the credit"
       - id: d
-        text: "Full refundability — OBBBA makes the credit refundable only up to $1,700 and only with enough earnings, and refundability is the feature worth nothing to the highest earners and everything to the poorest"
+        text: "Full refundability — OBBBA makes the credit refundable only up to $1,700 and only with enough earnings, which decides what families with little or no earnings receive"
     correct_choice_id: d
     explanation: >-
       OBBBA settled the rate and reopened the real dispute. The 2021 expansion —

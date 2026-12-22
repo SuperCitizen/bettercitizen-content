@@ -103,7 +103,7 @@ Second, the filibuster is no longer rare. In the Congress that began in 1919, tw
 
 Within living memory, filibustering went from a rarity to the Senate's default operating condition.
 
-The fall of 2025 showed the mechanics in their purest form. A funding bill had the backing of a House majority and a Senate majority. It still sat for six weeks, failing one cloture vote after another, because its supporters could not assemble 60. The shutdown that resulted ran for 43 days, the longest in American history.
+The fall of 2025 showed the mechanics in their purest form. A funding bill had the backing of a House majority and a Senate majority. It still sat for six weeks, failing one cloture vote after another, because its supporters could not assemble 60. The shutdown that resulted ran for 43 days, the longest in American history up to then.
 
 Here is a scene to test all that. A bill has 55 solid supporters in the Senate, and all 100 senators are present. The minority will not agree to end debate. The Majority Leader insists: "we have the votes to pass it." Does the bill pass? Think it through.
 
@@ -151,11 +151,11 @@ Four. The President does nothing after Congress has adjourned, so the bill canno
 
 > A regular veto can be overridden. A pocket veto cannot.
 
-How often does an override succeed? The historical odds favor the President, overwhelmingly. From 1789 through mid-2026, presidents cast 2,599 vetoes. Congress has overridden 112.
+How often does an override succeed? The historical odds favor the President, overwhelmingly. From 1789 to late December 2026, presidents cast 2,600 vetoes. Congress has overridden 113.
 
 That is about 7 percent of the regular vetoes. And the pocket vetoes, more than a thousand of them, were untouchable by design.
 
-The most recent override was completed on New Year's Day, 2021, when Congress enacted a defense bill over a veto. Of the 25 vetoes cast from 2017 to mid-2026, that is the only one Congress has overridden.
+Of the 26 vetoes cast from 2017 to late December 2026, Congress overrode two. One was a defense bill, on New Year's Day, 2021. The other was the Epstein Files Transparency Act Two, on December 17, 2026, a day after the veto.
 
 But the veto's deepest effect never shows up in those counts. Congress knows the override math. So it routinely reshapes bills before passage, to keep the veto holstered.
 

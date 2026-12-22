@@ -51,18 +51,18 @@ questions:
 
   - id: q4
     kind: multiple-choice
-    text: "Why did the New Deal initially exclude many Black Americans from key programs like Social Security?"
+    text: "The New Deal initially excluded many Black Americans from key programs like Social Security. Which explanation do many historians point to?"
     choices:
       - id: a
         text: "FDR personally opposed including Black Americans."
       - id: b
         text: "Constitutional limitations prevented federal coverage of all workers."
       - id: c
-        text: "Compromises with Southern Democrats — needed for Senate passage — excluded agricultural and domestic workers, who were overwhelmingly Black."
+        text: "Compromises with Southern Democrats — needed for Senate passage — excluded agricultural and domestic work, the jobs most Black workers held."
       - id: d
         text: "The programs were never intended to be universal."
     correct_choice_id: c
-    explanation: "Social Security as enacted in 1935 excluded agricultural and domestic workers (roughly 65% of Black workers nationally, even higher in the South), in part to secure the Southern Democratic votes needed for passage. Subsequent expansions (1950, 1954) gradually included these categories. The identity-justice progressive reading: this is not an accident but a structural feature of the New Deal coalition. The New Deal liberal reading: the exclusions were tragic compromises that subsequent legislation has corrected."
+    explanation: "Social Security as enacted in 1935 excluded agricultural and domestic workers (roughly 65% of Black workers nationally, even higher in the South), and many historians point to the price of the Southern Democratic votes needed for passage. The cause is still debated: others point to the difficulty of collecting payroll taxes from farms and households, or to the administration's own advisers. Subsequent expansions (1950, 1954) gradually included these categories. The identity-justice progressive reading: this is not an accident but a structural feature of the New Deal coalition. The New Deal liberal reading: the exclusions were tragic compromises that subsequent legislation has corrected."
     concepts: [progressivism, new-deal]
 
   - id: q5

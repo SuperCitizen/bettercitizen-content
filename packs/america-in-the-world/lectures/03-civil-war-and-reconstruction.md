@@ -145,9 +145,13 @@ That is the war at home. Now the world.
 
 The Confederacy's best hope lay across the Atlantic. By the late 1850s, the historian Sven Beckert writes, cotton grown in the United States made up 77 percent of the cotton Britain's mills consumed. Southern leaders expected that dependence to bring Britain in.
 
-The bet failed, step by step.
+Then, in April 1861, Lincoln proclaimed a blockade of Southern ports. So what will Britain do? Take a moment.
 
-In April 1861, Lincoln proclaimed a blockade of Southern ports. That May, Britain answered with neutrality. It treated the Confederacy as a belligerent, able to buy and borrow abroad. [beat] But not as a nation.
+[long pause]
+
+It stayed out. The bet failed, step by step.
+
+That May, Britain answered the blockade with neutrality. It treated the Confederacy as a belligerent, able to buy and borrow abroad. [beat] But not as a nation.
 
 That November, a United States captain seized two Confederate envoys from a British mail ship, the Trent. Britain sent troops to Canada. And Lincoln's government released the envoys, rather than risk a second war.
 

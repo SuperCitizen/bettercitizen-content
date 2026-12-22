@@ -9,9 +9,9 @@ When the table is labeled as a new skin-rash cream, the people with the stronges
 
 [beat]
 
-Then the researchers keep the exact same numbers and change the label. Now the table describes a ban on carrying concealed handguns in public.
+Then the researchers keep the exact same numbers and change the label. Now the table describes a ban on carrying concealed handguns in public. Do the people with the strongest math skills still agree? Take a moment.
 
-[pause]
+[long pause]
 
 Everything flips. Higher math skill no longer brings people closer to the right answer. Instead, the most numerate liberal Democrats and conservative Republicans split furthest apart. Each side read the exact same numbers to back its own team.
 

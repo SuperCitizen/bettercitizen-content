@@ -9,9 +9,9 @@ In 1950, the American Political Science Association published a manifesto. It ar
 
 - 1950: parties too alike, too incoherent
 
-Seventy-five years later, the parties are more sorted and more unified than at any point in living memory. And a record 45 percent of American adults refuse to identify with either one.
+Seventy-five years later, the parties are more sorted and more unified than at any point in living memory. And in 2025, a record 45 percent of American adults called themselves independents. What do those two facts mean together?
 
-> The wish was granted, and a record 45 percent refuse both parties.
+> The parties grew more distinct. A record 45 percent call themselves independents.
 
 ## Two dials
 
@@ -52,10 +52,10 @@ The weak-parties, strong-partisanship diagnostician argues that the first two ar
 
 ## What each must swallow
 
-Each camp concedes something. The advocate must accept less internal democracy. The reformer must explain why the weakest-party era coincided with the angriest politics. The diagnostician has a direction, not a mechanism.
+Each camp concedes something. The advocate must accept less internal democracy. The reformer must answer the charge that politics has grown angrier as party organizations have weakened. The diagnostician has a direction, not a mechanism.
 
 - Less internal democracy
-- Weakest parties, angriest politics
+- Weaker organizations, angrier politics
 - A direction, not a mechanism
 
 The lesson gives each case at full length, with its scholars and its evidence, and asks what would move you.

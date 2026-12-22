@@ -33,11 +33,11 @@ The phrase "lobby member" appears in print in 1817. The first federal lobbying s
 
 - 1817 to 1946: 129 years
 
-Then, in January 2006, a lobbyist named Abramoff pleaded guilty. The 2007 act followed. Each major tightening followed the exposure of abuse.
+Then, in January 2006, a lobbyist named Abramoff pleaded guilty. The 2007 act followed. Political scientists call the pattern scandal-driven and episodic, and most observers expect the next major statute to follow the next major scandal.
 
 - Abramoff's plea, then the 2007 act
 
-> Lobbying law in America is scandal-driven and episodic.
+> The last major lobbying law followed a scandal.
 
 [check q4]
 

@@ -71,7 +71,7 @@ Who speaks for it? Ta-Nehisi Coates. Ibram X. Kendi. Kimberlé Crenshaw. And the
 
 Now the argument, in the stream's own terms. It too has three parts.
 
-One: the record of the New Deal itself. The New Deal coalition required compromises with Southern white Democrats, and those compromises excluded Black Americans from much of its benefits. Here the stream points to the record. Social Security at first excluded agricultural and domestic workers, who were overwhelmingly Black. Federal mortgage policy underwrote redlining. The GI Bill was administered with massive racial disparities. To treat those as accidents, this stream argues, is to misread what the New Deal actually did.
+One: the record of the New Deal itself. The New Deal coalition required compromises with Southern white Democrats, and those compromises excluded Black Americans from much of its benefits. Here the stream points to the record. Social Security at first excluded agricultural and domestic work, the jobs held by roughly 65 percent of all Black workers. Federal mortgage policy underwrote redlining. The GI Bill was administered with massive racial disparities. To treat those as accidents, this stream argues, is to misread what the New Deal actually did.
 
 [beat]
 

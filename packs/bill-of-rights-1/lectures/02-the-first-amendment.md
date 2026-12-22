@@ -17,7 +17,13 @@ The principals heard about the plan, and they made a rule against armbands. The 
 
 Think about what those students had done. They had not shouted. They had not stopped any class. They had only worn a strip of black cloth.
 
-Their families went to court, and the case went all the way to the Supreme Court. In 1969, the Court ruled, 7 to 2, that the schools had been wrong.
+Their families went to court, and the case went all the way to the Supreme Court. Who should win, the students or the schools? Take a moment, and think of your reason.
+
+[long pause]
+
+If you picked the schools, because a school makes its own rules, hold on to that. It comes back at the end.
+
+But the students won. In 1969, the Court ruled, 7 to 2, that the schools had been wrong.
 
 Students do not give up their freedom of speech, the Court said, "at the schoolhouse gate."
 

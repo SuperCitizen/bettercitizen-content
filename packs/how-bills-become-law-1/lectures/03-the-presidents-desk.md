@@ -47,7 +47,7 @@ Sign. Veto. Wait while Congress is meeting. Wait after Congress has gone home. [
 
 Now look closer at the second ending, the veto. A veto does not have to be the end, because Congress can still win. That is called overriding the veto. But it takes two-thirds of the House and two-thirds of the Senate.
 
-Since 1789, Presidents have vetoed bills 2,599 times. Congress has overridden only 112 of those vetoes.
+By late December 2026, Presidents had vetoed bills 2,600 times since 1789. Congress had overridden only 113 of those vetoes.
 
 > Congress can override a veto, but it almost never does.
 

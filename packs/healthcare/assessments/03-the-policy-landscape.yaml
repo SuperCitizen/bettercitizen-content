@@ -14,7 +14,7 @@ questions:
       - id: d
         text: "The $50 billion Rural Health Transformation Program."
     correct_choice_id: b
-    explanation: "CBO scores the work requirements at $326 billion — the largest single line — ahead of the provider-tax ratchet ($191 billion) and the state-directed-payment caps ($149 billion). Choice (c) is the classic confusion: the enhanced credits were never repealed by OBBBA — they expired on December 31, 2025, on the schedule a previous Congress wrote into the Inflation Reduction Act. And (d) runs the other way entirely: the rural fund is the law's $50 billion sweetener, spending money rather than saving it."
+    explanation: "CBO scores the work requirements at $326 billion — the largest single line — ahead of the provider-tax ratchet ($191 billion) and the state-directed-payment caps ($149 billion). Choice (c) is the classic confusion: the enhanced credits were never repealed by OBBBA — they expired on December 31, 2025, on the schedule a previous Congress wrote into the Inflation Reduction Act. And (d) runs the other way entirely: the rural fund is a $50 billion program, spending money rather than saving it."
     concepts: [healthcare, entitlement-program]
 
   - id: q2

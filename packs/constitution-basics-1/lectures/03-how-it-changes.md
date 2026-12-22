@@ -105,11 +105,13 @@ The second. Jefferson thought laws should keep up as people learn.
 
 Why not the third? Because he did not want change for its own sake. In the same letter, he said he was against changing laws too often.
 
-So who was right? Both of them had a point. Rules that change too easily are hard to trust. And rules that can never change stop fitting the people who live under them.
+So who was right? People still argue about it.
+
+Madison said Article Five guards against two dangers. One is rules that change too easily. The other is rules that are too hard to fix.
+
+Someone on Jefferson's side might answer that 27 changes since 1789 are too few.
 
 [pause]
-
-Article Five sits in between.
 
 > Article Five allows change, but only when most of the country agrees.
 
@@ -133,11 +135,11 @@ Three. It is rare. About 12,000 amendments have been suggested. Only 27 have mad
 
 [beat]
 
-Four. Madison wanted change to be rare, so that people would keep respecting the rules. Jefferson wanted each new group of Americans to be free to fix what no longer worked. Article Five sits in between.
+Four. Madison wanted change to be rare, so that people would keep respecting the rules. Jefferson wanted each new group of Americans to be free to fix what no longer worked. People still argue about it.
 
 [pause]
 
-So should it be this hard? This lecture has not settled that. Madison and Jefferson disagreed, and both of them had a point.
+So should it be this hard? This lecture has not settled that. Madison and Jefferson disagreed, and you can weigh their reasons for yourself.
 
 The next time someone wants to change the Constitution, you will know the two steps it takes, and both sides of the argument.
 

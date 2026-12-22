@@ -93,7 +93,7 @@ Four forms. But keep your eye on the two that dominate, and on the one differenc
 
 In one city, voters choose the executive directly. In the other, the council buys executive capacity on the professional market.
 
-And the form shapes the politics. A mayor-council city gets visible politics, driven by personality, and clearer accountability at the ballot box for how things turn out. A council-manager city trades that for administrative professionalism, and politics at a lower temperature. The cost is an executive no voter can fire.
+And the form shapes the politics. A mayor-council city gets visible politics, driven by personality, and clearer accountability at the ballot box for how things turn out. A council-manager city trades that for administrative professionalism, and politics at a lower temperature. There is a cost.
 
 Let's test that. Here is a scene.
 
@@ -103,7 +103,7 @@ Who is the bum? Take a moment.
 
 [long pause]
 
-The official actually running snow removal is the city manager. Nobody elected the manager, and nobody can vote the manager out. [beat] Only the council can fire the manager.
+The official actually running snow removal is the city manager. Nobody elected the manager, and nobody can vote the manager out. [beat] Only the council can fire the manager. That is the cost: an executive no voter can fire.
 
 So the voters' recourse is indirect. They replace council members, until the council replaces the manager.
 
@@ -117,15 +117,15 @@ At-large: every voter in the city votes for every seat. By district, or ward: th
 
 That choice looks procedural. It is anything but.
 
-The at-large system was another Progressive reform, meant to make each member serve "the whole city." In practice, it systematically favors candidates with citywide name recognition, and money. And it can do something more. It can let a bare citywide majority win every seat, and shut out entirely a minority community concentrated in a few neighborhoods.
+The at-large system was another Progressive reform, meant to make each member serve "the whole city." In practice, it systematically favors candidates with citywide name recognition, and money. And it can do something more.
 
-Let's put numbers on that. Picture a city of 100,000 people. It is 30 percent Latino, and those residents are concentrated in three neighborhoods. The council has seven seats, all elected at-large. No Latino candidate has ever won one.
+Picture a city of 100,000 people. It is 30 percent Latino, and those residents are concentrated in three neighborhoods. The council has seven seats, all elected at-large. No Latino candidate has ever won one.
 
 Now suppose the city switches to seven districts, one member each. That would likely change the result. Why? Work out the mechanics.
 
 [pause 5s]
 
-Here is the mechanism. At-large, the same citywide majority, 70 percent, votes in all seven contests, so it can outvote the minority seven times running. [beat] Thirty percent of every contest is zero percent of the seats.
+Here is the mechanism. At-large, the same citywide majority, 70 percent, votes in all seven contests, so it can outvote the minority seven times running. [beat] Thirty percent of every contest is zero percent of the seats. A bare citywide majority can win them all, and shut that community out entirely.
 
 Districts change the arithmetic. Those three neighborhoods now anchor two or three districts where Latino voters are the majority, and there they can elect the candidates they prefer.
 

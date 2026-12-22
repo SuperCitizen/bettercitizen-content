@@ -41,7 +41,7 @@ The second is a series of laws on accessory dwelling units, or ADUs. They made t
 
 One state, two laws: a trickle from the first, and a boom from the second. The difference is process.
 
-ADU approval is ministerial. That means no hearing, no discretion, and capped fees. SB 9 left cities room to smother projects in standards, and it left owners facing five-figure fees.
+ADU approval is ministerial. That means no hearing, no discretion, and capped fees. SB 9 left cities room to add standards of their own, and it left owners facing five-figure fees.
 
 > Passing a law is not producing housing.
 
@@ -55,7 +55,7 @@ Let's test the first reading. A state passes a law allowing fourplexes on any re
 
 [long pause]
 
-Expect numbers like SB 9's: trivially few projects. A discretionary hearing adds time, risk, and a veto point for opponents. Uncapped fees let a hostile city price projects out. California's ADU laws worked because they removed exactly those two levers.
+Expect numbers like SB 9's: trivially few projects. A discretionary hearing adds time, risk, and a veto point for opponents. Uncapped fees let a resistant city price projects out. California's ADU laws worked because they removed exactly those two levers.
 
 So the operative question is never what a reform allows.
 
@@ -135,7 +135,7 @@ Politics answered quickly, with a federal pivot. On July 24, 2025, President Tru
 
 The order directs agencies to do three things. To encourage civil commitment of unsheltered people with serious mental illness. To prioritize grants for jurisdictions that enforce bans on camping and open drug use. And to end federal support for Housing First.
 
-Housing First had been the consensus model since the 2000s. It provides permanent housing, without preconditions of sobriety or treatment.
+Housing First had been the favored federal model since the 2000s. It provides permanent housing, without preconditions of sobriety or treatment.
 
 So what does the evidence on it say? Take it the steel-man way, at full strength in both directions.
 
@@ -147,15 +147,19 @@ The evidence that it resolves addiction or psychiatric illness by itself, or tha
 
 That gap is the ground both camps now argue from.
 
-Critics of the pivot also note a fiscal irony. Conditioning aid on treatment requires treatment capacity. And that capacity, like permanent supportive housing, mostly does not exist at scale.
+The order makes its own case. Governments, it says, "have spent tens of billions of dollars on failed programs that address homelessness but not its root causes." Moving people into long-term institutions for treatment, it argues, "will restore public order."
+
+It adds: "Surrendering our cities and citizens to disorder and fear is neither compassionate to the homeless nor other citizens."
+
+Critics answer that conditioning aid on treatment requires treatment capacity. And that capacity, like permanent supportive housing, mostly does not exist at scale.
 
 The states are running their own versions of the argument. California is home to roughly a quarter of the nation's homeless population. Across five years, it spent about 24 billion dollars on homelessness programs. And its state audit, in 2024, found that the state had not consistently tracked what the money accomplished. Red and purple states, after Grants Pass, have multiplied camping bans.
 
 [pause]
 
-Under all of it sits one structural fact. Housing First, treatment first, enforcement first.
+All three pathways share one constraint. Housing First, treatment first, enforcement first.
 
-> Every pathway ends in the same shortage of units and beds.
+> Every pathway needs units or beds, and both are short.
 
 You may already lean toward one of those three pathways. So take the one you find least convincing. State its best case, the way its own advocates would.
 
@@ -191,7 +195,7 @@ Two. In Washington, the money moves mostly through the tax code. In 2025, Congre
 
 [beat]
 
-Three. Individual vulnerabilities decide who falls. Housing markets decide how many.
+Three. On Colburn and Aldern's reading, individual vulnerabilities decide who falls. Housing markets decide how many.
 
 [beat]
 
@@ -199,7 +203,7 @@ Four. Grants Pass removed a federal constitutional barrier. It mandated nothing.
 
 [beat]
 
-And five. Washington has moved to end its support for Housing First. Housing First outperforms at keeping people housed. Beyond that, the evidence is much weaker. And every pathway ends in the same shortage of units and beds.
+And five. Washington has moved to end its support for Housing First. Housing First outperforms at keeping people housed. Beyond that, the evidence is much weaker. The order's case is that such programs miss the root causes. And every pathway needs units or beds, and both are short.
 
 [pause]
 

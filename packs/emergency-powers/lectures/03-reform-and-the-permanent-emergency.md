@@ -35,11 +35,11 @@ In plainer words, the exception does not interrupt the legal order from outside.
 
 Set that beside what the last lecture counted, and the thesis has real purchase. Forty-eight standing emergencies. A review clause ignored for five decades. An "emergency" tariff regime that taxed most of world trade. And a military authorization from 2001, still alive a quarter-century later.
 
-But the honest reading of 2025 and 2026 is hard on Agamben. His framework predicts that the exception, once invoked, escapes legal control, and that courts and legislatures become decoration.
+But the record of 2025 and 2026 also gives his critics their best evidence. His framework, they say, predicts that the exception, once invoked, escapes legal control, and that courts and legislatures become decoration.
 
 What the record shows is litigation. The tariffs were struck down by three levels of courts, and the money was refunded. The troop deployments were halted by judges, up to a six to three order of the Supreme Court, and the troops went home.
 
-A theory in which the sovereign decides the exception struggles to explain a sovereign who loses the exception in court, and complies.
+A theory in which the sovereign decides the exception, they argue, struggles to explain a sovereign who loses the exception in court, and complies.
 
 His defenders have two answers. Compliance in low-stakes cases proves nothing about the cases that matter. And the declarations all survived their lost lawsuits, exactly as the thesis predicts.
 
@@ -51,11 +51,11 @@ For: even after the Supreme Court held the tariffs unlawful, the underlying emer
 
 Against: the same season produced court-ordered refunds on the order of 166 billion dollars, and the federalized Guard demobilized within weeks of losing at the Supreme Court. The exception was litigated, lost, and obeyed.
 
-> The thesis explains the declarations that never die. It strains to explain the compliance.
+> His defenders cite the declarations that never die. His critics cite the compliance.
 
-One caution about the tool itself. In 2020, Agamben turned this framework on pandemic health measures, to widespread criticism, even from sympathizers. A concept that explains everything explains nothing.
+The dispute sharpened in 2020. Agamben turned this framework on Italy's pandemic measures, and drew widespread criticism, even from sympathizers. The objection is that a theory that finds an exception in every emergency cannot tell the dangerous ones from the rest.
 
-So keep the critique as a lens, not as a verdict.
+Agamben did not retreat. That March, he wrote: "A society that lives in a permanent state of emergency cannot be a free one."
 
 ## Three programs
 
@@ -167,7 +167,7 @@ For engagement, watch the first genuine crisis to reach a court in its opening w
 
 And where does the scoreboard stand, as of mid-2026? Three honest observations, one hard fact for each school.
 
-For flexibility: withdrawal followed the Supreme Court's order, and refunds followed the mandate. That pattern is the most law-shaped data point in the modern emergency record. For now, it cuts against the strong form of the thesis.
+For flexibility: withdrawal followed the Supreme Court's order, and refunds followed the mandate. That pattern is the most law-shaped data point in the modern emergency record. For now, it cuts against the strong form of the thesis. The school answers that the retreats tracked political cost, which happened to fall at the same time as the orders.
 
 For reform: the tariff episode handed Congress the most favorable conditions for reform in fifty years. And as of mid-2026, the Article One Act has still not reached the Senate floor. A remedy that is always available, and never enacted, must eventually explain why. And the explanation on offer, that members prefer presidential responsibility to recorded votes, is itself a point for the flexibility school.
 
@@ -185,7 +185,7 @@ But the duration is the tell. The engagement school itself predicts deference in
 
 Let's gather it up. Five things to keep.
 
-One. Agamben's thesis: the exception is becoming the ordinary way of governing. It explains the declarations that never die. It strains to explain the compliance.
+One. Agamben's thesis: the exception is becoming the ordinary way of governing. His defenders cite the declarations that never die. His critics cite the compliance.
 
 [beat]
 

@@ -49,7 +49,7 @@ Now the strongest version. It is not that money is speech. That is the critics' 
 
 A leaflet costs paper. A documentary costs production. Airtime costs money. Tell a citizen "You may speak, but you may not spend to be heard," and you have hollowed out the right for every speaker who is not already famous.
 
-Bradley Smith, a former chairman of the FEC, makes this case at book length, in Unfree Speech. He adds a twist that the dissents never fully answered. Campaign finance rules are written by incumbents. And they reliably burden challengers, who need to buy name recognition, more than the officeholders who are already known.
+Bradley Smith, a former chairman of the FEC, makes this case at book length, in Unfree Speech. He adds an argument about incentives. Campaign finance rules are written by incumbents. And they reliably burden challengers, who need to buy name recognition, more than the officeholders who are already known.
 
 What would change this position? Documented quid pro quo corruption, traceable to spending that was genuinely independent, at a volume that suggests systemic capture. Maximalists point to the record since 2010, in prosecutions, in FEC matters and in journalism, and hold that it has not shown this.
 
@@ -81,7 +81,7 @@ Set that beside the pivotal sentence of Kennedy's opinion: that independent expe
 
 Second, the appearance of corruption is no late invention. It is in Buckley itself. The Court of 1976 treated public confidence in the system as a constitutionally sufficient interest. Democracy is harmed when citizens reasonably conclude that access and outcomes are for sale, whether or not a prosecutor could prove the sale. The majority narrowed that standard, to the appearance of quid pro quo. The dissent argues that the harm to legitimacy is real at the level of the system, even when every single transaction is lawful.
 
-Third, the record. Stevens's dissent runs through a century of congressional fact-finding, from the Tillman Act of 1907 forward. Congress repeatedly studied corporate election spending, and concluded that it corrupts. Stevens faults the majority for resolving a contested empirical question without a factual record.
+Third, the record. Stevens's dissent runs through a century of congressional fact-finding, from the Tillman Act of 1907 forward. Congress repeatedly studied corporate election spending, and concluded that it corrupts. Stevens faults the majority for resolving a contested empirical question without a factual record. The majority answered that an earlier case had built a record of more than 100,000 pages. That record, it said, "does not have any direct examples of votes being exchanged for" expenditures.
 
 Fourth, a wider name for the harm. In a 2011 book called Republic, Lost, Lessig calls it dependence corruption. Representatives become dependent "on the funders" rather than, in the phrase of Federalist 52, "on the people alone." No bribe occurs. The distortion is in whom officeholders spend their days courting, and so in which problems exist for them at all.
 
@@ -95,13 +95,13 @@ And what would change it? A showing that the spending since 2010 has produced be
 
 The strongest advocates concede that telling them apart is hard. A 2005 review of the research, by Stratmann, found the claim that money buys votes far shakier than reform rhetoric implies. And a 2003 study by Ansolabehere and two colleagues found campaign money behaving more like ideological consumption than like investment.
 
-So the honest version of the case has migrated. It no longer says that money buys roll-call votes. It says that money buys the agenda, the access and the candidate pool. Those claims are harder to test, and harder to dismiss.
+So the case has moved. It no longer says that money buys roll-call votes. It says that money buys the agenda, the access and the candidate pool. Those claims are harder to test, and harder to dismiss.
 
 ## The democratic-equality case
 
 Third, the democratic-equality advocate. Same treatment. And the starting move is to change the battlefield.
 
-This position does not fight on Citizens United. It fights on Buckley v. Valeo. It holds that the Citizens United majority was largely right, given Buckley, and that Buckley was wrong. Being right from a wrong premise produced the system we have.
+This position does not fight on Citizens United. It fights on Buckley v. Valeo. It holds that the Citizens United majority was largely right, given Buckley, and that Buckley was wrong. On this view, being right from a wrong premise produced the system we have.
 
 What this position protects is political equality: the principle that a citizen's political influence should not scale with wealth.
 

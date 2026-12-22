@@ -25,16 +25,22 @@ Korea, Vietnam, the Gulf War, Afghanistan and Iraq all went ahead without one. P
 
 [check q1]
 
-## A clock nobody starts
+## The sixty-day clock
 
 In 1973 Congress passed the War Powers Resolution over Nixon's veto. The President must report within 48 hours of sending forces into hostilities, and must end the operation within 60 days unless Congress authorizes it.
 
 - Report within 48 hours
 - End within 60 days, unless authorized
 
-Every administration, of both parties, has filed the reports while maintaining that the binding provisions are unconstitutional. Congress has never once used the Resolution to force a withdrawal. After the Iran strikes, the statute produced a report, a floor vote, and no constraint.
+Every administration, of both parties, has filed the reports while maintaining that the binding provisions are unconstitutional. Congress has never once used the Resolution to force a withdrawal.
 
-> The statute produced a report, a floor vote, and no constraint.
+The executive has its own case. In 2011, Justice Department lawyers wrote that the President has an advantage over Congress when immediate action is needed, and that decades of practice by both parties are evidence of the power.
+
+- The executive's case: speed, and long practice
+
+The Iran strikes followed the same pattern.
+
+> A report, a failed vote, and no authorization.
 
 ## Promises that last, and promises that do not
 

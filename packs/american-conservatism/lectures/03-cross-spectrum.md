@@ -203,6 +203,6 @@ This is the last lecture of the series, so there is no next one to point to. The
 
 A defensible position about American conservatism, whether you identify with the tradition or not, requires three things. A view on which stream best fits current conditions, or on what synthesis is achievable. A view on how the tradition relates to its critics: where the strongest critiques bite, and where they miss. And an honest accounting of what evidence would change the position.
 
-When you are back at a screen, the lesson has a place to declare a position of your own. It also has a drill that pushes you to construct the strongest version of the views you do not hold. That discipline is where defended positions become refined ones.
+When you are back at a screen, the app has a place to declare a position of your own. It also has a drill that pushes you to construct the strongest version of the views you do not hold. That discipline is where defended positions become refined ones.
 
 For now, go back to February 2025. A socialist and a national conservative, with one bill between them. [beat] It looked like a paradox. It was a border. And you now know how to find the others.

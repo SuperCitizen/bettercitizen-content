@@ -3,9 +3,9 @@ schema: bettercitizen.lecture/v1
 lesson: the-long-expansion
 ---
 
-Mississippi, 1965. Take every Black citizen of voting age in the state, and ask how many of them are registered to vote.
+Mississippi, 1965. Take every Black citizen of voting age in the state, and ask how many of them are registered to vote. Take a moment.
 
-[beat]
+[long pause]
 
 The answer is 6.7 percent.
 

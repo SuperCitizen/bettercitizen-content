@@ -131,7 +131,7 @@ The majority took "the regular forces" to mean the regular federal military. So 
 
 Within days, the administration announced its withdrawal from all three cities. The remaining federalized Guard demobilized in early January 2026.
 
-Where does that leave the three statutes, as of mid-2026? Deployments under the Guard statute are reviewable: deferentially in the Ninth Circuit's formulation, with more bite in the Supreme Court's. The Posse Comitatus question from California remains unresolved on appeal. And the broadest and vaguest of the three?
+Where does that leave the three statutes, as of mid-2026? Under the Guard statute, the Ninth Circuit lets judges review the president's findings, but only deferentially. The Supreme Court said it was not deciding that question. The Posse Comitatus question from California remains unresolved on appeal. And the broadest and vaguest of the three?
 
 > In 2025, the Insurrection Act was never invoked. So it was never tested.
 

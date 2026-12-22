@@ -99,7 +99,11 @@ In 2011, the Obama administration argued that seven months of air operations ove
 
 > Congress has never used the War Powers Resolution to force a withdrawal.
 
-Now go back to the night we began with. The strikes on Iran ran the same playbook.
+The executive has its own case, and Justice Department lawyers set it out in 2011. The president, they wrote, has an "implicit advantage" over Congress "in situations calling for immediate action." Decades of practice, by "Presidents of both parties," are evidence of the power. And only "prolonged and substantial military engagements" are likely to be a war that needs approval in advance.
+
+[pause]
+
+Now go back to the night we began with. The strikes on Iran followed the same pattern.
 
 The 48-hour letter arrived. It rested on Article Two, and not on any statute.
 
@@ -107,7 +111,7 @@ Then came the Senate vote, on a resolution barring further offensive operations 
 
 And the clock? [beat] On June 24, Israel and Iran reached a ceasefire. That ended the twelve-day war the strikes had joined. So the administration took the position that hostilities had "terminated." The 60-day question was moot.
 
-The statute produced a report, a floor vote, and no constraint.
+So there was a report, and a floor vote. And the operation began and ended without Congress authorizing it, or stopping it.
 
 [pause]
 
@@ -115,7 +119,7 @@ The argument underneath is older than the statute, by 180 years.
 
 In 1793, Hamilton and Madison argued it out, in what are called the Pacificus–Helvidius debates.
 
-Hamilton argued that executive power is the natural residual home of foreign affairs. In plainer words: foreign affairs belong with the executive by default.
+Hamilton argued that "the Executive Power of the Nation is vested in the President," subject only to the exceptions the Constitution spells out. Congress's power to declare war is one exception. And such exceptions, he wrote, "are to be construed strictly."
 
 > Hamilton: foreign affairs belong, by nature, with the executive.
 
@@ -137,9 +141,9 @@ Authorizations. The formal name is an Authorization for Use of Military Force, o
 
 The first is the 2001 authorization. It is a single sentence, of about 60 words. It authorizes force against the "nations, organizations, or persons" behind September 11.
 
-Successive administrations stretched that sentence across operations in Afghanistan, Yemen, Somalia, Syria and elsewhere. They stretched it to cover ISIS, an organization that did not exist in 2001.
+Successive administrations have applied that sentence to operations in Afghanistan, Yemen, Somalia, Syria and elsewhere. They have read it to cover ISIS, an organization that did not exist in 2001.
 
-The second is the 2002 authorization, for Iraq. It outlived its war by two decades, as makeweight authority. In 2020 it was cited, alongside Article Two, for the strike that killed the Iranian general Qasem Soleimani.
+The second is the 2002 authorization, for Iraq. It outlived its war by two decades, as supporting authority. In 2020 it was cited, alongside Article Two, for the strike that killed the Iranian general Qasem Soleimani.
 
 That afterlife is now over. Congress folded a repeal into the National Defense Authorization Act, signed in December 2025. It repealed both Iraq authorizations: the one from 1991, and the one from 2002.
 
@@ -267,7 +271,7 @@ One. The text gives Congress the war decision, and practice has run the other wa
 
 [beat]
 
-Two. The War Powers Resolution: consult, report in 48 hours, end in 60 days. Congress has never used it to force a withdrawal. Over Iran, in 2025, it produced a report, a floor vote, and no constraint. And the argument underneath is as old as Hamilton and Madison.
+Two. The War Powers Resolution: consult, report in 48 hours, end in 60 days. Congress has never used it to force a withdrawal. Over Iran, in 2025, there was a report, a failed vote, and no authorization. And the argument underneath is as old as Hamilton and Madison.
 
 [beat]
 

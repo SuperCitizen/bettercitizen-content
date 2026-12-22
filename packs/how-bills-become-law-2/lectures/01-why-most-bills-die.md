@@ -145,7 +145,7 @@ Two stops remain, and both go back to the Constitution.
 
 One is the single text. Nothing goes to the President until the two chambers have passed exactly the same words. When their versions differ, a conference committee of members from both chambers can work out a single text, which each chamber must then approve. A bill that passes both chambers in different forms, and is never reconciled, has not passed Congress.
 
-The other is the President. The last veto point is the oldest. American history has seen 1,533 regular vetoes. Congress has overridden 112 of them. That is about 7 percent. Because everyone knows those odds, the threat of a veto shapes a bill long before it is sent to the White House.
+The other is the President. The last veto point is the oldest. By late December 2026, American history had seen 1,534 regular vetoes. Congress had overridden 113 of them. That is about 7 percent. Because everyone knows those odds, the threat of a veto shapes a bill long before it is sent to the White House.
 
 ## A flaw, or the design?
 

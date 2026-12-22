@@ -89,7 +89,7 @@ The second tool is the bundle. When the bills finally move, they rarely move alo
 
 Members denounce it, and reliably pass it. By that point, the alternative is a shutdown that nobody scheduled.
 
-Fiscal 2026 compressed the whole pathology into one year.
+Fiscal 2026 compressed the whole pattern into one year.
 
 October 1, 2025. The fiscal year opens with no bills enacted, and no continuing resolution. Senate Democrats withhold the votes needed to reach 60, demanding an extension of expiring enhanced ACA premium subsidies. Roughly the entire discretionary government lapses.
 
@@ -135,19 +135,19 @@ The tobacco tax survives. It is a direct change in revenue, and that is reconcil
 
 > Reconciliation moves dollars, not policy wearing a dollar costume.
 
-That is why majorities keep testing the line. And the freshest case is the One Big Beautiful Bill Act, of July 2025. It shows the lane's power, and its stretching.
+That is why majorities keep testing the line. And the freshest case is the One Big Beautiful Bill Act, of July 2025. It shows the lane's power, and a dispute over its rules.
 
 The power first. This was a once-in-a-generation fiscal package, built around a permanent extension of the 2017 tax rates. It passed the Senate 51 to 50, with the vice president breaking the tie. It needed no votes from the minority.
 
 And the bath did bite. The parliamentarian ruled more than a dozen provisions extraneous, among them a forced sale of millions of acres of public lands. They fell out.
 
-Now the stretch. Senate Republicans scored the bill against a novel yardstick, a "current-policy baseline." Under it, extending the expiring 2017 tax cuts, the costliest element of the bill, counted as costing nothing, since those rates were current policy. The majority declined to submit that question to the parliamentarian, and turned back the challenge on the floor.
-
-So that time, the majority did not go past the rule. It went around the referee.
+Now the dispute. Senate Republicans scored the bill against a "current-policy baseline," a yardstick never before used to enforce the rules on a reconciliation bill. Under it, extending the expiring 2017 tax cuts, the costliest element of the bill, counted as costing nothing, since those rates were current policy. The majority declined to submit that question to the parliamentarian, and turned back the challenge on the floor.
 
 Against CBO's standard baseline, the law adds about 3.4 trillion dollars to deficits over ten years. With interest, the total is about 4.1 trillion. The 4.7 trillion from the last lecture is a different measure: it runs through 2035, and it counts the law's effects on the economy.
 
-Whatever one thinks of the policy, process scholars in both parties noticed the precedent. If current policy is free, any expiring giveaway can be made permanent at an official price of zero. [beat] By either party. Forever.
+Critics warned of the precedent. If current policy is free, either party can make an expiring provision permanent, at an official price of zero.
+
+Defenders answered that the new baseline "more accurately reflects reality." Current law, Senator Mike Crapo argued, assumes that many spending programs run past their expiration dates. But it counts a tax rate that stays put as a cost.
 
 ## The debt ceiling
 
@@ -187,29 +187,29 @@ In July 2025, that route worked as designed, for the first time in more than thr
 
 The administration withheld spending it opposed. In 9 of its 14 decisions from May 2025 to October 2026, the Government Accountability Office, the GAO, found violations of the Impoundment Control Act.
 
-Then came the escalation. On August 28, 2025, the administration sent a "pocket rescission." That is a rescission message sent so close to the end of September that the money expires before the 45-day clock runs out. The spending is canceled without Congress's approval. This one targeted 4.9 billion dollars in foreign-aid funds.
+On August 28, 2025, the administration sent a "pocket rescission." That is a rescission message sent so close to the end of September that the money expires before the 45-day clock runs out. The spending is canceled without Congress's approval. This one targeted 4.9 billion dollars in foreign-aid funds.
 
 The GAO's position is that pocket rescissions are flatly illegal: a unilateral repeal of duly enacted law. On this view, it is the same defect that doomed the line-item veto in 1998, in Clinton v. City of New York.
 
-The administration's position is that the Impoundment Control Act is itself unconstitutional: an invasion of inherent executive authority.
+The administration's position is that the act permits them. It gives the president 45 days to withhold, and nothing in it bars a message late in the year. On this view, the money lapses by operation of law, not by repeal. The administration also argues that the act itself invades inherent executive authority.
 
 In September 2025, the Supreme Court let the administration keep withholding roughly 4 billion dollars of the disputed funds while the litigation proceeded. The money lapsed on schedule. As of mid-2026, the fight remained unresolved on the merits.
 
-In September 2026, the administration did it again, with 810 million dollars. The GAO answered: "The President may not force the expiration of budget authority Congress has already enacted and did not rescind."
+In September 2026, the administration sent another, for 810 million dollars. The GAO answered: "The President may not force the expiration of budget authority Congress has already enacted and did not rescind."
 
 > Must a president spend what Congress appropriates? The courts have not yet decided.
 
-The outcome decides whether Congress's power of the purse describes the Constitution, [beat] or merely a custom.
+For the GAO, what is at stake is Congress's power of the purse. Defenders of impoundment point to an older executive practice. An appropriation, Franklin Roosevelt said in 1942, "is not a mandate that such funds be fully expended."
 
 ## Three readings of one year
 
-Process is never neutral. Three lapses, the baseline maneuver, the impoundment campaign: is that a system in crisis, or a system absorbing hardball? How you answer depends partly on the camps from the last lecture.
+Process is never neutral. Three lapses, the baseline dispute, the impoundment fight: is that a system in crisis, or a system absorbing hardball? How you answer depends partly on the camps from the last lecture.
 
 > The hawk sees institutions doing exactly what unconstrained incentives predict.
 
 So the hawk wants harder rules: automatic continuing resolutions, debt-limit reform, enforced baselines.
 
-> The dove sees a fetish for procedure, distracting from outcomes.
+> The dove sees fights over procedure, distracting from outcomes.
 
 > The investment advocate sees a process structurally unable to tell what borrowing buys.
 

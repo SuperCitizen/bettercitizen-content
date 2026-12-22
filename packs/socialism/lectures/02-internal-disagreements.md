@@ -151,7 +151,7 @@ Three streams. Each gets the same hearing: its end-state, its exemplars, its str
 
 The social democrat.
 
-The end-state is regulated capitalism, with a universal welfare state. The exemplars are postwar Scandinavia, and Bevan's National Health Service.
+The end-state is regulated capitalism, with a universal welfare state. The exemplar is postwar Scandinavia.
 
 The social democrat argues that the democratic socialist's end-state is a mirage that wastes political capital. The durable winnings of a century of labor politics are the health service, pensions and bargaining rights, all fully compatible with private ownership. So defend that estate and extend it. Do not gamble it on an ownership transformation that no electorate has ever endorsed.
 
@@ -161,7 +161,7 @@ The evidence the social democrat points to is Britain. Democrats there nationali
 
 The democratic socialist.
 
-The end-state is an economy with substantial worker and public ownership, won democratically. The exemplars run from Debs and Harrington to Sanders, DSA and Mamdani.
+The end-state is an economy with substantial worker and public ownership, won democratically. The exemplars run from Debs, and Aneurin Bevan, who founded Britain's National Health Service, to Sanders, DSA and Mamdani.
 
 The democratic socialist argues that the social democrat's equilibrium does not hold. Taxes and transfers leave the source of political power untouched. Only spreading ownership locks the gains in: co-ops, public options, socialized finance. And against the revolutionary, democratic means are a principle, not a tactic. Socialization that outruns consent has already failed, catastrophically.
 

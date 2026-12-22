@@ -25,7 +25,7 @@ Progressivism has three major streams. The New Deal liberal stream is committed 
 
 ## The identity-justice stream
 
-The identity-justice stream is committed to addressing directly the exclusion of Black, Indigenous, women, LGBTQ and other marginalized groups. It argues from the New Deal's own record: Social Security at first excluded agricultural and domestic workers, who were overwhelmingly Black. A program can be called universal and still exclude by design.
+The identity-justice stream is committed to addressing directly the exclusion of Black, Indigenous, women, LGBTQ and other marginalized groups. It argues from the New Deal's own record: Social Security at first left out agricultural and domestic workers, and roughly 65 percent of all Black workers held those two kinds of job. A program called universal, it says, can still leave out most Black workers.
 
 - Core: exclusions addressed directly
 

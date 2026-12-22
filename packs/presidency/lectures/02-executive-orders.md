@@ -99,7 +99,7 @@ And counts leave things out. The Mexico City policy changed six times. It never 
 
 A count also says nothing about what orders do. So here are two landmarks, one from each party.
 
-In 1948, President Truman signed an order on the armed forces. It declared that "there shall be equality of treatment and opportunity for all persons in the armed forces without regard to race, color, religion, or national origin."
+In 1948, President Truman signed an order on the armed forces. It declared that "there shall be equality of treatment and opportunity for all persons in the armed services without regard to race, color, religion or national origin."
 
 Why an order? The National Archives explains. "When Southern Senators immediately threatened a filibuster, Truman moved ahead on civil rights by using his executive powers."
 

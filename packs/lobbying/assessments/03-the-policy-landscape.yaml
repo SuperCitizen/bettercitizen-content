@@ -54,7 +54,7 @@ questions:
     text: "The lesson argues lobbying law in America is 'scandal-driven and episodic.' Which sequence best supports that claim?"
     choices:
       - id: a
-        text: "1817 first 'lobby member' in print → 1946 first federal lobbying statute → 1995 LDA → Abramoff's January 2006 guilty plea → HLOGA in 2007 — long equilibria, with each major tightening following exposure of abuse."
+        text: "1817 first 'lobby member' in print → 1946 first federal lobbying statute → 1995 LDA → Abramoff's January 2006 guilty plea → HLOGA in 2007 — long equilibria, then a new statute within two years of a scandal."
       - id: b
         text: "Congress has amended the lobbying statutes in every session since 1946."
       - id: c

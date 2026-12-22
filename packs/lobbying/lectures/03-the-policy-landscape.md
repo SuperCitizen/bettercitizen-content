@@ -19,11 +19,11 @@ And Joe Biden rebuilt a version the next afternoon.
 
 [pause]
 
-Each order was announced as a draining of the swamp. Each bound only one administration's people, and only as long as the administration chose.
+Each bound only one administration's people, and only as long as the administration chose.
 
 That whiplash is the essential fact about the lobbying-policy landscape today.
 
-> The durable rules are the statutes. Almost everything since has been reversible decoration.
+> The durable rules are the statutes. Almost everything since has been reversible.
 
 The statutes in question are the Lobbying Disclosure Act of 1995, and the Honest Leadership and Open Government Act of 2007, known as HLOGA.
 
@@ -65,7 +65,7 @@ A president wants to bar former cabinet secretaries, permanently, from ever lobb
 
 No. Not permanently, and not alone. An executive order binds the signer's own appointees, by a pledge that works like a contract. It lasts only as long as it is not revoked, and the next president can revoke it. And the administration itself can waive it.
 
-A permanent, government-wide ban requires a statute. That is why reformers' serious proposals all run through Congress. And it is why they stall there. [beat] The people who would vote on the ban are the ban's future subjects.
+A permanent, government-wide ban requires a statute. That is why reformers' serious proposals all run through Congress. And there, they have stalled. [beat] Supporters blame self-interest: the people voting on the ban would be its future subjects. Opponents say a broad ban burdens the rights to speak and petition.
 
 ## On the table in Congress
 
@@ -87,7 +87,7 @@ It would stretch the cooling-off periods, two years in the Senate and one in the
 
 Where it stands: versions have been introduced repeatedly, by members of both parties. Elizabeth Warren and Rick Scott introduced a bipartisan lifetime-ban bill in 2026. Ted Cruz and Alexandria Ocasio-Cortez publicly agreed to draft one in 2019.
 
-That unusual coalition tells you the idea polls well. It also threatens incumbents' futures, which is why it never reaches a floor vote.
+Supporters say it never reaches a floor vote because it threatens incumbents' futures. Opponents say it is wrong on the merits. The ACLU told the Senate in 2006 that wider bans of this kind pose "serious First Amendment concerns." And in 2024, a federal appeals court ruled on Missouri's two-year ban. It held that the ban violated the First Amendment, as applied to a former legislator, a staffer, and a company that wanted to hire one.
 
 Third, bans on lobbyist money. This is restriction-first too, and it is constitutionally exposed.
 
@@ -111,7 +111,7 @@ Where it stands: these measures travel in appropriations and democracy-reform pa
 
 [pause]
 
-Now the honest summary. None of the restriction-side proposals has passed since 2007. The 2007 act was scandal-driven legislation. And absent a scandal on the scale of Abramoff, the floor stays where it is.
+Now the summary. None of the restriction-side proposals has passed since 2007. The 2007 act was scandal-driven legislation. And most observers expect the floor to stay where it is, without another scandal on the scale of Abramoff.
 
 ## The states
 
@@ -121,7 +121,7 @@ Every state has its own lobbyist-registration law, and many are stricter than Co
 
 Several ban campaign contributions from lobbyists outright, or freeze them during legislative sessions. And those rules have survived constitutional challenges at the state level, where they were narrowly drawn.
 
-A handful of states even publish lobbying data in formats that put the Senate's federal database to shame.
+A handful of states even publish lobbying data in more usable formats than the Senate's federal database.
 
 But the lesson of federalism cuts both ways. State ethics commissions are chronically underfunded. Shadow lobbying at the state level is even less visible than it is federally. And a determined interest can simply shift its spending to the venue with the weakest rules.
 
@@ -151,7 +151,7 @@ Now step back. Two centuries of lobbying law compress into a handful of dates. A
 
 1954. In United States v. Harriss, the Supreme Court saves that act from a First Amendment challenge, but only by construing it down to direct contacts.
 
-1995. The Lobbying Disclosure Act replaces it, with the modern regime of registration and reporting. The same year, Congress abolishes its Office of Technology Assessment, and the lobby fills the expertise vacuum.
+1995. The Lobbying Disclosure Act replaces it, with the modern regime of registration and reporting. The same year, Congress abolishes its Office of Technology Assessment. Structural reformers say lobbyists filled the gap.
 
 January 2006. Abramoff pleads guilty, and Representative Bob Ney follows him to prison. The scandal supplies what white papers never had. [beat] Votes for reform.
 
@@ -161,7 +161,7 @@ And 2025. Disclosed lobbying crosses 5 billion dollars for the first time, under
 
 [pause]
 
-Long silences, short bursts. And each major tightening, in 1946, in 1995 and in 2007, followed the exposure of abuse.
+Long silences, short bursts. It took 129 years to get the first statute, and 49 more to replace it. Then the 2007 act came within two years of Abramoff's plea.
 
 > Lobbying law in America is scandal-driven and episodic.
 
@@ -179,7 +179,7 @@ One. Foreign influence stays hot. FARA enforcement, and proposals to amend it, r
 
 Two. Fights over enforcement funding recur in every appropriations cycle, with transparency advocates pushing to give the LDA an enforcer with teeth.
 
-Three. The shadow-lobbying boundary, that 20-percent line. It is the likeliest target of the next genuine reform, since closing it offends no one's constitutional theory.
+Three. The shadow-lobbying boundary, that 20-percent line. It is the likeliest target of the next genuine reform, since it is the fix that all three camps can accept.
 
 Four. Artificial intelligence. It has become a subject of lobbying: the technology sector's spending in Washington has surged with every regulatory debate. And it has become a tool of lobbying: drafting comment letters and astroturfing campaigns, at volumes the disclosure system was never built to count.
 
@@ -195,7 +195,7 @@ One. The rules have two layers. The statutory floor has not been significantly a
 
 [beat]
 
-Two. A permanent, government-wide ban requires a statute. And a statute runs through Congress, where the people voting on the ban are its future subjects.
+Two. A permanent, government-wide ban requires a statute. And a statute runs through Congress, where such bans have stalled. Supporters blame self-interest. Opponents cite the First Amendment.
 
 [beat]
 
@@ -221,4 +221,4 @@ Before you make those commitments, one drill. Take the camp you find least persu
 
 This is the last lecture in the series, so the argument goes from here to you. When you are back at a screen, the lesson invites you to declare a position, and the Coach will engage you on each of the four commitments.
 
-For now, go back to the ritual. A new president, a pen, an ethics order, announced as a draining of the swamp. [beat] You know now who it binds, and for how long. And you know where the durable rules are written.
+For now, go back to the ritual. A new president, a pen, an ethics order. [beat] You know now who it binds, and for how long. And you know where the durable rules are written.

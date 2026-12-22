@@ -26,9 +26,9 @@ Congress has a check of its own. It can vote on the bill again. If two-thirds of
 
 - Override: two-thirds of House and Senate
 
-Two-thirds is a lot. If all 100 senators vote, it takes 67 of them. Presidents have vetoed bills 2,599 times since 1789, and Congress has overridden 112 of those vetoes.
+Two-thirds is a lot. If all 100 senators vote, it takes 67 of them. By late December 2026, Presidents had vetoed bills 2,600 times since 1789, and Congress had overridden 113 of those vetoes.
 
-- 2,599 vetoes, 112 overrides
+- 2,600 vetoes, 113 overrides
 
 > A veto is strong, but it is not always the last word.
 

@@ -33,7 +33,7 @@ Federal statute is only one layer. While it reversed, the state layer extended. 
 
 - California's carbon market: extended to 2045
 
-The political scientist Elinor Ostrom argued for this polycentric governance: many decision centers, so that when one fails, the system retains working parts. The lesson gives the limit of her argument too. The states acting cover a minority of United States emissions.
+The political scientist Elinor Ostrom argued for this kind of polycentric governance: many decision centers, experimenting in parallel and copying what works. Waiting for one global policy, she argued, risks waiting too long. The lesson gives the limits of the approach too. The states acting cover a minority of United States emissions.
 
 - Ostrom: many centers, not one
 - Limit: a minority of U.S. emissions

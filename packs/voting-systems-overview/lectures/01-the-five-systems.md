@@ -103,9 +103,7 @@ Eliminate. Transfer. Repeat.
 
 The method is called the instant runoff, because it simulates a whole series of runoff elections from a single ballot. Ranked-choice voting, or RCV, is the umbrella term Americans now use for it.
 
-Reading that rule and running it are different experiences. The lesson page has a simulator where you can step through a count, round by round. Here is one run.
-
-Picture 100 ballots. One candidate opens with 38 first choices, a comfortable win if this were a plurality count. But that leader's voters ranked no one else, and the other 62 ballots chain toward a single rival as the eliminations go on. The final round is 62 to 38. [beat] The round-one leader has lost.
+Reading that rule and running it are different experiences. The lesson page has a simulator where you can step through a count, round by round. In a few minutes we will run that count ourselves, out loud.
 
 > Plurality reads the top line of each ballot. The instant runoff keeps reading down.
 
@@ -141,7 +139,7 @@ Cruz has 16. Diaz has 13. And Ellis has 11.
 
 So Avery leads. But there is one thing to know about the rest of the room. The voters for Cruz, Diaz and Ellis all prefer Brooks to Avery.
 
-Now count those ballots three ways.
+So who won? [pause] It depends on what you count. Let's count those ballots three ways.
 
 Rule one is plurality. Count first choices only. [beat] Avery wins, with 35.
 

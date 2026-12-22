@@ -35,7 +35,7 @@ But Congress has a check of its own. It can vote on the bill again. If two-third
 
 Two-thirds is a lot. If all 100 senators vote, it takes 67 of them. Most of the time, Congress cannot get there.
 
-How rare is an override? Count every veto since 1789. By November of 2026, presidents had vetoed bills almost 2,600 times. [beat] Congress had overridden 112 of those vetoes.
+How rare is an override? Count every veto since 1789. By late December of 2026, presidents had vetoed bills 2,600 times. [beat] Congress had overridden 113 of those vetoes.
 
 So a veto is strong. But it is not always the last word.
 

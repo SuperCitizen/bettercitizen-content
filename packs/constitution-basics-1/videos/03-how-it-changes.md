@@ -52,9 +52,9 @@ Thomas Jefferson thought each new group of Americans should be free to fix what 
 
 - Jefferson: fix what no longer works
 
-Both of them had a point. Article Five sits in between.
+People still take both sides. Someone on Madison's side today might say the two hard steps keep the rules steady. Someone on Jefferson's side might say that 27 changes since 1789 are too few.
 
-> Change is allowed, but only when most of the country agrees.
+> Too easy to change, or too hard to fix? People still argue about it.
 
 [check q4]
 

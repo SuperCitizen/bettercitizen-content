@@ -143,11 +143,15 @@ And the visas went in the order the petitions were filed.
 
 Put another way, where you were born no longer set your place in line. [beat] When you filed did.
 
-So did Johnson's prediction hold? [beat] It did not.
+In 1960, among the foreign-born who reported a birthplace, 75 percent had been born in Europe. And most of the capped visas now went to relatives. So did Johnson's prediction hold?
 
-In 1970, the share of Americans born abroad hit 4.7 percent, its lowest since counting began in 1850. Then it climbed, and the newcomers came from new places.
+[long pause]
 
-In 1960, among the foreign-born who reported a birthplace, 75 percent had been born in Europe. By 1990, Europe's share was down to 22.9 percent. Latin America's share was 44.3 percent. And Asia's was 26.3 percent.
+It did not.
+
+In 1970, the share of Americans born abroad hit 4.7 percent, its lowest since counting began in 1850. Then it climbed.
+
+And by 1990, Europe's share was down to 22.9 percent. Latin America's share was 44.3 percent. And Asia's was 26.3 percent.
 
 [pause]
 

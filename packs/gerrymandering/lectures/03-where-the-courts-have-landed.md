@@ -69,7 +69,7 @@ In 2004 the experiment nearly ended. Four justices would have declared such clai
 
 The political scientists took that invitation seriously. The efficiency gap, partisan symmetry, the simulated neutral maps: the tools from the first lecture were built, in large part, to answer Kennedy.
 
-One more decision from those years matters enormously in 2026. Texas had redrawn its map mid-decade, in 2003, for nakedly partisan reasons. And the Court found mid-decade redistricting itself constitutionally unobjectionable.
+One more decision from those years matters enormously in 2026. Texas had redrawn its map mid-decade, in 2003, for openly partisan reasons. And the Court found mid-decade redistricting itself constitutionally unobjectionable.
 
 Then, in 2019, a case called Rucho closed the door.
 
@@ -155,21 +155,19 @@ How would that claim have fared before 2026? And what more does Callais demand? 
 
 Before 2026, those facts look much like Milligan, and Alabama lost. Compactness, cohesion and bloc voting were the heart of the case. A discriminatory effect was enough.
 
-After Callais, the plaintiffs must also support a strong inference of intentional deprivation, based on race. Their illustrative maps must achieve all the state's legitimate goals, incumbent protection included. And the state may recharacterize its lines as partisan choices, beyond federal review.
+After Callais, the plaintiffs must also support a strong inference of intentional deprivation, based on race. Their illustrative maps must achieve all the state's legitimate goals, incumbent protection included. And the state may defend its lines as partisan choices, which federal courts do not review.
 
 Same facts. [beat] Opposite trajectory.
 
-Now put three decisions together: Rucho, the South Carolina case, and Callais. A strategic loop emerges. Call it the Rucho two-step.
+Now put three decisions together: Rucho, the South Carolina case, and Callais. Critics say they form a loop. Call it the Rucho two-step.
 
-Accused of racial gerrymandering, a state can answer that it was partisan, not racial. And partisan gerrymandering is something no federal court may review. Accused under Section Two of diluting minority votes, the state can demand proof of racial intent, with politics as the innocent explanation.
+Accused of racial gerrymandering, a state can answer that it was partisan, not racial. And partisan gerrymandering is something no federal court may review. Accused under Section Two, Justice Kagan writes in dissent, "the State need do nothing more than announce a partisan gerrymander." The majority's "updates," she argues, in fact "eviscerate the law."
 
-Race and party are nearly collinear in the states where these cases arise. And the doctrine now resolves nearly every ambiguity in the map-drawer's favor.
+Race and party are nearly collinear in the states where these cases arise. The majority starts from that same overlap, and draws the opposite lesson. A Section Two suit, it argues, can be a partisan claim in disguise. And litigants cannot get around Rucho "by dressing their political-gerrymandering claims in racial garb."
 
-Those are the mechanics. The genuine disagreement is over what they amount to.
+It adds a point about power. The Fifteenth Amendment bans intentional discrimination. And Congress, it says, cannot "enforce a constitutional right by changing what the right is."
 
-Justice Kagan, in dissent, argues that the majority's "updates" in fact "eviscerate the law."
-
-Defenders of the decision argue that this is exactly what colorblind constitutionalism requires, and that Callais finally ended decades of court-compelled racial sorting.
+Both sides see the same overlap. They disagree about who is exploiting it.
 
 That is a contested question, not a settled one.
 
@@ -199,17 +197,17 @@ Take the reform advocate first. Three instruments remain: state constitutions; s
 
 > For the reform advocate: judicial leverage is the weakest it has been since 1986.
 
-So the honest reform position now treats litigation as a holding action, and legislation as the theory of change.
+That points reformers toward legislation, with litigation as a holding action.
 
 The partisan realist and the federalist stand closer together. The Court has largely adopted their jurisdictional map: politics for political questions, with Rucho expressly inviting Congress and the states to act. But the record complicates each position too.
 
-> For the partisan realist: the partisan label now doubles as a racial-claim defense.
+> For the partisan realist: critics say "partisan" now works as a racial-claim defense.
 
 That is the Rucho two-step. And Callais complicates the federalist's tidy division, with courts out of partisan claims and in on racial ones.
 
 > For the federalist: the racial lane courts were meant to patrol has narrowed.
 
-So each of them should be able to say whether that outcome vindicates neutral text, or launders discrimination. And each should be able to say what evidence distinguishes the two.
+So each of them should be able to say whether that outcome keeps courts to the law's text, as the majority holds, or shields discrimination, as the dissent charges. And each should be able to say what evidence distinguishes the two.
 
 ## What to keep
 
@@ -235,7 +233,7 @@ And five. The state-court pathway is open, with a yellow light. Moore v. Harper 
 
 [pause]
 
-Here is what this lecture has not settled. Is Callais rightly decided? On one side stands its colorblind reading of the Reconstruction Amendments. On the other stands Justice Kagan's charge that the majority's updates eviscerate the law.
+Here is what this lecture has not settled. Is Callais rightly decided? On one side stands the majority's holding that Section Two reaches no further than the Fifteenth Amendment's ban on intentional discrimination. On the other stands Justice Kagan's charge that the majority's updates eviscerate the law.
 
 You may already lean one way. So take the side you find less convincing, and state the best case for it.
 

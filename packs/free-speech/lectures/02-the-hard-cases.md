@@ -13,13 +13,19 @@ A thousand feet from the funeral stand members of the Westboro Baptist Church. T
 
 A jury awarded the grieving father millions, for intentional infliction of emotional distress.
 
-In 2011, in Snyder v. Phelps, the Supreme Court took that verdict away. [beat] Eight to one.
+Then the case, Snyder v. Phelps, went to the Supreme Court. [beat] Nine justices.
+
+Last time, you were given a closed list. So rule on this one yourself. Does the father keep his verdict? And how many of the nine will agree with you? Take a moment.
+
+[long pause]
+
+In 2011, the Court took the verdict away. [beat] Eight to one.
 
 What Westboro said, Chief Justice Roberts wrote, "in the whole context of how and where it chose to say it," was entitled to special protection. And that protection, he wrote, "cannot be overcome by a jury finding that the picketing was outrageous."
 
 [pause]
 
-Last time, the doctrine looked clean: a closed list of categories, and a crisp test for each. This lecture is about the cases where that doctrine produces results many thoughtful people find very hard to accept. Each time, those people have included at least one sitting justice.
+Last time, the doctrine looked clean: a closed list of categories, and a crisp test for each. This lecture is about the cases where that doctrine produces results many thoughtful people find very hard to accept. Often, those people have included a sitting justice.
 
 By the end, you should be able to state the rule in each hard case, and the best objection to it.
 

@@ -20,9 +20,9 @@ An override needs two-thirds of those voting in each house. That day, that meant
 - Override: two-thirds of each house
 - Pocket veto: no override
 
-As of December 2026, the Senate counts 2,599 vetoes since 1789. Congress has overridden 112.
+As of late December 2026, the Senate counts 2,600 vetoes since 1789. Congress has overridden 113.
 
-- 2,599 vetoes, 112 overridden
+- 2,600 vetoes, 113 overridden
 
 [check q1]
 

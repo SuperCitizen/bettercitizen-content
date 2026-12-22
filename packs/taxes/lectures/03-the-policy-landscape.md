@@ -51,11 +51,11 @@ There are two structural reasons, and they explain half of modern tax politics.
 
 The first is the budget window. A tax bill can pass the Senate with only 51 votes, through a process called reconciliation. But a reconciliation bill must fit an agreed deficit number over ten years. And under what is called the Byrd Rule, it cannot raise deficits beyond that window without offsets.
 
-Now do the arithmetic. A deduction that lasts four years costs a quarter as much, on paper, as a permanent one. So Congress buys the headline now, and books the cost as someone else's problem.
+Now do the arithmetic. A deduction that lasts four years costs, on paper, a fraction of what a permanent one costs. So a sunset lets a promise fit the number.
 
 The second reason is leverage. Every expiration is a future bill that must pass, and both parties can campaign on it. That is exactly how the old cliff organized tax politics, from 2017 to 2025.
 
-Last time, you met James Buchanan's idea of fiscal illusion: a bias toward taxes that citizens cannot see. It generalizes. The system is also biased toward giveaways that are visibly temporary, whose true permanent cost is never scored on the day of the vote.
+Last time, you met James Buchanan's idea of fiscal illusion: a bias toward taxes that citizens cannot see. By that logic, the system is also biased toward tax breaks that are visibly temporary, whose permanent cost is not scored on the day of the vote.
 
 The Congressional Budget Office, or CBO, has put a number on it. Making the temporary provisions permanent would add nearly another trillion dollars to the official price.
 
@@ -117,7 +117,9 @@ Four fights are open in 2026. We will take them one at a time.
 
 First, the child tax credit. In 2021, a temporary expansion made the credit worth 3,000 to 3,600 dollars per child, fully refundable, and paid monthly. That coincided with the lowest child poverty ever recorded: 5.2 percent, on the Census Bureau's supplemental measure. When the expansion lapsed, the rate jumped to 12.4 percent in 2022, and rose again in 2023.
 
-The 2025 law set the credit at 2,200 dollars per child. But it is refundable, meaning paid out as cash, only up to 1,700 dollars, and only for families with enough earnings. So the real dispute is full refundability, which is worth nothing to the highest earners, and everything to the poorest. There are proposals for it on both sides of the aisle.
+The 2025 law set the credit at 2,200 dollars per child. But it is refundable, meaning paid out as cash, only up to 1,700 dollars, and only for families with enough earnings. So the real dispute is full refundability: paying the whole credit to families with little or no earnings.
+
+Supporters argue that the credit should reach the poorest children in full. For a 2024 bill that moved that way, Senator Ron Wyden pointed to "the 16 million kids who stand to benefit." Opponents argue that the credit should reward work. The same bill, Senator Mike Crapo said, moved toward "a subsidy untethered to work." There are proposals on both sides of the aisle.
 
 [pause]
 
@@ -193,7 +195,7 @@ A reach back first. Near the start, I gave you two clocks that Congress wrote in
 
 [long pause]
 
-After 2028, the deductions for tips, overtime, seniors and car loans. That lands in a presidential election year, by design. Expect a re-run of the make-it-permanent fight.
+After 2028, the deductions for tips, overtime, seniors and car loans. That is a presidential election year. Expect a re-run of the make-it-permanent fight.
 
 In 2030, the SALT cap snaps back to 10,000 dollars for everyone. That re-arms the most regionally divisive issue in the code.
 

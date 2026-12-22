@@ -81,7 +81,7 @@ Here is one case. The spending package of December 2022 also carried the Elector
 
 > A bill that must pass can carry a measure that could not pass alone.
 
-And the deadlines are real. In the fall of 2025, the fiscal year began with no agreement in place. Much of the federal government shut down for 43 days. [beat] It was the longest shutdown in American history.
+And the deadlines are real. In the fall of 2025, the fiscal year began with no agreement in place. Much of the federal government shut down for 43 days. [beat] It was the longest shutdown in American history up to then.
 
 Let's put this to work. A senator has a popular bill on drug prices, and it cannot reach 60 votes. She tries to attach it to the year-end spending package. Why might that work, when the bill alone failed? Think it through.
 

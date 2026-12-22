@@ -30,7 +30,7 @@ questions:
       - id: d
         text: "The Supreme Court upheld the 51/49 rule as a binding regulation."
     correct_choice_id: b
-    explanation: "The 2013 proposed rule (REG-134417-13) drew a record 150,000+ comments and was shelved in 2014; riders have barred a fix ever since. Then in September 2025 the D.D.C. held in Freedom Path that both the 'primarily engaged' threshold and the multi-factor test of Revenue Ruling 2004-6 are unconstitutionally vague. The result is close to Kafka: a court says the standard is too vague to satisfy due process, and Congress forbids the agency from clarifying it. The '51/49' figure has never been law — it is practitioner folklore filling a regulatory vacuum."
+    explanation: "The 2013 proposed rule (REG-134417-13) drew a record 150,000+ comments and was shelved in 2014; riders have barred a fix ever since. Then in September 2025 the D.D.C. held in Freedom Path that both the 'primarily engaged' threshold and the multi-factor test of Revenue Ruling 2004-6 are unconstitutionally vague. The result: a court says the standard is too vague to satisfy due process, and Congress forbids the agency from clarifying it. The '51/49' figure has never been law — it is practitioner folklore filling a regulatory vacuum."
     concepts: [dark-money, irs-rules]
 
   - id: q3
@@ -62,7 +62,7 @@ questions:
       - id: d
         text: "Congress abolished its enforcement division in 2018."
     correct_choice_id: b
-    explanation: "The deadlock is structural arithmetic: six commissioners, a three-per-party cap, and a four-vote requirement for most action. Commissioner Ann Ravel's 2017 report documented substantive-vote deadlocks in enforcement matters rising from about 2.9% (2006) to about 30% (2016). CREW v. FEC actually broadened disclosure obligations — the courts vacated a narrowing regulation — but an obligation without an enforcer operates as a suggestion, which is why post-CREW reports still arrive listing no donors and the complaints die in ties."
+    explanation: "The deadlock is structural arithmetic: six commissioners, a three-per-party cap, and a four-vote requirement for most action. Commissioner Ann Ravel's 2017 report documented substantive-vote deadlocks in enforcement matters rising from about 2.9% (2006) to about 30% (2016). CREW v. FEC actually broadened disclosure obligations — the courts vacated a narrowing regulation — but enforcing them still takes four votes, which is why post-CREW reports still arrive listing no donors and the complaints die in ties. Defenders of the structure call the tie a safeguard against partisan enforcement."
     concepts: [dark-money, donor-disclosure]
 
   - id: q5

@@ -26,10 +26,10 @@ Ranked-choice voting asks you to rank the candidates. If nobody has a majority o
 
 ## The leader who loses
 
-Take 100 ballots. Brooks opens with 38 first choices, a comfortable win in a plurality count. But the other 62 ballots chain toward Avila as two trailing candidates are eliminated. Avila wins the final round, 62 to 38.
+Take 100 invented ballots and five candidates. Avery opens with 35 first choices, enough to win a plurality count. But Avery never gains another vote. Cruz opens with only 16, and as three other candidates are eliminated, their ballots all move to Cruz. Cruz wins the final round, 65 to 35.
 
-- Round one: Brooks leads with 38
-- Final round: Avila 62, Brooks 38
+- Round one: Avery leads with 35
+- Final round: Cruz 65, Avery 35
 
 > Plurality reads the top line. The instant runoff keeps reading down.
 
@@ -61,4 +61,4 @@ By one February 2026 count, ranked-choice voting is used in 49 American jurisdic
 - In use: 49 jurisdictions
 - Banned: 19 states
 
-The lesson lets you step through a ranked count round by round, counts one stack of ballots three ways, and shows where each system is used as of mid-2026. The next lesson weighs the tradeoffs.
+The lesson shows where each system is used as of mid-2026, and it counts those same 100 ballots six ways. How many different winners do you think come out?

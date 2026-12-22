@@ -125,15 +125,15 @@ For most of the twentieth century, the commerce power was the story of federal g
 
 Its outer limit was marked in 1942, by a dairy farmer from Ohio named Roscoe Filburn.
 
-Under the New Deal's wheat quotas, Filburn was allotted about 11 acres. He planted 23. He meant the excess mostly to feed his own livestock. And the extra wheat, 239 bushels of it, [beat] never left his farm.
+Under the New Deal's wheat quotas, Filburn was allotted about 11 acres. He planted 23. Some of his wheat he sold. The rest fed his animals, or made his own flour. [beat] So suppose the extra wheat, 239 bushels of it, never left his farm.
 
-The penalty came anyway: about 117 dollars. And the Supreme Court upheld it, unanimously, in a case called Wickard v. Filburn.
+The penalty came anyway: about 117 dollars.
 
-How can wheat that never leaves a farm be commerce among the states?
+Can that be right? How can wheat that never leaves a farm be commerce among the states?
 
-[beat]
+[long pause]
 
-Here is the Court's logic. One farmer's home-grown wheat is trivial. But add up every farmer doing likewise, and the effect on the national wheat market is substantial. And that is enough.
+In Wickard v. Filburn, the Supreme Court upheld the penalty, unanimously. Here is its logic. One farmer's home-grown wheat is trivial. But add up every farmer doing likewise, and the effect on the national wheat market is substantial. And that is enough.
 
 [pause]
 

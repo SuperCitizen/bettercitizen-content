@@ -103,7 +103,7 @@ December. A negotiated year-end deal implodes under outside political pressure, 
 
 March 2025. Rather than finish the twelve bills, Congress enacts a continuing resolution for the full year. Fiscal 2025 ends with zero regular spending bills passed.
 
-October 1. Fiscal 2026 opens with no deal. Funding lapses. Cloture vote after cloture vote fails. And the government stays closed for 43 days, the longest shutdown in the country's history.
+October 1. Fiscal 2026 opens with no deal. Funding lapses. Cloture vote after cloture vote fails. And the government stays closed for 43 days, the longest shutdown in the country's history up to then.
 
 November 12. The law that ends the shutdown carries three of the twelve bills to full-year passage. For the rest, it is yet another stopgap, with a new deadline in early 2026.
 

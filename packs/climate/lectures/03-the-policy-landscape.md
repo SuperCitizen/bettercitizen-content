@@ -41,11 +41,11 @@ The One Big Beautiful Bill Act dismantled the demand side of that machine, on a 
 
 Some things survived largely intact: credits for nuclear, geothermal and storage, on longer schedules, and a narrowed manufacturing credit.
 
+Three days later, the president signed an order on wind and solar, and it gives the case for repeal. Washington, it says, had "forced American taxpayers to subsidize expensive and unreliable energy sources." And those projects displaced "affordable, reliable, dispatchable domestic energy sources."
+
 What did that do to the outlook? The Rhodium Group publishes one: where American emissions will stand in 2035, measured against 2005. Under current policy, its answer is now 26 to 35 percent lower. A year earlier, with the credits and the rules intact, its answer was 38 to 56 percent lower.
 
 [pause]
-
-Call it roughly a decade of decarbonization, repriced in a single statute.
 
 Let's test what you have. The Clean Air Act of 1970 has survived eleven presidencies. The core credits of the Inflation Reduction Act lasted three years. What structural difference best explains the gap? Take a moment.
 
@@ -71,7 +71,7 @@ The second landmark is from 2022: West Virginia v. EPA. It capped how far that a
 
 So redesigning the whole system by agency rule did not survive. Whether the act limits the EPA to measures at each individual plant, the Court left open.
 
-The third landmark is the deregulatory turn of 2025 and 2026, which went to the wall itself. In February 2026, the EPA finalized the rescission of the endangerment finding, together with every federal greenhouse-gas standard for vehicles built on it. The agency billed it as the largest deregulatory action in American history. Petitions for review were filed the day the rule was published. In October 2026, the D.C. Circuit refused to suspend the rule while the case is heard.
+The third landmark is the deregulatory turn of 2025 and 2026, which went to the wall itself. In February 2026, the EPA finalized the rescission of the endangerment finding, together with every federal greenhouse-gas standard for vehicles built on it. The agency billed it as the largest deregulatory action in American history. Its stated ground is legal. The act never gave it this authority, it says, and how to respond to climate change "is a decision vested in Congress." Petitions for review were filed the day the rule was published. In October 2026, the D.C. Circuit refused to suspend the rule while the case is heard.
 
 Notice what changed, and what did not. Massachusetts v. EPA still stands. What changed is the agency's answer to the question that case ordered it to ask. The litigation now underway will decide whether that answer survives. Until it concludes, federal climate regulation is not rolled back so much as contested at the foundation.
 
@@ -103,19 +103,19 @@ In September 2025, as Washington was finalizing repeals, California extended its
 
 To the east, a compact called RGGI runs a cap-and-trade market for the power sector. With Virginia's return, it counts eleven states. Roughly thirty states maintain standards for renewable or clean electricity. And about two dozen governors recommitted their states to Paris-aligned targets after the federal withdrawal.
 
-This is federalism doing what its theorists promise. And the scholar who saw it clearest was Elinor Ostrom, the only political scientist to win the economics Nobel.
+The best-known case for this kind of federalism came from Elinor Ostrom, the only political scientist to win the economics Nobel.
 
 The consensus of her era held that climate is a problem of the global commons, and so only a global treaty could solve it. Against that consensus, Ostrom argued for polycentric governance. That means many semi-autonomous centers of decision, such as cities, states, regional compacts and firms, each acting at its own scale.
 
-Her case was not sentimental. A single global agreement, she observed, is brittle, slow, and starved of information. One defection can unravel it. Overlapping smaller systems experiment in parallel, copy what works, and build the trust that treaties presume. They also capture local benefits, like cleaner air and lower bills, which make action self-interested and not altruistic.
+Waiting for one global policy, she argued, risks waiting too long. Smaller systems, she said, experiment in parallel, copy what works, and build the trust that treaties presume. They also capture local benefits, like cleaner air and lower bills, which make action self-interested and not altruistic.
 
-Her argument has an honest limit. Polycentric action has yet to bend national emissions as far as a binding national policy would. Leakage is real. And the states that are acting cover a minority of American emissions.
+The argument has limits. Polycentric action has yet to bend national emissions as far as a binding national policy would. Leakage is real. And the states that are acting cover a minority of American emissions.
 
-Ostrom's reply was that redundancy is the point.
+Ostrom's answer was that waiting for the global level is "unreasonable."
 
-> Ostrom's wager: when one center fails, the system retains working parts.
+> Ostrom's wager: without trial and error, learning cannot occur.
 
-The American experience from 2022 to 2026 is about the cleanest natural experiment her theory has ever had. Whether action of this kind can substitute for a federal policy, or only bridge to one, is an open question.
+The states are now running that trial without Washington. Whether Washington's exit was a failure at the center or a correction of it is what the sides dispute. And whether action of this kind can substitute for a federal policy, or only bridge to one, is an open question.
 
 ## Price, mandate, or subsidy
 
@@ -159,7 +159,7 @@ Start with a summary, as of mid-2026.
 
 The American withdrawal took effect on January 27, 2026: the second exit in a decade. And the 2025 round of national pledges arrived late, and thin.
 
-China is now the variable that matters most. In September 2025, it announced its first absolute target for its whole economy: emissions 7 to 10 percent below their peak, by 2035. Analysts widely judged that conservative, against China's own pace of deployment. And that is the diplomatic point: underpromise, overdeliver, and let Washington own the ambition vacuum.
+China is now the variable that matters most. In September 2025, it announced its first absolute target for its whole economy: emissions 7 to 10 percent below their peak, by 2035. Analysts widely judged that conservative, against China's own pace of deployment.
 
 The fights over money continue. The finance goal for developing countries is now at least 300 billion dollars a year, by 2035. The climate talks of November 2025, in Belém, added a pledge to triple adaptation finance. They also showed the framework's limits. More than eighty countries pushed to put a roadmap for a fossil-fuel transition into the formal decision. Petrostates blocked it. It survived only as a voluntary process, outside the text.
 
@@ -199,7 +199,7 @@ Two. The EPA's authority rests on Massachusetts v. EPA and the endangerment find
 
 [beat]
 
-Three. The states extended while the federal layer reversed. California's carbon market now runs to 2045. And Ostrom's wager is that when one center fails, the system retains working parts.
+Three. The states extended while the federal layer reversed. California's carbon market now runs to 2045. And Ostrom's wager is that many centers, trying and learning, beat waiting for one.
 
 [beat]
 

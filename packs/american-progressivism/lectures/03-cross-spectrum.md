@@ -91,11 +91,11 @@ The third neighbor is socialism. Here the overlap is substantial, and it is cont
 
 American progressivism and democratic socialism share four commitments. Universal healthcare, universal education, and robust social insurance. Strong labor rights, and collective bargaining. A critique of unaccountable corporate power. And the view that wealth concentration is a political problem.
 
-So where is the line? Progressives generally accept market capitalism, with strong regulation and social insurance. Democratic socialists generally seek to transcend market capitalism: through worker ownership, through public provision of basic goods, or through a social democracy that crosses the threshold from a regulated market to something beyond the market.
+So where is the line? Progressives generally accept market capitalism, with strong regulation and social insurance. Democratic socialists generally seek to transcend it. They want substantial social ownership, in worker cooperatives and public enterprises, reached and kept only through democratic politics.
 
 > Progressives generally accept market capitalism. Democratic socialists generally seek to transcend it.
 
-And the streams inside progressivism stand at different distances from that line. The Sanders and Warren wing overlaps significantly with the social democrats in the Democratic Socialists of America. The New Deal liberal mainstream is closer to FDR's framing: "save capitalism from itself."
+And the streams inside progressivism stand at different distances from that line. The Sanders and Warren wing shares many programs with the Democratic Socialists of America, whose members generally treat those programs as steps toward social ownership. The New Deal liberal mainstream is closer to FDR's framing: "save capitalism from itself."
 
 Let's test that line on a well-known case.
 
@@ -221,7 +221,7 @@ That argument is open. It is being conducted in public, in real time.
 
 A defensible position about progressivism, whether you identify with the tradition or not, requires three things. A view on which stream best fits current conditions, or what synthesis is achievable. A view on how the tradition relates to its critics: where the strongest critiques bite, and where they miss. And an honest accounting of what evidence would change the position.
 
-When you are back at a screen, the lesson invites you to declare a position of your own, and to construct the strongest version of a view you reject.
+When you are back at a screen, the app invites you to declare a position of your own, and to construct the strongest version of a view you reject.
 
 This is the last lecture in this series. From here, the argument continues in the series on socialism, which examines the line between progressive and socialist in more detail.
 

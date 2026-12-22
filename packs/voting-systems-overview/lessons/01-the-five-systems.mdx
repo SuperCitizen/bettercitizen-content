@@ -65,78 +65,63 @@ duration_min: 16
 
 On March 3, 2009, the voters of Burlington, Vermont elected a mayor — and then spent a year arguing about who had actually won. Count only first choices, and Republican Kurt Wright led the field. Run the city's instant-runoff rules, and Progressive incumbent Bob Kiss won. Examine every head-to-head matchup hidden in those same ranked ballots, and Democrat Andy Montroll beat *both* of them — Wright by 56 to 44, Kiss by 54 to 46 — while finishing third. One stack of ballots, three defensible "winners," depending entirely on the counting rule. Burlington voters repealed instant-runoff voting the next year, 52 to 48, then re-adopted a version of it a decade later. The episode is the whole subject in miniature: a voting system is not neutral plumbing. It is a choice about which information on the ballot counts, and how.
 
-Most American jurisdictions use **plurality** voting for federal and most state offices. The four systems that follow it in this lesson are the live alternatives — either already in use somewhere in the United States or actively contested at the ballot box. This lesson explains how each works *mechanically*: what the ballot asks, how the count proceeds, where it is used as of mid-2026. The next lesson covers what each does well, what each does poorly, and where the evidence lands. The order matters. You can argue about tradeoffs intelligently only after you can describe each system in one paragraph without looking it up.
+Most American jurisdictions use **plurality** voting for federal and most state offices. The four systems that follow it in this lesson are the live alternatives. This lesson explains how each works *mechanically*, by running one stack of ballots through all five, and ends with where each is used as of mid-2026. The next lesson covers what each does well and poorly. The order matters. You can argue about tradeoffs intelligently only after you can describe each system in one paragraph without looking it up.
+
+## One stack of ballots
+
+Here is an invented election with 100 voters and five candidates. Each row is a bloc of voters who agree. The order is their honest ranking, and the number beside each name is the grade they would give that candidate, from 0 to 5. Anyone not listed gets a 0.
+
+| Voters | 1st choice | 2nd choice | 3rd choice |
+| --- | --- | --- | --- |
+| 35 | Avery (5) | Brooks (2) | Cruz (1) |
+| 25 | Brooks (5) | Cruz (3) | Avery (1) |
+| 16 | Cruz (5) | Brooks (2) | Diaz (1) |
+| 13 | Diaz (5) | Cruz (4) | Brooks (2) |
+| 11 | Ellis (5) | Cruz (4) | Brooks (2) |
+
+<Checkpoint question="Who do you think these 100 voters elected? Notice what you counted to decide.">
+  Hold on to your answer, because what you counted is the start of a voting system. If you said Avery, you counted first choices, as most American elections do. If you said Brooks, you may have noticed that 65 of the 100 would take Brooks over Avery. If you said Cruz, you may have seen how many voters list Cruz second. Nobody has won yet. That takes a rule, and there are five to try.
+</Checkpoint>
+
+Take the most familiar rule first.
 
 ## 1. Plurality — the incumbent system
 
-The ballot asks one question: pick one candidate. The winner is whoever gets the most votes — a [[term:plurality]] — even if that is far short of 50 percent. This is the rule for the U.S. House and Senate, for the presidential vote within most states, and for most state offices. Abraham Lincoln won the presidency in 1860 with 39.8 percent of the popular vote; Bill Clinton won in 1992 with 43 percent. Neither needed a majority, because plurality does not ask for one.
+The ballot asks one question: pick one candidate. The winner is whoever gets the most votes — a [[term:plurality]] — even if that is far short of 50 percent. This is the rule for the U.S. House and Senate, for the presidential vote within most states, and for most state offices. Abraham Lincoln won the presidency in 1860 with 39.8 percent of the popular vote; Bill Clinton won in 1992 with 43 percent. Neither needed a majority, because plurality does not ask for one. On our stack it elects Avery, with 35 votes to 25 for Brooks.
 
-The defining feature is that you cannot express any preference beyond a single first choice. If your favorite is unlikely to win, voting for them can help elect the candidate you like *least* — the **spoiler effect**. Some states patch this with a [[term:runoff-election]]: Georgia, for example, requires a second election between the top two if nobody clears a [[term:majority-threshold]]. But the patch costs a second campaign, a second election day, and (typically) a steep drop in turnout between rounds.
+The defining feature is that you cannot express any preference beyond a single first choice.
 
-The scholar's lens here belongs to Maurice Duverger, the French political scientist whose *Political Parties* (1951; English edition 1954) stated what is now called **Duverger's law**: "the simple-majority single-ballot system favours the two-party system." Of all the propositions in the book, he ventured, this one comes closest "to a true sociological law." He gave it two engines. The *mechanical effect*: a party that wins 15 percent of the vote everywhere wins zero seats anywhere, so plurality systematically converts dispersed support into nothing. The *psychological effect*: voters see the mechanical effect coming and desert third candidates in advance — Duverger described electors transferring their vote "to the less evil of its two adversaries in order to prevent the success of the greater evil." Political scientists measure the result with the *effective number of parties* (Laakso and Taagepera's 1979 index): plurality countries cluster near two; proportional systems run higher. Every reform system below is, in one way or another, an attempt to relax the pressures Duverger described — which is why parties comfortable under the current rules are so often the most determined opponents of changing them.
-
-<Checkpoint question="Polls show your favorite candidate running third in a plurality race. What does Duverger's psychological effect predict you will do — and what is the system-level consequence if most voters reason the same way?">
-  It predicts you will abandon your favorite and vote for whichever of the top two you dislike less, because a third-place vote is mechanically wasted. Aggregated across voters and repeated across elections, that reasoning starves third parties of votes *before* the count even happens — which is how a counting rule, not any law about parties, sustains a two-party system.
+<Checkpoint question="You are one of the 11 Ellis voters, and the polls show the race exactly as the table has it. What do you do with your one mark?">
+  If you said Ellis, you told the truth, and it helped elect Avery, whom you grade 0. Many people in your place would mark Brooks instead, a candidate they can live with, and the one closest to catching Avery. If the Cruz and Diaz voters reasoned the same way, Brooks would win 65 to 35, and three candidates would be left with no votes at all, though nobody had changed their mind about anyone.
 </Checkpoint>
+
+The first half of that problem, where voting for a favorite who can't win helps elect the candidate you like *least*, is called the **spoiler effect**. Some states patch it with a [[term:runoff-election]]: Georgia, for example, requires a second election between the top two if nobody clears a [[term:majority-threshold]]. On our stack that sends Avery and Brooks to a second round, and Brooks wins it 65 to 35. But the patch costs a second campaign, a second election day, and (typically) a steep drop in turnout between rounds.
+
+The second half, deserting your favorite in advance, belongs to Maurice Duverger, the French political scientist whose *Political Parties* (1951; English edition 1954) stated what is now called **Duverger's law**: "the simple-majority single-ballot system favours the two-party system." Of all the propositions in the book, he ventured, this one comes closest "to a true sociological law." He gave it two engines. The *mechanical effect*: a party that wins 15 percent of the vote everywhere wins zero seats anywhere, so plurality systematically converts dispersed support into nothing. The *psychological effect*: voters see the mechanical effect coming and desert third candidates in advance — Duverger described electors transferring their vote "to the less evil of its two adversaries in order to prevent the success of the greater evil." Political scientists measure the result with the *effective number of parties* (Laakso and Taagepera's 1979 index): plurality countries cluster near two; proportional systems run higher. Every reform system below is, in one way or another, an attempt to relax the pressures Duverger described — which is why parties comfortable under the current rules are so often the most determined opponents of changing them.
 
 ## 2. Ranked-choice voting (the instant-runoff form)
 
 The ballot asks you to rank candidates: first choice, second, third, as far as you care to go. If a candidate wins a majority of first choices, they win outright. If not, the last-place candidate is eliminated and each of their ballots transfers to its next-ranked continuing candidate. Repeat until someone holds a majority of the ballots still in play. The method is called [[term:instant-runoff]] because it simulates a series of runoff elections from a single ballot; "[[term:ranked-choice-voting]]" (RCV) is the umbrella term Americans now use for it. (A multi-winner cousin, the single transferable vote, elects legislatures in Ireland and Australia and the city council of Cambridge, Massachusetts — which has used it since 1941 — but it is rare in the U.S.)
 
-Reading the rule and running it are different experiences. Step through a 100-ballot illustrative election round by round:
+Our stack opens with Avery at 35, short of a majority, and Ellis in last place. Who will be standing at the end? Make your prediction, then step through the rounds.
 
-<RankedChoiceSim />
+<RankedChoiceSim
+  title="The same 100 ballots, counted by instant runoff"
+  candidates={['Avery', 'Brooks', 'Cruz', 'Diaz', 'Ellis']}
+  ballots={[
+    {ranking: ['Avery', 'Brooks', 'Cruz'], count: 35},
+    {ranking: ['Brooks', 'Cruz', 'Avery'], count: 25},
+    {ranking: ['Cruz', 'Brooks', 'Diaz'], count: 16},
+    {ranking: ['Diaz', 'Cruz', 'Brooks'], count: 13},
+    {ranking: ['Ellis', 'Cruz', 'Brooks'], count: 11},
+  ]}
+/>
 
-Watch what happens to the round-one leader. Brooks opens with 38 first choices — a comfortable win if this were a plurality count. But Brooks's voters ranked no one else, while the other 62 ballots chain toward Avila as Dimas and then Chen are eliminated: Avila wins the final round 62 to 38. That is the entire mechanical difference in one election. Plurality reads only the top line of each ballot; the instant runoff keeps reading down until a majority coalition emerges — and a candidate who leads on first choices can sit on a ceiling the transfers expose.
-
-Where it is used, as of mid-2026:
-
-- **Maine** adopted RCV by citizen initiative in 2016 (52 to 48) and first used it statewide in June 2018 — the first state to do so. A wrinkle: the Maine constitution requires only a plurality for *state* general elections, so after a 2017 advisory opinion from Maine's high court, RCV applies to all primaries and to general elections for federal office (president, U.S. Senate, U.S. House), but not to general elections for governor or the legislature.
-- **Alaska** adopted a combined system by initiative in 2020 (50.55 percent): a top-four all-candidate primary, then RCV in the general election. It survived a 2024 repeal initiative by 743 votes out of more than 320,000 after a recount — and a third ballot fight has already qualified for Alaska's 2026 ballot.
-- **Dozens of cities and counties** — 49 American jurisdictions in all, the two states included, by FairVote's February 2026 count — among them New York City (adopted 2019 with 73.5 percent, first used in the 2021 primaries), San Francisco (since 2004), and Minneapolis (since 2009). Washington, D.C. voters approved RCV plus semi-open primaries in November 2024 (Initiative 83, about 73 percent), though the D.C. Council funded only the ranked-ballot half — which debuts in the June 2026 primary while the semi-open provision waits.
-- **The counter-trend is just as real**: nineteen states — mostly Republican-led, from Tennessee and Florida (2022) through Ohio (March 2026) — have passed laws banning RCV, in most cases preempting cities from adopting it.
+Cruz wins. If you predicted Avery, notice that the round-one leader never gained a vote: plurality reads only the top line of each ballot, while the instant runoff keeps reading down until a majority coalition emerges, and a candidate who leads on first choices can sit on a ceiling the transfers expose. If you predicted Brooks, notice when Brooks went out. Ellis's 11 ballots lifted Cruz to 27, Diaz's 13 lifted Cruz to 40, and that left Brooks last at 25. Brooks's voters listed Cruz next, so Cruz beats Avery 65 to 35. The two kinds of runoff disagree because they choose *different finalists*: the two-round runoff locks in the top two first choices, while the transfers let Cruz overtake Brooks before the final round.
 
 > **Common misconception:** "RCV guarantees the winner has majority support." It guarantees a majority of *continuing* ballots in the final round. Ballots that ranked only eliminated candidates are "exhausted" and drop out of the denominator. In Burlington 2009, Bob Kiss won 48 percent of all ballots cast — a majority only after exhausted ballots were set aside.
 
-## Same ballots, three winners
-
-Here is the cleanest way to see that the counting rule is doing real work. Imagine 100 voters, five candidates, and the following honest preferences:
-
-| Voters | 1st choice | 2nd choice | 3rd choice |
-| --- | --- | --- | --- |
-| 35 | Avery | Brooks | Cruz |
-| 25 | Brooks | Cruz | Avery |
-| 16 | Cruz | Brooks | Diaz |
-| 13 | Diaz | Cruz | Brooks |
-| 11 | Ellis | Cruz | Brooks |
-
-Count these one stack of ballots three ways and you elect three different people:
-
-<Figure caption="The same 100 ballots produce Avery under plurality, Brooks under a top-two runoff, and Cruz under instant runoff. No one miscounted; the rules simply weigh different parts of the ballot.">
-
-<DataBars title="One election, three counting rules, three winners" unit="votes" max={100} groups={[
-  {label: 'Plurality: count first choices only', bars: [
-    {label: 'Avery — wins', value: 35, color: 'accent'},
-    {label: 'Brooks', value: 25, color: 'ink'},
-    {label: 'Cruz', value: 16, color: 'ink'},
-    {label: 'Diaz', value: 13, color: 'ink'},
-    {label: 'Ellis', value: 11, color: 'ink'},
-  ]},
-  {label: 'Top-two runoff: Avery vs. Brooks in a second election', note: 'Cruz, Diaz, and Ellis voters all prefer Brooks to Avery, so they break 65–35 for Brooks.', bars: [
-    {label: 'Brooks — wins', value: 65, color: 'blue'},
-    {label: 'Avery', value: 35, color: 'ink'},
-  ]},
-  {label: 'Instant runoff: eliminate last place, transfer, repeat', note: 'Ellis out first (Cruz 27), then Diaz (Cruz 40), then Brooks — whose voters transfer to Cruz.', bars: [
-    {label: 'Cruz — wins', value: 65, color: 'green'},
-    {label: 'Avery', value: 35, color: 'ink'},
-  ]},
-]} />
-
-And a fourth rule would crown a fourth result: Brooks beats every rival head-to-head (a "Condorcet winner") yet loses under instant runoff — exactly what happened to Montroll in Burlington in 2009.
-
-</Figure>
-
-Walk the instant runoff yourself to see the gears turn. First count: Avery 35, Brooks 25, Cruz 16, Diaz 13, Ellis 11 — no majority. Ellis is eliminated; those 11 ballots transfer to Cruz (27). Diaz goes next; 13 more to Cruz (40). Now Brooks, at 25, is last among the three remaining and is eliminated — and Brooks's voters listed Cruz next, so Cruz beats Avery 65 to 35. The runoff and the instant runoff disagree because they choose *different finalists*: the runoff locks in the top two first choices (Avery, Brooks), while IRV's transfers let Cruz overtake Brooks before the final round.
+Change one thing and count again.
 
 <Checkpoint question="Same 100 ballots, one change: Diaz's 13 voters rank Brooks second instead of Cruz. Walk the instant-runoff count. Who wins now?">
   **Brooks.** Ellis is still eliminated first (Cruz goes to 27). Diaz goes next — but those 13 ballots now flow to Brooks (38). Cruz, at 27, is now the one eliminated, and Cruz's ballots (the original 16 plus Ellis's 11) list Brooks next: Brooks beats Avery 65–35. Moral: under IRV, *who gets eliminated early* determines who survives to the final round — transfers are the whole game.
@@ -146,22 +131,41 @@ Walk the instant runoff yourself to see the gears turn. First count: Avery 35, B
 
 The ballot lists every candidate with a checkbox: mark every one you find acceptable. No ranking, no scores, no limit. The winner is whoever collects the most checks. Mechanically this is the smallest possible change to a plurality ballot — same grid, same counting machines, just delete the "vote for only one" rule — which is why its advocates pitch it as reform without new infrastructure.
 
-Its U.S. governmental track record is short and turbulent. Fargo, North Dakota adopted approval voting by initiative in 2018 with about 64 percent of the vote — the first American city to do so — and used it for city elections from 2020 through 2024. Then in April 2025 North Dakota's legislature banned both approval voting and RCV statewide (HB 1297), voiding Fargo's ordinance. St. Louis, Missouri adopted a variant in November 2020 (Proposition D, 68 percent): an open, nonpartisan approval-voting first round, with the top two advancing to a runoff. First used in the March 2021 mayoral race, it survives — Missouri voters banned RCV and approval voting statewide in 2024 (Amendment 7), but the amendment grandfathered St. Louis. Outside government, approval voting has a long, quieter career: several major professional societies, including the Mathematical Association of America and the Econometric Society, have elected their officers this way since the 1980s, a record documented by Steven Brams and Peter Fishburn, the method's leading academic theorists.
+Suppose every voter in our stack checks the candidates they graded 4 or 5. The Avery voters check only Avery, and the Brooks voters only Brooks. The Diaz and Ellis voters check their own favorite and Cruz too. With the Cruz bloc's 16, that makes 40 checks for Cruz, 35 for Avery and 25 for Brooks. Cruz wins. Notice what the ballot could not say: approval is binary, so a Diaz voter's favorite and the backup get identical support. That flattening is the price of approval's simplicity.
+
+Outside government, approval voting has a long, quiet career: several major professional societies, including the Mathematical Association of America and the Econometric Society, have elected their officers this way since the 1980s, a record documented by Steven Brams and Peter Fishburn, the method's leading academic theorists.
 
 ## 4. Score voting (range voting)
 
 The ballot asks you to grade every candidate on a numeric scale — 0 to 5, 0 to 10 — the way you would rate a restaurant. Same score for multiple candidates is allowed; skipping a candidate is allowed. The winner is the candidate with the highest total (or average). Score is the most *expressive* system in this lesson: it captures not just your ordering but how much daylight you see between candidates — a 5/4/0 ballot says something a ranking cannot.
 
+Add up the grades in our stack and Cruz wins again, with 286 points to 275 for Brooks and 200 for Avery. Few voters put Cruz first, but every bloc gives Cruz something.
+
 No U.S. government currently elects officials by score voting; its constituency is academic and online (ratings platforms are score voting for products). Its real-world relevance to this pack is twofold: it is the system the *Score the Vote* book in this library advocates, and it is the foundation for STAR, which was engineered specifically to fix score voting's biggest strategic weakness — a story the next lesson takes up in detail.
 
 ## 5. STAR voting (Score Then Automatic Runoff)
 
-STAR begins as score voting: rate every candidate 0 to 5. Then comes the twist that gives it its name. The two highest-scoring candidates advance to an "automatic runoff," decided not by scores but by *preferences*: your full ballot is consulted, and your vote in the runoff goes to whichever finalist you scored higher (score them equally and you abstain from that round). Scoring captures intensity; the runoff restores the one-person-one-vote head-to-head choice.
+STAR begins as score voting: rate every candidate 0 to 5. Then comes the twist that gives it its name. The two highest-scoring candidates advance to an "automatic runoff," decided not by scores but by *preferences*: your full ballot is consulted, and your vote in the runoff goes to whichever finalist you scored higher (score them equally and you abstain from that round). Scoring captures intensity; the runoff restores the one-person-one-vote head-to-head choice, so even a middle score leaves you a full-strength vote between the finalists.
 
-STAR is the youngest system here and the only one with no governmental adoption anywhere. Its proving ground is Oregon: party organizations there have used it for internal elections, and a citizen initiative to adopt it for city elections in Eugene (Measure 20-349) reached the ballot in May 2024 — and lost by roughly two to one. Six months later the small Oregon city of Oakridge voted on a three-election STAR trial and rejected it by just 24 votes, 575 to 551. As of mid-2026 STAR remains a proposal with an unusually rigorous simulation literature and no public-election track record, a combination worth keeping in mind when you weigh claims about it.
+In our stack the finalists are Cruz and Brooks. Cruz had more points. Who wins the runoff? Brooks, 60 to 40. The 35 Avery voters graded Brooks 2 and Cruz 1, and in the runoff that one-point difference counts as 35 whole votes.
 
-<Checkpoint question="On an approval ballot you check three of five candidates, including your absolute favorite. How much more does your ballot help your favorite than your third choice — and which two systems were designed to fix exactly that?">
-  Not at all — approval is binary, so all three checked candidates get identical support from you. That flattening is the price of approval's simplicity. **Score** voting restores intensity (you can give your favorite a 5 and your third choice a 2), and **STAR** adds a runoff on top so that expressing middle scores still leaves you a full-strength vote between the two finalists.
+<Figure caption="One stack of ballots, six counts, three winners. No one miscounted; the rules weigh different parts of the ballot.">
+
+| Rule | What it counted | Winner |
+| --- | --- | --- |
+| Plurality | First choices | Avery, 35 of 100 |
+| Top-two runoff | First choices, then a second election | Brooks, 65 to 35 |
+| Instant runoff | Rankings, with eliminations and transfers | Cruz, 65 to 35 |
+| Approval | Checks, for grades of 4 or 5 | Cruz, 40 checks |
+| Score | Total points | Cruz, 286 points |
+| STAR | Total points, then the top two head-to-head | Brooks, 60 to 40 |
+
+</Figure>
+
+There is one more test in these ballots. Brooks beats every rival one-on-one, which makes Brooks the "Condorcet winner." The runoff and STAR elected Brooks here; plurality, instant runoff, approval and score did not. Under instant runoff, that is exactly what happened to Montroll in Burlington in 2009. None of this ranks the systems, because the grades are invented, and other grades that fit the same rankings would elect other people.
+
+<Checkpoint question="Try it. The 35 Avery voters warm to Brooks and grade Brooks 4 instead of 2. Their order stays the same. Which of the six counts change?">
+  Approval and score, and both now elect Brooks: 60 checks to 40 for Cruz, and 345 points to 286. If you expected them all to move, look at what the others read. Plurality and both runoffs use only the order, and the order did not change. STAR had already elected Brooks.
 </Checkpoint>
 
 ## The five at a glance
@@ -173,6 +177,15 @@ STAR is the youngest system here and the only one with no governmental adoption 
 | Approval | Check all you accept | Most checks | St. Louis (with runoff); Fargo 2020–24 until a 2025 state ban |
 | Score | Grade everyone on a scale | Highest total | None |
 | STAR | Grade 0–5 | Runoff between top two scorers, by preference | None (rejected in Eugene, OR, 2024) |
+
+The record behind the last column, as of mid-2026:
+
+- **Maine** adopted RCV by citizen initiative in 2016 (52 to 48) and first used it statewide in June 2018 — the first state to do so. A wrinkle: the Maine constitution requires only a plurality for *state* general elections, so after a 2017 advisory opinion from Maine's high court, RCV applies to all primaries and to general elections for federal office (president, U.S. Senate, U.S. House), but not to general elections for governor or the legislature.
+- **Alaska** adopted a combined system by initiative in 2020 (50.55 percent): a top-four all-candidate primary, then RCV in the general election. It survived a 2024 repeal initiative by 743 votes out of more than 320,000 after a recount — and a third ballot fight has already qualified for Alaska's 2026 ballot.
+- **Dozens of cities and counties** — 49 American jurisdictions in all, the two states included, by FairVote's February 2026 count — among them New York City (adopted 2019 with 73.5 percent, first used in the 2021 primaries), San Francisco (since 2004), and Minneapolis (since 2009). Washington, D.C. voters approved RCV plus semi-open primaries in November 2024 (Initiative 83, about 73 percent), though the D.C. Council funded only the ranked-ballot half — which debuts in the June 2026 primary while the semi-open provision waits.
+- **The counter-trend is just as real**: nineteen states — mostly Republican-led, from Tennessee and Florida (2022) through Ohio (March 2026) — have passed laws banning RCV, in most cases preempting cities from adopting it.
+- **Approval voting** has a short and turbulent record in government. Fargo, North Dakota adopted approval voting by initiative in 2018 with about 64 percent of the vote — the first American city to do so — and used it for city elections from 2020 through 2024. Then in April 2025 North Dakota's legislature banned both approval voting and RCV statewide (HB 1297), voiding Fargo's ordinance. St. Louis, Missouri adopted a variant in November 2020 (Proposition D, 68 percent): an open, nonpartisan approval-voting first round, with the top two advancing to a runoff. First used in the March 2021 mayoral race, it survives — Missouri voters banned RCV and approval voting statewide in 2024 (Amendment 7), but the amendment grandfathered St. Louis.
+- **STAR** is the youngest system here and the only one with no governmental adoption anywhere. Its proving ground is Oregon: party organizations there have used it for internal elections, and a citizen initiative to adopt it for city elections in Eugene (Measure 20-349) reached the ballot in May 2024 — and lost by roughly two to one. Six months later the small Oregon city of Oakridge voted on a three-election STAR trial and rejected it by just 24 votes, 575 to 551. As of mid-2026 STAR remains a proposal with an unusually rigorous simulation literature and no public-election track record, a combination worth keeping in mind when you weigh claims about it.
 
 Read down the table and a pattern emerges: every reform system lets you say something plurality cannot — a backup choice, a boundary of acceptability, a grade. They differ in *what* extra information they collect and *how* the count uses it, and those differences are where the real argument lives.
 

@@ -24,9 +24,9 @@ But the most advertised provisions were given end dates. The deductions for tips
 
 ## Why sunset your own promise?
 
-Two reasons. First, the budget window. A bill passed under reconciliation rules needs only 51 Senate votes, but it must fit an agreed deficit number over ten years. A deduction that lasts four years costs a quarter as much on paper as a permanent one.
+Two reasons. First, the budget window. A bill passed under reconciliation rules needs only 51 Senate votes, but it must fit an agreed deficit number over ten years. A deduction that lasts four years costs, on paper, a fraction of what a permanent one costs.
 
-- Four years: a quarter of the cost
+- Four years: a fraction of the cost
 
 Second, leverage. Every expiration is a future must-pass bill that both parties can campaign on.
 

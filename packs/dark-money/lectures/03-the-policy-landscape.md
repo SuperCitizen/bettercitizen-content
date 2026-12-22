@@ -43,11 +43,11 @@ That teaches a structural lesson, and it reaches well beyond this bill. Disclosu
 
 There is a second reason. The parties' institutional positions have hardened, even where voters' views have not.
 
-Republican leadership has framed the bill, since 2010, as donor intimidation dressed as transparency. That is Mitch McConnell's long-standing position, sharpened after Bonta. Democratic leadership has made the bill a messaging staple, precisely because it fails.
+The leaders argue it in opposite terms. The day before the 2022 vote, Mitch McConnell said the bill "would reduce private citizens' privacy and chill Americans' constitutional rights." On the day, Chuck Schumer said it rests on the notion that "sunlight is the greatest of disinfectants."
 
 [pause]
 
-A reformer, a privacy advocate and a cynic can each find their priors confirmed in that. So keep the three positions from the last lecture in view as we go.
+So keep the three positions from the last lecture in view as we go.
 
 Let's test the pattern. The bill won 59 Senate votes in 2010, and 49 in 2022. Yet its advocates say public support has not collapsed.
 
@@ -61,7 +61,7 @@ So the lesson is about the Senate. Where sixty votes are needed, an idea's popul
 
 ## The regulators who can't
 
-If Congress is gridlocked, why not the agencies? Because each of the relevant regulators is, in its own way, structurally disabled. And the last two years have made that vivid. Three stories.
+If Congress is gridlocked, why not the agencies? Because each of the relevant regulators is, in its own way, structurally constrained. And the last two years have made that vivid. Three stories.
 
 Story one. The IRS is forbidden to act.
 
@@ -79,9 +79,9 @@ Not because of the court. The ruling declared the existing standard unconstituti
 
 The binding constraint is an appropriations rider. Process, not doctrine.
 
-So the legal position, as of mid-2026, is not far from Kafka. [beat] Too vague to enforce. Forbidden to clarify.
+So that is the legal position, as of mid-2026. [beat] Too vague to enforce. Forbidden to clarify.
 
-Whatever your camp, that is the strongest single exhibit for one claim: that the regime for these nonprofits is not a considered policy equilibrium, but an accident nobody is allowed to fix.
+Reformers read that as proof that the regime for these nonprofits is an accident nobody is allowed to fix. Privacy advocates answer that a policy Congress has reaffirmed this many times is a choice.
 
 Story two. The Johnson Amendment is wobbling, carefully.
 
@@ -93,7 +93,7 @@ On March 31, 2026, the court dismissed the case for lack of jurisdiction. So the
 
 But the tax agency has shown its hand on enforcement. And within days, the Treasury announced that formal guidance for religious organizations is coming.
 
-Watch this line. If charities gain electoral room, the dark-money map redraws itself around anonymous money that is also deductible. That would dwarf the story of the social welfare nonprofits.
+Watch this line. If charities gain electoral room, the dark-money map redraws itself around anonymous money that is also deductible. That could dwarf the story of the social welfare nonprofits.
 
 Story three. The FEC deadlocks by design.
 
@@ -107,7 +107,9 @@ A parting report by Commissioner Ann Ravel, in 2017, documented the trend. In 20
 
 Here is the consequence. The courts threw out a narrowing FEC regulation, and restored a broader duty to disclose the donors behind independent expenditures. And still, groups file reports listing no donors. Watchdogs complain. The complaints die in ties.
 
-> A disclosure obligation without an enforcer is a suggestion.
+> To reformers, a disclosure obligation without an enforcer is a suggestion.
+
+Defenders of the structure answer that the even split keeps either party from turning enforcement on the other. Bradley Smith, a former FEC chairman, told Congress that deadlocks are "the exception, rather than the rule." And where commissioners do vote as partisans, he said, a tie is "an important safeguard against partisan abuse."
 
 Now step back from the three stories. A reform proposal that begins "the FEC should" or "the IRS should" is an incomplete sentence, until it explains how the agency gets the capacity to act.
 
@@ -191,7 +193,7 @@ Three. The enforcement of the Johnson Amendment. The settlement failed on jurisd
 
 [beat]
 
-Four. The perennial return of the DISCLOSE Act. It will not clear sixty votes in this Senate. The serious question is whether any future majority treats the filibuster as the price of the status quo. Historically, disclosure has been the campaign-finance reform that majorities support and veto points kill.
+Four. The perennial return of the DISCLOSE Act. It will not clear sixty votes in this Senate. The open question is whether a future majority keeps the sixty-vote rule that has blocked it.
 
 ## What to keep
 
@@ -201,7 +203,7 @@ One. The DISCLOSE Act: introduced in every Congress, enacted never. Every floor 
 
 [beat]
 
-Two. The regulators can't. A rider bars the IRS from clarifying a standard that a court has called unconstitutionally vague. The FEC needs four votes out of six, and deadlocks. A disclosure obligation without an enforcer is a suggestion.
+Two. The regulators can't. A rider bars the IRS from clarifying a standard that a court has called unconstitutionally vague. The FEC needs four votes out of six, and it can deadlock. Reformers see an obligation without an enforcer. Defenders see a safeguard against partisan abuse.
 
 [beat]
 

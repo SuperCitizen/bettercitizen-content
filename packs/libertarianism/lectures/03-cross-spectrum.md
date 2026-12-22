@@ -241,6 +241,6 @@ A view on the evidence: the policy scoreboard and the Argentina experiment.
 
 And an honest accounting of what evidence would change your position.
 
-When you are back at a screen, the lesson invites you to declare a position, and to construct the strongest version of a view you reject.
+When you are back at a screen, the app invites you to declare a position, and to construct the strongest version of a view you reject.
 
 For now, go back to December 2023, and a president who campaigned with a chainsaw. [beat] The experiment is young, and the game is still being played. Resist the urge to score it at halftime.
