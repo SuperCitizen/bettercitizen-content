@@ -57,16 +57,18 @@ Nothing else is allowed: no links, no `[[term:…]]`, no components, no tables, 
 
 Three to six scenes, 180 to 420 spoken words (the checker fails a script under 150 or over 450). At the narrator's pace that is one to three minutes.
 
-1. **The open.** The lesson's hook as a scene, a case or a question, in two or three sentences. Never "welcome", never "in this video".
+A video is **one idea and one case**. If your scenes follow the lesson's sections in order, you have written the lesson in miniature, and the viewer has no reason to open it. Start again from the one thing they should be able to say afterwards.
+
+1. **The open.** The lesson's hook as a scene, a case or a question, in two or three sentences. Never "welcome", never "in this video". Leave its question open: a question put to the viewer, then a `[pause]`, then the answer is the cheapest way to make them want what follows.
 2. **The idea.** The one thing the lesson turns on, shown plainly: one or two scenes. Use the lesson's best example, not a summary of all of them.
 3. **Why it is not simple.** What the lesson complicates, disputes or leaves open, in one scene. A video that makes the subject sound finished has misled the viewer.
-4. **The hand-off.** One or two sentences on what the lesson itself has that the video did not: the cases, the figure, the argument on each side. End there.
+4. **The hand-off.** One or two sentences on what the lesson itself has that the video did not. Name the question the lesson answers, not a list of its contents: "The lesson follows the layout to its surprise" sends a viewer on; "the lesson has the cases and the figure" does not. End there.
 
 Per scene: one idea, at most one key line, at most four points. Every scene shows something besides its title, a key line or at least one point.
 
 - **Key lines**: two to five in a video, each 14 words or fewer, each able to stand alone on a screen.
 - **Points**: at least three in a video, eight words or fewer each. A point is a label for what was just said (a number with its unit, a name, a step), never a new fact and never a sentence the narrator did not cover. Write it straight after the sentence it belongs to.
-- **Stops**: one to three `[check …]` marks, using the ids of the lesson's own multiple-choice questions (`packs/<pack>/assessments/<lesson file>.yaml`). Put each one after the scene that gives the viewer what they need to answer it. Never before the video has taught it, and never in the first scene. If the video does not teach what a question asks, do not use that question. A lesson with no multiple-choice question has no stops.
+- **Stops**: one to three `[check …]` marks, using the ids of the lesson's own multiple-choice questions (`packs/<pack>/assessments/<lesson file>.yaml`). One is usual. Add a second or third only when the same idea carries it: a stop for every section pulls the script back toward covering the lesson. Put each one after the scene that gives the viewer what they need to answer it. Never before the video has taught it, and never in the first scene. If the video does not teach what a question asks, do not use that question. A lesson with no multiple-choice question has no stops.
 
 ## The shape of an introduction
 
@@ -79,10 +81,10 @@ A pack's `_intro.md` is shorter: two to four scenes, 90 to 220 spoken words (fai
 ## Truth and neutrality (non-negotiable)
 
 - **A lesson's video uses only that lesson's facts.** Every number, date, name, case and quotation is in the lesson: its body, a figure, a check, a card. Nothing from memory, however sure you are. A hedge in the lesson stays a hedge. An introduction uses only its pack: `pack.yaml` and the pack's lessons.
-- **Short is where neutrality breaks.** With two minutes it is tempting to give one side the example and the other side a clause. In a pack marked `contested: true`, every perspective the lesson gives gets a turn in the video, in the lesson's order, with the same verbs, about the same number of words, and a key line or a point of its own. The video never says which side is right and never gives one side the last word. If the lesson has more perspectives than the video has room for, name them all and say the lesson gives each its case; do not pick two.
+- **Short is where neutrality breaks.** With two minutes it is tempting to give one side the example and the other side a clause. In a pack marked `contested: true` there are two fair ways to do it, and nothing in between. Either every perspective the lesson gives gets a turn in the video, in the lesson's order, with the same verbs, about the same number of words, and a key line or a point of its own. Or, when the video's one idea is the question and not the answers, name every position in one sentence, with the same verbs, and say the lesson gives each its case. Never give some positions a turn and the others a mention, and do not pick two. The video never says which side is right, never gives one side the last word, and its narration holds no position of its own: a reading of contested events belongs to someone and is attributed to them.
 - **Packs that make a case.** The two reform books (`tags: [book]`) argue for something in their author's first person. Their videos say so in the first scene ("This is a chapter of Score the Vote. It is an argument, and the 'I' in it is the book's author.") and keep the chapter's objections at the strength the chapter gives them.
-- **Reading levels.** A script is written at its pack's `reading_level` and never mentions it. At level 1 a sentence averages 12 words and every new word is explained in the sentence that brings it in.
-- **Nothing is asked of the viewer** except through a stop. No "click", "tap", "scroll", "like" or "subscribe".
+- **Reading levels.** A script is written at its pack's `reading_level` and never mentions it. At level 1 a sentence averages 12 words and every new word is explained in the sentence that brings it in. A level 1 lesson is 600 to 1,000 words, so keep its video at the short end, 180 to 260 words, or the video is half the lesson.
+- **Nothing is asked of the viewer to do** except through a stop. No "click", "tap", "scroll", "like" or "subscribe". A question to think about, with a pause after it, is not asking them to do anything, and is often the best open.
 
 ## Writing for the narrator and the screen
 

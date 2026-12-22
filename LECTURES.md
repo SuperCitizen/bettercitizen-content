@@ -61,7 +61,7 @@ Nothing else is allowed in a script: no links, no `[[term:…]]`, no components,
    - the idea, concrete before abstract: the case, the year, the scene, then the rule;
    - the **key line** that states it;
    - the idea **again, in other words** or in an example;
-   - in most sections, a **think-pause**: a question, time to answer it, the answer.
+   - in most sections, a **think-pause**: a question, time to answer it, the answer. At least one of them comes before its reveal.
 4. **The gather.** "Let's gather it up. Four things to keep." Count them off, one or two sentences each, with a `[beat]` between. Reuse the key lines' own words.
 5. **What is not settled.** The lesson's closing discipline, in two to four sentences: the question this lecture leaves open.
 6. **The pointer.** The question the next lecture answers. For the last lesson of a pack, where the argument goes from here.
@@ -115,7 +115,7 @@ Both of them hold real cards. And that is the point.
 ```
 
 - **Take them from the lesson's `Checkpoint` and `QuickCheck` components first.** Those are already the right questions.
-- The question must be answerable from what the lecture has already said, by applying it, not by repeating it.
+- The question must be answerable from what the lecture has already said, by applying it, not by repeating it. One think-pause is the exception, and every lecture has it: **ask before you tell.** Put the opening case to the listener as a prediction or a ruling, pause, then give the outcome. Take it from the lesson's commit check. A room that has guessed is listening for the answer; a room that has been told is waiting for the next thing.
 - Always put `[long pause]` after it (or `[pause 5s]` when it takes working out), and always answer it, with the reason.
 - Never ask the listener to do, write, click or say anything. "Take a moment." "Think it through." "What would you say?"
 - **At least one recall prompt**: a moment that asks the listener to pull back something from earlier in the same lecture. "A minute ago I gave you three verbs. Can you still name them?" Pulling it back is what fixes it.
@@ -144,7 +144,7 @@ Exact, as the lesson has them, in quotation marks (the captions show them). Say 
 
 - A **figure or table** becomes the one thing it shows, in a sentence or two. Never read rows.
 - A **process or timeline** becomes a walk in order: "First… Then… Only then…"
-- A **simulator** becomes one run described: what you would set, what you would see, what it shows. You may point to the page once: "The lesson page has a simulator where you can try this."
+- A **simulator** becomes one run described: what you would set, what you would see, what it shows. You may point to the page once: "The lesson page has a simulator where you can try this." A guessing game (`GuessTheShare`) is the exception: do not describe it, run it. Ask, pause, then give the values.
 - **Flashcards** are the lesson telling you what must be remembered. Make sure every one of them is in the gather.
 
 ### Rhythm
@@ -168,17 +168,17 @@ Never: hype ("amazing", "incredible"), filler ("basically", "essentially", "at t
 A pack marked `contested: true` gives more than one position, usually in `<PerspectiveTabs>`. A lecture cannot show tabs, so it gives each perspective its turn, and builds the turns alike:
 
 1. **Set the question on ground nobody owns**: what is being decided, and what every side agrees is true.
-2. **Give each perspective the same four things**: who holds it, what they are trying to protect, their strongest argument in their own terms, and the evidence they point to. Keep the lesson's order and the lesson's names for the perspectives.
+2. **Give each perspective the same five things**: who holds it, what they are trying to protect, their strongest argument in their own terms, the evidence they point to, and the case that is hardest for them. "Who holds it" is one voice and one sentence of theirs, never a list of names: six scholars in a breath is a sound, not a position. Keep the lesson's order and the lesson's names for the perspectives.
 3. **Use the same verbs for every side.** If one side "argues" and "points to", so does the other. Never "claims" for one and "shows" for the other, and no adjective for one side's case that the other side's does not get.
 4. **Give each perspective its own key line**, attributed: `> The access-first case: the measured harms run one way.` One side never holds the only key line.
-5. **Say what the evidence settles and what it cannot.** Then stop. "That is a contested question, not a settled one" is a good last line for a section.
+5. **Say what the evidence settles and what it cannot**, and which part of the dispute is a difference of values that no evidence will settle. Then stop. "That is a contested question, not a settled one" is a good last line for a section.
 6. **One steel-man pause.** Once in the lecture, ask the listener to state the best case for the side they find less convincing, and give them `[pause 5s]`. This is the one question a lecture does not answer.
 
 The lecture never says which side is right, never softens a position its lesson states strongly, and never gives one side the last word as a habit.
 
 ### Packs that make a case
 
-The two reform books (`tags: [book]`) argue for something, in their author's first person, and say so. Their lectures keep that voice and that honesty: open by saying whose argument this is and what it argues for ("This is a chapter of Score the Vote. It is an argument, and the 'I' in it is the book's author."), and keep the chapter's objections and rival views at the strength the chapter gives them.
+The two reform books (`tags: [book]`) argue for something, in their author's first person, and say so. Their lectures keep that voice and that honesty: open by saying whose argument this is and what it argues for ("This is a chapter of Score the Vote. It is an argument, and the 'I' in it is the book's author."), and keep the chapter's objections and rival views at the strength the chapter gives them. Where the chapter works an objection on its own numbers and gives the objector a rejoinder, the lecture keeps both.
 
 ### When the lesson asks the reader to do something
 

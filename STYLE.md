@@ -18,12 +18,14 @@ read both before authoring.
   connective tissue: *because*, *which is why*, *the catch is*.
 - **Open cold.** Start each lesson with a hook — an anecdote, a number that
   shouldn't be true, a scene, a puzzle — before any definition. Two to five
-  sentences, then earn the abstraction.
+  sentences, then earn the abstraction. Leave the puzzle standing: do not give
+  the outcome or the moral in the open.
 - **Be concrete before abstract.** Name the year, the state, the case, the
   dollar figure. "States have plenary authority" lands only after South
   Carolina's legislature picking electors until 1860.
-- **Respect the reader's intelligence; assume zero prior coursework.** Define
-  terms on first use, then use them without apology.
+- **Respect the reader's intelligence; assume zero prior coursework.** Use a
+  thing first, in plain words, then name it, then use the name without apology.
+  No more than three new terms a section.
 - **Steel-man on contested ground.** Contested packs present each position as
   its smartest advocate would. No editorializing, no "some say." Attribute
   positions to real schools of thought and real scholars.
@@ -32,9 +34,10 @@ read both before authoring.
   Mayhew, Riker, Ostrom, Fenno, Schattschneider…), bring it in by name and
   work, in one or two paragraphs — a seminar aside, not a literature review.
   Only cite works you can verify exist.
-- **Keep the closing discipline.** Lessons end by stating what they did *not*
-  settle and where the live argument continues (existing "What this lesson is
-  not" convention). Keep it.
+- **Keep the closing discipline.** Lessons end by returning to the opening
+  case with what the reader now knows, then stating what they did *not* settle
+  and where the live argument continues. Not a stock heading and a stock
+  sentence, and never an instruction for using the app.
 
 ## Teaching moves (benchmarked against Crash Course)
 
@@ -76,17 +79,35 @@ What we deliberately do **not** copy:
 - **Their material.** Characters, running jokes, names, and scripts belong to
   Crash Course. We borrow techniques, never text.
 
+## Teaching moves (benchmarked against veteran professors)
+
+Crash Course set the bar for a clear explanation. For teaching, the bar is the professor who has taught the subject for forty years. In December 2026 we watched eighteen of the most-viewed lectures by long-serving professors on YouTube and reviewed every pack against what they do ([`reviews/2026-12-21-teaching-review.md`](reviews/2026-12-21-teaching-review.md)). The lessons already did what this guide asked. Where the guide was silent they mostly did not, so these moves are now rules in the spec (1.2.0):
+
+- **Ask before you tell.** The best of them make the room guess, vote or rule before anything is explained, and then use its answer. A cold open that poses a puzzle and solves it in the same paragraph has spent its best question. Leave the question standing and put the **commit check** straight after the open: a prediction, or a ruling on the opening case, whose answer names the tempting wrong answer and says why it tempts. It does not count toward the two to four.
+- **One case, carried.** A paragraph that names six cases has taught none. Take one and stay with it: who, when, what was at stake, what they did not yet know. The rest go in a table or a timeline. One lesson, one question.
+- **Change one fact and ask again.** After a rule, change one fact of the case and ask whether the answer changes. That is how a reader finds what the rule turns on. At least one check in a lesson does this.
+- **Use first, name second.** Let the reader reason with the thing before it has a name. The lecture guide has always said this; the page now does too.
+- **Read the source.** Where a text carries the point, put the passage in front of the reader, at any reading level, and ask a question only it can answer, directly under it and before any sentence that explains it.
+- **Numbers a person can hold.** No more than three figures in a paragraph of prose. One unit, held. "One family in five", not "22.2 percent". When you read a table, name the row that matters; better, ask what the reader expects before you read it.
+- **On contested ground, make the positions meet.** Steel-manning in parallel tabs is fair and static. Give each position the case that is hardest for it, carry one objection to a reply and a rejoinder, say which part of the dispute evidence could settle and which is a difference of values, and hand the reader the symmetry test: would your rule give the same answer if the other party held the office? The narrator still gives no verdict and holds no position, least of all in a lesson on current policy, which is where a sentence in one side's terms most easily slips in.
+- **Close where you opened.** Return to the opening case with what the reader now knows, then say what is unsettled and point on.
+- **The page and the lecture teach the same moves.** Where the lecture asks before a reveal, the page has a check in the same place. When you improve one, carry it to the other.
+
+What we deliberately do **not** copy: several of the most-viewed lecturers argue a thesis and tell the room what to think, give the other side only in its weakest form, or treat agreeing as having understood. We take their technique and none of that. As before: techniques, never text.
+
 ## Structure of a lesson body
 
 1. `# Title` (H1, matches frontmatter title)
-2. Cold-open hook (no heading)
-3. 3–6 `##` sections, each a real argument or mechanism — not a topic label
-4. **Checkpoints woven throughout** (see below): one after roughly every major
-   section, 2–4 per lesson. Never stack two back-to-back; never put one at the
-   very end (that's the assessment's job).
-5. At least one **figure or table** where it genuinely teaches (see below)
-6. Closing section: what's settled here / what's still contested, pointing to
-   the next lesson where applicable
+2. Cold-open hook (no heading), its question left standing
+3. The **commit check**: the reader predicts, chooses or rules on the opening
+   case before anything is explained
+4. 3–6 `##` sections, each a real argument or mechanism — not a topic label
+5. **Checkpoints woven throughout** (see below): one after roughly every major
+   section, 2–4 per lesson, the commit check not counted. Never stack two
+   back-to-back; never put one at the very end (that's the assessment's job).
+6. At least one **figure or table** where it genuinely teaches (see below)
+7. Closing section: back to the opening case, then what's settled here / what's
+   still contested, pointing to the next lesson where applicable
 
 Target length: **1,400–2,400 words** for regular lessons; **900–1,800** for
 book chapters. Expand with substance (mechanisms, history, evidence, named
@@ -196,18 +217,27 @@ The workhorse is the predict-then-reveal checkpoint:
 ```
 
 Rules:
-- The question must be answerable from what the reader just read, but should
-  require *applying* it (a scenario, a discrimination between near-misses),
-  not parroting it. The answer always explains *why*, in 1–4 sentences.
+- The commit check comes first, between the cold open and the first section,
+  and asks for a prediction or a ruling before anything is explained. Its
+  answer names the answer most readers reach first and says why it tempts.
+- After it, the question must be answerable from what the reader just read,
+  but should require *applying* it (a scenario, a discrimination between
+  near-misses), not parroting it. The answer always explains *why*, in 1–4
+  sentences. At least one check changes one fact of a case the lesson has
+  already taught. Pose the case neutrally: a stem that says an error is
+  present has done the reader's work.
 - `<QuickCheck>` (instant-feedback multiple choice) is the checkpoint's
   sibling — use it when the teaching move is discriminating between
-  near-misses. Together: 2–4 per lesson, never back-to-back, never at the
-  very end (that's the assessment's job).
+  near-misses. Together: 2–4 per lesson (the commit check apart), never
+  back-to-back, never at the very end (that's the assessment's job). Its
+  choices match in length, like an assessment's.
 - At most **one simulator** per lesson (`RankedChoiceSim`, `GerrymanderLab`,
   `TaxBracketExplorer`, `Path270`, `GuessTheShare`, `Scale`, `Ballot`), always followed by a
   paragraph naming what the reader should have noticed.
 - Sequences and structures: `Timeline`, `ProcessFlow`, `OrderIt`, `Flow`. Enumerable
-  drill: `Flashcards`, `MatchUp`. Contested positions: `PerspectiveTabs`.
+  drill: `Flashcards`, `MatchUp`. A drill rehearses vocabulary; it never stands
+  in for a check, and the last practice in a lesson is an application.
+  Contested positions: `PerspectiveTabs`.
 - For a purely Socratic pause (no answer revealed), use a markdown blockquote
   instead, sparingly — at most one per lesson:
 
@@ -332,11 +362,17 @@ Every regular-pack lesson ships an assessment file: 3–5 questions — mostly
 multiple-choice plus one closing `free-response` with a `socratic_seed`.
 Checkpoints in the body teach; the assessment *discriminates*:
 
-- Distractors are plausible near-misses (the classic confusions), never jokes.
+- Distractors are the confusions a learner really holds (the classic
+  near-misses), never jokes and never a view nobody has, and they match the
+  right answer in length. Spread the right answers across the letters.
 - Every multiple-choice question carries an `explanation` that teaches the
   distinction, not just names the right letter.
 - At least one question should require transfer to a novel scenario.
 - Don't reuse a checkpoint question verbatim.
+- A `socratic_seed` is a line of questioning for the coach, a sentence or two:
+  change one fact of the learner's answer, ask for the other side's best case,
+  or ask whether the answer would hold if the other party gained. It is never
+  a model answer.
 
 ## Book packs (`*-book`)
 
@@ -352,3 +388,8 @@ books and stay `contested: true`, `official: false`. Editorial treatment:
   like everything else. Remove the `Editorial note (M4 ingestion)` block once
   a chapter has real sources.
 - Checkpoints and figures apply to book chapters too.
+- A chapter that names an objection works it once on the chapter's own
+  numbers and gives the objector one rejoinder in the objector's own voice; it
+  does not defer every hard case to a later chapter. No check keys a
+  contested inference as the right answer. A later chapter asks the reader to
+  recall what an earlier one taught; it does not teach it again.

@@ -1,10 +1,23 @@
 {
   "$comment": "Generated from bettercitizen.ai (src/lib/lesson-spec). Do not edit by hand: change the spec there and run `pnpm lesson-spec:write`.",
   "id": "bettercitizen.lesson-spec",
-  "version": "1.1.0",
-  "updated": "2026-11-27",
+  "version": "1.2.0",
+  "updated": "2026-12-22",
   "summary": "How to write a Better Citizen lesson: three files (a reading version in MDX, a listening version for the narrator, and an assessment), the parts each needs in order, length and cadence targets, recall and challenge checks, and the sourcing and neutrality rules. Read it before writing or editing a lesson; validate_lesson checks a draft against it.",
   "changelog": [
+    {
+      "version": "1.2.0",
+      "date": "2026-12-22",
+      "changes": [
+        "Ask before telling. New: the commit check (checks.commit), a prediction or a ruling that sits between the cold open and the first section and is not counted toward the two to four. The cold open leaves its question standing (reading.cold-open); checks.apply applies after the commit check; at least one think-pause comes before its reveal (checks.think-pauses); a guessing game becomes a think-pause in a lecture (listening.figures). validate_lesson no longer counts a check placed before the first `##` section toward checks.count.",
+        "The page gets the listening rules it lacked: the closing returns to the opening case (reading.closing); use first, name second, with at most three new terms a section (reading.define); no more than three figures in a paragraph, and one unit held (reading.numbers); the two versions teach the same moves (workflow.same-moves).",
+        "Depth before breadth: one case carried through a lesson and one question a lesson (reading.one-case, reading.one-question); a check that changes one fact (checks.vary); ask before reading a table or a count (checks.predict-figure); read the source, with the question directly under the passage, at every reading level (reading.read-the-source, reading.level-2).",
+        "Contested ground: the narrator holds no position (neutrality.narrator); positions meet, each with the case that is hardest for it (neutrality.meet, listening.contested); a symmetry check (neutrality.symmetry); a tradition pack carries its outside critics (neutrality.critics); what a policy-landscape lesson is (neutrality.landscape); pair examples, then develop one from each side (neutrality.pair-examples).",
+        "Checks and assessments: pose the case neutrally (checks.neutral-stem); a drill is not a check (checks.drills); distractors are confusions a learner really holds, a QuickCheck’s choices match in length too, and right answers are spread across the letters (checks.assessment-distractors); what a socratic_seed is (checks.seed).",
+        "Reform books: work the named objection, give the objector one rejoinder, recall instead of re-teaching (reading.books). Check every pointer to a later lesson against that lesson (workflow.pointers).",
+        "These rules come from the teaching review of 21 December 2026 (bettercitizen-content/reviews/2026-12-21-teaching-review.md). None turns a valid lesson invalid: all the new rules are for the author and the editor, and existing lessons are brought up to them as they are revised."
+      ]
+    },
     {
       "version": "1.1.0",
       "date": "2026-11-27",
@@ -61,6 +74,14 @@
         {
           "id": "workflow.ai-label",
           "text": "Say which model drafted the text (create_lesson_draft records it). AI-drafted text is labeled until a person has reviewed it."
+        },
+        {
+          "id": "workflow.same-moves",
+          "text": "The two versions teach the same moves. Where the lecture asks before a reveal, the page has a check in the same place; where the lecture returns to its opening, so does the page. When you improve one version, carry the improvement to the other."
+        },
+        {
+          "id": "workflow.pointers",
+          "text": "Check every promise about a later lesson (“the next lesson takes up…”) against that lesson. A pointer to a question the next lesson drops is a broken link."
         }
       ]
     },
@@ -121,11 +142,11 @@
       "rules": [
         {
           "id": "order.reading",
-          "text": "Reading version: frontmatter; `# Title` (the frontmatter title); a cold open with no heading; 3 to 6 `##` sections, each a real argument or mechanism, with a check after roughly every major section; at least one figure or table where it teaches; a closing `##` section on what is settled and what is still contested, pointing to the next lesson."
+          "text": "Reading version: frontmatter; `# Title` (the frontmatter title); a cold open with no heading, its question left standing; the commit check; 3 to 6 `##` sections, each a real argument or mechanism, with a check after roughly every major section; at least one figure or table where it teaches; a closing `##` section that returns to the opening case, says what is settled and what is still contested, and points to the next lesson."
         },
         {
           "id": "order.listening",
-          "text": "Listening version: a cold open (20 to 40 seconds); the promise and the map (what the listener will be able to explain, then the stops counted off, three or four); 3 to 5 `##` sections, each a hand-off, the idea concrete before abstract, its key line, the idea again in other words, and in most sections a think-pause; the gather (“Let’s gather it up. Four things to keep.”); what is not settled; the pointer to the next lecture; the close, back at the opening image."
+          "text": "Listening version: a cold open (20 to 40 seconds); the promise and the map (what the listener will be able to explain, then the stops counted off, three or four); 3 to 5 `##` sections, each a hand-off, the idea concrete before abstract, its key line, the idea again in other words, and in most sections a think-pause, at least one of them before its reveal; the gather (“Let’s gather it up. Four things to keep.”); what is not settled; the pointer to the next lecture; the close, back at the opening image."
         },
         {
           "id": "order.assessment",
@@ -136,7 +157,7 @@
     {
       "id": "reading",
       "title": "The reading version",
-      "intro": "The bar: a chapter a college senior in a political science seminar would want to read. Rigorous enough to cite, written like a book, never like a slide deck. (Levels 1 and 2 keep the same bar for truth, written for younger or newer readers.)",
+      "intro": "The bar: a chapter a college senior in a political science seminar would want to read. Rigorous enough to cite, written like a book, never like a slide deck. (Levels 1 and 2 keep the same bar for truth, written for younger or newer readers.) And teach it the way a professor of forty years would: ask before telling, stay with one case, change one fact at a time.",
       "rules": [
         {
           "id": "reading.narrative",
@@ -144,7 +165,7 @@
         },
         {
           "id": "reading.cold-open",
-          "text": "Open cold: an anecdote, a number that should not be true, a scene or a puzzle, in two to five sentences, before any definition.",
+          "text": "Open cold: an anecdote, a number that should not be true, a scene or a puzzle, in two to five sentences, before any definition. Leave its question standing: do not give the outcome or the moral in the open.",
           "checked": "warning"
         },
         {
@@ -157,8 +178,16 @@
           "text": "Concrete before abstract: name the year, the state, the case, the person, the dollar figure, then the rule."
         },
         {
+          "id": "reading.one-case",
+          "text": "Carry one case through the lesson, far enough to reason from: who, when, what was at stake, what they did not yet know. Send the other cases to a table or a timeline. A paragraph that names six cases has taught none."
+        },
+        {
+          "id": "reading.one-question",
+          "text": "One lesson, one question. A lesson that needs four topics is two lessons."
+        },
+        {
           "id": "reading.define",
-          "text": "Assume zero prior coursework. Define a term on first use, then use it without apology."
+          "text": "Assume zero prior coursework. Use first, name second: let the reader reason with the thing in plain words, then give it its name, and use the name again within the section. No more than three new terms a section."
         },
         {
           "id": "reading.question-titles",
@@ -181,6 +210,14 @@
           "text": "Overturn an assumption with the text: lead with what the reader expects, then show the primary source."
         },
         {
+          "id": "reading.read-the-source",
+          "text": "Where a text carries the point, put the passage in front of the reader and read it: what a word does, what is left out. Ask a question only the passage can answer, directly under it and before any sentence that explains it."
+        },
+        {
+          "id": "reading.numbers",
+          "text": "No more than three figures in a paragraph of prose; the rest go in a table. Hold one unit through the lesson, and through the pack for a series that runs through it. Turn a rate into something a person can hold (“one family in five”). When you read a table, name the one row that matters."
+        },
+        {
           "id": "reading.scholars",
           "text": "Bring in the scholarship by name and work where it is load-bearing, in a paragraph or two. Only works you can verify exist."
         },
@@ -191,7 +228,7 @@
         },
         {
           "id": "reading.closing",
-          "text": "End with a section on what the lesson did not settle and where the live argument continues, pointing to the next lesson. Never end on a check.",
+          "text": "End with a section that returns to the opening case with what the reader now knows, says what the lesson did not settle and where the live argument continues, and points to the next lesson. Never end on a check, a stock sentence or an instruction for using the app.",
           "checked": "warning"
         },
         {
@@ -206,12 +243,12 @@
         },
         {
           "id": "reading.level-1",
-          "text": "Reading level 1 (read alone from about age 10): Flesch-Kincaid grade about 5 to 7, never above 8; a scene the reader has lived as the open; every new word defined in the sentence that brings it in; sentences of ordinary length (about twelve words); simplify, never falsify; two checks, one activity (MatchUp or OrderIt) and one or two figures; scholars left out.",
+          "text": "Reading level 1 (read alone from about age 10): Flesch-Kincaid grade about 5 to 7, never above 8; a scene the reader has lived as the open; every new word defined in the sentence that brings it in; sentences of ordinary length (about twelve words); simplify, never falsify; two checks (the commit check apart), one activity (MatchUp or OrderIt) and one or two figures; scholars left out.",
           "checked": "error"
         },
         {
           "id": "reading.level-2",
-          "text": "Reading level 2 (read alone from about age 14): grade about 9 to 11, never above 12; put a primary document in front of the reader at length (Callout type=\"sources\") and ask a question only it can answer; name a scholar when their argument is the open question.",
+          "text": "Reading level 2 (read alone from about age 14): grade about 9 to 11, never above 12; put a primary document in front of the reader at length (Callout type=\"sources\") and ask a question only it can answer, directly under the document; name a scholar when their argument is the open question.",
           "checked": "error"
         },
         {
@@ -254,6 +291,10 @@
           "id": "reading.tilde",
           "text": "Never ~~ around a number to mean “about”: it is strikethrough. Write “about”.",
           "checked": "warning"
+        },
+        {
+          "id": "reading.books",
+          "text": "A reform book’s chapter argues in its author’s voice. A chapter that names an objection works it once on the chapter’s own numbers, gives the objector one rejoinder in the objector’s own voice, and does not defer every hard case to a later chapter. No check keys a contested inference as the right answer. A later chapter asks the reader to recall what an earlier one taught; it does not teach it again."
         }
       ]
     },
@@ -264,8 +305,12 @@
       "rules": [
         {
           "id": "checks.count",
-          "text": "2 to 4 checks (Checkpoint, QuickCheck) a lesson, one after roughly every major section. A recall pair counts as one.",
+          "text": "2 to 4 checks (Checkpoint, QuickCheck) a lesson, one after roughly every major section. A recall pair counts as one, and the commit check is not counted.",
           "checked": "warning"
+        },
+        {
+          "id": "checks.commit",
+          "text": "The commit check: one check sits between the cold open and the first `##` section and asks the reader to predict, choose or rule on the opening case before anything is explained. It needs only the cold open and what earlier lessons taught. Its answer gives the outcome, names the answer most readers reach first, and says why that answer tempts."
         },
         {
           "id": "checks.recall-pair",
@@ -273,7 +318,23 @@
         },
         {
           "id": "checks.apply",
-          "text": "A check must be answerable from what the reader just read, by applying it to a scenario or telling near misses apart, never by parroting the last sentence. The answer always explains why, in 1 to 4 sentences."
+          "text": "After the commit check, a check must be answerable from what the reader just read, by applying it to a scenario or telling near misses apart, never by parroting the last sentence. The answer always explains why, in 1 to 4 sentences."
+        },
+        {
+          "id": "checks.vary",
+          "text": "At least one check changes one fact of a case the lesson has already taught and asks whether the answer changes. That is how a reader finds what a rule turns on."
+        },
+        {
+          "id": "checks.predict-figure",
+          "text": "When a table, a count or a chart carries the lesson’s pattern, ask before you read it: show the first round or the bare figure, ask what the reader expects or sees, then give the reading."
+        },
+        {
+          "id": "checks.neutral-stem",
+          "text": "Pose the case neutrally. A stem that says an error is present (“What is wrong with this?”) has done the reader’s work; let the answer name the tempting response."
+        },
+        {
+          "id": "checks.drills",
+          "text": "A MatchUp, OrderIt or Flashcards drill rehearses vocabulary. It never stands in for a check, and the last practice in a lesson is an application, not a drill."
         },
         {
           "id": "checks.not-back-to-back",
@@ -292,7 +353,7 @@
         },
         {
           "id": "checks.think-pauses",
-          "text": "A lecture has 2 to 4 think-pauses (one or two in a short one): a question, `[long pause]` or `[pause 5s]`, then the answer with its reason. Take them from the lesson’s checks first.",
+          "text": "A lecture has 2 to 4 think-pauses (one or two in a short one): a question, `[long pause]` or `[pause 5s]`, then the answer with its reason. At least one comes before its reveal, on a question the listener has not yet been told the answer to. Take them from the lesson’s checks first, the commit check above all.",
           "checked": "warning"
         },
         {
@@ -316,13 +377,17 @@
         },
         {
           "id": "checks.assessment-explanations",
-          "text": "Every multiple-choice question carries an explanation that teaches the distinction, and its correct_choice_id names one of its choices.",
+          "text": "Every multiple-choice question carries an explanation that teaches the distinction and says why the tempting wrong choice tempts, and its correct_choice_id names one of its choices.",
           "checked": "error"
         },
         {
           "id": "checks.assessment-distractors",
-          "text": "Distractors are plausible near misses (the classic confusions), never jokes, and match the right answer in length so the test cannot be gamed by picking the longest option. At least one question requires transfer to a new scenario.",
+          "text": "Distractors are the confusions a learner really holds (the classic near misses), never jokes and never a view nobody has, and match the right answer in length so the test cannot be gamed by picking the longest option; the same goes for a QuickCheck’s choices. Spread the right answers across the letters. At least one question requires transfer to a new scenario.",
           "checked": "warning"
+        },
+        {
+          "id": "checks.seed",
+          "text": "A socratic_seed is a line of questioning for the coach, a sentence or two: change one fact of the learner’s answer, ask for the other side’s best case, or ask whether the answer would hold if the other party gained. It is never a model answer."
         }
       ]
     },
@@ -421,7 +486,7 @@
         },
         {
           "id": "listening.figures",
-          "text": "A figure or table becomes the one thing it shows, in a sentence or two; a timeline becomes a walk in order; a simulator becomes one run described. Flashcards’ facts all belong in the gather."
+          "text": "A figure or table becomes the one thing it shows, in a sentence or two; a timeline becomes a walk in order; a simulator becomes one run described, except a guessing game, which becomes a think-pause: ask, pause, then give the values. Flashcards’ facts all belong in the gather."
         },
         {
           "id": "listening.voice",
@@ -449,7 +514,7 @@
         },
         {
           "id": "listening.contested",
-          "text": "Contested lessons: set the question on ground nobody owns; give each perspective the same four things (who holds it, what it protects, its strongest argument in its own terms, its evidence) with the same verbs; give each its own attributed key line; say what the evidence settles and what it cannot; once, ask the listener to state the best case for the side they find less convincing, with [pause 5s], and leave that one unanswered."
+          "text": "Contested lessons: set the question on ground nobody owns; give each perspective the same five things (who holds it, in one voice and one sentence of theirs, never a list of names; what it protects; its strongest argument in its own terms; its evidence; the case that is hardest for it) with the same verbs; give each its own attributed key line; say what the evidence settles and what it cannot; once, ask the listener to state the best case for the side they find less convincing, with [pause 5s], and leave that one unanswered."
         },
         {
           "id": "listening.books",
@@ -512,11 +577,31 @@
         },
         {
           "id": "neutrality.no-verdicts",
-          "text": "No verdicts on contested value questions. Steel-man and stop. Empirical findings are stated as findings."
+          "text": "No verdicts on contested value questions. Steel-man, let the positions meet, and stop. Empirical findings are stated as findings."
+        },
+        {
+          "id": "neutrality.narrator",
+          "text": "The narrator holds no position. A reading of contested events, a motive, or a judgment of who was right belongs to someone and is attributed to them, in the lesson, the lecture, the video and the assessment alike. A lesson on current policy is where this slips most: reread it for any sentence that explains a dispute in one side’s terms."
+        },
+        {
+          "id": "neutrality.meet",
+          "text": "Positions meet. Each names the case that is hardest for it, or what would change its mind. One objection is carried to a reply and a rejoinder, or every position is put to one shared case. Say which part of the disagreement evidence could settle and which part is a difference of values. A third position is a position, never the referee of the other two."
+        },
+        {
+          "id": "neutrality.symmetry",
+          "text": "In a contested lesson, one check hands the reader the symmetry test (would your rule give the same answer if the other party held the office, or the other group gained?), and one asks for the best case for the side the reader finds less convincing, as the lecture does."
         },
         {
           "id": "neutrality.pair-examples",
-          "text": "When a tool has been used or abused, pair a real example from each side. One-sided examples read as editorializing even when every fact is right."
+          "text": "When a tool has been used or abused, pair a real example from each side. One-sided examples read as editorializing even when every fact is right. Pair, then develop one case from each side: a run of one-clause examples teaches nothing."
+        },
+        {
+          "id": "neutrality.critics",
+          "text": "A pack that teaches a tradition in its adherents’ own terms carries the tradition’s strongest outside critics as the perspectives of its cross-spectrum lesson, each with the tradition’s reply. Packs of one kind are held to one standard: what one tradition is asked to face, all are."
+        },
+        {
+          "id": "neutrality.landscape",
+          "text": "A lesson that surveys current policy carries one case through and shows how each position reads the same table. It is never a status briefing with the positions reduced to tags."
         },
         {
           "id": "neutrality.perspectives",
@@ -735,7 +820,7 @@
       "name": "Checkpoint",
       "role": "check",
       "use": "Predict, then reveal. The reader commits to an answer before opening it. The workhorse check, and the home of the recall pair.",
-      "props": "question (string, required: must make the reader apply what they just read); hint (string, optional); children: the answer, which always says why, in 1 to 4 sentences"
+      "props": "question (string, required: makes the reader apply what they just read or, as the commit check, predict what comes next); hint (string, optional); children: the answer, which always says why, in 1 to 4 sentences"
     },
     {
       "name": "QuickCheck",
@@ -930,7 +1015,7 @@
       "correct_choice_id": "Multiple choice: the id of the right choice.",
       "explanation": "Multiple choice: required by this spec. Teaches the distinction, not just the letter.",
       "concepts": "Glossary slugs the question tests.",
-      "socratic_seed": "Free response: how the coach opens the discussion of the reader’s answer."
+      "socratic_seed": "Free response: how the coach opens the discussion of the reader’s answer: a question or two, never a model answer."
     }
   },
   "enums": {
@@ -1376,9 +1461,9 @@
     }
   ],
   "examples": {
-    "reading": "---\nschema: bettercitizen.lesson/v1\nslug: two-chambers\nkind: reading\ntitle: Why does a bill need both chambers?\nobjectives:\n  - Explain why a bill must pass the House and the Senate in identical words\nconcepts: [bicameralism]\nsources:\n  - type: website\n    citation: \"U.S. Constitution, Article I, Section 7, in the Constitution Annotated (Library of Congress, accessed 2026)\"\n    url: https://constitution.congress.gov/browse/article-1/section-7/\nduration_min: 12\n---\n\n# Why does a bill need both chambers?\n\nEvery Congress, the House passes bills that the Senate never votes on. Each one won a majority of the people's elected representatives, and each one died anyway. That is not a breakdown. It is the design.\n\n## Two locks on one door\n\nArticle I, Section 7 says a bill becomes law only after both the House and the Senate pass it, and only then goes to the president. Think of two locks on one door: neither key opens it alone. The image breaks in one place, which the next section takes up: the two locks are not cut alike, because the chambers are elected differently.\n\n<Checkpoint question=\"In your own words: what has to happen before a bill can reach the president?\">\n  Both chambers have to pass it, in the very same words. A House version and a Senate version that differ by a date are two bills, not one.\n</Checkpoint>\n\nThat last point surprises people, so test it on a case.\n\n<QuickCheck\n  question=\"The House passes a bill. The Senate passes it with one date changed. What happens next?\"\n  choices={[\n    {id: 'a', text: 'It goes to the president, since both chambers voted for it'},\n    {id: 'b', text: 'One chamber must pass the other chamber’s exact text first'},\n    {id: 'c', text: 'The Supreme Court decides which version is law'},\n  ]}\n  answer=\"b\"\n  explanation=\"Until both chambers have passed identical text there is no bill to present. The House can accept the Senate's change, or the two can reconcile their versions in a conference.\"\n/>\n\n## What this lesson doesn't settle\n\nWhether two locks protect liberty or merely slow it is an argument as old as the Constitution, and the next lesson puts its strongest cases side by side.\n",
-    "listening": "---\nschema: bettercitizen.lecture/v1\nlesson: two-chambers\n---\n\nPicture a door with two locks. You have one key. [beat] The door stays shut.\n\nThat is how a bill becomes law in the United States. By the end of this lecture, you will be able to say why. We will take it in two steps. First, what the Constitution requires. Then, why the requirement surprises people.\n\n## Two locks\n\nStart with the text. Article One, section seven, says a bill becomes law only after both chambers pass it. Only then does it go to the president.\n\n> A bill needs both chambers, in the same words.\n\nPut another way, the House and the Senate each hold a key, and neither key works alone.\n\n## The same words\n\nHere is the part people miss. Both chambers must pass the very same text.\n\n> Two different texts are two different bills.\n\nLet's test that. The House passes a bill. The Senate passes it too, with one date changed. Can it go to the president? Take a moment.\n\n[long pause]\n\nNot yet. [beat] One chamber has to pass the other's exact text first. Until then, there is no bill to sign.\n\n## What to keep\n\nA minute ago I gave you an image for all of this. Can you still picture it?\n\n[pause]\n\nTwo locks on one door. [beat] Both chambers must pass a bill. [beat] And they must pass the same words.\n\nWhether two locks protect liberty or only slow it down is still argued. The next lecture puts the strongest cases side by side.\n\n> Two keys, one door, the same words.\n",
-    "assessment": "schema: bettercitizen.assessment/v1\nlesson: two-chambers\nquestions:\n  - id: q1\n    kind: multiple-choice\n    text: \"A bill passes the Senate 60 to 40 and the House 250 to 180, but the House version adds one sentence. What is true?\"\n    choices:\n      - { id: a, text: \"It is ready for the president's signature\" }\n      - { id: b, text: \"It has not passed Congress until both chambers pass identical text\" }\n      - { id: c, text: \"The larger margin's version becomes law\" }\n    correct_choice_id: b\n    explanation: \"Article I, Section 7 requires both chambers to pass the same bill. Two different texts are two different bills, whatever the margins.\"\n  - id: q2\n    kind: free-response\n    text: \"Explain to a friend why a bill that won a majority in the House can still die.\"\n    socratic_seed: \"Ask what the second lock is, and who holds its key.\"\n"
+    "reading": "---\nschema: bettercitizen.lesson/v1\nslug: two-chambers\nkind: reading\ntitle: Why does a bill need both chambers?\nobjectives:\n  - Explain why a bill must pass the House and the Senate in identical words\nconcepts: [bicameralism]\nsources:\n  - type: website\n    citation: \"U.S. Constitution, Article I, Section 7, in the Constitution Annotated (Library of Congress, accessed 2026)\"\n    url: https://constitution.congress.gov/browse/article-1/section-7/\nduration_min: 12\n---\n\n# Why does a bill need both chambers?\n\nEvery Congress, the House passes bills that the Senate never votes on. Each one won a majority of the people's elected representatives. What is a bill like that?\n\n<Checkpoint question=\"A bill passes the House by a clear majority, and the Senate never votes on it. Is it law, half a law, or nothing?\">\n  Nothing. Most readers guess that a majority of the people's elected representatives must count for something, which is a fair guess and a wrong one. The bill died, and that is not a breakdown. It is the design.\n</Checkpoint>\n\n## Two locks on one door\n\nArticle I, Section 7 says a bill becomes law only after both the House and the Senate pass it, and only then goes to the president. Think of two locks on one door: neither key opens it alone. The image breaks in one place, which the next section takes up: the two locks are not cut alike, because the chambers are elected differently.\n\n<Checkpoint question=\"In your own words: what has to happen before a bill can reach the president?\">\n  Both chambers have to pass it, in the very same words. A House version and a Senate version that differ by a date are two bills, not one.\n</Checkpoint>\n\nThat last point surprises people, so change one fact and test it.\n\n<QuickCheck\n  question=\"The House passes a bill. The Senate passes it with one date changed. What happens next?\"\n  choices={[\n    {id: 'a', text: 'It goes to the president, since both chambers voted for it'},\n    {id: 'b', text: 'One chamber must pass the other chamber’s exact text first'},\n    {id: 'c', text: 'The Supreme Court decides which version is law'},\n  ]}\n  answer=\"b\"\n  explanation=\"Until both chambers have passed identical text there is no bill to present. The House can accept the Senate's change, or the two can reconcile their versions in a conference.\"\n/>\n\n## What this lesson doesn't settle\n\nGo back to the bill the House passed and the Senate never took up. It needed two keys and it had one. Whether two locks protect liberty or merely slow it is an argument as old as the Constitution, and the next lesson puts its strongest cases side by side.\n",
+    "listening": "---\nschema: bettercitizen.lecture/v1\nlesson: two-chambers\n---\n\nEvery Congress, the House passes bills that the Senate never votes on. Each one won a majority of the people's elected representatives. So what is a bill like that? Law? Half a law? Take a moment.\n\n[long pause]\n\nNothing. [beat] And that is not a breakdown. It is the design.\n\nPicture a door with two locks. You have one key. [beat] The door stays shut.\n\nThat is how a bill becomes law in the United States. By the end of this lecture, you will be able to say why. We will take it in two steps. First, what the Constitution requires. Then, why the requirement surprises people.\n\n## Two locks\n\nStart with the text. Article One, section seven, says a bill becomes law only after both chambers pass it. Only then does it go to the president.\n\n> A bill needs both chambers, in the same words.\n\nPut another way, the House and the Senate each hold a key, and neither key works alone.\n\n## The same words\n\nHere is the part people miss. Both chambers must pass the very same text.\n\n> Two different texts are two different bills.\n\nLet's test that. The House passes a bill. The Senate passes it too, with one date changed. Can it go to the president? Take a moment.\n\n[long pause]\n\nNot yet. [beat] One chamber has to pass the other's exact text first. Until then, there is no bill to sign.\n\n## What to keep\n\nA minute ago I gave you an image for all of this. Can you still picture it?\n\n[pause]\n\nTwo locks on one door. [beat] Both chambers must pass a bill. [beat] And they must pass the same words.\n\nWhether two locks protect liberty or only slow it down is still argued. The next lecture puts the strongest cases side by side.\n\nSo the bill the House passed, and the Senate never took up, had one key.\n\n> Two keys, one door, the same words.\n",
+    "assessment": "schema: bettercitizen.assessment/v1\nlesson: two-chambers\nquestions:\n  - id: q1\n    kind: multiple-choice\n    text: \"A bill passes the Senate 60 to 40 and the House 250 to 180, but the House version adds one sentence. What is true?\"\n    choices:\n      - { id: a, text: \"It can go to the president, since both chambers voted yes\" }\n      - { id: b, text: \"The version that won by the larger margin becomes the law\" }\n      - { id: c, text: \"It has not passed Congress: the two texts are not the same\" }\n    correct_choice_id: c\n    explanation: \"Article I, Section 7 requires both chambers to pass the same bill. Two different texts are two different bills, whatever the margins. Choice a tempts because both chambers did vote yes; they voted yes to different words.\"\n  - id: q2\n    kind: free-response\n    text: \"Explain to a friend why a bill that won a majority in the House can still die.\"\n    socratic_seed: \"Ask what the second lock is and who holds its key. Then change one fact: the Senate passes it too, with one word different.\"\n"
   },
   "schemaFingerprint": "ca3d8795"
 }
