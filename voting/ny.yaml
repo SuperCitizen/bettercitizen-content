@@ -1,0 +1,60 @@
+slug: ny
+name: New York
+checked: 2026-12-25
+office:
+  name: New York State Board of Elections
+  url: https://elections.ny.gov/
+registration:
+  url: https://elections.ny.gov/voter-registration-process
+  online_url: https://nyovr.elections.ny.gov/
+  note: Registering online takes a NY.gov ID account.
+elections:
+  - date: 2028-06-27
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-06-17
+      - method: mail
+        date: 2028-06-17
+        counts: received
+        note: The form must also be postmarked by June 12.
+      - method: in-person
+        date: 2028-06-17
+        note: This is a Saturday, so check your county board of elections' hours.
+    sources:
+      - type: statute
+        citation: N.Y. Elec. Law § 8-100 (primary and general election dates). New York State Senate.
+        url: https://www.nysenate.gov/legislation/laws/ELN/8-100
+      - type: statute
+        citation: N.Y. Elec. Law § 5-210 (mail and in-person registration deadlines). New York State Senate.
+        url: https://www.nysenate.gov/legislation/laws/ELN/5-210
+      - type: statute
+        citation: N.Y. Elec. Law § 5-800 (online applications count from the day they are sent). New York State Senate.
+        url: https://www.nysenate.gov/legislation/laws/ELN/5-800
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-28
+      - method: mail
+        date: 2028-10-28
+        counts: received
+        note: The form must also be postmarked by October 23.
+      - method: in-person
+        date: 2028-10-28
+        note: This is a Saturday, so check your county board of elections' hours.
+    sources:
+      - type: statute
+        citation: N.Y. Elec. Law § 8-100 (primary and general election dates). New York State Senate.
+        url: https://www.nysenate.gov/legislation/laws/ELN/8-100
+      - type: statute
+        citation: N.Y. Elec. Law § 5-210 (mail and in-person registration deadlines). New York State Senate.
+        url: https://www.nysenate.gov/legislation/laws/ELN/5-210
+      - type: statute
+        citation: N.Y. Elec. Law § 5-800 (online applications count from the day they are sent). New York State Senate.
+        url: https://www.nysenate.gov/legislation/laws/ELN/5-800

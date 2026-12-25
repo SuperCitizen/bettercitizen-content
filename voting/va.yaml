@@ -1,0 +1,180 @@
+slug: va
+name: Virginia
+checked: 2026-12-25
+office:
+  name: Virginia Department of Elections
+  url: https://www.elections.virginia.gov/
+registration:
+  url: https://www.elections.virginia.gov/registration/how-to-register/
+  online_url: https://vote.elections.virginia.gov/VoterInformation
+elections:
+  - date: 2027-06-15
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2027-06-04
+      - method: mail
+        date: 2027-06-04
+        counts: postmarked
+      - method: in-person
+        date: 2027-06-15
+        note: After June 4, at your registrar's office or polling place, on a provisional ballot.
+    note: A party may choose its candidates another way, so not every race has a primary.
+    sources:
+      - type: pdf
+        citation: Political party bulletin for the November 2, 2027 election, with the 2027 election calendar. Virginia Department of Elections.
+        url: https://www.elections.virginia.gov/media/candidatesandpacs/2027-candidate-bulletins/2027-11-02-Pol-Party-Bulletin.pdf
+      - type: pdf
+        citation: Schedule of general elections, 2026 to 2030. Virginia Department of Elections.
+        url: https://www.elections.virginia.gov/media/boardpapers/calendar/Five_year_election_day_calendar-2026_2030.pdf
+      - type: statute
+        citation: Va. Code § 24.2-416 (when registration records close). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-416/
+      - type: statute
+        citation: Va. Code § 24.2-414 (final day of registration). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-414/
+      - type: statute
+        citation: Va. Code § 24.2-416.4 (postmark on mailed applications). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-416.4/
+      - type: statute
+        citation: Va. Code § 24.2-420.1 (registering in person through election day). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-420.1/
+  - date: 2027-11-02
+    name: General election
+    kind: general
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2027-10-22
+      - method: mail
+        date: 2027-10-22
+        counts: postmarked
+      - method: in-person
+        date: 2027-11-02
+        note: After October 22, at your registrar's office or polling place, on a provisional ballot.
+    note: Voters choose the state Senate and House of Delegates, as well as local offices.
+    sources:
+      - type: website
+        citation: Upcoming elections. Virginia Department of Elections.
+        url: https://www.elections.virginia.gov/casting-a-ballot/calendars-schedules/upcoming-elections.html
+      - type: pdf
+        citation: Political party bulletin for the November 2, 2027 election, with the 2027 election calendar. Virginia Department of Elections.
+        url: https://www.elections.virginia.gov/media/candidatesandpacs/2027-candidate-bulletins/2027-11-02-Pol-Party-Bulletin.pdf
+      - type: pdf
+        citation: Schedule of general elections, 2026 to 2030. Virginia Department of Elections.
+        url: https://www.elections.virginia.gov/media/boardpapers/calendar/Five_year_election_day_calendar-2026_2030.pdf
+      - type: statute
+        citation: Va. Code § 24.2-416 (when registration records close). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-416/
+      - type: statute
+        citation: Va. Code § 24.2-414 (final day of registration). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-414/
+      - type: statute
+        citation: Va. Code § 24.2-416.4 (postmark on mailed applications). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-416.4/
+      - type: statute
+        citation: Va. Code § 24.2-420.1 (registering in person through election day). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-420.1/
+  - date: 2028-03-07
+    name: Presidential primary
+    kind: primary
+    ballot: [president]
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2028-02-25
+      - method: mail
+        date: 2028-02-25
+        counts: postmarked
+      - method: in-person
+        date: 2028-03-07
+        note: After February 25, at your registrar's office or polling place, on a provisional ballot.
+    note: Each party decides whether to hold one.
+    sources:
+      - type: pdf
+        citation: Schedule of general elections, 2026 to 2030. Virginia Department of Elections.
+        url: https://www.elections.virginia.gov/media/boardpapers/calendar/Five_year_election_day_calendar-2026_2030.pdf
+      - type: statute
+        citation: Va. Code § 24.2-544 (date of the presidential primary). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-544/
+      - type: statute
+        citation: Va. Code § 24.2-416 (when registration records close). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-416/
+      - type: statute
+        citation: Va. Code § 24.2-414 (final day of registration). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-414/
+      - type: statute
+        citation: Va. Code § 24.2-416.4 (postmark on mailed applications). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-416.4/
+      - type: statute
+        citation: Va. Code § 24.2-420.1 (registering in person through election day). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-420.1/
+  - date: 2028-06-20
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2028-06-09
+      - method: mail
+        date: 2028-06-09
+        counts: postmarked
+      - method: in-person
+        date: 2028-06-20
+        note: After June 9, at your registrar's office or polling place, on a provisional ballot.
+    note: A party may choose its candidates another way, so not every race has a primary.
+    sources:
+      - type: pdf
+        citation: Schedule of general elections, 2026 to 2030. Virginia Department of Elections.
+        url: https://www.elections.virginia.gov/media/boardpapers/calendar/Five_year_election_day_calendar-2026_2030.pdf
+      - type: statute
+        citation: Va. Code § 24.2-515 (date of the June primary). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-515/
+      - type: statute
+        citation: Va. Code § 24.2-416 (when registration records close). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-416/
+      - type: statute
+        citation: Va. Code § 24.2-414 (final day of registration). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-414/
+      - type: statute
+        citation: Va. Code § 24.2-416.4 (postmark on mailed applications). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-416.4/
+      - type: statute
+        citation: Va. Code § 24.2-420.1 (registering in person through election day). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-420.1/
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2028-10-27
+      - method: mail
+        date: 2028-10-27
+        counts: postmarked
+      - method: in-person
+        date: 2028-11-07
+        note: After October 27, at your registrar's office or polling place, on a provisional ballot.
+    sources:
+      - type: pdf
+        citation: Schedule of general elections, 2026 to 2030. Virginia Department of Elections.
+        url: https://www.elections.virginia.gov/media/boardpapers/calendar/Five_year_election_day_calendar-2026_2030.pdf
+      - type: statute
+        citation: 2 U.S.C. § 7 (federal general election day). United States Code.
+        url: https://uscode.house.gov/us/usc/t2/s7/
+      - type: statute
+        citation: Va. Code § 24.2-416 (when registration records close). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-416/
+      - type: statute
+        citation: Va. Code § 24.2-414 (final day of registration). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-414/
+      - type: statute
+        citation: Va. Code § 24.2-416.4 (postmark on mailed applications). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-416.4/
+      - type: statute
+        citation: Va. Code § 24.2-420.1 (registering in person through election day). Code of Virginia.
+        url: https://law.lis.virginia.gov/vacode/24.2-420.1/

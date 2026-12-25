@@ -1,0 +1,103 @@
+slug: ky
+name: Kentucky
+checked: 2026-12-25
+office:
+  name: Kentucky State Board of Elections
+  url: https://elect.ky.gov/Pages/default.aspx
+registration:
+  url: https://elect.ky.gov/Resources/Pages/Registration.aspx
+  online_url: https://vrsws.sos.ky.gov/ovrweb/govoteky/
+elections:
+  - date: 2027-05-18
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2027-04-19
+        note: By 4 p.m. local time.
+      - method: mail
+        date: 2027-04-20
+        counts: postmarked
+      - method: in-person
+        date: 2027-04-19
+        note: By close of business at the county clerk's office.
+    sources:
+      - type: pdf
+        citation: 2027 Election Calendar. Kentucky State Board of Elections.
+        url: https://elect.ky.gov/Resources/Documents/2027%20Election%20Calendar.pdf
+  - date: 2027-11-02
+    name: General election
+    kind: general
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2027-10-04
+        note: By 4 p.m. local time.
+      - method: mail
+        date: 2027-10-05
+        counts: postmarked
+      - method: in-person
+        date: 2027-10-04
+        note: By close of business at the county clerk's office.
+    sources:
+      - type: pdf
+        citation: 2027 Election Calendar. Kentucky State Board of Elections.
+        url: https://elect.ky.gov/Resources/Documents/2027%20Election%20Calendar.pdf
+  - date: 2028-05-16
+    name: Primary election
+    kind: primary
+    ballot: [president, state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-04-17
+        note: By 4 p.m. local time.
+      - method: mail
+        date: 2028-04-17
+        counts: postmarked
+      - method: in-person
+        date: 2028-04-17
+        note: By 4 p.m. local time.
+    note: A party may choose a caucus instead of the presidential primary, so a party may have no presidential contest on this ballot.
+    sources:
+      - type: statute
+        citation: KRS 118.025 (primary and general election dates). Kentucky Revised Statutes. Kentucky Legislature.
+        url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51687
+      - type: statute
+        citation: KRS 118.561 (presidential primary date). Kentucky Revised Statutes. Kentucky Legislature.
+        url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=27658
+      - type: statute
+        citation: KRS 118.555 (a party may choose a caucus instead). Kentucky Revised Statutes. Kentucky Legislature.
+        url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=27656
+      - type: statute
+        citation: KRS 116.045 (when registration closes, and the holiday rule). Kentucky Revised Statutes. Kentucky Legislature.
+        url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=52547
+      - type: statute
+        citation: KRS 116.0452 (postmarks and the 4 p.m. cutoff). Kentucky Revised Statutes. Kentucky Legislature.
+        url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55502
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-10
+        note: By 4 p.m. local time.
+      - method: mail
+        date: 2028-10-10
+        counts: postmarked
+      - method: in-person
+        date: 2028-10-10
+        note: By 4 p.m. local time.
+    sources:
+      - type: statute
+        citation: KRS 118.025 (primary and general election dates). Kentucky Revised Statutes. Kentucky Legislature.
+        url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51687
+      - type: statute
+        citation: KRS 116.045 (when registration closes, and the holiday rule). Kentucky Revised Statutes. Kentucky Legislature.
+        url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=52547
+      - type: statute
+        citation: KRS 116.0452 (postmarks and the 4 p.m. cutoff). Kentucky Revised Statutes. Kentucky Legislature.
+        url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55502

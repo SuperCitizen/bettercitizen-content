@@ -1,0 +1,46 @@
+slug: nh
+name: New Hampshire
+checked: 2026-12-25
+office:
+  name: New Hampshire Secretary of State
+  url: https://www.sos.nh.gov/elections
+registration:
+  url: https://www.sos.nh.gov/elections/register-vote
+elections:
+  - date: 2028-06-13
+    name: State primary election
+    kind: primary
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: in-person
+        date: 2028-06-13
+        note: At your polling place, with proof of who you are, your age, your citizenship and where you live.
+    sources:
+      - type: statute
+        citation: RSA 653:8 (state primary date, version in force from January 1, 2028). New Hampshire General Court.
+        url: https://gc.nh.gov/rsa/html/LXIII/653/653-8.htm
+      - type: statute
+        citation: RSA 654:7-a (registering at the polling place on election day). New Hampshire General Court.
+        url: https://gc.nh.gov/rsa/html/LXIII/654/654-7-a.htm
+      - type: website
+        citation: Register to Vote (election day registration, and what to bring). New Hampshire Secretary of State.
+        url: https://www.sos.nh.gov/elections/register-vote
+  - date: 2028-11-07
+    name: State general election
+    kind: general
+    set_by: law
+    register_by:
+      - method: in-person
+        date: 2028-11-07
+        note: At your polling place, with proof of who you are, your age, your citizenship and where you live.
+    sources:
+      - type: statute
+        citation: RSA 653:7 (state general election date). New Hampshire General Court.
+        url: https://gc.nh.gov/rsa/html/LXIII/653/653-7.htm
+      - type: statute
+        citation: RSA 654:7-a (registering at the polling place on election day). New Hampshire General Court.
+        url: https://gc.nh.gov/rsa/html/LXIII/654/654-7-a.htm
+      - type: website
+        citation: Register to Vote (election day registration, and what to bring). New Hampshire Secretary of State.
+        url: https://www.sos.nh.gov/elections/register-vote

@@ -1,0 +1,55 @@
+slug: nm
+name: New Mexico
+checked: 2026-12-25
+office:
+  name: New Mexico Secretary of State, Bureau of Elections
+  url: https://www.sos.nm.gov/voting-and-elections/
+registration:
+  url: https://www.sos.nm.gov/voting-and-elections/voting-faqs/voter-registration/
+  online_url: https://portal1.sos.nm.gov/OVR/WebPages/InstructionsStep1.aspx
+  note: Registering online takes a New Mexico driver's license or state ID card.
+elections:
+  - date: 2028-06-06
+    name: Primary election
+    kind: primary
+    ballot: [president, state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-05-09
+      - method: mail
+        date: 2028-05-09
+        counts: postmarked
+      - method: in-person
+        date: 2028-06-06
+        note: At your county clerk's office or a polling place in your county, with photo ID and proof of address.
+    sources:
+      - type: statute
+        citation: NMSA 1978, §§ 1-8-11 (primary date), 1-15A-2 (presidential primary, same date), 1-4-8 (registration deadline) and 1-4-5.7 (registering when you vote). NMOneSource.
+        url: https://nmonesource.com/nmos/nmsa/en/item/4351/index.do
+      - type: website
+        citation: Same Day Voter Registration FAQ (where you can register on election day). New Mexico Secretary of State.
+        url: https://www.sos.nm.gov/voting-and-elections/voting-faqs/same-day-voter-registration-faq/
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-10
+      - method: mail
+        date: 2028-10-10
+        counts: postmarked
+      - method: in-person
+        date: 2028-11-07
+        note: At your county clerk's office or a polling place in your county, with photo ID and proof of address.
+    sources:
+      - type: statute
+        citation: 2 U.S.C. § 7 (federal general election day). United States Code.
+        url: https://uscode.house.gov/us/usc/t2/s7/
+      - type: statute
+        citation: NMSA 1978, §§ 1-4-8 (registration deadline) and 1-4-5.7 (registering when you vote). NMOneSource.
+        url: https://nmonesource.com/nmos/nmsa/en/item/4351/index.do
+      - type: website
+        citation: Same Day Voter Registration FAQ (where you can register on election day). New Mexico Secretary of State.
+        url: https://www.sos.nm.gov/voting-and-elections/voting-faqs/same-day-voter-registration-faq/

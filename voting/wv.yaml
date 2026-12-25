@@ -1,0 +1,57 @@
+slug: wv
+name: West Virginia
+checked: 2026-12-25
+office:
+  name: West Virginia Secretary of State, Elections Division
+  url: https://sos.wv.gov/elections
+registration:
+  url: https://sos.wv.gov/elections/voter-information/elections-frequently-asked-questions-faqs
+  online_url: https://ovr.sos.wv.gov/Register/Landing
+elections:
+  - date: 2028-05-09
+    name: Primary election
+    kind: primary
+    ballot: [president, state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-04-18
+      - method: mail
+        date: 2028-04-18
+        counts: postmarked
+      - method: in-person
+        date: 2028-04-18
+        note: At your county clerk's office, by the close of business.
+    sources:
+      - type: statute
+        citation: W. Va. Code § 3-5-1 (date of the primary election). West Virginia Code.
+        url: https://code.wvlegislature.gov/3-5-1/
+      - type: statute
+        citation: W. Va. Code § 3-5-13a (order of offices on the ballot, with President first). West Virginia Code.
+        url: https://code.wvlegislature.gov/3-5-13a/
+      - type: statute
+        citation: W. Va. Code § 3-2-6 (registration deadline, and weekends and holidays). West Virginia Code.
+        url: https://code.wvlegislature.gov/3-2-6/
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-17
+      - method: mail
+        date: 2028-10-17
+        counts: postmarked
+      - method: in-person
+        date: 2028-10-17
+        note: At your county clerk's office, by the close of business.
+    sources:
+      - type: statute
+        citation: W. Va. Code § 3-1-31 (date of the general election). West Virginia Code.
+        url: https://code.wvlegislature.gov/3-1-31/
+      - type: statute
+        citation: 2 U.S.C. § 7 (federal general election day). United States Code.
+        url: https://uscode.house.gov/us/usc/t2/s7/
+      - type: statute
+        citation: W. Va. Code § 3-2-6 (registration deadline, and weekends and holidays). West Virginia Code.
+        url: https://code.wvlegislature.gov/3-2-6/

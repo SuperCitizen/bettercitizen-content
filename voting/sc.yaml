@@ -1,0 +1,91 @@
+slug: sc
+name: South Carolina
+checked: 2026-12-25
+office:
+  name: South Carolina State Election Commission
+  url: https://scvotes.gov/
+registration:
+  url: https://scvotes.gov/voters/register-to-vote/
+  online_url: https://vrems.scvotes.sc.gov/ovr/start
+elections:
+  - date: 2028-06-13
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-05-14
+      - method: mail
+        date: 2028-05-15
+        counts: postmarked
+      - method: in-person
+        date: 2028-05-12
+        note: At your county office by 5 p.m., unless your county also opens that weekend.
+    sources:
+      - type: statute
+        citation: S.C. Code §§ 7-13-15 and 7-13-40 (date of party primaries). South Carolina Code of Laws.
+        url: https://www.scstatehouse.gov/code/t07c013
+      - type: statute
+        citation: S.C. Code §§ 7-5-150, 7-5-155 and 7-5-185 (when registration closes; by mail; online). South Carolina Code of Laws.
+        url: https://www.scstatehouse.gov/code/t07c005
+      - type: website
+        citation: 'Register to vote: voter registration FAQs. South Carolina State Election Commission.'
+        url: https://scvotes.gov/voters/register-to-vote/
+      - type: pdf
+        citation: 2026 election calendar (how the 30-day deadline works when it falls on a Sunday). South Carolina State Election Commission.
+        url: https://scvotes.gov/wp-content/uploads/2026/11/2026-11-4-Election-Calendar-Draft-scVOTES_.pdf
+  - date: 2028-06-27
+    name: Primary runoff
+    kind: runoff
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-05-14
+      - method: mail
+        date: 2028-05-15
+        counts: postmarked
+      - method: in-person
+        date: 2028-05-12
+        note: At your county office by 5 p.m., unless your county also opens that weekend.
+    note: Held only if needed. The registration deadline is the same as for the June 13 primary.
+    sources:
+      - type: statute
+        citation: S.C. Code §§ 7-13-40 and 7-13-50 (second primary two weeks after the first). South Carolina Code of Laws.
+        url: https://www.scstatehouse.gov/code/t07c013
+      - type: statute
+        citation: S.C. Code §§ 7-5-150, 7-5-155 and 7-5-185 (when registration closes; by mail; online). South Carolina Code of Laws.
+        url: https://www.scstatehouse.gov/code/t07c005
+      - type: website
+        citation: 'Register to vote: voter registration FAQs. South Carolina State Election Commission.'
+        url: https://scvotes.gov/voters/register-to-vote/
+      - type: pdf
+        citation: 2026 election calendar (how the 30-day deadline works when it falls on a Sunday). South Carolina State Election Commission.
+        url: https://scvotes.gov/wp-content/uploads/2026/11/2026-11-4-Election-Calendar-Draft-scVOTES_.pdf
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-08
+      - method: mail
+        date: 2028-10-10
+        counts: postmarked
+      - method: in-person
+        date: 2028-10-06
+        note: At your county office by 5 p.m., unless your county also opens that weekend.
+    sources:
+      - type: statute
+        citation: S.C. Code § 7-13-10 (date of general elections). South Carolina Code of Laws.
+        url: https://www.scstatehouse.gov/code/t07c013
+      - type: statute
+        citation: S.C. Code §§ 7-5-150, 7-5-155 and 7-5-185 (when registration closes; by mail; online). South Carolina Code of Laws.
+        url: https://www.scstatehouse.gov/code/t07c005
+      - type: website
+        citation: 'Register to vote: voter registration FAQs. South Carolina State Election Commission.'
+        url: https://scvotes.gov/voters/register-to-vote/
+      - type: pdf
+        citation: 2026 election calendar (how the 30-day deadline works when it falls on a Sunday). South Carolina State Election Commission.
+        url: https://scvotes.gov/wp-content/uploads/2026/11/2026-11-4-Election-Calendar-Draft-scVOTES_.pdf

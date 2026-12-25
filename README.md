@@ -24,6 +24,7 @@ public — that is the whole point.
 | `persons/` | **Editorial** people (tier 3/4 commentators, journalists, public figures). | YAML, one file per person |
 | `scripts/` | Dev-only structural checks (MDX compile, catalog whitelist, render smoke test). Content authors never need these. | Node |
 | `touchstones/` | Touchstones — short memorable lines in four kinds (`saying`/`quote`/`fact`/`number`), the corpus behind the app's recall training. Authoring standard: [TOUCHSTONES.md](TOUCHSTONES.md). | YAML, one file per item |
+| `voting/` | Each state's voter registration links, elections office, and 2027–2028 election dates and deadlines, D.C. included. Every date has an official source, and `checked` is the day the file was last verified ([ADR 0008](docs/adr/0008-voter-registration-and-election-dates.md)). | YAML, one file per state |
 | `meta/` | Repo-level data: read by the validator *and* the authoring prompts (e.g. `banned-sources.yaml`), and by the app (`courts.yaml`; `first-run.yaml`, what a newcomer's first run opens on). | YAML |
 | `docs/` | Decisions about the lesson format (`docs/adr/`), and what they ask of the engine and the apps that render lessons (`docs/core-requests.md`, `docs/renderer-requests.md`). | Markdown |
 

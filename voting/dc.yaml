@@ -1,0 +1,60 @@
+slug: dc
+name: District of Columbia
+checked: 2026-12-25
+office:
+  name: District of Columbia Board of Elections
+  url: https://www.dcboe.org/
+registration:
+  url: https://www.dcboe.org/voters/register-to-vote/register-update-voter-registration
+  online_url: https://vr.dcboe.org/213324797239968?agency_code=12
+elections:
+  - date: 2028-06-06
+    name: Primary election
+    kind: primary
+    ballot: [president, state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-05-16
+      - method: mail
+        date: 2028-05-16
+        counts: received
+      - method: in-person
+        date: 2028-06-06
+        note: At any vote center, with proof of where you live.
+    sources:
+      - type: statute
+        citation: D.C. Code § 1-1001.05(b) (date of the presidential preference primary). Code of the District of Columbia.
+        url: https://code.dccouncil.gov/us/dc/council/code/sections/1-1001.05
+      - type: statute
+        citation: D.C. Code § 1-1001.10 (dates of primary and general elections). Code of the District of Columbia.
+        url: https://code.dccouncil.gov/us/dc/council/code/sections/1-1001.10
+      - type: statute
+        citation: D.C. Code § 1-1001.07 (registration deadlines and same-day registration). Code of the District of Columbia.
+        url: https://code.dccouncil.gov/us/dc/council/code/sections/1-1001.07
+      - type: website
+        citation: Register/Update Voter Registration (registration deadlines). District of Columbia Board of Elections.
+        url: https://www.dcboe.org/voters/register-to-vote/register-update-voter-registration
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-17
+      - method: mail
+        date: 2028-10-17
+        counts: received
+      - method: in-person
+        date: 2028-11-07
+        note: At any vote center, with proof of where you live.
+    sources:
+      - type: statute
+        citation: D.C. Code § 1-1001.10 (dates of primary and general elections). Code of the District of Columbia.
+        url: https://code.dccouncil.gov/us/dc/council/code/sections/1-1001.10
+      - type: statute
+        citation: D.C. Code § 1-1001.07 (registration deadlines and same-day registration). Code of the District of Columbia.
+        url: https://code.dccouncil.gov/us/dc/council/code/sections/1-1001.07
+      - type: website
+        citation: Register/Update Voter Registration (registration deadlines). District of Columbia Board of Elections.
+        url: https://www.dcboe.org/voters/register-to-vote/register-update-voter-registration

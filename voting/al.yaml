@@ -1,0 +1,84 @@
+slug: al
+name: Alabama
+checked: 2026-12-25
+office:
+  name: Alabama Secretary of State, Elections Division
+  url: https://www.sos.alabama.gov/alabama-votes
+registration:
+  url: https://www.sos.alabama.gov/alabama-votes/voter/register-to-vote
+  online_url: https://www.alabamainteractive.org/sos/voter_registration/voterRegistrationWelcome.action
+elections:
+  - date: 2028-03-07
+    name: Primary election
+    kind: primary
+    ballot: [president, state]
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2028-02-21
+        note: Open until midnight on the Monday holiday.
+      - method: mail
+        date: 2028-02-19
+        counts: postmarked
+        note: A Saturday, the last mail day before the Monday holiday.
+      - method: in-person
+        date: 2028-02-18
+        note: Hand-delivered to the board of registrars, on the Friday before the Monday holiday.
+    sources:
+      - type: pdf
+        citation: Alabama Election Cycle Calendar, 2026-2036 (revised November 17, 2026). Alabama Secretary of State.
+        url: https://www.sos.alabama.gov/sites/default/files/2026-11/Alabama%20Election%20Chart%202026-2036%2011.17.2026.pdf
+      - type: website
+        citation: Alabama Electronic Voter Registration Application (last day to register). Alabama Secretary of State.
+        url: https://www.alabamainteractive.org/sos/voter_registration/voterRegistrationWelcome.action
+      - type: statute
+        citation: Ala. Code § 17-3-50 (no registration within 14 days before an election). Code of Alabama.
+        url: https://alaleg.gov/code-of-alabama?section=17-3-50
+      - type: pdf
+        citation: 2024 Administrative Calendar (mail and in-person dates when the 15th day is a holiday). Alabama Secretary of State.
+        url: https://www.sos.alabama.gov/sites/default/files/election-2024/2024AdminCalendar.pdf
+  - date: 2028-04-04
+    name: Primary runoff election
+    kind: runoff
+    ballot: [state]
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2028-03-20
+      - method: mail
+        date: 2028-03-20
+        counts: postmarked
+      - method: in-person
+        date: 2028-03-20
+    sources:
+      - type: pdf
+        citation: Alabama Election Cycle Calendar, 2026-2036 (revised November 17, 2026). Alabama Secretary of State.
+        url: https://www.sos.alabama.gov/sites/default/files/2026-11/Alabama%20Election%20Chart%202026-2036%2011.17.2026.pdf
+      - type: website
+        citation: Alabama Electronic Voter Registration Application (last day to register). Alabama Secretary of State.
+        url: https://www.alabamainteractive.org/sos/voter_registration/voterRegistrationWelcome.action
+      - type: statute
+        citation: Ala. Code § 17-3-50 (no registration within 14 days before an election). Code of Alabama.
+        url: https://alaleg.gov/code-of-alabama?section=17-3-50
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2028-10-23
+      - method: mail
+        date: 2028-10-23
+        counts: postmarked
+      - method: in-person
+        date: 2028-10-23
+    sources:
+      - type: pdf
+        citation: Alabama Election Cycle Calendar, 2026-2036 (revised November 17, 2026). Alabama Secretary of State.
+        url: https://www.sos.alabama.gov/sites/default/files/2026-11/Alabama%20Election%20Chart%202026-2036%2011.17.2026.pdf
+      - type: website
+        citation: Alabama Electronic Voter Registration Application (last day to register). Alabama Secretary of State.
+        url: https://www.alabamainteractive.org/sos/voter_registration/voterRegistrationWelcome.action
+      - type: statute
+        citation: Ala. Code § 17-3-50 (no registration within 14 days before an election). Code of Alabama.
+        url: https://alaleg.gov/code-of-alabama?section=17-3-50

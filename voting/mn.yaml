@@ -1,0 +1,55 @@
+slug: mn
+name: Minnesota
+checked: 2026-12-25
+office:
+  name: Office of the Minnesota Secretary of State
+  url: https://www.sos.mn.gov/elections-voting/
+registration:
+  url: https://www.sos.mn.gov/elections-voting/register-to-vote/
+  online_url: https://mnvotes.sos.mn.gov/VoterRegistration/index
+elections:
+  - date: 2028-08-08
+    name: State primary
+    kind: primary
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-07-18
+        note: By 11:59 p.m.
+      - method: mail
+        date: 2028-07-18
+        counts: received
+        note: By 5 p.m.
+      - method: in-person
+        date: 2028-08-08
+        note: At your polling place, with proof of residence.
+    sources:
+      - type: statute
+        citation: Minn. Stat. § 204D.03 (state primary date). Minnesota Revisor of Statutes.
+        url: https://www.revisor.mn.gov/statutes/cite/204D.03
+      - type: statute
+        citation: Minn. Stat. § 201.061 (registration deadline and registering on Election Day). Minnesota Revisor of Statutes.
+        url: https://www.revisor.mn.gov/statutes/cite/201.061
+  - date: 2028-11-07
+    name: State general election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-17
+        note: By 11:59 p.m.
+      - method: mail
+        date: 2028-10-17
+        counts: received
+        note: By 5 p.m.
+      - method: in-person
+        date: 2028-11-07
+        note: At your polling place, with proof of residence.
+    sources:
+      - type: statute
+        citation: Minn. Stat. § 204D.03 (state general election date). Minnesota Revisor of Statutes.
+        url: https://www.revisor.mn.gov/statutes/cite/204D.03
+      - type: statute
+        citation: Minn. Stat. § 201.061 (registration deadline and registering on Election Day). Minnesota Revisor of Statutes.
+        url: https://www.revisor.mn.gov/statutes/cite/201.061

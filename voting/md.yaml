@@ -1,0 +1,59 @@
+slug: md
+name: Maryland
+checked: 2026-12-25
+office:
+  name: Maryland State Board of Elections
+  url: https://elections.maryland.gov/
+registration:
+  url: https://elections.maryland.gov/voter_registration/index.html
+  online_url: https://voterservices.elections.maryland.gov/OnlineVoterRegistration/InstructionsStep1
+elections:
+  - date: 2028-04-25
+    name: Presidential primary election
+    kind: primary
+    ballot: [president, state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-04-04
+        note: By 11:59 p.m.
+      - method: mail
+        date: 2028-04-04
+        counts: postmarked
+      - method: in-person
+        date: 2028-04-25
+        note: At a polling place in your county, with proof of residency. Before then, by 5 p.m. on the 21st day before, or during early voting.
+    sources:
+      - type: statute
+        citation: Md. Code, Election Law § 8-201 (primary election date). Maryland General Assembly.
+        url: https://mgaleg.maryland.gov/2026RS/Statute_Web/gel/8-201.pdf
+      - type: statute
+        citation: Md. Code, Election Law § 3-302 (when registration closes, and mailed forms). Maryland General Assembly.
+        url: https://mgaleg.maryland.gov/2026RS/Statute_Web/gel/3-302.pdf
+      - type: statute
+        citation: Md. Code, Election Law § 3-306 (registering on Election Day). Maryland General Assembly.
+        url: https://mgaleg.maryland.gov/2026RS/Statute_Web/gel/3-306.pdf
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-17
+        note: By 11:59 p.m.
+      - method: mail
+        date: 2028-10-17
+        counts: postmarked
+      - method: in-person
+        date: 2028-11-07
+        note: At a polling place in your county, with proof of residency. Before then, by 5 p.m. on the 21st day before, or during early voting.
+    sources:
+      - type: statute
+        citation: Md. Code, Election Law § 8-301 (general election date). Maryland General Assembly.
+        url: https://mgaleg.maryland.gov/2026RS/Statute_Web/gel/8-301.pdf
+      - type: statute
+        citation: Md. Code, Election Law § 3-302 (when registration closes, and mailed forms). Maryland General Assembly.
+        url: https://mgaleg.maryland.gov/2026RS/Statute_Web/gel/3-302.pdf
+      - type: statute
+        citation: Md. Code, Election Law § 3-306 (registering on Election Day). Maryland General Assembly.
+        url: https://mgaleg.maryland.gov/2026RS/Statute_Web/gel/3-306.pdf

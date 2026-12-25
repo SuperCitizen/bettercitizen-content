@@ -1,0 +1,79 @@
+slug: me
+name: Maine
+checked: 2026-12-25
+office:
+  name: Maine Secretary of State, Division of Elections
+  url: https://www.maine.gov/sos/elections-voting
+registration:
+  url: https://www.maine.gov/sos/elections-voting/registering-to-vote
+  online_url: https://registertovote.sos.maine.gov/
+elections:
+  - date: 2028-03-07
+    name: Presidential primary
+    kind: primary
+    ballot: [president]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-02-15
+        note: By 5 p.m.
+      - method: mail
+        date: 2028-02-15
+        counts: received
+        note: By close of business.
+      - method: in-person
+        date: 2028-03-07
+        note: In person until the polls close on Election Day.
+    note: Held only for a party that certifies by October 1, 2027 that its presidential nomination is contested.
+    sources:
+      - type: statute
+        citation: Title 21-A, § 441 (presidential primary date). Maine Revised Statutes. Maine Legislature.
+        url: https://legislature.maine.gov/statutes/21-A/title21-Asec441.html
+      - type: statute
+        citation: Title 21-A, § 121-A (registration deadlines). Maine Revised Statutes. Maine Legislature.
+        url: https://legislature.maine.gov/statutes/21-A/title21-Asec121-A-3.html
+  - date: 2028-06-13
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-05-23
+        note: By 5 p.m.
+      - method: mail
+        date: 2028-05-23
+        counts: received
+        note: By close of business.
+      - method: in-person
+        date: 2028-06-13
+        note: In person until the polls close on Election Day.
+    sources:
+      - type: statute
+        citation: Title 21-A, § 339 (primary election date). Maine Revised Statutes. Maine Legislature.
+        url: https://legislature.maine.gov/statutes/21-A/title21-Asec339.html
+      - type: statute
+        citation: Title 21-A, § 121-A (registration deadlines). Maine Revised Statutes. Maine Legislature.
+        url: https://legislature.maine.gov/statutes/21-A/title21-Asec121-A-3.html
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-17
+        note: By 5 p.m.
+      - method: mail
+        date: 2028-10-17
+        counts: received
+        note: By close of business.
+      - method: in-person
+        date: 2028-11-07
+        note: In person until the polls close on Election Day.
+    sources:
+      - type: statute
+        citation: 2 U.S.C. § 7 (federal general election day). United States Code.
+        url: https://uscode.house.gov/us/usc/t2/s7/
+      - type: statute
+        citation: Title 21-A, § 121-A (registration deadlines). Maine Revised Statutes. Maine Legislature.
+        url: https://legislature.maine.gov/statutes/21-A/title21-Asec121-A-3.html

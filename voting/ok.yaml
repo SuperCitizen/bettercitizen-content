@@ -1,0 +1,106 @@
+slug: ok
+name: Oklahoma
+checked: 2026-12-25
+office:
+  name: Oklahoma State Election Board
+  url: https://oklahoma.gov/elections.html
+registration:
+  url: https://oklahoma.gov/elections/voter-registration/register-to-vote.html
+  online_url: https://okvoterportal.okelections.gov/Home/RegWizard
+elections:
+  - date: 2028-03-07
+    name: Presidential preferential primary
+    kind: primary
+    ballot: [president]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-02-11
+      - method: mail
+        date: 2028-02-11
+        counts: postmarked
+      - method: in-person
+        date: 2028-02-11
+        note: At your county election board, or another place that takes voter registration forms.
+    sources:
+      - type: statute
+        citation: 26 O.S. § 20-101 (date of the presidential preferential primary). Oklahoma Statutes.
+        url: https://oklegislature.gov/OK_Statutes/CompleteTitles/os26.pdf
+      - type: statute
+        citation: 26 O.S. § 4-110.1 (when voter registration applications are due). Oklahoma Statutes.
+        url: https://oklegislature.gov/OK_Statutes/CompleteTitles/os26.pdf
+      - type: website
+        citation: Register to vote. Oklahoma State Election Board.
+        url: https://oklahoma.gov/elections/voter-registration/register-to-vote.html
+  - date: 2028-06-20
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-05-26
+      - method: mail
+        date: 2028-05-26
+        counts: postmarked
+      - method: in-person
+        date: 2028-05-26
+        note: At your county election board, or another place that takes voter registration forms.
+    sources:
+      - type: statute
+        citation: 26 O.S. § 1-102 (date of the primary election). Oklahoma Statutes.
+        url: https://oklegislature.gov/OK_Statutes/CompleteTitles/os26.pdf
+      - type: statute
+        citation: 26 O.S. § 4-110.1 (when voter registration applications are due). Oklahoma Statutes.
+        url: https://oklegislature.gov/OK_Statutes/CompleteTitles/os26.pdf
+      - type: website
+        citation: Register to vote. Oklahoma State Election Board.
+        url: https://oklahoma.gov/elections/voter-registration/register-to-vote.html
+  - date: 2028-08-22
+    name: Runoff primary election
+    kind: runoff
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-07-28
+      - method: mail
+        date: 2028-07-28
+        counts: postmarked
+      - method: in-person
+        date: 2028-07-28
+        note: At your county election board, or another place that takes voter registration forms.
+    note: Held only for party nominations where no one won a majority in the June primary.
+    sources:
+      - type: statute
+        citation: 26 O.S. § 1-103 (date of the runoff primary election). Oklahoma Statutes.
+        url: https://oklegislature.gov/OK_Statutes/CompleteTitles/os26.pdf
+      - type: statute
+        citation: 26 O.S. § 4-110.1 (when voter registration applications are due). Oklahoma Statutes.
+        url: https://oklegislature.gov/OK_Statutes/CompleteTitles/os26.pdf
+      - type: website
+        citation: Register to vote. Oklahoma State Election Board.
+        url: https://oklahoma.gov/elections/voter-registration/register-to-vote.html
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-13
+      - method: mail
+        date: 2028-10-13
+        counts: postmarked
+      - method: in-person
+        date: 2028-10-13
+        note: At your county election board, or another place that takes voter registration forms.
+    sources:
+      - type: statute
+        citation: 26 O.S. § 1-101 (date of the general election). Oklahoma Statutes.
+        url: https://oklegislature.gov/OK_Statutes/CompleteTitles/os26.pdf
+      - type: statute
+        citation: 26 O.S. § 4-110.1 (when voter registration applications are due). Oklahoma Statutes.
+        url: https://oklegislature.gov/OK_Statutes/CompleteTitles/os26.pdf
+      - type: website
+        citation: Register to vote. Oklahoma State Election Board.
+        url: https://oklahoma.gov/elections/voter-registration/register-to-vote.html

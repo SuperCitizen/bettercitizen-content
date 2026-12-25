@@ -1,0 +1,80 @@
+slug: id
+name: Idaho
+checked: 2026-12-25
+office:
+  name: Idaho Secretary of State, Elections Office
+  url: https://voteidaho.gov/
+registration:
+  url: https://voteidaho.gov/voter-registration/
+  online_url: https://votertools.voteidaho.gov/TEDElectionLink/VoterServices/wizard/ovr
+elections:
+  - date: 2028-05-16
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-05-05
+      - method: mail
+        date: 2028-05-05
+        counts: received
+        note: By 5 p.m., at your county clerk's office.
+      - method: in-person
+        date: 2028-05-16
+        note: At your polling place, with proof of identity and residence.
+    sources:
+      - type: statute
+        citation: Idaho Code § 34-601 (dates of elections). Idaho Statutes.
+        url: https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-601/
+      - type: statute
+        citation: Idaho Code § 34-408 (close of registration). Idaho Statutes.
+        url: https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH4/SECT34-408/
+      - type: statute
+        citation: Idaho Code § 34-408A (election day registration). Idaho Statutes.
+        url: https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH4/SECT34-408A/
+      - type: statute
+        citation: Idaho Code § 34-409 (online registration). Idaho Statutes.
+        url: https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH4/SECT34-409/
+      - type: statute
+        citation: Idaho Code § 34-410 (mail registration). Idaho Statutes.
+        url: https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH4/SECT34-410/
+      - type: website
+        citation: Registering To Vote. VoteIdaho.gov, Idaho Secretary of State.
+        url: https://voteidaho.gov/voter-registration/
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-27
+      - method: mail
+        date: 2028-10-27
+        counts: received
+        note: By 5 p.m., at your county clerk's office.
+      - method: in-person
+        date: 2028-11-07
+        note: At your polling place, with proof of identity and residence.
+    sources:
+      - type: statute
+        citation: Idaho Code § 34-601 (dates of elections). Idaho Statutes.
+        url: https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-601/
+      - type: statute
+        citation: 2 U.S.C. § 7 (federal general election day). United States Code.
+        url: https://uscode.house.gov/us/usc/t2/s7/
+      - type: statute
+        citation: Idaho Code § 34-408 (close of registration). Idaho Statutes.
+        url: https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH4/SECT34-408/
+      - type: statute
+        citation: Idaho Code § 34-408A (election day registration). Idaho Statutes.
+        url: https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH4/SECT34-408A/
+      - type: statute
+        citation: Idaho Code § 34-409 (online registration). Idaho Statutes.
+        url: https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH4/SECT34-409/
+      - type: statute
+        citation: Idaho Code § 34-410 (mail registration). Idaho Statutes.
+        url: https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH4/SECT34-410/
+      - type: website
+        citation: Registering To Vote. VoteIdaho.gov, Idaho Secretary of State.
+        url: https://voteidaho.gov/voter-registration/

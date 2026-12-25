@@ -1,0 +1,66 @@
+slug: ak
+name: Alaska
+checked: 2026-12-25
+office:
+  name: Alaska Division of Elections
+  url: https://www.elections.alaska.gov/
+registration:
+  url: https://www.elections.alaska.gov/voter-information/
+  online_url: https://voterregistration.alaska.gov/
+elections:
+  - date: 2028-08-15
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-07-16
+      - method: mail
+        date: 2028-07-16
+        counts: postmarked
+        note: This is a Sunday, so mail it earlier to get the postmark in time.
+      - method: in-person
+        date: 2028-07-16
+        note: This is a Sunday. Check office hours, or go earlier.
+    sources:
+      - type: statute
+        citation: AS 15.25.020 (date of the primary). Alaska Statutes.
+        url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=15.25.020&secEnd=15.25.020
+      - type: website
+        citation: Election Information (when elections are held). Alaska Division of Elections.
+        url: https://www.elections.alaska.gov/election-information/
+      - type: statute
+        citation: AS 15.07.070 (registration closes 30 days before an election). Alaska Statutes.
+        url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=15.07.070&secEnd=15.07.070
+      - type: website
+        citation: Election calendar (registration deadline). Alaska Division of Elections.
+        url: https://www.elections.alaska.gov/calendar/
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-08
+      - method: mail
+        date: 2028-10-08
+        counts: postmarked
+        note: This is a Sunday, so mail it earlier to get the postmark in time.
+      - method: in-person
+        date: 2028-10-08
+        note: This is a Sunday. Check office hours, or go earlier.
+    note: If you miss the deadline, you can register the same day you vote, but only to vote for president and vice president.
+    sources:
+      - type: statute
+        citation: AS 15.15.020 (date of the general election). Alaska Statutes.
+        url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=15.15.020&secEnd=15.15.020
+      - type: website
+        citation: Election Information (same-day registration for president). Alaska Division of Elections.
+        url: https://www.elections.alaska.gov/election-information/
+      - type: statute
+        citation: AS 15.07.070 (registration closes 30 days before an election). Alaska Statutes.
+        url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=15.07.070&secEnd=15.07.070
+      - type: website
+        citation: Election calendar (registration deadline). Alaska Division of Elections.
+        url: https://www.elections.alaska.gov/calendar/

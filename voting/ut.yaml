@@ -1,0 +1,85 @@
+slug: ut
+name: Utah
+checked: 2026-12-25
+office:
+  name: Utah Lieutenant Governor's Office, Elections
+  url: https://vote.utah.gov/
+registration:
+  url: https://vote.utah.gov/voter-registration-portal/
+  online_url: https://secure.utah.gov/voterreg/index.html
+elections:
+  - date: 2028-03-07
+    name: Presidential primary
+    kind: primary
+    ballot: [president]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-02-25
+      - method: mail
+        date: 2028-02-25
+        counts: received
+      - method: in-person
+        date: 2028-03-07
+        note: At your polling place, on a provisional ballot, with ID and proof of residence.
+    note: Each party decides whether to take part.
+    sources:
+      - type: statute
+        citation: Utah Code § 20A-1-201.5 (dates of the regular and presidential primaries). Utah State Legislature.
+        url: https://le.utah.gov/xcode/Title20A/Chapter1/20A-1-S201.5.html
+      - type: statute
+        citation: Utah Code § 20A-2-102.5 (voter registration deadline). Utah State Legislature.
+        url: https://le.utah.gov/xcode/Title20A/Chapter2/20A-2-S102.5.html
+      - type: statute
+        citation: Utah Code § 20A-2-207 (registering on election day with a provisional ballot). Utah State Legislature.
+        url: https://le.utah.gov/xcode/Title20A/Chapter2/20A-2-S207.html
+  - date: 2028-06-27
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-06-16
+      - method: mail
+        date: 2028-06-16
+        counts: received
+      - method: in-person
+        date: 2028-06-27
+        note: At your polling place, on a provisional ballot, with ID and proof of residence.
+    sources:
+      - type: statute
+        citation: Utah Code § 20A-1-201.5 (dates of the regular and presidential primaries). Utah State Legislature.
+        url: https://le.utah.gov/xcode/Title20A/Chapter1/20A-1-S201.5.html
+      - type: statute
+        citation: Utah Code § 20A-2-102.5 (voter registration deadline). Utah State Legislature.
+        url: https://le.utah.gov/xcode/Title20A/Chapter2/20A-2-S102.5.html
+      - type: statute
+        citation: Utah Code § 20A-2-207 (registering on election day with a provisional ballot). Utah State Legislature.
+        url: https://le.utah.gov/xcode/Title20A/Chapter2/20A-2-S207.html
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-27
+      - method: mail
+        date: 2028-10-27
+        counts: received
+      - method: in-person
+        date: 2028-11-07
+        note: At your polling place, on a provisional ballot, with ID and proof of residence.
+    sources:
+      - type: statute
+        citation: 2 U.S.C. § 7 (federal general election day). United States Code.
+        url: https://uscode.house.gov/us/usc/t2/s7/
+      - type: statute
+        citation: Utah Code § 20A-1-201 (date of the regular general election). Utah State Legislature.
+        url: https://le.utah.gov/xcode/Title20A/Chapter1/20A-1-S201.html
+      - type: statute
+        citation: Utah Code § 20A-2-102.5 (voter registration deadline). Utah State Legislature.
+        url: https://le.utah.gov/xcode/Title20A/Chapter2/20A-2-S102.5.html
+      - type: statute
+        citation: Utah Code § 20A-2-207 (registering on election day with a provisional ballot). Utah State Legislature.
+        url: https://le.utah.gov/xcode/Title20A/Chapter2/20A-2-S207.html

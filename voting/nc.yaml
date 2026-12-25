@@ -1,0 +1,86 @@
+slug: nc
+name: North Carolina
+checked: 2026-12-25
+office:
+  name: North Carolina State Board of Elections
+  url: https://www.ncsbe.gov/
+registration:
+  url: https://www.ncsbe.gov/registering/how-register
+  online_url: https://www.ncdot.gov/dmv/offices-services/online/Pages/voter-registration-application.aspx
+  note: Registering online is for people with a driver's license or ID card from the North Carolina DMV.
+elections:
+  - date: 2028-03-07
+    name: Primary election
+    kind: primary
+    ballot: [president, state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-02-11
+      - method: mail
+        date: 2028-02-11
+        counts: postmarked
+      - method: in-person
+        date: 2028-03-04
+        note: By 3 p.m. at an early voting site in your county, with photo ID and proof of address. Elsewhere, by February 11.
+    sources:
+      - type: statute
+        citation: N.C.G.S. § 163-1 (primary and general election dates). North Carolina General Assembly.
+        url: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-1.html
+      - type: statute
+        citation: N.C.G.S. § 163-213.2 (presidential primary date). North Carolina General Assembly.
+        url: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-213.2.html
+      - type: statute
+        citation: N.C.G.S. § 163-82.6 (registration deadline). North Carolina General Assembly.
+        url: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-82.6.html
+      - type: statute
+        citation: N.C.G.S. § 163-82.6B (registering at an early voting site). North Carolina General Assembly.
+        url: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-82.6B.html
+      - type: statute
+        citation: N.C.G.S. § 163-166.40 (when early voting ends). North Carolina General Assembly.
+        url: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-166.40.html
+      - type: website
+        citation: Voter Registration Deadlines (online registration deadline). North Carolina State Board of Elections.
+        url: https://www.ncsbe.gov/registering/how-register/voter-registration-deadlines
+  - date: 2028-05-16
+    name: Second primary
+    kind: runoff
+    ballot: [state]
+    set_by: law
+    note: Held only if a candidate who qualifies asks for one. Registration doesn't reopen after the first primary.
+    sources:
+      - type: statute
+        citation: N.C.G.S. § 163-111 (when a second primary is held, and who may vote in it). North Carolina General Assembly.
+        url: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-111.html
+      - type: statute
+        citation: N.C.G.S. § 163-1 (first primary date). North Carolina General Assembly.
+        url: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-1.html
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-13
+      - method: mail
+        date: 2028-10-13
+        counts: postmarked
+      - method: in-person
+        date: 2028-11-04
+        note: By 3 p.m. at an early voting site in your county, with photo ID and proof of address. Elsewhere, by October 13.
+    sources:
+      - type: statute
+        citation: N.C.G.S. § 163-1 (primary and general election dates). North Carolina General Assembly.
+        url: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-1.html
+      - type: statute
+        citation: N.C.G.S. § 163-82.6 (registration deadline). North Carolina General Assembly.
+        url: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-82.6.html
+      - type: statute
+        citation: N.C.G.S. § 163-82.6B (registering at an early voting site). North Carolina General Assembly.
+        url: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-82.6B.html
+      - type: statute
+        citation: N.C.G.S. § 163-166.40 (when early voting ends). North Carolina General Assembly.
+        url: https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-166.40.html
+      - type: website
+        citation: Voter Registration Deadlines (online registration deadline). North Carolina State Board of Elections.
+        url: https://www.ncsbe.gov/registering/how-register/voter-registration-deadlines

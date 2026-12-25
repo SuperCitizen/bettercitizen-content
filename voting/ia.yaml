@@ -1,0 +1,66 @@
+slug: ia
+name: Iowa
+checked: 2026-12-25
+office:
+  name: Iowa Secretary of State
+  url: https://sos.iowa.gov/elections-voting
+registration:
+  url: https://sos.iowa.gov/voters/voter-registration
+  online_url: https://mymvd.iowadot.gov/Account/Login?ReturnUrl=%2fVoterRegistration
+elections:
+  - date: 2028-06-06
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-05-22
+      - method: mail
+        date: 2028-05-22
+        counts: postmarked
+      - method: in-person
+        date: 2028-06-06
+        note: At your polling place, with proof of identity and residence.
+    sources:
+      - type: statute
+        citation: Iowa Code § 43.7 (date of the primary election). Iowa Code 2027.
+        url: https://www.legis.iowa.gov/docs/code/43.7.pdf
+      - type: statute
+        citation: Iowa Code § 48A.9 (registration deadlines). Iowa Code 2027.
+        url: https://www.legis.iowa.gov/docs/code/48A.9.pdf
+      - type: statute
+        citation: Iowa Code § 48A.7A (election day registration). Iowa Code 2027.
+        url: https://www.legis.iowa.gov/docs/code/48A.7A.pdf
+      - type: website
+        citation: Voter Registration. Iowa Secretary of State.
+        url: https://sos.iowa.gov/voters/voter-registration
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-23
+      - method: mail
+        date: 2028-10-23
+        counts: postmarked
+      - method: in-person
+        date: 2028-11-07
+        note: At your polling place, with proof of identity and residence.
+    sources:
+      - type: statute
+        citation: Iowa Code § 39.1 (date of the general election). Iowa Code 2027.
+        url: https://www.legis.iowa.gov/docs/code/39.1.pdf
+      - type: statute
+        citation: 2 U.S.C. § 7 (federal general election day). United States Code.
+        url: https://uscode.house.gov/us/usc/t2/s7/
+      - type: statute
+        citation: Iowa Code § 48A.9 (registration deadlines). Iowa Code 2027.
+        url: https://www.legis.iowa.gov/docs/code/48A.9.pdf
+      - type: statute
+        citation: Iowa Code § 48A.7A (election day registration). Iowa Code 2027.
+        url: https://www.legis.iowa.gov/docs/code/48A.7A.pdf
+      - type: website
+        citation: Voter Registration. Iowa Secretary of State.
+        url: https://sos.iowa.gov/voters/voter-registration

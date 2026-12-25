@@ -1,0 +1,68 @@
+slug: wy
+name: Wyoming
+checked: 2026-12-25
+office:
+  name: Wyoming Secretary of State, Election Division
+  url: https://sos.wyo.gov/Elections/Default.aspx
+registration:
+  url: https://sos.wyo.gov/Elections/State/RegisteringToVote.aspx
+  note: Wyoming has no online registration. You can register in person or by mail.
+elections:
+  - date: 2028-08-22
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: mail
+        date: 2028-08-07
+        counts: received
+      - method: in-person
+        date: 2028-08-22
+        note: At your polling place, with proof of identity, citizenship and residence.
+    sources:
+      - type: statute
+        citation: Wyo. Stat. § 22-2-104 (election dates). Wyoming Election Code, effective July 1, 2026.
+        url: https://sos.wyo.gov/Forms/Publications/ElectionCode.pdf
+      - type: statute
+        citation: Wyo. Stat. § 22-3-102 (when registration closes). Wyoming Election Code, effective July 1, 2026.
+        url: https://sos.wyo.gov/Forms/Publications/ElectionCode.pdf
+      - type: statute
+        citation: Wyo. Stat. § 22-2-110 (how days are counted). Wyoming Election Code, effective July 1, 2026.
+        url: https://sos.wyo.gov/Forms/Publications/ElectionCode.pdf
+      - type: statute
+        citation: Wyo. Stat. § 22-3-117 (when a mailed application must arrive). Wyoming Election Code, effective July 1, 2026.
+        url: https://sos.wyo.gov/Forms/Publications/ElectionCode.pdf
+      - type: statute
+        citation: Wyo. Stat. § 22-3-104 (registering at the polling place). Wyoming Election Code, effective July 1, 2026.
+        url: https://sos.wyo.gov/Forms/Publications/ElectionCode.pdf
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: mail
+        date: 2028-10-23
+        counts: received
+      - method: in-person
+        date: 2028-11-07
+        note: At your polling place, with proof of identity, citizenship and residence.
+    sources:
+      - type: statute
+        citation: Wyo. Stat. § 22-2-104 (election dates). Wyoming Election Code, effective July 1, 2026.
+        url: https://sos.wyo.gov/Forms/Publications/ElectionCode.pdf
+      - type: statute
+        citation: 2 U.S.C. § 7 (federal general election day). United States Code.
+        url: https://uscode.house.gov/us/usc/t2/s7/
+      - type: statute
+        citation: Wyo. Stat. § 22-3-102 (when registration closes). Wyoming Election Code, effective July 1, 2026.
+        url: https://sos.wyo.gov/Forms/Publications/ElectionCode.pdf
+      - type: statute
+        citation: Wyo. Stat. § 22-2-110 (how days are counted). Wyoming Election Code, effective July 1, 2026.
+        url: https://sos.wyo.gov/Forms/Publications/ElectionCode.pdf
+      - type: statute
+        citation: Wyo. Stat. § 22-3-117 (when a mailed application must arrive). Wyoming Election Code, effective July 1, 2026.
+        url: https://sos.wyo.gov/Forms/Publications/ElectionCode.pdf
+      - type: statute
+        citation: Wyo. Stat. § 22-3-104 (registering at the polling place). Wyoming Election Code, effective July 1, 2026.
+        url: https://sos.wyo.gov/Forms/Publications/ElectionCode.pdf

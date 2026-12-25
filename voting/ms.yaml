@@ -1,0 +1,150 @@
+slug: ms
+name: Mississippi
+checked: 2026-12-25
+office:
+  name: Mississippi Secretary of State, Elections Division
+  url: https://www.sos.ms.gov/elections-voting
+registration:
+  url: https://www.sos.ms.gov/yall-vote/voter-id/how-do-i-register-vote
+  note: No online registration for new voters. People already registered can update their details online.
+elections:
+  - date: 2027-08-03
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: calendar
+    register_by:
+      - method: mail
+        date: 2027-07-06
+        counts: postmarked
+      - method: in-person
+        date: 2027-07-06
+        note: By 5 p.m.
+    sources:
+      - type: pdf
+        citation: 2027 Elections Calendar, December 9, 2026. Mississippi Secretary of State.
+        url: https://www.sos.ms.gov/content/documents/elections/2027%20Elections%20Calendar%20final.12.9.2026.pdf
+  - date: 2027-08-31
+    name: Primary runoff
+    kind: runoff
+    ballot: [state]
+    set_by: calendar
+    register_by:
+      - method: in-person
+        date: 2027-08-02
+        note: By 5 p.m. at the circuit clerk's office.
+    note: Held only if a primary race needs a runoff.
+    sources:
+      - type: pdf
+        citation: 2027 Elections Calendar, December 9, 2026. Mississippi Secretary of State.
+        url: https://www.sos.ms.gov/content/documents/elections/2027%20Elections%20Calendar%20final.12.9.2026.pdf
+  - date: 2027-11-02
+    name: General election
+    kind: general
+    set_by: calendar
+    register_by:
+      - method: mail
+        date: 2027-10-04
+        counts: postmarked
+      - method: in-person
+        date: 2027-10-04
+    sources:
+      - type: pdf
+        citation: 2027 Elections Calendar, December 9, 2026. Mississippi Secretary of State.
+        url: https://www.sos.ms.gov/content/documents/elections/2027%20Elections%20Calendar%20final.12.9.2026.pdf
+  - date: 2027-11-30
+    name: General election runoff
+    kind: runoff
+    ballot: [state]
+    set_by: calendar
+    register_by:
+      - method: mail
+        date: 2027-11-01
+        counts: postmarked
+      - method: in-person
+        date: 2027-11-01
+    note: Held only if a race needs a runoff.
+    sources:
+      - type: pdf
+        citation: 2027 Elections Calendar, December 9, 2026. Mississippi Secretary of State.
+        url: https://www.sos.ms.gov/content/documents/elections/2027%20Elections%20Calendar%20final.12.9.2026.pdf
+  - date: 2028-03-14
+    name: Presidential and congressional primary
+    kind: primary
+    ballot: [president, state]
+    set_by: law
+    register_by:
+      - method: mail
+        date: 2028-02-14
+        counts: postmarked
+      - method: in-person
+        date: 2028-02-14
+    note: A party may choose not to hold a presidential primary.
+    sources:
+      - type: statute
+        citation: Senate Bill 2144 of 2024, amending Miss. Code § 23-15-1083 (primary dates in a presidential year). Mississippi Legislature.
+        url: https://billstatus.ls.state.ms.us/documents/2024/html/SB/2100-2199/SB2144SG.htm
+      - type: statute
+        citation: House Bill 293 of 2025, amending Miss. Code § 23-15-1031 (congressional primary and second primary dates). Mississippi Legislature.
+        url: https://billstatus.ls.state.ms.us/documents/2025/html/HB/0200-0299/HB0293SG.htm
+      - type: pdf
+        citation: 2026 Mississippi Voter Information Guide (the 30-day deadline and the Sunday and holiday rule). Mississippi Secretary of State.
+        url: https://www.sos.ms.gov/sites/default/files/elections/2026%20Mississippi%20Voter%20Information%20Guide.pdf
+  - date: 2028-04-11
+    name: Congressional primary runoff
+    kind: runoff
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: mail
+        date: 2028-03-13
+        counts: postmarked
+      - method: in-person
+        date: 2028-03-13
+    note: Held only if a primary race needs a runoff.
+    sources:
+      - type: statute
+        citation: Senate Bill 2144 of 2024, amending Miss. Code § 23-15-1083 (second primary four weeks after the first). Mississippi Legislature.
+        url: https://billstatus.ls.state.ms.us/documents/2024/html/SB/2100-2199/SB2144SG.htm
+      - type: statute
+        citation: House Bill 293 of 2025, amending Miss. Code § 23-15-1031 (congressional primary and second primary dates). Mississippi Legislature.
+        url: https://billstatus.ls.state.ms.us/documents/2025/html/HB/0200-0299/HB0293SG.htm
+      - type: pdf
+        citation: 2026 Mississippi Voter Information Guide (the 30-day deadline and the Sunday and holiday rule). Mississippi Secretary of State.
+        url: https://www.sos.ms.gov/sites/default/files/elections/2026%20Mississippi%20Voter%20Information%20Guide.pdf
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: in-person
+        date: 2028-10-09
+    sources:
+      - type: statute
+        citation: 2 U.S.C. § 7 (federal general election day). United States Code.
+        url: https://uscode.house.gov/us/usc/t2/s7/
+      - type: pdf
+        citation: 2026 Mississippi Voter Information Guide (the 30-day deadline and the Sunday and holiday rule). Mississippi Secretary of State.
+        url: https://www.sos.ms.gov/sites/default/files/elections/2026%20Mississippi%20Voter%20Information%20Guide.pdf
+  - date: 2028-11-28
+    name: General election runoff
+    kind: runoff
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: mail
+        date: 2028-10-30
+        counts: postmarked
+      - method: in-person
+        date: 2028-10-30
+    note: Held only if a judicial race has no majority winner on November 7.
+    sources:
+      - type: statute
+        citation: Senate Bill 2144 of 2024, amending Miss. Code § 23-15-981 (judicial runoff four weeks after the general election). Mississippi Legislature.
+        url: https://billstatus.ls.state.ms.us/documents/2024/html/SB/2100-2199/SB2144SG.htm
+      - type: statute
+        citation: 2 U.S.C. § 7 (federal general election day). United States Code.
+        url: https://uscode.house.gov/us/usc/t2/s7/
+      - type: pdf
+        citation: 2026 Mississippi Voter Information Guide (the 30-day deadline and the Sunday and holiday rule). Mississippi Secretary of State.
+        url: https://www.sos.ms.gov/sites/default/files/elections/2026%20Mississippi%20Voter%20Information%20Guide.pdf

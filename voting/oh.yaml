@@ -1,0 +1,69 @@
+slug: oh
+name: Ohio
+checked: 2026-12-25
+office:
+  name: Ohio Secretary of State
+  url: https://www.ohiosos.gov/elections
+registration:
+  url: https://www.ohiosos.gov/elections/register-to-vote
+  online_url: https://olvr.ohiosos.gov/
+elections:
+  - date: 2028-03-21
+    name: Presidential primary election
+    kind: primary
+    ballot: [president, state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-02-22
+      - method: mail
+        date: 2028-02-22
+        counts: postmarked
+      - method: in-person
+        date: 2028-02-22
+        note: At your county board of elections, or another place that takes voter registration forms.
+    sources:
+      - type: statute
+        citation: R.C. 3501.01(E) (when primary and presidential primary elections are held). Ohio Revised Code.
+        url: https://codes.ohio.gov/ohio-revised-code/section-3501.01
+      - type: statute
+        citation: R.C. 3503.19 (registration closes the 30th day before an election). Ohio Revised Code.
+        url: https://codes.ohio.gov/ohio-revised-code/section-3503.19
+      - type: statute
+        citation: R.C. 1.14 (deadlines that fall on a Sunday or legal holiday). Ohio Revised Code.
+        url: https://codes.ohio.gov/ohio-revised-code/section-1.14
+      - type: website
+        citation: 'Election frequently asked questions: voter registration deadlines. Ohio Secretary of State.'
+        url: https://www.ohiosos.gov/elections/frequently-asked-questions
+      - type: website
+        citation: 'Online voter registration: registration deadlines. Ohio Secretary of State.'
+        url: https://olvr.ohiosos.gov/
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-10
+      - method: mail
+        date: 2028-10-10
+        counts: postmarked
+      - method: in-person
+        date: 2028-10-10
+        note: At your county board of elections, or another place that takes voter registration forms.
+    sources:
+      - type: statute
+        citation: R.C. 3501.01(A) and (C) (dates of general and regular state elections). Ohio Revised Code.
+        url: https://codes.ohio.gov/ohio-revised-code/section-3501.01
+      - type: statute
+        citation: R.C. 3503.19 (registration closes the 30th day before an election). Ohio Revised Code.
+        url: https://codes.ohio.gov/ohio-revised-code/section-3503.19
+      - type: statute
+        citation: R.C. 1.14 (deadlines that fall on a Sunday or legal holiday). Ohio Revised Code.
+        url: https://codes.ohio.gov/ohio-revised-code/section-1.14
+      - type: website
+        citation: 'Election frequently asked questions: voter registration deadlines. Ohio Secretary of State.'
+        url: https://www.ohiosos.gov/elections/frequently-asked-questions
+      - type: website
+        citation: 'Online voter registration: registration deadlines. Ohio Secretary of State.'
+        url: https://olvr.ohiosos.gov/

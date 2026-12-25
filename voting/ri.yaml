@@ -1,0 +1,93 @@
+slug: ri
+name: Rhode Island
+checked: 2026-12-25
+office:
+  name: Rhode Island Board of Elections
+  url: https://elections.ri.gov/
+registration:
+  url: https://vote.sos.ri.gov/Voter/RegisterToVote
+  online_url: https://vote.sos.ri.gov/Home/RegistertoVote?ActiveFlag=1
+elections:
+  - date: 2028-03-07
+    name: Presidential preference primary
+    kind: primary
+    ballot: [president]
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2028-02-06
+      - method: mail
+        date: 2028-02-06
+        counts: postmarked
+        note: This is a Sunday, so mail it earlier to get the postmark in time.
+      - method: in-person
+        date: 2028-02-06
+        note: This is a Sunday. Use the place and hours your city or town announces, or go earlier.
+    sources:
+      - type: website
+        citation: Upcoming elections. Rhode Island Board of Elections.
+        url: https://elections.ri.gov/elections/upcoming-elections
+      - type: statute
+        citation: R.I. Gen. Laws § 17-12.1-1 (date of the presidential primary). State of Rhode Island General Laws.
+        url: https://webserver.rilegislature.gov/Statutes/TITLE17/17-12.1/17-12.1-1.htm
+      - type: statute
+        citation: R.I. Gen. Laws § 17-9.1-3 (registration closes the 30th day before an election). State of Rhode Island General Laws.
+        url: https://webserver.rilegislature.gov/Statutes/TITLE17/17-9.1/17-9.1-3.htm
+      - type: statute
+        citation: R.I. Gen. Laws § 17-9.1-9 (registration by mail). State of Rhode Island General Laws.
+        url: https://webserver.rilegislature.gov/Statutes/TITLE17/17-9.1/17-9.1-9.htm
+  - date: 2028-09-12
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-08-13
+      - method: mail
+        date: 2028-08-13
+        counts: postmarked
+        note: This is a Sunday, so mail it earlier to get the postmark in time.
+      - method: in-person
+        date: 2028-08-13
+        note: This is a Sunday. Use the place and hours your city or town announces, or go earlier.
+    sources:
+      - type: statute
+        citation: R.I. Gen. Laws § 17-15-1 (date of primaries). State of Rhode Island General Laws.
+        url: https://webserver.rilegislature.gov/Statutes/TITLE17/17-15/17-15-1.htm
+      - type: statute
+        citation: R.I. Gen. Laws § 17-9.1-3 (registration closes the 30th day before an election). State of Rhode Island General Laws.
+        url: https://webserver.rilegislature.gov/Statutes/TITLE17/17-9.1/17-9.1-3.htm
+      - type: statute
+        citation: R.I. Gen. Laws § 17-9.1-9 (registration by mail). State of Rhode Island General Laws.
+        url: https://webserver.rilegislature.gov/Statutes/TITLE17/17-9.1/17-9.1-9.htm
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-08
+      - method: mail
+        date: 2028-10-08
+        counts: postmarked
+        note: This is a Sunday, so mail it earlier to get the postmark in time.
+      - method: in-person
+        date: 2028-10-08
+        note: 'A Sunday: use the place your city or town announces. After this, you can register on Election Day but vote only for president and vice president.'
+    sources:
+      - type: statute
+        citation: R.I. Gen. Laws § 17-1-2 (definition and date of the general election). State of Rhode Island General Laws.
+        url: https://webserver.rilegislature.gov/Statutes/TITLE17/17-1/17-1-2.htm
+      - type: statute
+        citation: R.I. Gen. Laws § 17-1-3 (who can vote; Election Day voting for president only). State of Rhode Island General Laws.
+        url: https://webserver.rilegislature.gov/Statutes/TITLE17/17-1/17-1-3.htm
+      - type: website
+        citation: Register to vote. Rhode Island Department of State.
+        url: https://vote.sos.ri.gov/Voter/RegisterToVote
+      - type: statute
+        citation: R.I. Gen. Laws § 17-9.1-3 (registration closes the 30th day before an election). State of Rhode Island General Laws.
+        url: https://webserver.rilegislature.gov/Statutes/TITLE17/17-9.1/17-9.1-3.htm
+      - type: statute
+        citation: R.I. Gen. Laws § 17-9.1-9 (registration by mail). State of Rhode Island General Laws.
+        url: https://webserver.rilegislature.gov/Statutes/TITLE17/17-9.1/17-9.1-9.htm

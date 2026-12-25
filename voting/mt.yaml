@@ -1,0 +1,72 @@
+slug: mt
+name: Montana
+checked: 2026-12-25
+office:
+  name: Montana Secretary of State, Elections Division
+  url: https://sosmt.gov/elections/
+registration:
+  url: https://votemt.gov/voter-registration/
+elections:
+  - date: 2028-06-06
+    name: Primary election
+    kind: primary
+    ballot: [president, state]
+    set_by: law
+    register_by:
+      - method: mail
+        date: 2028-05-08
+        counts: postmarked
+        note: The form must also arrive within 3 days after this date.
+      - method: in-person
+        date: 2028-06-06
+        note: 'At your county election office. Check the hours: a law ending registration at noon is on hold in court.'
+    sources:
+      - type: statute
+        citation: Mont. Code Ann. § 13-1-107 (primary election date). Montana Code Annotated.
+        url: https://mca.legmt.gov/bills/mca/title_0130/chapter_0010/part_0010/section_0070/0130-0010-0010-0070.html
+      - type: statute
+        citation: Mont. Code Ann. § 13-10-401 (presidential primary on the same day). Montana Code Annotated.
+        url: https://mca.legmt.gov/bills/mca/title_0130/chapter_0100/part_0040/section_0010/0130-0100-0040-0010.html
+      - type: statute
+        citation: Mont. Code Ann. § 13-2-301 (close of regular registration). Montana Code Annotated.
+        url: https://mca.legmt.gov/bills/mca/title_0130/chapter_0020/part_0030/section_0010/0130-0020-0030-0010.html
+      - type: statute
+        citation: Mont. Code Ann. § 1-1-307 (a deadline on a holiday or Saturday moves to the next business day). Montana Code Annotated.
+        url: https://mca.legmt.gov/bills/mca/title_0010/chapter_0010/part_0030/section_0070/0010-0010-0030-0070.html
+      - type: statute
+        citation: Mont. Code Ann. § 13-2-304 (registration through election day). Montana Code Annotated.
+        url: https://mca.legmt.gov/bills/mca/title_0130/chapter_0020/part_0030/section_0040/0130-0020-0030-0040.html
+      - type: website
+        citation: Same Weekend Registration (court order and election day hours). Montana Secretary of State.
+        url: https://votemt.gov/same-weekend-registration/
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: mail
+        date: 2028-10-10
+        counts: postmarked
+        note: The form must also arrive within 3 days after this date.
+      - method: in-person
+        date: 2028-11-07
+        note: 'At your county election office. Check the hours: a law ending registration at noon is on hold in court.'
+    sources:
+      - type: statute
+        citation: Mont. Code Ann. § 13-1-104 (general election date). Montana Code Annotated.
+        url: https://mca.legmt.gov/bills/mca/title_0130/chapter_0010/part_0010/section_0040/0130-0010-0010-0040.html
+      - type: statute
+        citation: Mont. Code Ann. § 13-2-301 (close of regular registration). Montana Code Annotated.
+        url: https://mca.legmt.gov/bills/mca/title_0130/chapter_0020/part_0030/section_0010/0130-0020-0030-0010.html
+      - type: statute
+        citation: Mont. Code Ann. § 1-1-307 (a deadline on a holiday or Saturday moves to the next business day). Montana Code Annotated.
+        url: https://mca.legmt.gov/bills/mca/title_0010/chapter_0010/part_0030/section_0070/0010-0010-0030-0070.html
+      - type: statute
+        citation: 'Mont. Code Ann. § 1-1-216 (legal holidays: every Sunday, and the second Monday in October). Montana Code Annotated.'
+        url: https://mca.legmt.gov/bills/mca/title_0010/chapter_0010/part_0020/section_0160/0010-0010-0020-0160.html
+      - type: statute
+        citation: Mont. Code Ann. § 13-2-304 (registration through election day). Montana Code Annotated.
+        url: https://mca.legmt.gov/bills/mca/title_0130/chapter_0020/part_0030/section_0040/0130-0020-0030-0040.html
+      - type: website
+        citation: Same Weekend Registration (court order and election day hours). Montana Secretary of State.
+        url: https://votemt.gov/same-weekend-registration/

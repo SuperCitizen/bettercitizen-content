@@ -1,0 +1,103 @@
+slug: fl
+name: Florida
+checked: 2026-12-25
+office:
+  name: Florida Department of State, Division of Elections
+  url: https://dos.fl.gov/elections/
+registration:
+  url: https://dos.fl.gov/elections/for-voters/voter-registration/register-to-vote-or-update-your-information/
+  online_url: https://registertovoteflorida.gov/home
+elections:
+  - date: 2028-03-21
+    name: Presidential preference primary
+    kind: primary
+    ballot: [president]
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2028-02-22
+      - method: mail
+        date: 2028-02-22
+        counts: postmarked
+      - method: in-person
+        date: 2028-02-22
+        note: At your county Supervisor of Elections office, by close of business.
+    note: Only voters registered with a party can vote in its primary. A party with a single candidate has no primary.
+    sources:
+      - type: website
+        citation: Presidential Election Year. Florida Division of Elections.
+        url: https://dos.fl.gov/elections/for-voters/presidential-election-year/
+      - type: statute
+        citation: Fla. Stat. § 103.101 (presidential preference primary). 2026 Florida Statutes.
+        url: https://www.flsenate.gov/Laws/Statutes/2026/103.101
+      - type: statute
+        citation: Fla. Stat. § 97.055 (when the registration books close). 2026 Florida Statutes.
+        url: https://www.flsenate.gov/Laws/Statutes/2026/97.055
+      - type: statute
+        citation: Fla. Stat. § 97.053 (registration date for mailed and hand-delivered applications). 2026 Florida Statutes.
+        url: https://www.flsenate.gov/Laws/Statutes/2026/97.053
+      - type: statute
+        citation: Fla. Stat. § 683.01 (legal holidays). 2026 Florida Statutes.
+        url: https://www.flsenate.gov/Laws/Statutes/2026/683.01
+      - type: website
+        citation: Florida Online Voter Registration System, "When to register". Florida Department of State.
+        url: https://registertovoteflorida.gov/home
+  - date: 2028-08-22
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-07-24
+      - method: mail
+        date: 2028-07-24
+        counts: postmarked
+      - method: in-person
+        date: 2028-07-24
+        note: At your county Supervisor of Elections office, by close of business.
+    sources:
+      - type: statute
+        citation: Fla. Stat. § 100.061 (date of the primary election). 2026 Florida Statutes.
+        url: https://www.flsenate.gov/Laws/Statutes/2026/100.061
+      - type: statute
+        citation: Fla. Stat. § 97.055 (when the registration books close). 2026 Florida Statutes.
+        url: https://www.flsenate.gov/Laws/Statutes/2026/97.055
+      - type: statute
+        citation: Fla. Stat. § 97.053 (registration date for mailed and hand-delivered applications). 2026 Florida Statutes.
+        url: https://www.flsenate.gov/Laws/Statutes/2026/97.053
+      - type: website
+        citation: Florida Online Voter Registration System, "When to register". Florida Department of State.
+        url: https://registertovoteflorida.gov/home
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-10
+      - method: mail
+        date: 2028-10-10
+        counts: postmarked
+      - method: in-person
+        date: 2028-10-10
+        note: At your county Supervisor of Elections office, by close of business.
+    sources:
+      - type: statute
+        citation: Fla. Stat. § 100.031 (date of the general election). 2026 Florida Statutes.
+        url: https://www.flsenate.gov/Laws/Statutes/2026/100.031
+      - type: statute
+        citation: 2 U.S.C. § 7 (federal general election day). United States Code.
+        url: https://uscode.house.gov/us/usc/t2/s7/
+      - type: statute
+        citation: Fla. Stat. § 97.055 (when the registration books close). 2026 Florida Statutes.
+        url: https://www.flsenate.gov/Laws/Statutes/2026/97.055
+      - type: statute
+        citation: Fla. Stat. § 97.053 (registration date for mailed and hand-delivered applications). 2026 Florida Statutes.
+        url: https://www.flsenate.gov/Laws/Statutes/2026/97.053
+      - type: statute
+        citation: Fla. Stat. § 683.01 (legal holidays). 2026 Florida Statutes.
+        url: https://www.flsenate.gov/Laws/Statutes/2026/683.01
+      - type: website
+        citation: Florida Online Voter Registration System, "When to register". Florida Department of State.
+        url: https://registertovoteflorida.gov/home

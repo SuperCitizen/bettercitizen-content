@@ -1,0 +1,67 @@
+slug: vt
+name: Vermont
+checked: 2026-12-25
+office:
+  name: Vermont Secretary of State, Elections Division
+  url: https://sos.vermont.gov/elections
+registration:
+  url: https://sos.vermont.gov/elections/voters/registration
+  online_url: https://vote.vermont.gov/public/dashboard
+  note: There is no registration deadline. The state advises registering online by the Friday before an election so your name is on the checklist.
+elections:
+  - date: 2028-03-07
+    name: Presidential primary
+    kind: primary
+    ballot: [president]
+    set_by: law
+    register_by:
+      - method: in-person
+        date: 2028-03-07
+        note: At your polling place during voting hours. Before then, at your town or city clerk's office.
+    sources:
+      - type: statute
+        citation: 17 V.S.A. § 2701 (date of the presidential primary). Vermont Statutes.
+        url: https://legislature.vermont.gov/statutes/section/17/057/02701
+      - type: website
+        citation: Voter registration. Vermont Secretary of State, Elections Division.
+        url: https://sos.vermont.gov/elections/voters/registration
+      - type: statute
+        citation: 17 V.S.A. § 2144 (applying at the polling place on election day). Vermont Statutes.
+        url: https://legislature.vermont.gov/statutes/section/17/043/02144
+  - date: 2028-08-08
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: in-person
+        date: 2028-08-08
+        note: At your polling place during voting hours. Before then, at your town or city clerk's office.
+    sources:
+      - type: statute
+        citation: 17 V.S.A. § 2351 (date of the primary election). Vermont Statutes.
+        url: https://legislature.vermont.gov/statutes/section/17/049/02351
+      - type: website
+        citation: Voter registration. Vermont Secretary of State, Elections Division.
+        url: https://sos.vermont.gov/elections/voters/registration
+      - type: statute
+        citation: 17 V.S.A. § 2144 (applying at the polling place on election day). Vermont Statutes.
+        url: https://legislature.vermont.gov/statutes/section/17/043/02144
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: in-person
+        date: 2028-11-07
+        note: At your polling place during voting hours. Before then, at your town or city clerk's office.
+    sources:
+      - type: statute
+        citation: 2 U.S.C. § 7 (federal general election day). United States Code.
+        url: https://uscode.house.gov/us/usc/t2/s7/
+      - type: website
+        citation: Voter registration. Vermont Secretary of State, Elections Division.
+        url: https://sos.vermont.gov/elections/voters/registration
+      - type: statute
+        citation: 17 V.S.A. § 2144 (applying at the polling place on election day). Vermont Statutes.
+        url: https://legislature.vermont.gov/statutes/section/17/043/02144

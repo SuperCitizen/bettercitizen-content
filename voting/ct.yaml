@@ -1,0 +1,100 @@
+slug: ct
+name: Connecticut
+checked: 2026-12-25
+office:
+  name: Connecticut Office of the Secretary of the State, Elections and Voting
+  url: https://portal.ct.gov/sots/common-elements/v5-template---redesign/elections--voting--home-page
+registration:
+  url: https://portal.ct.gov/sots/election-services/voter-information/voter-registration-information
+  online_url: https://voterregistration.ct.gov/OLVR/welcome.do
+elections:
+  - date: 2028-04-04
+    name: Presidential preference primary
+    kind: primary
+    ballot: [president]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-03-17
+      - method: mail
+        date: 2028-03-17
+        counts: postmarked
+      - method: in-person
+        date: 2028-04-03
+        note: By noon, with your town's registrar of voters or town clerk.
+    note: A party holds it only if two or more of its candidates are on the ballot.
+    sources:
+      - type: statute
+        citation: Conn. Gen. Stat. § 9-464 (date of the presidential primary). General Statutes of Connecticut.
+        url: https://www.cga.ct.gov/current/pub/chap_154.htm
+      - type: statute
+        citation: Conn. Gen. Stat. § 9-19k (online registration, 18th day before). General Statutes of Connecticut.
+        url: https://www.cga.ct.gov/current/pub/chap_143.htm
+      - type: statute
+        citation: Conn. Gen. Stat. § 9-23g (mail registration, 18th day before). General Statutes of Connecticut.
+        url: https://www.cga.ct.gov/current/pub/chap_143.htm
+      - type: statute
+        citation: Conn. Gen. Stat. § 9-23a (noon on the last business day before a primary). General Statutes of Connecticut.
+        url: https://www.cga.ct.gov/current/pub/chap_143.htm
+      - type: website
+        citation: Voter Registration Application (registration cut-off). Connecticut Secretary of the State.
+        url: https://portal.ct.gov/sots/election-services/register-to-vote/voter-registration-application-english-and-spanish
+  - date: 2028-08-08
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-07-21
+      - method: mail
+        date: 2028-07-21
+        counts: postmarked
+      - method: in-person
+        date: 2028-08-07
+        note: By noon, with your town's registrar of voters or town clerk.
+    sources:
+      - type: statute
+        citation: Conn. Gen. Stat. § 9-423 (date of state primaries). General Statutes of Connecticut.
+        url: https://www.cga.ct.gov/current/pub/chap_153.htm
+      - type: statute
+        citation: Conn. Gen. Stat. § 9-19k (online registration, 18th day before). General Statutes of Connecticut.
+        url: https://www.cga.ct.gov/current/pub/chap_143.htm
+      - type: statute
+        citation: Conn. Gen. Stat. § 9-23g (mail registration, 18th day before). General Statutes of Connecticut.
+        url: https://www.cga.ct.gov/current/pub/chap_143.htm
+      - type: statute
+        citation: Conn. Gen. Stat. § 9-23a (noon on the last business day before a primary). General Statutes of Connecticut.
+        url: https://www.cga.ct.gov/current/pub/chap_143.htm
+      - type: website
+        citation: Voter Registration Application (registration cut-off). Connecticut Secretary of the State.
+        url: https://portal.ct.gov/sots/election-services/register-to-vote/voter-registration-application-english-and-spanish
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-20
+      - method: mail
+        date: 2028-10-20
+        counts: postmarked
+      - method: in-person
+        date: 2028-11-07
+        note: By 8 p.m. at your town's same-day registration location, not your polling place.
+    sources:
+      - type: statute
+        citation: 2 U.S.C. § 7 (federal general election day). United States Code.
+        url: https://uscode.house.gov/us/usc/t2/s7/
+      - type: statute
+        citation: Conn. Gen. Stat. § 9-19k (online registration, 18th day before). General Statutes of Connecticut.
+        url: https://www.cga.ct.gov/current/pub/chap_143.htm
+      - type: statute
+        citation: Conn. Gen. Stat. § 9-23g (mail registration, 18th day before). General Statutes of Connecticut.
+        url: https://www.cga.ct.gov/current/pub/chap_143.htm
+      - type: statute
+        citation: Conn. Gen. Stat. § 9-19j (same-day registration). General Statutes of Connecticut.
+        url: https://www.cga.ct.gov/2026/sup/chap_143.htm
+      - type: website
+        citation: Same Day Registration. Connecticut Secretary of the State.
+        url: https://portal.ct.gov/sots/election-services/election-day-registration/election-day-registration

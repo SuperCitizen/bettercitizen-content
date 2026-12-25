@@ -1,0 +1,132 @@
+slug: la
+name: Louisiana
+checked: 2026-12-25
+office:
+  name: Louisiana Secretary of State
+  url: https://www.sos.la.gov/elections-voting
+registration:
+  url: https://www.sos.la.gov/elections-voting/register-to-vote
+  online_url: https://www.sos.la.gov/elections-voting/online-voter-registration
+elections:
+  - date: 2027-10-09
+    name: Gubernatorial primary
+    kind: primary
+    ballot: [state]
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2027-09-18
+      - method: mail
+        date: 2027-09-08
+        counts: postmarked
+      - method: in-person
+        date: 2027-09-08
+    note: Also the general election for the state school board.
+    sources:
+      - type: pdf
+        citation: 2027 Elections calendar, revised December 2026. Louisiana Secretary of State.
+        url: https://www.sos.la.gov/media/byfpyc5f/elections-calendar-2027.pdf
+      - type: website
+        citation: Register to Vote (mailed forms count by postmark). Louisiana Secretary of State.
+        url: https://www.sos.la.gov/elections-voting/register-to-vote
+  - date: 2027-11-20
+    name: Gubernatorial general election
+    kind: general
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2027-10-30
+      - method: mail
+        date: 2027-10-20
+        counts: postmarked
+      - method: in-person
+        date: 2027-10-20
+    sources:
+      - type: pdf
+        citation: 2027 Elections calendar, revised December 2026. Louisiana Secretary of State.
+        url: https://www.sos.la.gov/media/byfpyc5f/elections-calendar-2027.pdf
+      - type: website
+        citation: Register to Vote (mailed forms count by postmark). Louisiana Secretary of State.
+        url: https://www.sos.la.gov/elections-voting/register-to-vote
+  - date: 2028-03-25
+    name: Presidential preference primary and party primary
+    kind: primary
+    ballot: [president, state]
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2028-03-04
+      - method: mail
+        date: 2028-02-23
+        counts: postmarked
+      - method: in-person
+        date: 2028-02-23
+    sources:
+      - type: pdf
+        citation: 2028 Elections calendar, revised November 2024. Louisiana Secretary of State.
+        url: https://www.sos.la.gov/media/lppk0ch5/elections-calendar-2028.pdf
+      - type: website
+        citation: Register to Vote (mailed forms count by postmark). Louisiana Secretary of State.
+        url: https://www.sos.la.gov/elections-voting/register-to-vote
+  - date: 2028-05-06
+    name: Second party primary
+    kind: runoff
+    ballot: [state]
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2028-04-15
+      - method: mail
+        date: 2028-04-05
+        counts: postmarked
+      - method: in-person
+        date: 2028-04-05
+    note: Second round of the March 25 party primary.
+    sources:
+      - type: pdf
+        citation: 2028 Elections calendar, revised November 2024. Louisiana Secretary of State.
+        url: https://www.sos.la.gov/media/lppk0ch5/elections-calendar-2028.pdf
+      - type: website
+        citation: Register to Vote (mailed forms count by postmark). Louisiana Secretary of State.
+        url: https://www.sos.la.gov/elections-voting/register-to-vote
+  - date: 2028-11-07
+    name: Presidential and congressional general election
+    kind: general
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2028-10-17
+      - method: mail
+        date: 2028-10-10
+        counts: postmarked
+      - method: in-person
+        date: 2028-10-10
+    note: Also the open primary for offices that do not use party primaries.
+    sources:
+      - type: pdf
+        citation: 2028 Elections calendar, revised November 2024. Louisiana Secretary of State.
+        url: https://www.sos.la.gov/media/lppk0ch5/elections-calendar-2028.pdf
+      - type: website
+        citation: Register to Vote (mailed forms count by postmark). Louisiana Secretary of State.
+        url: https://www.sos.la.gov/elections-voting/register-to-vote
+  - date: 2028-12-16
+    name: Open general election
+    kind: runoff
+    ballot: [state]
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2028-11-25
+      - method: mail
+        date: 2028-11-15
+        counts: postmarked
+      - method: in-person
+        date: 2028-11-15
+    note: Second round for offices in the November 7 open primary. Not for president or Congress.
+    sources:
+      - type: pdf
+        citation: 2028 Elections calendar, revised November 2024. Louisiana Secretary of State.
+        url: https://www.sos.la.gov/media/lppk0ch5/elections-calendar-2028.pdf
+      - type: website
+        citation: Register to Vote (mailed forms count by postmark). Louisiana Secretary of State.
+        url: https://www.sos.la.gov/elections-voting/register-to-vote

@@ -1,0 +1,54 @@
+slug: co
+name: Colorado
+checked: 2026-12-25
+office:
+  name: Colorado Secretary of State, Elections Division
+  url: https://www.coloradosos.gov/pubs/elections/main.html
+registration:
+  url: https://www.coloradosos.gov/pubs/elections/FAQs/VoterRegistrationFAQ.html
+  online_url: https://www.coloradosos.gov/voter/pages/pub/olvr/verifyNewVoter.xhtml
+elections:
+  - date: 2028-06-27
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: in-person
+        date: 2028-06-27
+        note: At a voter service and polling center in your county.
+    sources:
+      - type: pdf
+        citation: C.R.S. § 1-4-101 (date of the primary). Colorado Revised Statutes 2026, Title 1.
+        url: https://olls.info/crs/crs2026-title-01.pdf
+      - type: pdf
+        citation: C.R.S. § 1-2-201 (registration deadlines). Colorado Revised Statutes 2026, Title 1.
+        url: https://olls.info/crs/crs2026-title-01.pdf
+      - type: website
+        citation: Voter Registration FAQs (registration deadlines). Colorado Secretary of State.
+        url: https://www.coloradosos.gov/pubs/elections/FAQs/VoterRegistrationFAQ.html
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-30
+        note: To be sent a ballot by mail. After this, register in person.
+      - method: mail
+        date: 2028-10-30
+        counts: postmarked
+        note: To be sent a ballot by mail. After this, register in person.
+      - method: in-person
+        date: 2028-11-07
+        note: At a voter service and polling center in your county.
+    sources:
+      - type: pdf
+        citation: C.R.S. § 1-4-201 (date of the general election). Colorado Revised Statutes 2026, Title 1.
+        url: https://olls.info/crs/crs2026-title-01.pdf
+      - type: pdf
+        citation: C.R.S. § 1-2-201; § 1-2-508 (registration deadlines and postmarks). Colorado Revised Statutes 2026, Title 1.
+        url: https://olls.info/crs/crs2026-title-01.pdf
+      - type: website
+        citation: Voter Registration FAQs (registration deadlines). Colorado Secretary of State.
+        url: https://www.coloradosos.gov/pubs/elections/FAQs/VoterRegistrationFAQ.html

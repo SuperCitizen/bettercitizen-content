@@ -1,0 +1,87 @@
+slug: il
+name: Illinois
+checked: 2026-12-25
+office:
+  name: Illinois State Board of Elections
+  url: https://www.elections.il.gov/
+registration:
+  url: https://www.elections.il.gov/InformationForVoters.aspx?MID=I0cuvBFuZRw%3d
+  online_url: https://ova.elections.il.gov/
+elections:
+  - date: 2028-03-21
+    name: General primary election
+    kind: primary
+    ballot: [president, state]
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2028-03-05
+      - method: mail
+        date: 2028-02-22
+        counts: postmarked
+      - method: in-person
+        date: 2028-03-21
+        note: Regular registration closes February 22; after that, register and vote in person at sites your election authority names.
+    sources:
+      - type: pdf
+        citation: Schedule of Future Elections. Illinois State Board of Elections.
+        url: https://www.elections.il.gov/NewDocDisplay.aspx?%2fM0cs48zOKVZyk9eAbpEoxjoGz9b5YaGE%2bEuf7JVd2Tlx2Mybp2RbacEJVh848tnFOLoTd3G4cRsCxSj%2bcrL1MmhG9QsYgJ9ifsBkt0LQDHpgTikai%2bSw%2fIoUwIYexDwJVzxKmV1ygnKHIgHazVVU7BWagSiPTO0SPdInB2yk31mQ6lkqdZ0pQ%3d%3d
+      - type: statute
+        citation: 10 ILCS 5/2A-1.1 (dates of elections). Illinois Compiled Statutes.
+        url: https://www.ilga.gov/Documents/legislation/ilcs/documents/001000050K2A-1.1.htm
+      - type: statute
+        citation: 10 ILCS 5/2A-1.2 (offices on the ballot). Illinois Compiled Statutes.
+        url: https://www.ilga.gov/Documents/legislation/ilcs/documents/001000050K2A-1.2.htm
+      - type: pdf
+        citation: Registering to Vote in Illinois. Illinois State Board of Elections.
+        url: https://www.elections.il.gov/NewDocDisplay.aspx?%2fM0cs48zOKVZyk9eAbpEoxjoGz9b5YaGE%2bEuf7JVd2Tlx2Mybp2RbacEJVh848tnFOLoTd3G4cRsCxSj%2bcrL1MmhG9QsYgJ9XEPk5RBnskXetvBKqlqFjTKgx7qP9eeYvjYVE4PHXwpZnTFFeskkj9bQfLeonJZF
+      - type: statute
+        citation: 10 ILCS 5/4-6 (close of regular registration). Illinois Compiled Statutes.
+        url: https://www.ilga.gov/Documents/legislation/ilcs/documents/001000050K4-6.htm
+      - type: statute
+        citation: 10 ILCS 5/1A-16 (mailed registration forms). Illinois Compiled Statutes.
+        url: https://www.ilga.gov/Documents/legislation/ilcs/documents/001000050K1A-16.htm
+      - type: statute
+        citation: 10 ILCS 5/1A-16.5 (online registration). Illinois Compiled Statutes.
+        url: https://www.ilga.gov/Documents/legislation/ilcs/documents/001000050K1A-16.5.htm
+      - type: statute
+        citation: 10 ILCS 5/4-50 (grace period registration). Illinois Compiled Statutes.
+        url: https://www.ilga.gov/Documents/legislation/ilcs/documents/001000050K4-50.htm
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2028-10-22
+      - method: mail
+        date: 2028-10-10
+        counts: postmarked
+      - method: in-person
+        date: 2028-11-07
+        note: Regular registration closes October 10; after that, register and vote in person at sites your election authority names.
+    sources:
+      - type: pdf
+        citation: Schedule of Future Elections. Illinois State Board of Elections.
+        url: https://www.elections.il.gov/NewDocDisplay.aspx?%2fM0cs48zOKVZyk9eAbpEoxjoGz9b5YaGE%2bEuf7JVd2Tlx2Mybp2RbacEJVh848tnFOLoTd3G4cRsCxSj%2bcrL1MmhG9QsYgJ9ifsBkt0LQDHpgTikai%2bSw%2fIoUwIYexDwJVzxKmV1ygnKHIgHazVVU7BWagSiPTO0SPdInB2yk31mQ6lkqdZ0pQ%3d%3d
+      - type: statute
+        citation: 10 ILCS 5/2A-1.1 (dates of elections). Illinois Compiled Statutes.
+        url: https://www.ilga.gov/Documents/legislation/ilcs/documents/001000050K2A-1.1.htm
+      - type: statute
+        citation: 2 U.S.C. § 7 (federal general election day). United States Code.
+        url: https://uscode.house.gov/us/usc/t2/s7/
+      - type: pdf
+        citation: Registering to Vote in Illinois. Illinois State Board of Elections.
+        url: https://www.elections.il.gov/NewDocDisplay.aspx?%2fM0cs48zOKVZyk9eAbpEoxjoGz9b5YaGE%2bEuf7JVd2Tlx2Mybp2RbacEJVh848tnFOLoTd3G4cRsCxSj%2bcrL1MmhG9QsYgJ9XEPk5RBnskXetvBKqlqFjTKgx7qP9eeYvjYVE4PHXwpZnTFFeskkj9bQfLeonJZF
+      - type: statute
+        citation: 10 ILCS 5/4-6 (close of regular registration). Illinois Compiled Statutes.
+        url: https://www.ilga.gov/Documents/legislation/ilcs/documents/001000050K4-6.htm
+      - type: statute
+        citation: 10 ILCS 5/1A-16 (mailed registration forms). Illinois Compiled Statutes.
+        url: https://www.ilga.gov/Documents/legislation/ilcs/documents/001000050K1A-16.htm
+      - type: statute
+        citation: 10 ILCS 5/1A-16.5 (online registration). Illinois Compiled Statutes.
+        url: https://www.ilga.gov/Documents/legislation/ilcs/documents/001000050K1A-16.5.htm
+      - type: statute
+        citation: 10 ILCS 5/4-50 (grace period registration). Illinois Compiled Statutes.
+        url: https://www.ilga.gov/Documents/legislation/ilcs/documents/001000050K4-50.htm

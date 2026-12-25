@@ -1,0 +1,57 @@
+slug: mi
+name: Michigan
+checked: 2026-12-25
+office:
+  name: Michigan Department of State, Bureau of Elections
+  url: https://www.michigan.gov/sos/elections
+registration:
+  url: https://www.michigan.gov/sos/elections/voting/register-to-vote
+  online_url: https://mvic.sos.state.mi.us/RegisterVoter/Index
+elections:
+  - date: 2028-02-22
+    name: Presidential primary
+    kind: primary
+    ballot: [president]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-02-07
+      - method: mail
+        date: 2028-02-07
+        counts: postmarked
+      - method: in-person
+        date: 2028-02-22
+        note: At your city or township clerk's office, with proof of residency.
+    sources:
+      - type: statute
+        citation: MCL 168.613a (presidential primary date). Michigan Compiled Laws. Michigan Legislature.
+        url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-613a
+      - type: statute
+        citation: MCL 168.497 (registration deadlines). Michigan Compiled Laws. Michigan Legislature.
+        url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-497
+      - type: website
+        citation: Register to vote (mailed forms count by postmark). Michigan Department of State.
+        url: https://www.michigan.gov/sos/elections/voting/register-to-vote
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-23
+      - method: mail
+        date: 2028-10-23
+        counts: postmarked
+      - method: in-person
+        date: 2028-11-07
+        note: At your city or township clerk's office, with proof of residency.
+    sources:
+      - type: statute
+        citation: MCL 168.641 (November regular election date). Michigan Compiled Laws. Michigan Legislature.
+        url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-641
+      - type: statute
+        citation: MCL 168.497 (registration deadlines). Michigan Compiled Laws. Michigan Legislature.
+        url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-497
+      - type: website
+        citation: Register to vote (mailed forms count by postmark). Michigan Department of State.
+        url: https://www.michigan.gov/sos/elections/voting/register-to-vote

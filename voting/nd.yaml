@@ -1,0 +1,28 @@
+slug: nd
+name: North Dakota
+checked: 2026-12-25
+office:
+  name: North Dakota Secretary of State
+  url: https://www.sos.nd.gov/elections
+registration:
+  url: https://www.sos.nd.gov/elections/voter/voting-north-dakota
+  required: false
+  note: North Dakota has no voter registration. Bring a valid ID to vote.
+elections:
+  - date: 2028-06-13
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: law
+    sources:
+      - type: statute
+        citation: N.D.C.C. § 16.1-11-01 (when the primary election is held). North Dakota Century Code.
+        url: https://ndlegis.gov/cencode/t16-1c11.pdf
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    sources:
+      - type: statute
+        citation: N.D.C.C. § 16.1-13-01 (date of the general election). North Dakota Century Code.
+        url: https://ndlegis.gov/cencode/t16-1c13.pdf

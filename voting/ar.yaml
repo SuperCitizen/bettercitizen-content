@@ -1,0 +1,74 @@
+slug: ar
+name: Arkansas
+checked: 2026-12-25
+office:
+  name: Arkansas Secretary of State, Elections Division
+  url: https://www.sos.arkansas.gov/elections/
+registration:
+  url: https://www.sos.arkansas.gov/elections/voter-information/voter-registration-information
+elections:
+  - date: 2028-03-07
+    name: Preferential primary election
+    kind: primary
+    ballot: [president, state]
+    set_by: law
+    register_by:
+      - method: mail
+        date: 2028-02-07
+        counts: postmarked
+      - method: in-person
+        date: 2028-02-07
+    sources:
+      - type: pdf
+        citation: Act 405 of 2025, section 3 (Ark. Code § 7-7-203, dates of the preferential primary and the runoff). Arkansas General Assembly.
+        url: https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT405.pdf
+      - type: pdf
+        citation: Act 26 of 2009 (Ark. Code § 7-8-201, presidential candidates on the preferential primary ballot). Arkansas General Assembly.
+        url: https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2009%2FPublic%2FACT26.pdf
+      - type: website
+        citation: Voter Registration Information (30-day deadline). Arkansas Secretary of State.
+        url: https://www.sos.arkansas.gov/elections/voter-information/voter-registration-information
+      - type: pdf
+        citation: 2026 Election Calendar (deadlines on weekends and holidays, Ark. Code § 7-1-108). Arkansas Secretary of State.
+        url: https://www.sos.arkansas.gov/uploads/elections/2026_Election_Calendar_Rev._11-2026_.pdf
+  - date: 2028-04-04
+    name: General primary election (runoff)
+    kind: runoff
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: mail
+        date: 2028-03-06
+        counts: postmarked
+      - method: in-person
+        date: 2028-03-06
+    sources:
+      - type: pdf
+        citation: Act 405 of 2025, section 3 (Ark. Code § 7-7-203, dates of the preferential primary and the runoff). Arkansas General Assembly.
+        url: https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT405.pdf
+      - type: website
+        citation: Voter Registration Information (30-day deadline). Arkansas Secretary of State.
+        url: https://www.sos.arkansas.gov/elections/voter-information/voter-registration-information
+      - type: pdf
+        citation: 2026 Election Calendar (deadlines on weekends and holidays, Ark. Code § 7-1-108). Arkansas Secretary of State.
+        url: https://www.sos.arkansas.gov/uploads/elections/2026_Election_Calendar_Rev._11-2026_.pdf
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: mail
+        date: 2028-10-10
+        counts: postmarked
+      - method: in-person
+        date: 2028-10-10
+    sources:
+      - type: statute
+        citation: 2 U.S.C. § 7 (federal general election day). United States Code.
+        url: https://uscode.house.gov/us/usc/t2/s7/
+      - type: website
+        citation: Voter Registration Information (30-day deadline). Arkansas Secretary of State.
+        url: https://www.sos.arkansas.gov/elections/voter-information/voter-registration-information
+      - type: pdf
+        citation: 2026 Election Calendar (deadlines on weekends and holidays, Ark. Code § 7-1-108). Arkansas Secretary of State.
+        url: https://www.sos.arkansas.gov/uploads/elections/2026_Election_Calendar_Rev._11-2026_.pdf

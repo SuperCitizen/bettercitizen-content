@@ -1,0 +1,75 @@
+slug: in
+name: Indiana
+checked: 2026-12-25
+office:
+  name: Indiana Election Division
+  url: https://www.in.gov/sos/elections/
+registration:
+  url: https://www.in.gov/sos/elections/voter-information/register-to-vote/
+  online_url: https://indianavoters.in.gov/
+elections:
+  - date: 2028-05-02
+    name: Primary election
+    kind: primary
+    ballot: [president, state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-04-03
+      - method: mail
+        date: 2028-04-03
+        counts: postmarked
+      - method: in-person
+        date: 2028-04-03
+        note: At your county voter registration office, by close of business.
+    sources:
+      - type: statute
+        citation: Ind. Code § 3-10-1-3 (date of the primary). 2026 Indiana Code.
+        url: https://iga.in.gov/laws/2026/ic/titles/3#3-10-1-3
+      - type: statute
+        citation: Ind. Code § 3-10-1-4 (offices on the primary ballot, including president). 2026 Indiana Code.
+        url: https://iga.in.gov/laws/2026/ic/titles/3#3-10-1-4
+      - type: statute
+        citation: Ind. Code § 3-7-13-11 (registration deadline). 2026 Indiana Code.
+        url: https://iga.in.gov/laws/2026/ic/titles/3#3-7-13-11
+      - type: statute
+        citation: Ind. Code § 3-7-33-3.5 (online applications). 2026 Indiana Code.
+        url: https://iga.in.gov/laws/2026/ic/titles/3#3-7-33-3.5
+      - type: statute
+        citation: Ind. Code § 3-7-33-4 (mailed applications). 2026 Indiana Code.
+        url: https://iga.in.gov/laws/2026/ic/titles/3#3-7-33-4
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-10
+      - method: mail
+        date: 2028-10-10
+        counts: postmarked
+      - method: in-person
+        date: 2028-10-10
+        note: At your county voter registration office, by close of business.
+    sources:
+      - type: statute
+        citation: Ind. Code § 3-10-2-1 (date of the general election). 2026 Indiana Code.
+        url: https://iga.in.gov/laws/2026/ic/titles/3#3-10-2-1
+      - type: statute
+        citation: 2 U.S.C. § 7 (federal general election day). United States Code.
+        url: https://uscode.house.gov/us/usc/t2/s7/
+      - type: statute
+        citation: Ind. Code § 3-5-4-1.5 (deadlines that fall on a holiday). 2026 Indiana Code.
+        url: https://iga.in.gov/laws/2026/ic/titles/3#3-5-4-1.5
+      - type: pdf
+        citation: 2022 Indiana Election Calendar, Election Administrator's Edition (deadlines moved past Columbus Day). Indiana Election Division.
+        url: https://www.in.gov/sos/elections/files/2022-Election-Calendar-Election-Administrators-Edition-FINAL.pdf
+      - type: statute
+        citation: Ind. Code § 3-7-13-11 (registration deadline). 2026 Indiana Code.
+        url: https://iga.in.gov/laws/2026/ic/titles/3#3-7-13-11
+      - type: statute
+        citation: Ind. Code § 3-7-33-3.5 (online applications). 2026 Indiana Code.
+        url: https://iga.in.gov/laws/2026/ic/titles/3#3-7-33-3.5
+      - type: statute
+        citation: Ind. Code § 3-7-33-4 (mailed applications). 2026 Indiana Code.
+        url: https://iga.in.gov/laws/2026/ic/titles/3#3-7-33-4

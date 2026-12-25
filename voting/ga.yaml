@@ -1,0 +1,92 @@
+slug: ga
+name: Georgia
+checked: 2026-12-25
+office:
+  name: Georgia Secretary of State, Elections Division
+  url: https://sos.ga.gov/elections-division-georgia-secretary-states-office
+registration:
+  url: https://sos.ga.gov/how-to-guide/how-guide-register-vote
+  online_url: https://mvp.sos.ga.gov/s/olvr-home
+elections:
+  - date: 2028-05-23
+    name: General primary
+    kind: primary
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-04-24
+      - method: mail
+        date: 2028-04-24
+        counts: postmarked
+      - method: in-person
+        date: 2028-04-24
+        note: At your county registration office, by close of business.
+    sources:
+      - type: statute
+        citation: O.C.G.A. § 21-2-150 (date of the general primary). Official Code of Georgia Annotated, Title 21, 2023 edition, Georgia General Assembly.
+        url: https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t21-(v18)-2023-pdf.pdf
+      - type: statute
+        citation: O.C.G.A. § 21-2-224 (registration deadlines). Official Code of Georgia Annotated, Title 21, 2023 edition, Georgia General Assembly.
+        url: https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t21-(v18)-2023-pdf.pdf
+      - type: statute
+        citation: Official Code of Georgia Annotated, Title 21, 2025 Supplement (shows no change to these sections). Georgia General Assembly.
+        url: https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t21-(v18)-pdf.pdf
+  - date: 2028-06-20
+    name: General primary runoff
+    kind: runoff
+    ballot: [state]
+    set_by: law
+    note: Held only for contests where no candidate wins a majority in the primary.
+    sources:
+      - type: statute
+        citation: O.C.G.A. § 21-2-501 (runoff on the 28th day after the primary). Official Code of Georgia Annotated, Title 21, 2023 edition, Georgia General Assembly.
+        url: https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t21-(v18)-2023-pdf.pdf
+      - type: statute
+        citation: O.C.G.A. § 21-2-150 (date of the general primary). Official Code of Georgia Annotated, Title 21, 2023 edition, Georgia General Assembly.
+        url: https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t21-(v18)-2023-pdf.pdf
+      - type: statute
+        citation: Official Code of Georgia Annotated, Title 21, 2025 Supplement (shows no change to these sections). Georgia General Assembly.
+        url: https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t21-(v18)-pdf.pdf
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-10
+      - method: mail
+        date: 2028-10-10
+        counts: postmarked
+      - method: in-person
+        date: 2028-10-10
+        note: At your county registration office, by close of business.
+    sources:
+      - type: statute
+        citation: O.C.G.A. § 21-2-2(15) (the November general election). Official Code of Georgia Annotated, Title 21, 2023 edition, Georgia General Assembly.
+        url: https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t21-(v18)-2023-pdf.pdf
+      - type: statute
+        citation: 2 U.S.C. § 7 (federal general election day). United States Code.
+        url: https://uscode.house.gov/us/usc/t2/s7/
+      - type: statute
+        citation: O.C.G.A. § 21-2-224 (registration deadlines). Official Code of Georgia Annotated, Title 21, 2023 edition, Georgia General Assembly.
+        url: https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t21-(v18)-2023-pdf.pdf
+      - type: statute
+        citation: Official Code of Georgia Annotated, Title 21, 2025 Supplement (shows no change to these sections). Georgia General Assembly.
+        url: https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t21-(v18)-pdf.pdf
+      - type: website
+        citation: Secretary of State Raffensperger Announces September as National Voter Registration Month (2022 deadline moved past Columbus Day). Georgia Secretary of State.
+        url: https://sos.ga.gov/news/secretary-state-raffensperger-announces-september-national-voter-registration-month
+  - date: 2028-12-05
+    name: General election runoff
+    kind: runoff
+    ballot: [state]
+    set_by: law
+    note: Held only for contests, other than president, where no candidate wins a majority.
+    sources:
+      - type: statute
+        citation: O.C.G.A. § 21-2-501 (runoff on the 28th day after the general election). Official Code of Georgia Annotated, Title 21, 2023 edition, Georgia General Assembly.
+        url: https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t21-(v18)-2023-pdf.pdf
+      - type: statute
+        citation: Official Code of Georgia Annotated, Title 21, 2025 Supplement (shows no change to these sections). Georgia General Assembly.
+        url: https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t21-(v18)-pdf.pdf

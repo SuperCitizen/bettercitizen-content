@@ -1,0 +1,56 @@
+slug: mo
+name: Missouri
+checked: 2026-12-25
+office:
+  name: Missouri Secretary of State, Elections Division
+  url: https://www.sos.mo.gov/elections
+registration:
+  url: https://www.sos.mo.gov/elections/goVoteMissouri/register
+  online_url: https://s1.sos.mo.gov/elections/voterregistration/
+  note: The online form needs a touchscreen, such as a phone or tablet. On a computer you get a PDF form instead.
+elections:
+  - date: 2028-08-08
+    name: Primary election
+    kind: primary
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-07-12
+      - method: mail
+        date: 2028-07-12
+        counts: postmarked
+      - method: in-person
+        date: 2028-07-12
+    sources:
+      - type: statute
+        citation: RSMo § 115.121 (dates of the general and primary elections). Missouri Revisor of Statutes.
+        url: https://revisor.mo.gov/main/OneSection.aspx?section=115.121
+      - type: statute
+        citation: RSMo § 115.135 (last day to register before an election). Missouri Revisor of Statutes.
+        url: https://revisor.mo.gov/main/OneSection.aspx?section=115.135
+      - type: statute
+        citation: RSMo § 115.151 (mailed applications count from their postmark). Missouri Revisor of Statutes.
+        url: https://revisor.mo.gov/main/OneSection.aspx?section=115.151
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-11
+      - method: mail
+        date: 2028-10-11
+        counts: postmarked
+      - method: in-person
+        date: 2028-10-11
+    sources:
+      - type: statute
+        citation: RSMo § 115.121 (dates of the general and primary elections). Missouri Revisor of Statutes.
+        url: https://revisor.mo.gov/main/OneSection.aspx?section=115.121
+      - type: statute
+        citation: RSMo § 115.135 (last day to register before an election). Missouri Revisor of Statutes.
+        url: https://revisor.mo.gov/main/OneSection.aspx?section=115.135
+      - type: statute
+        citation: RSMo § 115.151 (mailed applications count from their postmark). Missouri Revisor of Statutes.
+        url: https://revisor.mo.gov/main/OneSection.aspx?section=115.151

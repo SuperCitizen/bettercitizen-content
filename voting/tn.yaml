@@ -1,0 +1,102 @@
+slug: tn
+name: Tennessee
+checked: 2026-12-25
+office:
+  name: Tennessee Secretary of State, Division of Elections
+  url: https://sos.tn.gov/elections
+registration:
+  url: https://sos.tn.gov/elections/guides/how-to-register-to-vote
+  online_url: https://ovr.govote.tn.gov/
+elections:
+  - date: 2028-03-07
+    name: Presidential primary
+    kind: primary
+    ballot: [president]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-02-07
+      - method: mail
+        date: 2028-02-07
+        counts: postmarked
+      - method: in-person
+        date: 2028-02-07
+        note: At your county election commission office.
+    sources:
+      - type: pdf
+        citation: Election consolidation report, citing Tenn. Code Ann. § 2-13-205 (date of the presidential primary). Tennessee Advisory Commission on Intergovernmental Relations, 2019.
+        url: https://www.tn.gov/content/dam/tn/tacir/2019publications/2019ElectionConsolidation.pdf
+      - type: statute
+        citation: Tenn. Code Ann. § 2-2-109 (registration deadline, and what happens on weekends and holidays), as reenacted in the 2017 Tennessee Code bill. Tennessee General Assembly.
+        url: https://www.capitol.tn.gov/Archives/Joint/publications/TNCodeBills/2017/TNCodeBill_Volume1_2017.pdf
+      - type: website
+        citation: How to register to vote. Tennessee Secretary of State.
+        url: https://sos.tn.gov/elections/guides/how-to-register-to-vote
+      - type: website
+        citation: Today is the deadline to register to vote for the November 3, 2026 election (press release, October 5, 2026). Tennessee Secretary of State.
+        url: https://sos.tn.gov/press-releases/tennessee-secretary-of-state-tre-hargett-reminds-eligible-tennesseans-today-is-the
+  - date: 2028-08-03
+    name: State and federal primary
+    kind: primary
+    ballot: [state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-07-05
+      - method: mail
+        date: 2028-07-05
+        counts: postmarked
+      - method: in-person
+        date: 2028-07-05
+        note: At your county election commission office.
+    sources:
+      - type: statute
+        citation: Tenn. Code Ann. § 2-1-104 (regular August election), as reenacted in the 2017 Tennessee Code bill. Tennessee General Assembly.
+        url: https://www.capitol.tn.gov/Archives/Joint/publications/TNCodeBills/2017/TNCodeBill_Volume1_2017.pdf
+      - type: statute
+        citation: Tenn. Code Ann. § 2-13-202 (offices nominated at the regular August election), as reenacted in the 2026 Tennessee Code bill. Tennessee General Assembly.
+        url: https://www.capitol.tn.gov/Archives/Joint/publications/TNCodeBills/2026/TNCodeBill_Volume1_2026.pdf
+      - type: statute
+        citation: Tenn. Code Ann. § 2-2-109 (registration deadline, and what happens on weekends and holidays), as reenacted in the 2017 Tennessee Code bill. Tennessee General Assembly.
+        url: https://www.capitol.tn.gov/Archives/Joint/publications/TNCodeBills/2017/TNCodeBill_Volume1_2017.pdf
+      - type: statute
+        citation: Tenn. Code Ann. § 15-1-101 (legal holidays), as reenacted in the 2025 Tennessee Code bill. Tennessee General Assembly.
+        url: https://www.capitol.tn.gov/Archives/Joint/publications/TNCodeBills/2025/TNCodeBill_Volume1_2025.pdf
+      - type: website
+        citation: How to register to vote. Tennessee Secretary of State.
+        url: https://sos.tn.gov/elections/guides/how-to-register-to-vote
+      - type: website
+        citation: Today is the deadline to register to vote for the November 3, 2026 election (press release, October 5, 2026). Tennessee Secretary of State.
+        url: https://sos.tn.gov/press-releases/tennessee-secretary-of-state-tre-hargett-reminds-eligible-tennesseans-today-is-the
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-10
+      - method: mail
+        date: 2028-10-10
+        counts: postmarked
+      - method: in-person
+        date: 2028-10-10
+        note: At your county election commission office.
+    sources:
+      - type: statute
+        citation: 2 U.S.C. § 7 (federal general election day). United States Code.
+        url: https://uscode.house.gov/us/usc/t2/s7/
+      - type: statute
+        citation: Tenn. Code Ann. § 2-1-104 (regular November election), as reenacted in the 2017 Tennessee Code bill. Tennessee General Assembly.
+        url: https://www.capitol.tn.gov/Archives/Joint/publications/TNCodeBills/2017/TNCodeBill_Volume1_2017.pdf
+      - type: statute
+        citation: Tenn. Code Ann. § 2-2-109 (registration deadline, and what happens on weekends and holidays), as reenacted in the 2017 Tennessee Code bill. Tennessee General Assembly.
+        url: https://www.capitol.tn.gov/Archives/Joint/publications/TNCodeBills/2017/TNCodeBill_Volume1_2017.pdf
+      - type: statute
+        citation: Tenn. Code Ann. § 15-1-101 (legal holidays), as reenacted in the 2025 Tennessee Code bill. Tennessee General Assembly.
+        url: https://www.capitol.tn.gov/Archives/Joint/publications/TNCodeBills/2025/TNCodeBill_Volume1_2025.pdf
+      - type: website
+        citation: How to register to vote. Tennessee Secretary of State.
+        url: https://sos.tn.gov/elections/guides/how-to-register-to-vote
+      - type: website
+        citation: Today is the deadline to register to vote for the November 3, 2026 election (press release, October 5, 2026). Tennessee Secretary of State.
+        url: https://sos.tn.gov/press-releases/tennessee-secretary-of-state-tre-hargett-reminds-eligible-tennesseans-today-is-the

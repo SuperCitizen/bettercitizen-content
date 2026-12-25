@@ -1,0 +1,66 @@
+slug: ne
+name: Nebraska
+checked: 2026-12-25
+office:
+  name: Nebraska Secretary of State, Elections Division
+  url: https://sos.nebraska.gov/elections
+registration:
+  url: https://sos.nebraska.gov/elections/registering-vote
+  online_url: https://www.votercheck.necvr.ne.gov/voterview/registrant/newregistrant
+elections:
+  - date: 2028-05-09
+    name: Statewide primary election
+    kind: primary
+    ballot: [president, state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-04-21
+      - method: mail
+        date: 2028-04-21
+        counts: postmarked
+      - method: in-person
+        date: 2028-05-01
+        note: By 6 p.m. at your county election office. The usual Friday deadline, April 28, is a state holiday.
+    sources:
+      - type: statute
+        citation: Neb. Rev. Stat. § 32-401 (statewide primary election date). Nebraska Legislature.
+        url: https://nebraskalegislature.gov/laws/statutes.php?statute=32-401
+      - type: statute
+        citation: Neb. Rev. Stat. § 32-304 (online registration deadline). Nebraska Legislature.
+        url: https://nebraskalegislature.gov/laws/statutes.php?statute=32-304
+      - type: statute
+        citation: Neb. Rev. Stat. § 32-321 (mail registration deadline). Nebraska Legislature.
+        url: https://nebraskalegislature.gov/laws/statutes.php?statute=32-321
+      - type: statute
+        citation: Neb. Rev. Stat. § 32-302 (in-person registration deadline). Nebraska Legislature.
+        url: https://nebraskalegislature.gov/laws/statutes.php?statute=32-302
+      - type: pdf
+        citation: 2022 Election Calendar (in-person deadline moved from Arbor Day to the next Monday). Nebraska Secretary of State.
+        url: https://sos.nebraska.gov/sites/default/files/doc/elections/2022/2022_Election_Calendar.pdf
+  - date: 2028-11-07
+    name: Statewide general election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-20
+      - method: mail
+        date: 2028-10-20
+        counts: postmarked
+      - method: in-person
+        date: 2028-10-27
+        note: By 6 p.m. at your county election office.
+    sources:
+      - type: statute
+        citation: Neb. Rev. Stat. § 32-403 (statewide general election date). Nebraska Legislature.
+        url: https://nebraskalegislature.gov/laws/statutes.php?statute=32-403
+      - type: statute
+        citation: Neb. Rev. Stat. § 32-304 (online registration deadline). Nebraska Legislature.
+        url: https://nebraskalegislature.gov/laws/statutes.php?statute=32-304
+      - type: statute
+        citation: Neb. Rev. Stat. § 32-321 (mail registration deadline). Nebraska Legislature.
+        url: https://nebraskalegislature.gov/laws/statutes.php?statute=32-321
+      - type: statute
+        citation: Neb. Rev. Stat. § 32-302 (in-person registration deadline). Nebraska Legislature.
+        url: https://nebraskalegislature.gov/laws/statutes.php?statute=32-302

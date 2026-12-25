@@ -1,0 +1,66 @@
+slug: ca
+name: California
+checked: 2026-12-25
+office:
+  name: California Secretary of State, Elections Division
+  url: https://www.sos.ca.gov/elections
+registration:
+  url: https://www.sos.ca.gov/elections/voter-registration
+  online_url: https://registertovote.ca.gov/
+elections:
+  - date: 2028-03-07
+    name: Presidential primary election
+    kind: primary
+    ballot: [president, state]
+    set_by: calendar
+    register_by:
+      - method: online
+        date: 2028-02-22
+      - method: mail
+        date: 2028-02-22
+        counts: postmarked
+      - method: in-person
+        date: 2028-03-07
+        note: At your county elections office, a polling place or a vote center.
+    sources:
+      - type: website
+        citation: Election Dates and Resources. California Secretary of State.
+        url: https://www.sos.ca.gov/elections/voting-resources/voting-california/election-dates-and-resources
+      - type: website
+        citation: Voter Registration (last day to register). California Secretary of State.
+        url: https://www.sos.ca.gov/elections/voter-registration
+      - type: website
+        citation: Same Day Voter Registration. California Secretary of State.
+        url: https://www.sos.ca.gov/elections/voter-registration/same-day-reg
+      - type: statute
+        citation: Cal. Elec. Code § 1202 (presidential and state primaries held together). California Legislative Information.
+        url: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=1202.
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-23
+      - method: mail
+        date: 2028-10-23
+        counts: postmarked
+      - method: in-person
+        date: 2028-11-07
+        note: At your county elections office, a polling place or a vote center.
+    sources:
+      - type: statute
+        citation: Cal. Elec. Code § 1200 (date of the statewide general election). California Legislative Information.
+        url: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=1200.
+      - type: statute
+        citation: Cal. Elec. Code § 2102 (registration by mail and online, 15th day before). California Legislative Information.
+        url: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=2102.
+      - type: statute
+        citation: Cal. Elec. Code § 2170 (registering in the last 14 days and on Election Day). California Legislative Information.
+        url: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=2170.
+      - type: website
+        citation: Same Day Voter Registration. California Secretary of State.
+        url: https://www.sos.ca.gov/elections/voter-registration/same-day-reg
+      - type: website
+        citation: Frequently Asked Questions (15-day deadline). California Secretary of State.
+        url: https://www.sos.ca.gov/elections/frequently-asked-questions

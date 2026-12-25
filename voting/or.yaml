@@ -1,0 +1,60 @@
+slug: or
+name: Oregon
+checked: 2026-12-25
+office:
+  name: Oregon Secretary of State, Elections Division
+  url: https://sos.oregon.gov/elections/pages/default.aspx
+registration:
+  url: https://sos.oregon.gov/elections/pages/registration.aspx
+  online_url: https://secure.sos.state.or.us/orestar/vr/register.do?lang=eng&source=SOS
+elections:
+  - date: 2028-05-16
+    name: Primary election
+    kind: primary
+    ballot: [president, state]
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-04-25
+      - method: mail
+        date: 2028-04-25
+        counts: postmarked
+      - method: in-person
+        date: 2028-04-25
+        note: At your county elections office, before it closes for the day.
+    sources:
+      - type: statute
+        citation: ORS 254.056 (dates of the general and primary elections). Oregon Revised Statutes, 2025 edition.
+        url: https://www.oregonlegislature.gov/bills_laws/ors/ors254.html
+      - type: statute
+        citation: ORS 249.078 (presidential candidates on the primary ballot). Oregon Revised Statutes, 2025 edition.
+        url: https://www.oregonlegislature.gov/bills_laws/ors/ors249.html
+      - type: statute
+        citation: ORS 247.025 (registration deadline). Oregon Revised Statutes, 2025 edition.
+        url: https://www.oregonlegislature.gov/bills_laws/ors/ors247.html
+      - type: website
+        citation: Oregon online voter registration. Oregon Secretary of State.
+        url: https://sos.oregon.gov/elections/pages/registration.aspx
+  - date: 2028-11-07
+    name: General election
+    kind: general
+    set_by: law
+    register_by:
+      - method: online
+        date: 2028-10-17
+      - method: mail
+        date: 2028-10-17
+        counts: postmarked
+      - method: in-person
+        date: 2028-10-17
+        note: At your county elections office, before it closes for the day.
+    sources:
+      - type: statute
+        citation: ORS 254.056 (dates of the general and primary elections). Oregon Revised Statutes, 2025 edition.
+        url: https://www.oregonlegislature.gov/bills_laws/ors/ors254.html
+      - type: statute
+        citation: ORS 247.025 (registration deadline). Oregon Revised Statutes, 2025 edition.
+        url: https://www.oregonlegislature.gov/bills_laws/ors/ors247.html
+      - type: website
+        citation: Oregon online voter registration. Oregon Secretary of State.
+        url: https://sos.oregon.gov/elections/pages/registration.aspx
