@@ -9,23 +9,27 @@ The Constitution gives emergencies one sentence, the Suspension Clause. The repu
 
 > The Constitution gives emergencies one sentence.
 
-## Three lessons
+## Four lessons
 
 The first reads that sentence, and then the wartime cases, with the opinions quoted and argued with: Merryman, Milligan, Quirin, Korematsu and Hamdi.
 
 - 1. The constitution of emergency
 
-The second maps what Congress built instead: the National Emergencies Act, IEEPA and the 2026 tariff ruling, the Insurrection Act, and Youngstown's three categories.
+The second asks who can end an emergency once a President declares one: the National Emergencies Act, IEEPA and the 2026 tariff ruling.
 
-- 2. The statutory emergency state
+- 2. Can anyone end a national emergency?
 
-The third holds the argument open among three schools: executive flexibility, legalist reform and judicial engagement. Each gets its case at full strength.
+The third turns to soldiers: Little Rock, Chicago, and Youngstown's three categories.
 
-- 3. Reform and the permanent emergency
+- 3. When may a president use soldiers?
+
+The fourth holds the argument open among three schools: executive flexibility, legalist reform and judicial engagement. Each gets its case at full strength.
+
+- 4. Reform and the permanent emergency
 
 ## Where to start
 
-As of mid-2026, forty-eight national emergencies are running, and the oldest is in its fifth decade. Start with the first lesson, The constitution of emergency. It begins at two o'clock in the morning.
+As of December 2026, fifty-one national emergencies are running, and the oldest is in its fifth decade. Start with the first lesson, The constitution of emergency. It begins at two o'clock in the morning.
 
-- 48 emergencies, as of mid-2026
+- 51 emergencies, as of December 2026
 - Start with lesson 1

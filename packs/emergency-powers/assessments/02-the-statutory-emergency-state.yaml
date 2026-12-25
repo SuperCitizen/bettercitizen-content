@@ -9,33 +9,31 @@ questions:
     choices:
       - id: a
         text: >-
-          It struck down the NEA itself, restoring the pre-1976 standing
-          emergencies.
+          It struck down the whole Act and restored the four emergencies the
+          Act had ended.
       - id: b
         text: >-
-          It voided the legislative veto, so the NEA's concurrent-resolution
-          recall became unconstitutional — and the 1985 patch (a vetoable
-          joint resolution) means ending an emergency over the President's
-          objection now takes two-thirds of both chambers.
+          It voided the legislative veto, so ending an emergency now has to
+          get past the President.
       - id: c
         text: >-
-          It held that emergencies must be renewed by Congress annually rather
-          than by presidential notice.
+          It held that Congress, not the President, must renew each emergency
+          every year.
       - id: d
         text: >-
-          It upheld the legislative veto for emergencies but struck it down
-          for deportations.
+          It kept the legislative veto for emergencies but struck it down for
+          deportations.
     correct_choice_id: b
     explanation: >-
       Chadha held that action altering legal rights outside Congress is
-      legislation and requires bicameralism and presentment — killing the
-      concurrent-resolution termination device the NEA's bargain rested on.
-      Congress's 1985 fix substituted a joint resolution, which the President
-      can veto: the majority-vote recall became a supermajority problem.
-      (a) overstates — the NEA survived; (c) inverts the renewal mechanic
-      (presidential notice suffices, which is why the 1979 Iran emergency
-      still runs); (d) reverses the holding's scope — it condemned
-      legislative vetoes across the board.
+      legislation and needs both chambers and the President's desk. That
+      killed the majority-vote recall the Act's bargain rested on. The 1985
+      fix, a joint resolution, can be vetoed, so ending an emergency over a
+      President's objection takes two-thirds of both chambers. (d) tempts
+      because the case was about a deportation, but the ruling reached every
+      legislative veto. (a) overstates it: the Act survived. (c) has renewal
+      backwards: a presidential notice is enough, which is why the 1979 Iran
+      emergency still runs.
     concepts: [separation-of-powers, executive-order]
 
   - id: q2
@@ -47,133 +45,114 @@ questions:
     choices:
       - id: a
         text: >-
-          Nothing — the Court held tariff power can never be delegated to the
-          President.
+          Nothing. The Court held that Congress may never delegate its tariff
+          power to a President.
       - id: b
         text: >-
-          The holding was statutory, not constitutional: IEEPA's power to
-          "regulate … importation" does not include imposing tariffs, while
-          tariffs under express delegations like Sections 232 and 301
-          remained lawful.
+          The Court ruled on one statute, IEEPA. Tariffs resting on other
+          statutes were left alone.
       - id: c
         text: >-
-          The Court actually upheld the tariffs but required refunds for
-          procedural defects.
+          The Court upheld the tariffs and ordered refunds only because of
+          defects in procedure.
       - id: d
         text: >-
-          The decision was only about Canada and Mexico, not the global
-          tariff schedule.
+          The ruling reached the tariffs on Canada and Mexico but not the
+          global schedule.
     correct_choice_id: b
     explanation: >-
-      The Court read two words — "regulate" and "importation" — and found
-      they "cannot bear such weight": absent from IEEPA's long list of
-      powers "is any mention of tariffs or duties." That is statutory
-      interpretation, leaving express tariff delegations (232, 301, 122)
-      intact — which is why the administration could attempt a Section 122
-      replacement within days. Only three justices went further, invoking
-      the major-questions doctrine. (a), (c), and (d)
-      each misstate the disposition.
+      The Court read two words, "regulate" and "importation," and found they
+      "cannot bear such weight": absent from IEEPA's long list of powers "is
+      any mention of tariffs or duties." That interprets a statute. It leaves
+      express tariff delegations such as Sections 232 and 301 intact, which is
+      why the administration could turn to Section 122 within days. The
+      newspaper's version tempts because the tariffs did fall, and "illegal"
+      slides easily into "unconstitutional." (a), (c) and (d) each misstate
+      what was decided.
     concepts: [tariff, sanctions]
 
-  - id: q3
+  - id: q6
     kind: multiple-choice
     text: >-
-      In the December 23, 2025 per curiam in Trump v. Illinois, the Supreme
-      Court declined to let the Chicago National Guard deployment proceed.
-      What was the core of its reasoning?
+      Congress passes a joint resolution to end a national emergency. The vote
+      is 60–40 in the Senate and 260–170 in the House. The President wants to
+      keep the emergency. What most likely happens?
     choices:
       - id: a
         text: >-
-          The Insurrection Act is unconstitutional and may never be invoked
-          against a state's wishes.
+          The emergency ends at once, because both chambers have voted to end
+          it.
       - id: b
         text: >-
-          Presidential deployment decisions are political questions that
-          courts cannot review, but the paperwork was defective.
+          The emergency ends at its anniversary, because Congress has objected
+          to it.
       - id: c
         text: >-
-          At that preliminary stage, the government had identified no source
-          of authority for the military to execute the laws in Illinois —
-          reading §12406(3)'s "unable with the regular forces" to require
-          that regular federal forces actually be insufficient.
+          A federal court decides which branch is right about whether it is
+          real.
       - id: d
         text: >-
-          The Posse Comitatus Act repealed §12406 by implication in 1878.
-    correct_choice_id: c
+          The President vetoes the resolution, and the emergency stays in
+          effect.
+    correct_choice_id: d
     explanation: >-
-      The order's key sentence: "At this preliminary stage, the Government
-      has failed to identify a source of authority that would allow the
-      military to execute the laws in Illinois." The majority read "unable
-      with the regular forces" as a real statutory predicate about the
-      regular military's insufficiency — not a presidential preference. The
-      Insurrection Act (a) was never invoked in 2025–26, so nothing was held
-      about it; (b) describes the unreviewability position the courts
-      rejected; (d) is chronologically impossible — §12406's lineage
-      postdates 1878 — and wrong about how the statutes interact: the PCA
-      forbids military law enforcement except where a statute expressly
-      authorizes it.
-    concepts: [separation-of-powers, martial-law]
+      Since 1985 the recall is a joint resolution, so it goes to the
+      President. An override needs two-thirds of each chamber, 67 senators and
+      290 representatives if everyone votes, and neither vote here reaches it.
+      That is what happened in 2019. (a) tempts because it was the rule
+      Congress wrote in 1976, before Chadha. The 2023 resolution on COVID-19
+      ended its emergency with fewer House votes than this one, because the
+      President signed it.
+    concepts: [supermajority, separation-of-powers]
 
-  - id: q4
+  - id: q7
     kind: multiple-choice
     text: >-
-      During a declared "critical minerals emergency," the President orders
-      the seizure of three privately owned mines — two months after Congress
-      debated and rejected a bill that would have authorized exactly such
-      seizures. Under Jackson's Youngstown framework, this action sits in…
+      A national emergency declared in 1995 is still in effect. What must have
+      happened for that to be true?
     choices:
       - id: a
         text: >-
-          Category one — the emergency declaration is itself congressional
-          authorization, so presidential power is at its maximum.
+          Presidents have published a renewal notice each year, before it
+          lapsed.
       - id: b
         text: >-
-          Category two — the zone of twilight, because Congress has neither
-          granted nor denied the power.
+          Congress has voted every six months that the emergency should go on.
       - id: c
         text: >-
-          Category three — the lowest ebb, because Congress's considered
-          rejection is an expressed or implied will against the measure.
+          A court has found that the original threat to the country still
+          exists.
       - id: d
         text: >-
-          Outside the framework — Youngstown applies only to wartime
-          seizures.
-    correct_choice_id: c
+          Nothing. An emergency lasts until a President or Congress ends it.
+    correct_choice_id: a
     explanation: >-
-      Congress considered and refused this very authority, so the President
-      "takes measures incompatible with the expressed or implied will of
-      Congress" and "can rely only upon his own constitutional powers minus
-      any constitutional powers of Congress over the matter" — the
-      Youngstown facts themselves, where Congress had rejected seizure
-      authority during the Taft–Hartley debates. (a) is the classic error
-      the lesson targets: an NEA declaration unlocks only the statutory
-      powers Congress attached; "emergency" is not a category, authorization
-      is. (b) requires congressional silence — absent here. (d) misreads the
-      framework's reach: it governs all contested executive action.
-    concepts: [separation-of-powers, executive-order]
+      An emergency lapses on its anniversary unless the President renews it by
+      notice, and a notice needs no findings and no vote. (d) tempts because
+      that is how it worked before 1976, when four emergencies ran on
+      unnoticed, and because the result can look the same today. (b) describes
+      the review the Act asks for, which orders a meeting to consider a vote
+      and has almost never produced one. No court has a part in renewal.
+    concepts: [executive-order]
 
-  - id: q5
+  - id: q8
     kind: free-response
     text: >-
-      Classify each action under Jackson's three Youngstown categories and
-      state the consequence of the classification: (1) the President blocks a
-      foreign bank's U.S. assets under IEEPA after declaring an emergency
-      over that country's weapons program; (2) the President federalizes a
-      state's National Guard under §12406(3) to protect federal buildings
-      during protests, over the governor's objection, while regular federal
-      forces stand available; (3) the President directs active-duty troops to
-      make arrests at those protests without invoking the Insurrection Act.
+      Fifty-one national emergencies were in effect in December 2026, and the
+      oldest dated from 1979. One reader says this proves the National
+      Emergencies Act is broken. Another says it proves the Act gives every
+      branch, Congress included, what it wants. Make the best case for each,
+      using at least one fact from the votes of 2019 or 2023. Then say which
+      you find stronger, and what evidence would change your mind.
     socratic_seed: >-
-      For (1): is this not the IEEPA heartland — "unusual and extraordinary
-      threat" with a foreign source — and so category one at maximum power
-      (compare Dames & Moore)? For (2): the claim is category one, but after
-      Trump v. Illinois, does the "unable with the regular forces" predicate
-      fail — and if the statute does not apply, what is left to stand on?
-      For (3): the Posse Comitatus Act is an express congressional
-      prohibition on military law enforcement — does that make this category
-      three, and what did Judge Breyer's September 2, 2025 ruling say about
-      exactly this conduct in Los Angeles? Notice the larger lesson: the same
-      President, the same week, can occupy all three categories at once —
-      the category is a property of the action and the statute, not of the
-      office.
-    concepts: [separation-of-powers, sanctions]
+      For "broken": what did both chambers do in 2019, and what happened to
+      the emergency? What did the Act's authors in 1976 expect a majority vote
+      to do, and who changed that? For "convenient": if Congress dislikes the
+      1985 rule, what has stopped it from changing the rule, and who gains when
+      a member can vote against an emergency that a veto will keep alive? Does
+      the 2023 resolution show the recall working, or show that it works only
+      when a President lets it? Most of the fifty-one anchor sanctions on
+      foreign governments and groups: does it matter to your answer whether
+      anyone in Congress wants those ended? Would you give the same answer if
+      the emergencies you most dislike had been declared by the other party?
+    concepts: [separation-of-powers, supermajority]

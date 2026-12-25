@@ -6,7 +6,7 @@
     "dangling_term_links": 0,
     "dangling_topic_tags": 253,
     "glossary_terms": 326,
-    "lessons": 204,
+    "lessons": 205,
     "orphan_glossary_terms": 103,
     "packs": 55,
     "packs_with_explicit_teaches": 1,
@@ -2016,17 +2016,16 @@
             "executive-order",
             "sanctions",
             "separation-of-powers",
+            "supermajority",
             "tariff"
           ],
           "effective": [
-            "executive-order",
             "sanctions",
             "september-11",
             "supermajority",
             "tariff"
           ],
           "links": [
-            "executive-order",
             "sanctions",
             "september-11",
             "supermajority",
@@ -2035,7 +2034,26 @@
           "slug": "the-statutory-emergency-state",
           "teaches": [],
           "teaches_source": "links",
-          "title": "The statutory emergency state"
+          "title": "Can anyone end a national emergency?"
+        },
+        {
+          "concepts": [
+            "executive-order",
+            "martial-law",
+            "separation-of-powers"
+          ],
+          "effective": [
+            "executive-order",
+            "martial-law"
+          ],
+          "links": [
+            "executive-order",
+            "martial-law"
+          ],
+          "slug": "soldiers-at-home",
+          "teaches": [],
+          "teaches_source": "links",
+          "title": "When may a president use soldiers at home?"
         },
         {
           "concepts": [
@@ -9786,7 +9804,7 @@
           "pack": "climate"
         },
         {
-          "lesson": "the-statutory-emergency-state",
+          "lesson": "soldiers-at-home",
           "pack": "emergency-powers"
         },
         {
@@ -9820,7 +9838,7 @@
           "pack": "climate"
         },
         {
-          "lesson": "the-statutory-emergency-state",
+          "lesson": "soldiers-at-home",
           "pack": "emergency-powers"
         },
         {
@@ -11991,11 +12009,19 @@
       ],
       "referenced_in": [
         {
+          "lesson": "soldiers-at-home",
+          "pack": "emergency-powers"
+        },
+        {
           "lesson": "the-constitution-of-emergency",
           "pack": "emergency-powers"
         }
       ],
       "taught_in": [
+        {
+          "lesson": "soldiers-at-home",
+          "pack": "emergency-powers"
+        },
         {
           "lesson": "the-constitution-of-emergency",
           "pack": "emergency-powers"

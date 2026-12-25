@@ -221,8 +221,8 @@ And five. Three theories. Schmitt: sovereign is he who decides on the exception.
 
 Here is what this lecture has not settled. The Supreme Court has never held, on the merits, whether a president may suspend the writ when Congress cannot act. Nor is it settled whether Trump v. Hawaii unloaded Jackson's weapon.
 
-And then there is that rhythm. Is it a failure of checks and balances? Or is it the only realistic form that judicial review of an emergency can take? That question splits the three perspectives this series carries: executive flexibility, legalist reform, and judicial engagement. The third lecture forces it.
+And then there is that rhythm. Is it a failure of checks and balances? Or is it the only realistic form that judicial review of an emergency can take? That question splits the three perspectives this series carries: executive flexibility, legalist reform, and judicial engagement. The last lecture forces it.
 
-The Constitution's silence on emergencies was filled, mostly in the 1970s, by an architecture of statutes. What that architecture is, and what happened to it in 2025 and 2026, is the next lecture.
+The Constitution's silence on emergencies was filled, mostly in the 1970s, by an architecture of statutes. What that architecture is, and what happened to it in 2025 and 2026, is the subject of the next two lectures.
 
 For now, go back to the gate of Fort McHenry. A prisoner inside. A marshal turned away. A Chief Justice who has ruled, and a president who has declined to obey. [beat] The question at that gate was who decides. Nobody has closed it since.
