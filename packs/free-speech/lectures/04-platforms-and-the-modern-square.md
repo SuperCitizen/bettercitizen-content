@@ -19,7 +19,7 @@ Every thread of this lecture runs through that episode. A public square that is 
 
 [pause]
 
-Last time, every rule assumed that the speech regulator was a government. Now the square is privately owned. By the end, you should be able to take any fight over a platform and say who is acting on whom. And you should be able to state what each major case decided, and what it left open.
+So far, every rule has assumed that the one doing the punishing was a government. Now the square is privately owned. By the end, you should be able to take any fight over a platform and say who is acting on whom. And you should be able to state what each major case decided, and what it left open.
 
 We will take it in four steps.
 
@@ -253,7 +253,7 @@ Nobody knows how Moody's framework treats feeds ranked by machine-learning syste
 
 [pause]
 
-The first lecture gave you the doctrine's architecture. The second gave you its hardest trade-offs. This last one ends where the law actually is, in mid-2026: unfinished, and contested by serious people in every direction.
+The first lecture gave you the doctrine's architecture. The second and third gave you its hardest trade-offs. This last one ends where the law actually is, in mid-2026: unfinished, and contested by serious people in every direction.
 
 So go back to that January weekend. An app goes dark, and comes back on. A Court upholds a law, and presidential orders leave it unenforced. [beat] You can now say what each of them was doing, and on what ground.
 

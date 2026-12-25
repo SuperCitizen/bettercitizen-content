@@ -10,105 +10,96 @@ questions:
       unprotected. Under R.A.V. v. City of St. Paul, the law is:
     choices:
       - id: a
-        text: "Constitutional — fighting words are unprotected, so the city may regulate any subset of them."
+        text: "Constitutional: fighting words are unprotected, so the city may punish any group of them it chooses."
       - id: b
-        text: "Unconstitutional — even within an unprotected category, government may not single out particular topics or viewpoints for punishment."
+        text: "Unconstitutional: even among unprotected words, a city may not pick which messages to punish."
       - id: c
-        text: "Constitutional — hate speech is a recognized unprotected category."
+        text: "Constitutional: hate speech is one of the categories that the First Amendment does not protect."
       - id: d
-        text: "Unconstitutional — insults of every kind are fully protected speech."
+        text: "Unconstitutional: insults are protected speech, whoever they are aimed at and wherever they are said."
     correct_choice_id: b
     explanation: >-
-      This is R.A.V.'s exact trap. St. Paul made the same "only fighting
-      words" argument, and the Court still struck the ordinance: a government
-      that punishes only race- and religion-based insults while leaving all
-      others legal is taking sides on subject matter and viewpoint, which the
-      First Amendment forbids even inside an unprotected category. Choice (c)
-      names a category that does not exist in U.S. law, and (d) overshoots —
-      a general fighting-words law applied face-to-face remains theoretically
-      available.
+      St. Paul made the same "only fighting words" argument, and that is why
+      (a) tempts: if the whole category can be punished, why not part of it?
+      Because the city chose the part by its message, leaving every other
+      insult legal. Choice (c) names a category that does not exist in U.S.
+      law. Choice (d) goes too far, since a law against all fighting words,
+      applied face to face, remains possible.
     concepts: [first-amendment, civil-liberties]
 
-  - id: q2
+  - id: q6
     kind: multiple-choice
     text: >-
-      Which of these requirements does the compelled-speech doctrine most
-      clearly forbid?
+      Protesters stand quietly on a public sidewalk near a state senator's
+      wedding, holding signs that call her vote on abortion murder. A jury
+      finds the protest "outrageous" and orders them to pay her for her
+      distress. Under Snyder v. Phelps, what should happen to the verdict?
     choices:
       - id: a
-        text: "Requiring chain restaurants to post calorie counts on their menus."
+        text: "It should fall, because the signs address a public question from a public place."
       - id: b
-        text: "Requiring a freelance video editor to produce a promotional film celebrating a cause she rejects."
+        text: "It should stand, because a wedding, like a funeral, is a private family occasion."
       - id: c
-        text: "Requiring drivers to display state-issued license plates bearing the state's name."
+        text: "It should stand, because deciding what counts as outrageous is the job of a jury."
       - id: d
-        text: "Requiring food sellers to label products containing allergens."
-    correct_choice_id: b
-    explanation: >-
-      The line runs between factual commercial disclosure and conscripted
-      message-making. Calorie counts and allergen labels (a, d) are purely
-      factual, uncontroversial disclosures about a seller's own products —
-      permitted even after NIFLA. A state name on a plate (c) is
-      identification, not an ideological motto; Wooley turned on forcing
-      drivers to display "Live Free or Die." Compelling the creation of
-      expressive work carrying a message the creator rejects (b) is what
-      Barnette's principle, applied in 303 Creative, forbids.
-    concepts: [first-amendment, civil-liberties]
-
-  - id: q3
-    kind: multiple-choice
-    text: >-
-      On a Saturday, from home, a sophomore posts a profanity-filled video
-      mocking her principal. It circulates widely at school on Monday but
-      causes no disruption of classes. The school removes her from the
-      debate team for the semester. Under Mahanoy Area School District v.
-      B.L. (2021), the punishment is:
-    choices:
-      - id: a
-        text: "Likely unconstitutional — the speech was off campus, school authority there is diminished, and there was no substantial disruption."
-      - id: b
-        text: "Constitutional — Morse v. Frederick lets schools punish speech that disrespects school officials."
-      - id: c
-        text: "Constitutional — once speech reaches campus, Tinker gives schools full authority over it."
-      - id: d
-        text: "Constitutional — debate team membership is a privilege, so no First Amendment scrutiny applies."
+        text: "It should fall, because speech on a public sidewalk can never lead to a lawsuit."
     correct_choice_id: a
     explanation: >-
-      The facts track Mahanoy almost exactly — B.L. was suspended from the
-      cheerleading squad over an off-campus, profane, non-disruptive post,
-      and she won 8 to 1. Morse (b) is a narrow carve-out for promoting
-      illegal drug use, not disrespect. Mere circulation on campus (c) does
-      not transform off-campus speech or satisfy Tinker's
-      substantial-disruption requirement. And (d) fails because Mahanoy
-      itself involved an extracurricular penalty — punishment through a
-      privilege is still punishment.
+      Subject and place decided Snyder, and both point the same way here. The
+      occasion (b) is what makes the protest feel wrong, but the Court gave a
+      funeral no exception to a peaceful picket that kept its distance. The
+      jury (c) is the tempting answer, because juries do decide such claims;
+      the Court's point was that "outrageous" lets them punish a message they
+      dislike. Choice (d) overshoots: a threat made on that sidewalk could be
+      punished.
     concepts: [first-amendment, civil-liberties]
 
-  - id: q4
+  - id: q7
     kind: multiple-choice
     text: >-
-      A state auditor uncovers contracting fraud and reports it in the audit
-      memorandum her job requires her to write. She is demoted within a
-      month. Her strongest avenue of legal protection is:
+      After Canada's Supreme Court decided the Whatcott case, which of these
+      leaflets would most likely still be lawful under Saskatchewan's code?
     choices:
       - id: a
-        text: "The First Amendment, because government fraud is a quintessential matter of public concern."
+        text: "One that says a religious minority is a disease and must be driven out of the city."
       - id: b
-        text: "The First Amendment, because Pickering balancing favors employees who expose wrongdoing."
+        text: "One that says all members of an ethnic group are born criminals who prey on children."
       - id: c
-        text: "A whistleblower statute — under Garcetti, speech made pursuant to official duties is not protected citizen speech."
+        text: "One that says gay teachers are predators and that parents should treat them as such."
       - id: d
-        text: "None — public employees accept unreviewable discipline as a condition of employment."
+        text: "One that mocks a church's beliefs so sharply that its members feel belittled by it."
+    correct_choice_id: d
+    explanation: >-
+      The court struck out the ban on ridicule, belittling and affronts to
+      dignity, so (d) is on the lawful side however much it stings. The other
+      three try to make a whole group detested, which is what "hatred" means
+      in the ruling. If you thought (d) was also banned, you were reading the
+      code as it stood before 2013. In the United States all four would be
+      protected, unless one met a category test.
+    concepts: [first-amendment, civil-liberties]
+
+  - id: q8
+    kind: multiple-choice
+    text: >-
+      A council member says: "We would ban only the worst propaganda. Our
+      definition is narrow and our enforcers are fair." Which reply makes the
+      civil-libertarian absolutist's strongest case?
+    choices:
+      - id: a
+        text: "Propaganda does no real harm to the people it describes, so there is nothing to ban."
+      - id: b
+        text: "Threats and harassment are only words as well, and the law should leave them alone."
+      - id: c
+        text: "The next council inherits your power, and it may decide that your speech is the worst."
+      - id: d
+        text: "The ban would be acceptable if judges wrote the definition instead of the council."
     correct_choice_id: c
     explanation: >-
-      Capacity, not topic, controls. Garcetti held that statements made
-      pursuant to official duties — and a required audit memo is the textbook
-      case — are not citizen speech, so Pickering balancing (a, b) never
-      begins, however public-spirited the content. That is exactly why
-      statutory whistleblower protections matter: they cover the duty-bound
-      internal report the Constitution leaves exposed. Choice (d) overshoots —
-      had she taken the story to a newspaper as a citizen, Pickering would
-      protect her, subject to balancing.
+      The absolutist's question is who decides, now and later. Choice (a) is
+      the version its critics often answer, and it is weaker, because the
+      position does not need to deny the harm. Choice (b) is not its view: it
+      relies on the threat and harassment rules that already exist. Choice
+      (d) only moves the same power to another office.
     concepts: [first-amendment, civil-liberties]
 
   - id: q5
@@ -119,18 +110,12 @@ questions:
       civil-libertarian case against him. Then identify the single most
       serious objection to whichever side you find more convincing.
     socratic_seed: >-
-      The Waldron steel-man rests on assurance: a society's guarantee of
-      equal membership is a public good that visible hate propaganda
-      corrodes, the cost falls on the most vulnerable, and Canada and Germany
-      show such laws coexisting with healthy democracies. The
-      civil-libertarian steel-man rests on power: definitions of hatred are
-      written by majorities, enforcement historically lands on dissenters
-      (sedition prosecutions, Sullivan-era libel suits against the
-      civil-rights press), and counter-speech plus conduct-based law protects
-      minorities without handing government a viewpoint weapon. Strong
-      answers then turn the knife on their own side: a Waldron sympathizer
-      must explain who defines hatred once the precedent exists; a
-      civil-libertarian must explain why the targets of hate propaganda
-      should bear its costs when comparable democracies do not ask that of
-      them.
-    concepts: [first-amendment, civil-liberties, cancel-culture]
+      What does Waldron say a society owes each member, and how does a poster
+      or a burning cross damage it? Is that a different harm from being
+      offended? Who bears the cost when such speech is protected? On the
+      other side, who writes the definition of hatred, and who writes it
+      after the next election? What has happened to dissenters when officials
+      held that kind of power? Which would trouble you more: a rule that
+      stopped the Westboro picket and The Slants together, or one that lets
+      both speak? What would a person on the other side say you have left out?
+    concepts: [first-amendment, civil-liberties]

@@ -21,19 +21,35 @@ Last time, you were given a closed list. So rule on this one yourself. Does the 
 
 In 2011, the Court took the verdict away. [beat] Eight to one.
 
-What Westboro said, Chief Justice Roberts wrote, "in the whole context of how and where it chose to say it," was entitled to special protection. And that protection, he wrote, "cannot be overcome by a jury finding that the picketing was outrageous."
+If you ruled for the church, and it cost you something to do it, you have found the subject of this lecture. It is speech that almost everyone finds hateful, [beat] and a rule that protects it anyway.
+
+By the end, you should be able to say when hateful speech can be punished in the United States. You should be able to say how another democracy decides the same question. And you should be able to argue three answers to which of them has it right.
+
+Four stops. What decided the picket. The category that is not there. The same signs in another country. And the argument over who is right.
+
+## What decided the picket
+
+Start with what happened that day. Seven picketers stood on a small plot of public land, beside a public street, following police instructions. They held their signs for about thirty minutes before the service. They did not shout. They did not enter church property.
+
+Snyder, driving to the funeral, could see only the tops of the signs. He learned what they said that night, from a news broadcast.
+
+Now run the tests from last time. No sign threatened violence, or urged a crime. Fighting words are face to face, and this was a thousand feet away.
+
+That left one thing: the jury's finding that the picket was outrageous. Chief Justice Roberts called outrageousness "a highly malleable standard." It lets jurors punish a message because they dislike it.
+
+So two facts did the work.
+
+The first was subject. Taken as a whole, the signs spoke to public questions, such as the nation's morals. The second was place. Public ground, used peacefully.
+
+> Two facts decided the picket: what the signs were about, and where.
+
+One justice answered for the father. Justice Alito wrote that the nation's commitment to open debate "is not a license for the vicious verbal assault that occurred in this case." Matthew and his father were private people. And the church had countless other places to speak.
 
 [pause]
 
-Last time, the doctrine looked clean: a closed list of categories, and a crisp test for each. This lecture is about the cases where that doctrine produces results many thoughtful people find very hard to accept. Often, those people have included a sitting justice.
-
-By the end, you should be able to state the rule in each hard case, and the best objection to it.
-
-Four stops. Hate. Compulsion. Money. And rights on the clock.
-
 ## The category that is not there
 
-First stop: hate. Search the closed list from last time, and you will not find hate speech on it.
+Second stop. Search the closed list from last time, and you will not find hate speech on it.
 
 That absence is a deliberate choice, and two cases show how it is built.
 
@@ -61,23 +77,55 @@ Put another way, the law asks whether the speech is a threat, or incitement, or 
 
 So take a sentence you have heard: "Hate speech is not free speech." As American constitutional law, that is false. As a statement about Canada, Germany, or international human-rights law, it is roughly accurate.
 
-Let's test the rule. Here are four acts. Under current American doctrine, which one can the government punish?
+Let's test the rule. Go back to the road outside the church, and change one fact at a time. Which of these changes would let the law punish a picketer?
 
-A rally speech praising political violence in the abstract. A viral post describing an ethnic group as vermin. Burning a cross on a specific family's lawn, to terrorize them. An op-ed arguing that a religious minority should be deported.
+A network carries the signs live, so a million grieving relatives see them.
+
+A picketer walks up to Snyder and says, "You are next. I know where you live."
+
+Or the jury finds that the signs were motivated by hatred, as well as outrageous.
 
 Take a moment.
 
 [long pause]
 
-The burning cross. Aimed at a particular family, it is intimidation, punishable as a true threat and under ordinary criminal law.
+The second one. It is a threat of violence, aimed at one person, and threats are on the list.
 
-The other three are hateful viewpoints, protected unless they cross a category line. And that is the point of R.A.V. A prosecution must rest on threat or incitement doctrine, not on a law that singles out bigoted messages.
+A bigger audience only makes the message more public, which is part of what protected it. And hatred is the tempting answer, because it is what makes the signs so hard to bear. But it is not a category. The finding gives the law nothing it can use.
+
+## The same signs in another country
+
+Third stop. Nearly every other major democracy made the opposite choice. Canada is the closest comparison, because its Supreme Court has ruled on speech much like Westboro's.
+
+In 2001 and 2002, a man named William Whatcott put flyers through doors in two Saskatchewan cities. Two of the flyers attacked the teaching of homosexuality in public schools. They called gay people "sodomites." They said gay people were more likely to abuse children.
+
+Two more copied a personal ad from a gay magazine, and wrote accusations above it.
+
+Four people who received the flyers complained. The province had a human rights code. It barred material that exposes people in a protected group to hatred. It also barred material that ridicules them, belittles them, or affronts their dignity. A tribunal ordered Whatcott to stop, and to pay seventeen thousand five hundred dollars.
+
+So, no one was threatened. A member of the public was writing about public schools. In 2013, the case reached Canada's Supreme Court. Does the code survive? [beat] And do the flyers?
+
+[pause]
+
+Partly, both times.
+
+A unanimous court kept the ban on exposing people to hatred. It struck out the words about ridicule, belittling and dignity. And it split the flyers. The two about schools crossed the line. The two built on the ad did not.
+
+How did it draw that line? With two words. Hatred, the court said, means "detestation" and "vilification." Speech that merely offends or humiliates falls short of it.
+
+> America asks whether a category fits. Canada asks how extreme the message is.
+
+American judges say they do not want to decide which insults are extreme enough. Canadian judges have taken that job on, with a definition meant to be hard to meet.
+
+And Canada is not alone. Germany punishes inciting hatred against a national, racial, religious or ethnic group, in a way suited to disturbing the peace. The penalty runs from three months in prison to five years.
+
+[pause]
 
 ## Who has the better argument?
 
 Which system has it right? That is a contested question, and we will treat it as one.
 
-Start on ground nobody disputes. Nearly every other major democracy made the opposite choice. In 1990, Canada's Supreme Court upheld the crime of wilfully promoting hatred, four votes to three. Germany criminalizes incitement to hatred.
+One more case belongs on the table first. In 1990, Canada's Supreme Court upheld the crime of wilfully promoting hatred, four votes to three. The defendant, James Keegstra, was a high-school teacher in Alberta. He had taught his classes antisemitic conspiracy theories.
 
 Three positions answer the question. Each gets the same treatment: what it protects, what it argues, and what it points to.
 
@@ -111,136 +159,50 @@ It points to outcomes, judged case by case. American law, it argues, protects fa
 
 [pause]
 
-What is settled here, and what is not?
+Now give each one the case it finds hardest.
 
-Settled: the American refusal of a hate-speech category is firm law.
+The dignity school has to face The Slants. A rule against disparagement, written to protect minorities, landed on an Asian-American band reclaiming a slur.
 
-Not settled: whether that refusal is right. Waldron's challenge stands. The answer on the table is a wager, the civil-libertarian wager that neutrality protects minorities better than dignity statutes would. Whether that wager is right is a contested question, not a settled one.
+The absolutist has to face the family in St. Paul. A cross burned inside their fence, and the Supreme Court threw out the law that named what had been done to them.
+
+And the balancer has to face Keegstra. His conspiracy theories meet none of the American categories. For him, the difference between the two systems was more than a label.
+
+[pause]
 
 Now choose the position you find least convincing. State its best case, the way its smartest adherent would. Take your time.
 
 [pause 5s]
 
-## The right not to say it
-
-Second stop: compulsion. The First Amendment has a mirror image, and it is just as strong.
-
-> The government that may not silence you may not script you either.
-
-In 1940, the Court let schools expel Jehovah's Witness children for refusing the flag salute. Expulsions followed, and mob violence against Witnesses.
-
-Three years later, in the middle of a world war, the Court reversed itself. The case is called Barnette, handed down on Flag Day, June 14, 1943. By six votes to three, it held that no schoolchild can be forced to salute.
-
-Justice Jackson's sentence remains the most quoted in the canon. Listen for the image it opens with.
-
-"If there is any fixed star in our constitutional constellation, it is that no official, high or petty, [beat] can prescribe what shall be orthodox in politics, nationalism, religion, or other matters of opinion."
-
-[pause]
-
-A fixed star. In plainer words: no official may force citizens to salute the flag, or to confess a belief.
-
-The modern line runs straight from Barnette, and in 2023 it reached a case called 303 Creative. The question was whether Colorado's public-accommodations law could compel a website designer to create custom wedding sites, celebrating marriages she rejected on religious grounds. By six votes to three, the Court held that it could not.
-
-Be precise about that case. It was decided under the Free Speech Clause: compelled speech, not religious liberty. And it turned on stipulations that the designer's products were expressive and customized.
-
-States may still require businesses to serve all comers, and to make purely factual commercial disclosures. What they may not do is conscript the creation of a message.
-
-Where does service end, and message begin? That is now the contested frontier.
-
-A state public-accommodations law is applied to two wedding vendors, and both object to a particular wedding. One is a caterer, asked to deliver the same menu she sells everyone. The other is a freelance speechwriter, asked to compose a toast celebrating the couple.
-
-After 303 Creative, who has the stronger compelled-speech claim? Think it through.
-
-[long pause]
-
-The speechwriter. A custom toast is the creation of an expressive message, and that is what 303 Creative says the state cannot compel. Catering a standard menu is non-expressive commercial service, and the Court left public-accommodations laws fully applicable to it.
-
-The dissent's worry deserves a fair statement too. Markets are full of services that are arguably expressive. So the line invites every vendor to recast a refusal of service as a refusal of message.
-
-## Money, briefly
-
-Third stop, and a short one. Is spending money speech?
-
-The doctrine's answer comes from a 1976 case, Buckley v. Valeo. Restricting political spending restricts speech, because mass communication costs money.
-
-Then the opinion split the field. Limits on contributions to candidates were upheld, as guards against quid pro quo corruption. Limits on independent expenditures were struck down, as "direct and substantial restraints on the quantity of political speech."
-
-In 2010, Citizens United extended the expenditure side to corporations and unions, five to four. And notice what it left alone. Direct corporate contributions to candidates stayed banned, as they have been since 1907. Disclosure requirements were upheld, eight to one.
-
-Whether independent spending corrupts, and whether money should count as expression at all, is among the deepest fights in constitutional politics. The campaign-finance series in this catalog carries it in full. Carry only the kernel from here.
-
-> Contributions may be limited. Independent expenditures, by anyone, may not.
-
-## Rights on the clock
-
-Last stop. Two groups hold First Amendment rights against a government that also supervises them every day: public-school students, and public employees.
-
-Students first. Three cases set the boundaries.
-
-Tinker, 1969. Students wore black armbands in school, mourning the Vietnam dead. The Court announced that students do not "shed their constitutional rights to freedom of speech or expression at the schoolhouse gate."
-
-> Student speech is protected, absent material and substantial disruption.
-
-Morse, 2007. A banner at a school-supervised event. The Court added a narrow exception: a school may restrict speech reasonably viewed as promoting illegal drug use, disruption or not.
-
-Mahanoy, 2021. Brandi Levy, fourteen years old, failed a cheerleading tryout. On a Saturday, from a convenience store, she profanely cursed her school's cheer program on Snapchat. The school suspended her from the team for a year. Eight to one, the Court held that the suspension violated her rights. School authority over off-campus speech is sharply diminished.
-
-In school. At a school event. Off campus. [beat] Hear those three together, and you get a presumption with carve-outs, not a general power.
-
-Public employees get a thinner version of the same settlement.
-
-Pickering, 1968. The Court protected a teacher who was fired for a newspaper letter criticizing his school board's spending. When an employee speaks as a citizen, on a matter of public concern, courts balance the speech against the employer's interest in workplace function.
-
-Garcetti, 2006, five to four. A deputy district attorney wrote an internal memo, flagging misrepresentations in a search-warrant affidavit. He alleged that retaliation followed. The Court held that he had no First Amendment claim. Statements made pursuant to official duties are not citizen speech at all.
-
-Let's test that pair. A public-school teacher writes two documents criticizing her district's budget. One is a memo to her principal, required by her job, flagging budget irregularities. The other is a letter to the local newspaper about the same irregularities, written on her own time.
-
-Which one does the First Amendment protect? Take a moment.
-
-[long pause]
-
-The letter. Under Garcetti, the memo is speech pursuant to official duties, and it gets no First Amendment protection. The letter is citizen speech on a matter of public concern. Pickering protects it, unless the district shows real workplace harm.
-
-The subject matter is identical. The capacity in which she spoke decides the case.
-
-> A public employee's statements pursuant to official duties are not protected citizen speech.
-
-The dissenters in Garcetti called that result perverse. Report wrongdoing through official channels, and you are unprotected. Take it to the press, and Pickering balancing applies. Statutory whistleblower law now does work that the Constitution declines to do.
-
-One closing word, on a category from last time: true threats. Before a conviction, Counterman v. Colorado requires the state to show that the defendant "consciously disregarded a substantial risk that his communications would be viewed as threatening violence." That is recklessness. It protects the rant a jury might misread. The price, which the dissenters named, is sheltering some frightening speakers whose awareness of the risk cannot be proven.
-
 ## What to keep
 
-Before we gather it up, pull one thing back. At the first stop, I gave you the American rule on hateful speech in a single sentence. When is hateful speech punished?
+Before we gather it up, pull one thing back. At the second stop, I gave you the American rule on hateful speech in a single sentence. When is hateful speech punished?
 
 [long pause]
 
-Only when it meets one of the category tests. Hatefulness itself never qualifies. In the words of Matal v. Tam, speech may not be banned on the ground that it expresses ideas that offend.
+Only when it meets one of the category tests. Hatefulness itself never qualifies.
 
-That is the first of five things to keep.
-
-[beat]
-
-Two. Whether that rule is right is contested, three ways. The civil-libertarian absolutist: viewpoint neutrality is the minority's structural shield. The dignity-and-equality school: hate propaganda attacks the public assurance of equal standing. The contextual balancer: the labels differ more than the outcomes.
+That is the first of four things to keep.
 
 [beat]
 
-Three. The government that may not silence you may not script you either. Barnette: no official may force citizens to salute the flag or confess a belief. 303 Creative: a state may not compel a designer to create expressive work carrying a message she rejects.
+Two. The funeral turned on two facts: what the signs were about, and where the people holding them stood.
 
 [beat]
 
-Four. Money. Contributions may be limited. Independent expenditures, by anyone, may not. After Citizens United, anyone includes corporations and unions.
+Three. Other democracies chose differently. Canada bans exposing a group to hatred, and reads hatred to mean detestation and vilification. It does not ban every insult.
 
 [beat]
 
-And five. Rights on the clock. Tinker: student speech is protected, absent material and substantial disruption. Garcetti: a public employee's statements pursuant to official duties are not protected citizen speech. And Counterman: no true-threats conviction without proof of recklessness.
+And four. Who is right is contested, three ways. The absolutist asks who decides. The dignity school asks who pays. The balancer asks how much the outcomes really differ.
 
 [pause]
 
-Here is what this lecture has not settled. The argument over hate speech is open. The compelled-speech principle is a fixed star, but where expressive creation ends and ordinary commerce begins is being litigated right now. And money as speech is stable as doctrine, and radioactive as politics.
+Here is what this lecture has not settled. The American refusal of a hate-speech category is firm law. Whether that refusal is right is open. Waldron's challenge stands. So does the wager that neutrality protects minorities better than dignity statutes would.
 
-And every rule in this lecture assumed that the speech regulator was a government. The hardest modern problem inverts that assumption. The forums that now host most American speech are private companies. They are moderated by algorithm, immunized by statute, pressured by officials, and, in one case, ordered sold by Congress.
+The Court called its funeral ruling narrow, too. By then, forty-four states had laws on funeral pickets. The Court did not decide whether a law that treats every message alike would stand.
+
+And notice who was speaking. Almost everyone in this lecture spoke to the public, on their own time. Keegstra was the exception. He was a teacher, in class. Millions of people meet the government that way every day, as the one that assigns their homework or signs their paycheck. What may it tell them to say, or not to say?
 
 That is the next lecture.
 
-For now, go back to the funeral. A father. A verdict. And a Court that took the verdict away, eight to one. [beat] You can now state the rule that did that. And you can state the best case on each side of it.
+For now, go back to the funeral. A father. A verdict. And a Court that took the verdict away, eight to one. [beat] Nobody on that Court thought the signs were anything but cruel to him. You can now say why he lost. And you can say what it would take, and what it would cost, to let him win.

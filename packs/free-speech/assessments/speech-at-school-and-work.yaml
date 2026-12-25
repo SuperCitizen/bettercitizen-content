@@ -1,0 +1,117 @@
+schema: bettercitizen.assessment/v1
+lesson: speech-at-school-and-work
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: Which of these requirements does the rule from Barnette most clearly forbid?
+    choices:
+      - id: a
+        text: "A public school makes pupils study the Pledge and pass a test on its history."
+      - id: b
+        text: "A state makes bakeries sell their standard cakes to every customer who asks."
+      - id: c
+        text: "A public school makes pupils sign a statement that they love their country."
+      - id: d
+        text: "A state makes drivers display a plate with its name and a registration number."
+    correct_choice_id: c
+    explanation: >-
+      Signing the statement is professing a belief, and that is what no
+      official may require. The test (a) is tempting because it is about the
+      same flag, but it asks what a pupil knows, not what she believes. The
+      standard cake (b) is a product rather than a message. The plate (d)
+      identifies a car; New Hampshire lost because its plate carried a motto
+      that a driver did not want to display.
+    concepts: [first-amendment, civil-liberties]
+
+  - id: q2
+    kind: multiple-choice
+    text: >-
+      On a Saturday, from home, a student posts a profanity-filled video
+      mocking her principal. Everyone at school has seen it by Monday, but
+      classes go on as usual. The school removes her from the debate team.
+      Under Mahanoy Area School District v. B.L., the punishment is:
+    choices:
+      - id: a
+        text: "Probably unconstitutional: she spoke off campus, and no class was disrupted."
+      - id: b
+        text: "Probably constitutional: Morse lets a school punish speech that mocks its staff."
+      - id: c
+        text: "Probably constitutional: once the video reached school, it was school speech."
+      - id: d
+        text: "Probably constitutional: a place on the debate team is a privilege, not a right."
+    correct_choice_id: a
+    explanation: >-
+      The facts track Mahanoy closely, and the student there won 8 to 1. That
+      everyone at school saw it (c) is the tempting point, but being talked
+      about is not a substantial disruption. Morse (b) is an exception for
+      promoting illegal drugs, not for disrespect. And (d) fails because the
+      student in Mahanoy also lost a place on a team.
+    concepts: [first-amendment, civil-liberties]
+
+  - id: q3
+    kind: multiple-choice
+    text: >-
+      A state auditor uncovers contracting fraud and reports it in the audit
+      memorandum her job requires her to write. She is demoted within a
+      month. What is her best legal protection?
+    choices:
+      - id: a
+        text: "The First Amendment, because fraud with public money is a public concern."
+      - id: b
+        text: "The First Amendment, because courts must balance her interest against the state's."
+      - id: c
+        text: "None, because a public employee can be demoted for anything she says."
+      - id: d
+        text: "A whistleblower law, because she wrote the memo as part of her job."
+    correct_choice_id: d
+    explanation: >-
+      Under Garcetti, words written as part of the job are not citizen speech,
+      so the balancing in (b) never begins. Choice (a) tempts because the
+      subject could hardly be more public, but the first question is the role
+      she spoke in. Choice (c) goes too far: a letter to a newspaper, written
+      as a citizen, could be protected under Pickering.
+    concepts: [first-amendment, whistleblower]
+
+  - id: q4
+    kind: multiple-choice
+    text: >-
+      A public-school librarian wears a small political pin on her lunch
+      break, where pupils can see it. The principal orders her to take it off,
+      because parents might think the school agrees with it. Following the
+      steps the Court used in Kennedy v. Bremerton, what should a judge ask
+      first?
+    choices:
+      - id: a
+        text: "Whether most of the parents object to the cause on the pin."
+      - id: b
+        text: "Whether wearing the pin was part of the work she is paid to do."
+      - id: c
+        text: "Whether the pin caused a substantial disruption of classes."
+      - id: d
+        text: "Whether she could have worn the pin somewhere away from pupils."
+    correct_choice_id: b
+    explanation: >-
+      For an employee, the first step is whether she spoke as a citizen or as
+      part of the job. Only then does a court weigh the school's interests,
+      where the pupils' view of the pin could matter. Choice (c) is tempting
+      because this is a school, but that is Tinker's test for students.
+      Disapproval of the cause (a) is never a reason by itself.
+    concepts: [first-amendment, civil-liberties]
+
+  - id: q5
+    kind: free-response
+    text: >-
+      Richard Ceballos lost because he put his warning in a memo his job
+      required. Make the strongest case that the Court was right, and the
+      strongest case that it was wrong. Then say what your own answer would
+      cost.
+    socratic_seed: >-
+      What would happen to an office if every disputed memo could become a
+      constitutional lawsuit? Who should judge whether a memo was good work?
+      On the other side, who is best placed to notice a false affidavit, and
+      where do you want that person to report it first? What does the rule
+      encourage an employee to do instead? Can whistleblower laws, which a
+      legislature can change, do the work that the Constitution does not? If
+      you would protect the memo, where does your rule stop: at reports of
+      wrongdoing, or at every disagreement with a supervisor?
+    concepts: [first-amendment, whistleblower]

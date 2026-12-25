@@ -6,12 +6,12 @@
     "dangling_term_links": 0,
     "dangling_topic_tags": 253,
     "glossary_terms": 326,
-    "lessons": 208,
-    "orphan_glossary_terms": 102,
+    "lessons": 209,
+    "orphan_glossary_terms": 101,
     "packs": 56,
     "packs_with_explicit_teaches": 1,
     "prerequisite_edges": 4,
-    "terms_referenced": 224
+    "terms_referenced": 225
   },
   "packs": {
     "america-in-the-world": {
@@ -2853,23 +2853,44 @@
         },
         {
           "concepts": [
-            "citizens-united",
             "civil-liberties",
-            "first-amendment",
-            "precedent"
+            "first-amendment"
           ],
           "effective": [
-            "campaign-finance",
-            "first-amendment"
+            "civil-liberties",
+            "first-amendment",
+            "tort"
           ],
           "links": [
-            "campaign-finance",
-            "first-amendment"
+            "civil-liberties",
+            "first-amendment",
+            "tort"
           ],
           "slug": "the-hard-cases",
           "teaches": [],
           "teaches_source": "links",
-          "title": "The hard cases: hate, compulsion, money, and rights on the clock"
+          "title": "Can hateful speech be punished?"
+        },
+        {
+          "concepts": [
+            "civil-liberties",
+            "first-amendment",
+            "whistleblower"
+          ],
+          "effective": [
+            "first-amendment",
+            "vietnam-war",
+            "whistleblower"
+          ],
+          "links": [
+            "first-amendment",
+            "vietnam-war",
+            "whistleblower"
+          ],
+          "slug": "speech-at-school-and-work",
+          "teaches": [],
+          "teaches_source": "links",
+          "title": "What changes when the government is your school or your boss?"
         },
         {
           "concepts": [
@@ -2901,34 +2922,39 @@
       "level": "intermediate",
       "references": [
         "bill-of-rights",
-        "campaign-finance",
         "cancel-culture",
+        "civil-liberties",
         "disinformation",
         "first-amendment",
         "misinformation",
         "section-230",
-        "standing"
+        "standing",
+        "tort",
+        "vietnam-war",
+        "whistleblower"
       ],
       "teaches": [
         "bill-of-rights",
-        "campaign-finance",
         "cancel-culture",
+        "civil-liberties",
         "disinformation",
         "first-amendment",
         "misinformation",
         "section-230",
-        "standing"
+        "standing",
+        "tort",
+        "vietnam-war",
+        "whistleblower"
       ],
       "teaches_source": "links",
       "title": "Free Speech and the First Amendment",
       "topics": [
         "bill-of-rights",
-        "citizens-united",
         "civil-liberties",
         "first-amendment",
-        "precedent",
         "section-230",
-        "standing"
+        "standing",
+        "whistleblower"
       ]
     },
     "gerrymandering": {
@@ -8288,7 +8314,6 @@
       "packs": [
         "citizens-united",
         "dark-money",
-        "free-speech",
         "lobbying",
         "money-in-politics-101",
         "pacs-and-super-pacs",
@@ -8316,10 +8341,6 @@
         {
           "lesson": "the-policy-landscape",
           "pack": "dark-money"
-        },
-        {
-          "lesson": "the-hard-cases",
-          "pack": "free-speech"
         },
         {
           "lesson": "the-strongest-cases",
@@ -8370,10 +8391,6 @@
         {
           "lesson": "the-policy-landscape",
           "pack": "dark-money"
-        },
-        {
-          "lesson": "the-hard-cases",
-          "pack": "free-speech"
         },
         {
           "lesson": "the-strongest-cases",
@@ -8587,6 +8604,7 @@
       "glossary": true,
       "packs": [
         "emergency-powers",
+        "free-speech",
         "libertarianism"
       ],
       "referenced_in": [
@@ -8597,6 +8615,10 @@
         {
           "lesson": "the-constitution-of-emergency",
           "pack": "emergency-powers"
+        },
+        {
+          "lesson": "the-hard-cases",
+          "pack": "free-speech"
         },
         {
           "lesson": "what-it-believes",
@@ -8611,6 +8633,10 @@
         {
           "lesson": "the-constitution-of-emergency",
           "pack": "emergency-powers"
+        },
+        {
+          "lesson": "the-hard-cases",
+          "pack": "free-speech"
         },
         {
           "lesson": "what-it-believes",
@@ -10836,6 +10862,10 @@
           "pack": "free-speech"
         },
         {
+          "lesson": "speech-at-school-and-work",
+          "pack": "free-speech"
+        },
+        {
           "lesson": "the-hard-cases",
           "pack": "free-speech"
         },
@@ -10887,6 +10917,10 @@
         },
         {
           "lesson": "platforms-and-the-modern-square",
+          "pack": "free-speech"
+        },
+        {
+          "lesson": "speech-at-school-and-work",
           "pack": "free-speech"
         },
         {
@@ -15605,18 +15639,27 @@
     "tort": {
       "glossary": true,
       "packs": [
-        "courts-and-the-law"
+        "courts-and-the-law",
+        "free-speech"
       ],
       "referenced_in": [
         {
           "lesson": "civil-and-criminal",
           "pack": "courts-and-the-law"
+        },
+        {
+          "lesson": "the-hard-cases",
+          "pack": "free-speech"
         }
       ],
       "taught_in": [
         {
           "lesson": "civil-and-criminal",
           "pack": "courts-and-the-law"
+        },
+        {
+          "lesson": "the-hard-cases",
+          "pack": "free-speech"
         }
       ]
     },
@@ -15835,18 +15878,27 @@
     "vietnam-war": {
       "glossary": true,
       "packs": [
-        "america-in-the-world"
+        "america-in-the-world",
+        "free-speech"
       ],
       "referenced_in": [
         {
           "lesson": "civil-rights-and-the-sixties",
           "pack": "america-in-the-world"
+        },
+        {
+          "lesson": "speech-at-school-and-work",
+          "pack": "free-speech"
         }
       ],
       "taught_in": [
         {
           "lesson": "civil-rights-and-the-sixties",
           "pack": "america-in-the-world"
+        },
+        {
+          "lesson": "speech-at-school-and-work",
+          "pack": "free-speech"
         }
       ]
     },
@@ -16103,6 +16155,24 @@
         {
           "lesson": "the-verification-toolkit",
           "pack": "media-literacy"
+        }
+      ]
+    },
+    "whistleblower": {
+      "glossary": true,
+      "packs": [
+        "free-speech"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "speech-at-school-and-work",
+          "pack": "free-speech"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "speech-at-school-and-work",
+          "pack": "free-speech"
         }
       ]
     },
@@ -17528,7 +17598,6 @@
       "urban-warfare",
       "veto-power",
       "war-crimes",
-      "whistleblower",
       "woke",
       "yield-curve",
       "zionism"

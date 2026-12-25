@@ -11,19 +11,23 @@ The actual doctrine is among the most speech-protective in the world, and nearly
 
 > The First Amendment restrains governments, not private actors.
 
-## Three lessons
+## Four lessons
 
 The first lesson shows whom the First Amendment binds, and the short list of unprotected categories of speech, each with its test.
 
 - 1. What the First Amendment protects
 
-The second takes the hard cases: hate speech, compelled speech, money as speech, and the rights of students and public employees. On hate speech it gives three positions their strongest arguments, and declares no winner.
+The second asks whether hateful speech can be punished. It gives three positions their strongest arguments, and declares no winner.
 
-- 2. The hard cases
+- 2. Can hateful speech be punished?
 
-The third covers the modern fight over platforms: Section 230, content moderation, and government pressure behind the scenes. Much of that law is unfinished.
+The third asks what a school may stop a student from saying, and what a public employer may punish.
 
-- 3. Platforms and the modern square
+- 3. Your school or your boss
+
+The fourth covers the modern fight over platforms: Section 230, content moderation, and government pressure behind the scenes. Much of that law is unfinished.
+
+- 4. Platforms and the modern square
 
 ## Where to start
 

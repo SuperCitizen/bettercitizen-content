@@ -259,9 +259,11 @@ And five. Two tests with teeth. Miller: obscenity means prurient appeal, patent 
 
 Here is what this lecture has not settled. You have the architecture. You do not yet have the questions that make free speech a political argument, and not only a settled doctrine.
 
-Why does the United States protect hate speech that every other major democracy punishes, and who has the better of that argument? That is the first of them. Three more follow it. Whether the government can make you say something. Whether spending money on politics is speech. And whether students and public employees keep these rights on the clock.
+Why does the United States protect hate speech that every other major democracy punishes, and who has the better of that argument? That is the next lecture.
 
-All four belong to the next lecture. The hardest modern question waits for the one after that. What happens when the public square is privately owned, moderated by algorithm, and pressured by officials behind the scenes?
+Can the government make you say something? And do students and public employees keep these rights, when it runs their school or signs their paycheck? That is the one after.
+
+The hardest modern question comes last. What happens when the public square is privately owned, moderated by algorithm, and pressured by officials behind the scenes?
 
 For now, go back to the crowded theater. The next time you hear that line, you will know what it is: a repudiated test, from a cautionary tale. [beat] And you will know the two questions to ask in its place. Who is doing the punishing? And which test, on a short and closed list, does the speech meet?
 
