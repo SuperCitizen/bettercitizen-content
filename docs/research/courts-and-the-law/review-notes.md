@@ -12,13 +12,13 @@ For https://github.com/SuperCitizen/bettercitizen.ai/issues/56, under the shared
 
 Each also has a five-question assessment and a short video script, and the pack has an intro video script. All three readings are at the top of the 2,000-word limit, so anything added needs something cut.
 
-**Checks.** The validator, every part of `npm run check` except `check:covers`, the video and lecture-fact checks, and the app's `validate-content` all pass. `check:covers` fails because this pack has no cover art yet. The lecture-fact check leaves one note: lecture 2 gives Roberts's sentence whole, where the lesson splits it around his name.
+**Checks.** The validator, every part of `npm run check`, the video and lecture-fact checks, and the app's `validate-content` all pass. The lecture-fact check leaves one note: lecture 2 gives Roberts's sentence whole, where the lesson splits it around his name.
 
 **Reading level.** There is no `reading_level` field. The readings measure at about grade 6 to 7, against about 8 for *Congress*. The teaching reviewer compared sentence lengths and found them close to *Congress*; the lower grade comes mainly from shorter words.
 
 ## Open items and decisions
 
-- **Still needed:** cover art, and a subject line in `covers/prompts.yaml`.
+- **Cover:** added on December 25, 2026 in all four sets. It shows an empty courtroom with two matching tables facing the judge's bench.
 - **No `core` flag.** Chris decided on December 25, 2026 to leave it off, which matches *Congress*.
 - **Glossary terms worth adding** (none were invented here): burden of proof, common law, jurisdiction, appeal, civil case, criminal case, textualism, purposivism, living constitutionalism.
 
