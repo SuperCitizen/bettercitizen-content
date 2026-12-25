@@ -1,4 +1,4 @@
-# Publishes the content to the apps.
+# Publishes the content to the apps and the website.
 #
 # Every push to main that passes the checks becomes a signed content release (bettercitizen-core,
 # docs/content-release.md): `scripts/build-release.mjs` packs the committed content and signs its
@@ -6,13 +6,19 @@
 # https://content.bettercitizen.ai. An app checks the feed there each time it opens and installs
 # what is new, taking only the files that changed.
 #
-# Secrets (the job does nothing until all of them are set):
+# The website reads its lessons from its own database, so the `website` job asks it to load this
+# repository's main (GET /api/cron/content-sync, DEPLOYMENT.md in the app repository). It fails when
+# the site skipped a pack, and names it.
+#
+# Secrets for the apps' release (that job does nothing until all of them are set):
 #   CONTENT_RELEASE_KEY          the ed25519 signing key, a base64 32-byte seed
 #   CONTENT_RELEASE_BUCKET       the bucket's name
 #   CONTENT_RELEASE_ENDPOINT     the bucket's S3 endpoint, e.g. https://<account>.r2.cloudflarestorage.com
 #   CONTENT_RELEASE_ACCESS_KEY_ID / CONTENT_RELEASE_SECRET_ACCESS_KEY   a token that may write to it
 # Variable:
 #   CONTENT_RELEASE_KEY_ID       the key's name as the apps know it, e.g. bettercitizen-content-2026
+# Secret for the website (that job only warns until it is set):
+#   WEBSITE_CRON_SECRET          the site's CRON_SECRET
 #
 # The feed is uploaded last, so an app never reads about a release whose files aren't there yet.
 
@@ -101,3 +107,52 @@ jobs:
             --cache-control "$forever" --only-show-errors
           aws s3 cp dist/releases/index.json "s3://$BUCKET/releases/index.json" --endpoint-url "$ENDPOINT" \
             --cache-control "public, max-age=60" --content-type application/json --only-show-errors
+
+  website:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Load the content into bettercitizen.ai
+        env:
+          CRON_SECRET: ${{ secrets.WEBSITE_CRON_SECRET }}
+          SYNC_URL: https://bettercitizen.ai/api/cron/content-sync
+          RETRY_SECONDS: 30
+        run: |
+          if [ -z "$CRON_SECRET" ]; then
+            echo "::warning::The website was not updated: the WEBSITE_CRON_SECRET secret isn't set (see this workflow's header)."
+            exit 0
+          fi
+          # Anything but a finished sync is worth another try: the site may be restarting for a
+          # deploy, or running a sync an admin started.
+          for attempt in 1 2 3 4 5; do
+            status="$(curl --silent --show-error --max-time 120 --output answer.json --write-out '%{http_code}' \
+              --header "Authorization: Bearer $CRON_SECRET" "$SYNC_URL" || true)"
+            case "$status" in
+              200 | 422) break ;;
+            esac
+            echo "Attempt $attempt: the site answered $status."
+            if [ "$attempt" -lt 5 ]; then sleep "$RETRY_SECONDS"; fi
+          done
+
+          # This log is public, so an unexpected answer is not printed: the site's own log has it.
+          case "$status" in
+            200)
+              jq -r '"Loaded \(.packs) packs, \(.lessons) lessons and \(.assessments) assessments."' answer.json | tee -a "$GITHUB_STEP_SUMMARY"
+              ;;
+            422)
+              jq -r '"Loaded \(.packs) packs. The site skipped these, which failed its checks:", ((.skippedPacks + .skippedCovers)[] | "- \(.name): \(.errors | join("; "))")' answer.json | tee -a "$GITHUB_STEP_SUMMARY"
+              echo "::error::The website skipped content that failed its checks: $(jq -r '[(.skippedPacks + .skippedCovers)[].name] | join(", ")' answer.json)"
+              exit 1
+              ;;
+            404) reason="WEBSITE_CRON_SECRET doesn't match the site's CRON_SECRET, or the site is down" ;;
+            409) reason="another sync was still running" ;;
+            502) reason="the lessons were loaded, but not the shared issues from SuperCitizen.org, or the site is down" ;;
+            *) reason="see the app's log in Coolify" ;;
+          esac
+          if [ "$status" != 200 ]; then
+            echo "::error::The website sync didn't finish ($status): $reason."
+            exit 1
+          fi
