@@ -15,11 +15,11 @@ summary: >-
   challenge, Rossiter's constitutional dictatorship, Posner and Vermeule's
   executive flexibility, the ARTICLE ONE reform agenda, and the
   judicial-engagement tradition from Sterling to the present, with
-  forty-eight emergencies running as of mid-2026 and the oldest in its fifth
+  fifty-one emergencies running as of December 2026 and the oldest in its fifth
   decade.
 author: SuperCitizen Editorial
 license: CC-BY-SA-4.0
-version: 1.6.0
+version: 1.7.0
 tags: [emergency-powers, executive-power, constitution, civics-401]
 level: scholar
 official: true
@@ -28,4 +28,5 @@ languages: [en]
 lessons:
   - 01-the-constitution-of-emergency.mdx
   - 02-the-statutory-emergency-state.mdx
-  - 03-reform-and-the-permanent-emergency.mdx
+  - 03-soldiers-at-home.mdx
+  - 04-reform-and-the-permanent-emergency.mdx

@@ -1,0 +1,147 @@
+schema: bettercitizen.assessment/v1
+lesson: soldiers-at-home
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: >-
+      In Trump v. Illinois (December 23, 2025) the Supreme Court refused to let
+      the National Guard deploy in Chicago. What was the core of its reasoning?
+    choices:
+      - id: a
+        text: >-
+          Federal agents had exaggerated the violence they faced at Broadview.
+      - id: b
+        text: >-
+          A governor's objection is enough to block a federal deployment.
+      - id: c
+        text: >-
+          The government had named no law letting the military execute the laws
+          there.
+      - id: d
+        text: >-
+          The Insurrection Act may not be used against a state that objects.
+    correct_choice_id: c
+    explanation: >-
+      The order's key sentence: "At this preliminary stage, the Government has
+      failed to identify a source of authority that would allow the military to
+      execute the laws in Illinois." The Court read "unable with the regular
+      forces" to mean unable with the regular military, and the Posse Comitatus
+      Act keeps the military from executing the laws unless some law allows it.
+      (a) tempts because the facts were fought over in the lower courts, but
+      the order did not rest on them. (b) appears nowhere in the order. (d)
+      cannot be right: the Insurrection Act was never invoked.
+    concepts: [separation-of-powers, martial-law]
+
+  - id: q2
+    kind: multiple-choice
+    text: >-
+      A President orders an Army unit to patrol a city and make arrests, and
+      cites no statute. Which law does the order run into first?
+    choices:
+      - id: a
+        text: >-
+          The National Emergencies Act, because no emergency was declared.
+      - id: b
+        text: >-
+          The Posse Comitatus Act, because no law is said to allow it.
+      - id: c
+        text: >-
+          The Insurrection Act, because no governor asked for the troops.
+      - id: d
+        text: >-
+          Section 12406, because only the Guard may be used in a city.
+    correct_choice_id: b
+    explanation: >-
+      The Posse Comitatus Act is the rule: the military may not execute the
+      laws unless the Constitution or an Act of Congress expressly says so.
+      Arrests are the plainest case of executing the laws. (a) tempts because
+      "emergency" sounds like the key that opens everything, but a declaration
+      unlocks only powers a statute has attached to it. The Insurrection Act
+      and Section 12406 are exceptions to the rule, and an order that does not
+      invoke them cannot rest on them.
+    concepts: [martial-law, separation-of-powers]
+
+  - id: q3
+    kind: multiple-choice
+    text: >-
+      During a declared "critical minerals emergency," the President orders the
+      seizure of three privately owned mines, two months after Congress debated
+      and rejected a bill that would have authorized exactly such seizures.
+      Under Jackson's Youngstown framework, this action sits in…
+    choices:
+      - id: a
+        text: >-
+          Category three, because Congress considered this power and refused it.
+      - id: b
+        text: >-
+          Category one, because the declared emergency counts as authorization.
+      - id: c
+        text: >-
+          Category two, because no statute on the books mentions these mines.
+      - id: d
+        text: >-
+          No category, because the framework covers only seizures in wartime.
+    correct_choice_id: a
+    explanation: >-
+      Congress considered and refused this very authority, so the President
+      "takes measures incompatible with the expressed or implied will of
+      Congress." These are nearly the facts of Youngstown, where Congress had
+      rejected seizure authority in 1947. (b) is the tempting answer: a
+      declaration unlocks only the powers Congress has already attached to it,
+      and here Congress attached none. (c) needs Congress to have been silent.
+      (d) is too narrow: the framework is used for contested presidential
+      action of every kind.
+    concepts: [separation-of-powers, executive-order]
+
+  - id: q4
+    kind: multiple-choice
+    text: >-
+      Justice Kavanaugh agreed that the Guard should stay out of Chicago, but
+      warned about a side effect of the Court's reasoning. What was it?
+    choices:
+      - id: a
+        text: >-
+          Governors might refuse to lend their Guard units in a foreign war.
+      - id: b
+        text: >-
+          Judges might begin to approve deployments before they take place.
+      - id: c
+        text: >-
+          Congress might respond by repealing the Insurrection Act outright.
+      - id: d
+        text: >-
+          Presidents might send the Army where they once sent the Guard.
+    correct_choice_id: d
+    explanation: >-
+      He wrote that the opinion "could cause the President to use the U. S.
+      military more than the National Guard," because the ruling limits when
+      the Guard may be called up under Section 12406 and does not address the
+      Insurrection Act or the power presidents have long claimed to protect
+      federal officers and buildings. The other three are worries a reader
+      might well have, but none of them is in his opinion.
+    concepts: [separation-of-powers]
+
+  - id: q5
+    kind: free-response
+    text: >-
+      Classify each action under Jackson's three Youngstown categories and
+      state the consequence of the classification: (1) the President blocks a
+      foreign bank's U.S. assets under IEEPA after declaring an emergency over
+      that country's weapons program; (2) the President federalizes a state's
+      National Guard under §12406(3) to protect federal buildings during
+      protests, over the governor's objection, and names no law that would let
+      the military do the job; (3) the President directs active-duty troops to
+      make arrests at those protests without invoking the Insurrection Act.
+    socratic_seed: >-
+      For (1): is this not the use IEEPA was written for, a threat with a
+      foreign source, and so category one at maximum power? What did Lesson 2
+      say Learning Resources left alone? For (2): the claim is category one,
+      but after Trump v. Illinois, does the "unable with the regular forces"
+      condition fail? If the statute does not apply, what is left to stand on?
+      For (3): the Posse Comitatus Act is an express prohibition by Congress on
+      using the military to execute the laws. Does that make this category
+      three, and what would change if the President invoked §252 first? Then
+      notice the larger point: the same President, in the same week, can occupy
+      more than one category. Is the category a property of the office, or of
+      the action and the statute?
+    concepts: [separation-of-powers, sanctions]

@@ -33,7 +33,7 @@ In plainer words, the exception does not interrupt the legal order from outside.
 
 > Agamben's thesis: the exception is becoming the ordinary way of governing.
 
-Set that beside what the last lecture counted, and the thesis has real purchase. Forty-eight standing emergencies. A review clause ignored for five decades. An "emergency" tariff regime that taxed most of world trade. And a military authorization from 2001, still alive a quarter-century later.
+Set that beside what this series has counted, and the thesis has real purchase. Fifty-one standing emergencies. A review clause ignored for five decades. An "emergency" tariff regime that taxed most of world trade. And a military authorization from 2001, still alive a quarter-century later.
 
 But the record of 2025 and 2026 also gives his critics their best evidence. His framework, they say, predicts that the exception, once invoked, escapes legal control, and that courts and legislatures become decoration.
 

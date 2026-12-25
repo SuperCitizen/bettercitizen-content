@@ -22,7 +22,7 @@ The National Emergencies Act of 1976 did not define an emergency. It imposed pro
 
 - Declare, specify, renew, terminate
 
-The last step was the keystone. Congress could recall an emergency by concurrent resolution: a vote of the two chambers that never reaches the President's desk, so he could not veto it.
+The last step was the keystone. Congress could recall an emergency by a vote of the two chambers that never reached the President's desk, so he could not veto it.
 
 - The recall: a majority vote, no veto
 
@@ -35,29 +35,23 @@ In 1983, in INS v. Chadha, a case about one deportable foreign student, the Supr
 
 > A majority-vote recall now takes two-thirds of both chambers.
 
-By the Brennan Center's tally, updated in May 2026, 48 national emergencies are in effect. The oldest was declared by Jimmy Carter in November 1979.
-
-- 48 emergencies in effect
-
 [check q1]
 
-## Courts reading two words
+## Two votes, one signature
 
-In 2025 the administration used a sanctions statute, IEEPA, to impose tariffs. No president had done that before. On February 20, 2026, the Supreme Court held, six to three, that the statute's power to regulate importation does not include tariffs.
+In 2019 both chambers voted to end President Trump's emergency at the southern border. He vetoed the resolution, and the emergency went on. In 2023 both chambers voted to end the COVID-19 emergency. President Biden's administration opposed the resolution, but he signed it, and the emergency was over.
 
-The holding was statutory, not constitutional. Tariffs under express delegations survived. So did the underlying emergency declarations.
+- 2019: vetoed, and it continued
+- 2023: signed, and it ended
 
-- A statutory holding, not constitutional
-- The declarations stayed in effect
+> The vote was not the difference. The signature was.
 
-> Courts can strike the action, but not the emergency.
+[check q6]
 
-[check q2]
+## Fifty-one
 
-## Broken, or convenient?
+By the Brennan Center's count, 51 national emergencies are in effect as of December 2026. The oldest was declared by Jimmy Carter in November 1979.
 
-The lesson leaves its largest question open: is this a system that is broken, or one that every branch, Congress included, finds convenient to leave as it is?
+- 51 emergencies in effect
 
-- Broken, or convenient to every branch?
-
-The lesson also takes up soldiers in the streets: the Insurrection Act, the Posse Comitatus Act, and the National Guard deployments of 2025 and the litigation over them. Then it runs all of it through Justice Jackson's three categories from Youngstown.
+In 2026 the Supreme Court struck down the tariffs a President had built on some of them, and the emergencies themselves stayed in effect. So the lesson asks what is left. If a majority of Congress cannot end an emergency, and a court did not, who can?
