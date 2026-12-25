@@ -1,0 +1,72 @@
+schema: bettercitizen.assessment/v1
+lesson: civil-and-criminal
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: "A city takes a builder to court. It wants the company to pay for a sidewalk the company's trucks cracked. What kind of case is it, and why?"
+    choices:
+      - id: a
+        text: "Criminal, because a government is the one bringing it"
+      - id: b
+        text: "Civil, because the city wants payment for a harm"
+      - id: c
+        text: "Criminal, because the damage hurt the whole public"
+      - id: d
+        text: "Civil, because a city can never be the one to prosecute"
+    correct_choice_id: b
+    explanation: "Look at what the city is asking for. It wants the company to answer for a harm by paying, not to be punished for a crime, so the case is civil. Option (a) tempts because only governments bring criminal cases, but the reverse isn't true: governments sue and get sued in civil cases too. In (d) the label is right but the reason isn't: plenty of cities have prosecutors who bring criminal charges. And a harm to public property (c) can lead to a civil claim, a criminal charge, or both."
+    concepts: [tort]
+
+  - id: q2
+    kind: multiple-choice
+    text: "A jury finds a man not guilty of burglary. The homeowner then sues him for the value of the stolen goods, and a second jury finds him liable. What follows?"
+    choices:
+      - id: a
+        text: "One of the juries must have been wrong about the facts"
+      - id: b
+        text: "The second verdict cancels the first, because it came later"
+      - id: c
+        text: "He is now guilty of burglary and can be sentenced for it"
+      - id: d
+        text: "Both verdicts can stand, because the second needed less proof"
+    correct_choice_id: d
+    explanation: "The first jury decided whether the burglary was proved beyond a reasonable doubt. The second decided only whether it was more likely than not. A person can clear one bar and not the other, on the same evidence, so neither jury has to be mistaken. That is why (a) tempts and fails: it treats \"not guilty\" as \"found innocent.\" A civil verdict doesn't undo a criminal one (b), and it can cost the man money but never convict him (c)."
+    concepts: [double-jeopardy]
+
+  - id: q3
+    kind: multiple-choice
+    text: "In a civil trial over a car crash, every juror thinks the driver probably ran the red light, and none of them feels sure of it. The usual civil standard applies. What should they decide?"
+    choices:
+      - id: a
+        text: "For the injured man, because \"probably\" is enough in a civil case"
+      - id: b
+        text: "For the driver, because a doubt they all share is a reasonable one"
+      - id: c
+        text: "For the driver, because the injured man has to remove their doubts"
+      - id: d
+        text: "For neither side, because a verdict needs jurors who feel certain"
+    correct_choice_id: a
+    explanation: "In most civil cases the side that sues has to show only that its claim is more likely true than not, and \"probably\" says exactly that. Option (b) tempts because in a criminal trial these jurors would have to vote not guilty, but it carries the criminal standard into a civil courtroom. The injured man does have to prove his case, but he doesn't have to remove every doubt (c). And neither kind of trial asks jurors for certainty (d)."
+    concepts: [due-process]
+
+  - id: q4
+    kind: multiple-choice
+    text: "A company loses a civil trial and appeals. Its only argument is that the jury believed the wrong witness. What is the appeals court most likely to do?"
+    choices:
+      - id: a
+        text: "Call both witnesses back and hear them for itself"
+      - id: b
+        text: "Reverse, if its judges would have believed the other one"
+      - id: c
+        text: "Leave the verdict alone, because that was the jury's job"
+      - id: d
+        text: "Refuse the case, because civil verdicts can't be appealed"
+    correct_choice_id: c
+    explanation: "An appeal checks whether the trial was run by the right rules. In the words of the court that heard Simpson's appeal, it \"cannot reweigh the credibility of witnesses or resolve conflicts in the evidence.\" Option (b) tempts because appeals judges do overrule trial judges, but on rulings about the law, not on which witness to trust. Witnesses don't testify again on appeal (a), and civil verdicts can be appealed (d); it is a not-guilty verdict that can't be."
+    concepts: [judicial-branch]
+
+  - id: q5
+    kind: free-response
+    text: "Nearly everyone agrees that convicting an innocent person is worse than acquitting a guilty one. Is that enough to justify requiring proof beyond a reasonable doubt? First give the best case for the answer you find less convincing. Then give your own."
+    socratic_seed: "Change one fact of the learner's answer: suppose the town that tries 100 people learned that a slightly lower bar would convict one more innocent person and stop ten future victims. Would the answer hold? If the learner favors a lower bar, make the one innocent person somebody they know. Either way, ask what the other side would say has been left out of the count."
+    concepts: [due-process]

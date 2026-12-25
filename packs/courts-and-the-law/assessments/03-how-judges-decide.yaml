@@ -1,0 +1,72 @@
+schema: bettercitizen.assessment/v1
+lesson: how-judges-decide
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: "A city rule says \"No food in the library.\" A visitor is stopped for carrying a sealed bag of groceries. One judge rules for the visitor, reasoning that the rule exists to keep crumbs and spills off the books. Which method is that judge using?"
+    choices:
+      - id: a
+        text: "Textualism, because the judge is reading a written rule"
+      - id: b
+        text: "Originalism, because the judge asks why it was adopted"
+      - id: c
+        text: "Purposivism, because the judge asks what the rule is for"
+      - id: d
+        text: "Stare decisis, because the judge relies on an accepted reason"
+    correct_choice_id: c
+    explanation: "The judge asks what job the rule was written to do, which is purposivism. A textualist would ask what \"food in the library\" means to an ordinary reader, which may well cover groceries. Option (b) is the tempting one, because it also looks back to when the rule was adopted. But originalism looks back for what the words meant then, not for the goal behind them. Stare decisis (d) means following an earlier decision, and there isn't one here."
+    concepts: [judicial-branch]
+
+  - id: q2
+    kind: multiple-choice
+    text: "Suppose the Supreme Court decides that it misread two texts years ago: an ordinary tax law, and a clause of the Constitution. On Justice Brandeis's reasoning, which mistake should it be readier to correct itself?"
+    choices:
+      - id: a
+        text: "The tax law, because more people plan their lives around taxes"
+      - id: b
+        text: "Neither one, because settled rules matter more than right ones"
+      - id: c
+        text: "The tax law, because Congress wrote it and knows what it meant"
+      - id: d
+        text: "The clause, because almost nobody else can correct that mistake"
+    correct_choice_id: d
+    explanation: "Congress can fix a misread tax law by passing a new one. Short of an amendment, nobody but the Court can fix a misread clause of the Constitution. Option (b) tempts because Brandeis did say that settled usually matters more than right, but \"usually\" left room for this exception. Option (a) has it backwards, since people planning around a rule is a reason to leave it alone. And if Congress knows what it meant (c), it can say so in a new law."
+    concepts: [stare-decisis, precedent]
+
+  - id: q3
+    kind: multiple-choice
+    text: "In Dobbs, what did each side say that Brown v. Board of Education had shown about overruling?"
+    choices:
+      - id: a
+        text: "Majority: a grave mistake had to be undone. Dissent: the facts and law had changed"
+      - id: b
+        text: "Majority: the facts and law had changed. Dissent: a grave mistake had to be undone"
+      - id: c
+        text: "Majority: an old ruling carries less weight. Dissent: a unanimous one carries more"
+      - id: d
+        text: "Majority: voters should decide such issues. Dissent: judges should protect rights"
+    correct_choice_id: a
+    explanation: "Both sides accepted Brown and claimed it. The majority read it as a badly wrong decision set right, which should have happened sooner. The dissenters read it as a response to changed facts and changed law, and said that nothing like that had happened since Roe. Option (d) tempts because it sounds like the fight over abortion itself, but it isn't what either side said about Brown. Option (b) swaps the two sides, and neither side rested on a ruling's age or on a unanimous vote (c)."
+    concepts: [stare-decisis, precedent]
+
+  - id: q4
+    kind: multiple-choice
+    text: "A 1920 state constitution protects \"papers\" from being searched without a warrant. Police search a person's phone. Which answer is one that an originalist judge could give?"
+    choices:
+      - id: a
+        text: "Phones can't be covered, because nobody in 1920 had one or could imagine one"
+      - id: b
+        text: "Phones are covered if \"papers\" in 1920 meant a person's private records"
+      - id: c
+        text: "Phones are covered, because most people today would want them to be protected"
+      - id: d
+        text: "Phones are covered only if a recent court decision has already said that they are"
+    correct_choice_id: b
+    explanation: "An originalist fixes the meaning at the time the words were adopted and then applies it to today's facts. If \"papers\" meant private records in 1920, that meaning can reach a phone. Option (a) is the common mistake about originalism: the meaning is fixed, but the things it applies to are not. Relying on what people want today (c) isn't originalism, and waiting for a recent decision (d) is a point about precedent."
+    concepts: [originalism]
+
+  - id: q5
+    kind: free-response
+    text: "Choose one of the four methods. Give the strongest case for it, then the hardest case against it, and say what kind of evidence or argument would make you change your mind about it."
+    socratic_seed: "Ask the learner to name a decision they dislike that their chosen method would support, and one they like that it would not. Then ask whether they would still choose it if the judges using it were picked by the other party."
+    concepts: [originalism, stare-decisis]
