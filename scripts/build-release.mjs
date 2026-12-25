@@ -32,7 +32,7 @@ const FORMAT = "bettercitizen.content-release/v1";
 const FEED_FORMAT = "bettercitizen.content-feed/v1";
 // What an app installs. Authoring material (drafts, docs, components, news-sources, the cover
 // prompts and the sets covers are copied from) stays in the repository.
-const GROUPS = ["packs", "glossary", "ideologies", "issues", "organizations", "persons", "touchstones", "meta"];
+const GROUPS = ["packs", "glossary", "ideologies", "issues", "organizations", "persons", "touchstones", "cases", "meta"];
 const COVER = /^covers\/(dark\/)?[^/]+\.jpg$/;
 // The oldest core that reads what this script writes.
 const MIN_CORE = "0.2.4";
