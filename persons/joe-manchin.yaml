@@ -7,11 +7,6 @@ affiliation: Independent
 party: Independent
 lean_left: 40
 lean_right: 50
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: true
 twitter: Sen_JoeManchin
 issue_stances:
   - slug: filibuster

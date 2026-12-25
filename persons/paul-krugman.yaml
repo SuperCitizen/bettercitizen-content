@@ -6,11 +6,6 @@ role: economist, columnist
 affiliation: City University of New York
 lean_left: 80
 lean_right: 15
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: paulkrugman
 issue_stances:
   - slug: medicare-for-all

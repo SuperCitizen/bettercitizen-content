@@ -7,11 +7,6 @@ affiliation: Liberal Democratic Party (LDP)
 party: LDP
 lean_left: 20
 lean_right: 70
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 issue_stances:
   - slug: nato-and-alliances
     stance: Deepened the U.S.-Japan alliance and championed the 'Free and Open Indo-Pacific' concept and the Quad with the U.S., Australia, and India

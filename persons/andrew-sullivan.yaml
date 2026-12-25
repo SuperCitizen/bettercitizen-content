@@ -6,10 +6,5 @@ role: journalist, blogger
 affiliation: The Weekly Dish (Substack)
 lean_left: 55
 lean_right: 45
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: false
 twitter: sullydish
 issue_stances: []

@@ -7,11 +7,6 @@ affiliation: U.S. House of Representatives
 party: Republican
 lean_left: 25
 lean_right: 75
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 twitter: RepNancyMace
 issue_stances:
   - slug: abortion-access

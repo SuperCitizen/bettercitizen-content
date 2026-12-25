@@ -7,11 +7,6 @@ affiliation: Republican Party
 party: Republican
 lean_left: 12
 lean_right: 82
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: false
 twitter: Mike_Pence
 issue_stances:
   - slug: abortion-access

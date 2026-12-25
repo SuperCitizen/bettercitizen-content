@@ -6,11 +6,6 @@ role: journalist, analyst
 affiliation: The Times of Israel
 lean_left: 45
 lean_right: 55
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 issue_stances:
   - slug: voter-id
     stance: Analyzes democratic resilience in complex political environments

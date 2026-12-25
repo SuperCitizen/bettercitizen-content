@@ -6,11 +6,6 @@ role: former attorney general, former judge
 affiliation: U.S. Department of Justice (former)
 lean_left: 55
 lean_right: 45
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 issue_stances:
   - slug: voting-rights-act-restoration
     stance: As AG, sued states over voting laws and prioritized voting rights enforcement

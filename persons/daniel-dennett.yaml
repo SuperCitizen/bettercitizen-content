@@ -6,10 +6,5 @@ role: philosopher, cognitive scientist
 affiliation: Tufts University
 lean_left: 65
 lean_right: 35
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 wikipedia: https://en.wikipedia.org/wiki/Daniel_Dennett
 issue_stances: []

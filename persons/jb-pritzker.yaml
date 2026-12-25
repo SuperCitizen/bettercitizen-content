@@ -7,11 +7,6 @@ affiliation: State of Illinois
 party: Democrat
 lean_left: 72
 lean_right: 22
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: GovPritzker
 issue_stances:
   - slug: abortion-access

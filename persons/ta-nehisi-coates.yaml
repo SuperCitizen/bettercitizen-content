@@ -6,9 +6,4 @@ role: author, journalist
 affiliation: Independent
 lean_left: 85
 lean_right: 15
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 issue_stances: []

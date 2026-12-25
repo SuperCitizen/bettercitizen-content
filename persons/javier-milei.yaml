@@ -7,11 +7,6 @@ affiliation: La Libertad Avanza
 party: La Libertad Avanza
 lean_left: 5
 lean_right: 90
-traits:
-  is_hyperbolic: true
-  is_sensible: false
-  is_religious: false
-  is_science_based: false
 twitter: JMilei
 issue_stances:
   - slug: climate-policy

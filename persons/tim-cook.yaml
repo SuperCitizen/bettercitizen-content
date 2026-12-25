@@ -6,10 +6,5 @@ role: tech executive
 affiliation: Apple
 lean_left: 55
 lean_right: 45
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 twitter: tim_cook
 issue_stances: []

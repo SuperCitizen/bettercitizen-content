@@ -7,11 +7,6 @@ affiliation: Independent
 party: Independent
 lean_left: 42
 lean_right: 48
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: kyrstensinema
 issue_stances:
   - slug: filibuster

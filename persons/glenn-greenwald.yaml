@@ -6,11 +6,6 @@ role: journalist
 affiliation: Independent
 lean_left: 50
 lean_right: 50
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 twitter: ggreenwald
 issue_stances:
   - slug: data-privacy-law

@@ -7,11 +7,6 @@ affiliation: Workers' Party (PT)
 party: PT
 lean_left: 75
 lean_right: 20
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 twitter: LulaOficial
 issue_stances:
   - slug: climate-policy

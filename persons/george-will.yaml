@@ -6,11 +6,6 @@ role: conservative columnist, ABC commentator
 affiliation: The Washington Post
 lean_left: 30
 lean_right: 70
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 issue_stances:
   - slug: free-speech-on-campus
     stance: Vocal defender of free speech and free inquiry on college campuses

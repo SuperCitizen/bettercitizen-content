@@ -7,11 +7,6 @@ affiliation: Republican Party
 party: Republican
 lean_left: 38
 lean_right: 55
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: true
 twitter: LarryHogan
 issue_stances:
   - slug: abortion-access

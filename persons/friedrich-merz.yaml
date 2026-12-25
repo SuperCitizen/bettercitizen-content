@@ -7,11 +7,6 @@ affiliation: Christian Democratic Union (CDU)
 party: CDU
 lean_left: 25
 lean_right: 65
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: false
 twitter: _FriedrichMerz
 issue_stances:
   - slug: nato-and-alliances

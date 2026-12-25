@@ -7,11 +7,6 @@ affiliation: Republican Party / DOGE
 party: Republican
 lean_left: 15
 lean_right: 85
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: true
 twitter: VivekGRamaswamy
 issue_stances:
   - slug: ai-regulation

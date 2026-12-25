@@ -6,10 +6,5 @@ role: journalist
 affiliation: Racket News (Substack)
 lean_left: 45
 lean_right: 55
-traits:
-  is_hyperbolic: false
-  is_sensible: false
-  is_religious: false
-  is_science_based: false
 twitter: mtaibbi
 issue_stances: []

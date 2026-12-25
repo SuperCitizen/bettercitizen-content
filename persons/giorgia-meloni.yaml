@@ -7,11 +7,6 @@ affiliation: Fratelli d'Italia
 party: Fratelli d'Italia
 lean_left: 15
 lean_right: 80
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: false
 twitter: GiorgiaMeloni
 issue_stances:
   - slug: immigration-related-issues

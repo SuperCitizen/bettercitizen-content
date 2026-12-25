@@ -6,11 +6,6 @@ role: linguist, philosopher, activist
 affiliation: MIT / University of Arizona
 lean_left: 95
 lean_right: 5
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 issue_stances:
   - slug: nuclear-power
     stance: Calls for nuclear disarmament and dismantling of deterrence doctrine

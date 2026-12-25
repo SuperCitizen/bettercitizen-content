@@ -6,11 +6,6 @@ role: behavioral economist, Nobel laureate
 affiliation: University of Chicago
 lean_left: 55
 lean_right: 45
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: R_Thaler
 issue_stances:
   - slug: social-security-solvency

@@ -6,11 +6,6 @@ role: WSJ columnist, former Reagan speechwriter
 affiliation: The Wall Street Journal
 lean_left: 30
 lean_right: 70
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: false
 issue_stances:
   - slug: religious-liberty
     stance: Has written about the importance of religious faith in American public life

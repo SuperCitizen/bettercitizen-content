@@ -7,11 +7,6 @@ affiliation: Independent / Trump administration
 party: Independent
 lean_left: 45
 lean_right: 55
-traits:
-  is_hyperbolic: false
-  is_sensible: false
-  is_religious: true
-  is_science_based: false
 twitter: RobertKennedyJr
 issue_stances:
   - slug: medicare-for-all

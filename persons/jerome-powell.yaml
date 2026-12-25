@@ -6,11 +6,6 @@ role: Federal Reserve Chair
 affiliation: Federal Reserve
 lean_left: 45
 lean_right: 55
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 issue_stances:
   - slug: climate-policy
     stance: Has said the Fed has a narrow role on climate; not a climate policymaker but considers climate-related financial risks

@@ -6,10 +6,5 @@ role: religious leader
 affiliation: Catholic Church
 lean_left: 60
 lean_right: 40
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: false
 twitter: Pontifex
 issue_stances: []

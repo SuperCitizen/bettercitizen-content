@@ -6,11 +6,6 @@ role: ABC News chief anchor
 affiliation: ABC News
 lean_left: 60
 lean_right: 40
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: georgestephanopoulos
 issue_stances:
   - slug: abortion-access

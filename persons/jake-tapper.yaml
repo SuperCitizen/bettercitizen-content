@@ -6,11 +6,6 @@ role: CNN anchor, journalist, author
 affiliation: CNN
 lean_left: 55
 lean_right: 45
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: jaketapper
 issue_stances:
   - slug: military-spending

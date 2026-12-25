@@ -6,11 +6,6 @@ role: Harvard economist and philosopher, Nobel laureate
 affiliation: Harvard University
 lean_left: 70
 lean_right: 30
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 issue_stances:
   - slug: higher-education-funding
     stance: Argues that education and health are core capabilities that justify substantial public investment

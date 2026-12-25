@@ -6,11 +6,6 @@ role: economist, author
 affiliation: Hoover Institution
 lean_left: 15
 lean_right: 85
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 issue_stances:
   - slug: higher-education-funding
     stance: Advocates school choice as path to improving outcomes for disadvantaged students

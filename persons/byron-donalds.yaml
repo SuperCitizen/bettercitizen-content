@@ -7,11 +7,6 @@ affiliation: U.S. House of Representatives
 party: Republican
 lean_left: 12
 lean_right: 88
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: false
 twitter: ByronDonalds
 issue_stances:
   - slug: border-security

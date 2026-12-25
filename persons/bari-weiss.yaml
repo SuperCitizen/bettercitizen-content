@@ -6,11 +6,6 @@ role: journalist, media executive
 affiliation: The Free Press
 lean_left: 45
 lean_right: 55
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: false
 twitter: bariweiss
 issue_stances:
   - slug: section-230

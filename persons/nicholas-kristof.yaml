@@ -6,11 +6,6 @@ role: NYT op-ed columnist
 affiliation: The New York Times
 lean_left: 65
 lean_right: 35
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: NickKristof
 issue_stances:
   - slug: foreign-aid

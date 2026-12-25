@@ -7,10 +7,5 @@ affiliation: Republican Party
 party: Republican
 lean_left: 30
 lean_right: 70
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 twitter: RandPaul
 issue_stances: []

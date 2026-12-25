@@ -6,11 +6,6 @@ role: economist
 affiliation: Harvard University
 lean_left: 55
 lean_right: 45
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: LHSummers
 issue_stances:
   - slug: national-debt

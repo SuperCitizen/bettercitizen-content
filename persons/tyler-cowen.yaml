@@ -6,11 +6,6 @@ role: economist, blogger
 affiliation: George Mason University
 lean_left: 40
 lean_right: 60
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: tyaborman
 issue_stances:
   - slug: ai-regulation

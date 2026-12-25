@@ -6,11 +6,6 @@ role: columnist, author
 affiliation: The New York Times
 lean_left: 55
 lean_right: 35
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 twitter: tomfriedman
 issue_stances:
   - slug: israel-palestine-policy

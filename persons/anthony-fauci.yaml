@@ -6,11 +6,6 @@ role: physician, former NIAID director
 affiliation: NIH (former)
 lean_left: 65
 lean_right: 35
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 issue_stances:
   - slug: climate-policy
     stance: Has spoken publicly about climate change as a driver of emerging infectious disease

@@ -7,11 +7,6 @@ affiliation: Republican Party
 party: Republican
 lean_left: 32
 lean_right: 60
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: ChrisSununu
 issue_stances:
   - slug: abortion-access

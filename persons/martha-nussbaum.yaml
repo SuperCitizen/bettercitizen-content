@@ -6,11 +6,6 @@ role: philosopher
 affiliation: University of Chicago
 lean_left: 70
 lean_right: 30
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 issue_stances:
   - slug: lgbtq-protections
     stance: Long-standing philosophical defender of equal dignity and rights for LGBTQ people

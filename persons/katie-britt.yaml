@@ -7,11 +7,6 @@ affiliation: U.S. Senate
 party: Republican
 lean_left: 18
 lean_right: 82
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: false
 twitter: SenKatieBritt
 issue_stances:
   - slug: border-security

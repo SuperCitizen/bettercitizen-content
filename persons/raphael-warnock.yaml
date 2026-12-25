@@ -7,11 +7,6 @@ affiliation: United States Senate
 party: Democrat
 lean_left: 75
 lean_right: 22
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: true
 twitter: SenatorWarnock
 issue_stances:
   - slug: voting-rights-act-restoration

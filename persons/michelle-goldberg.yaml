@@ -6,11 +6,6 @@ role: columnist
 affiliation: The New York Times
 lean_left: 80
 lean_right: 15
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 twitter: michelleinbklyn
 issue_stances:
   - slug: abortion-access

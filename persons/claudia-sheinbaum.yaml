@@ -7,11 +7,6 @@ affiliation: Morena
 party: Morena
 lean_left: 70
 lean_right: 20
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: Claudiashein
 issue_stances:
   - slug: climate-policy

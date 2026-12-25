@@ -6,11 +6,6 @@ role: author
 affiliation: Independent
 lean_left: 60
 lean_right: 40
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 issue_stances:
   - slug: section-230
     stance: Lifelong defender of artistic and political expression

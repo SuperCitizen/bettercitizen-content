@@ -6,11 +6,6 @@ role: Princeton economist, Nobel laureate
 affiliation: Princeton University
 lean_left: 60
 lean_right: 40
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 issue_stances:
   - slug: medicare-for-all
     stance: Has criticized the American health care system's costs and outcomes, arguing for fundamental reform

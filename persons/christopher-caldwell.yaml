@@ -6,9 +6,4 @@ role: author, journalist, intellectual
 affiliation: Claremont Review of Books / New York Times
 lean_left: 25
 lean_right: 75
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 issue_stances: []

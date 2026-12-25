@@ -6,11 +6,6 @@ role: CNN/PBS international correspondent
 affiliation: CNN, PBS
 lean_left: 58
 lean_right: 42
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: camanpour
 issue_stances:
   - slug: foreign-aid

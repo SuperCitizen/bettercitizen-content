@@ -7,11 +7,6 @@ affiliation: The Daily Wire
 party: Republican
 lean_left: 15
 lean_right: 85
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: false
 twitter: benshapiro
 issue_stances:
   - slug: section-230

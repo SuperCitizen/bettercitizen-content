@@ -7,11 +7,6 @@ affiliation: City of New York
 party: Democratic
 lean_left: 55
 lean_right: 45
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: false
 twitter: ericadamsfornyc
 issue_stances:
   - slug: police-funding

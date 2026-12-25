@@ -6,9 +6,4 @@ role: media executive
 affiliation: News Corp / Fox Corporation
 lean_left: 15
 lean_right: 85
-traits:
-  is_hyperbolic: false
-  is_sensible: false
-  is_religious: false
-  is_science_based: false
 issue_stances: []

@@ -6,10 +6,5 @@ role: philosopher, activist
 affiliation: Union Theological Seminary
 lean_left: 90
 lean_right: 10
-traits:
-  is_hyperbolic: false
-  is_sensible: false
-  is_religious: true
-  is_science_based: false
 twitter: CornelWest
 issue_stances: []

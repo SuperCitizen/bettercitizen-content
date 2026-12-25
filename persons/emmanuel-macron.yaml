@@ -6,10 +6,5 @@ role: politician
 affiliation: Renaissance (En Marche!)
 lean_left: 50
 lean_right: 50
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 twitter: EmmanuelMacron
 issue_stances: []

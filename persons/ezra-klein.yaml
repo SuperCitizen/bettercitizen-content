@@ -6,11 +6,6 @@ role: journalist, author
 affiliation: New York Times
 lean_left: 70
 lean_right: 30
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 twitter: ezraklein
 issue_stances:
   - slug: medicare-for-all

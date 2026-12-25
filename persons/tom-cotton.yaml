@@ -7,11 +7,6 @@ affiliation: U.S. Senate
 party: Republican
 lean_left: 10
 lean_right: 90
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: false
 twitter: SenTomCotton
 issue_stances:
   - slug: trade-with-china

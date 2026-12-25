@@ -7,11 +7,6 @@ affiliation: Democratic Party
 party: Democrat
 lean_left: 65
 lean_right: 35
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: false
 twitter: PeteButtigieg
 issue_stances:
   - slug: permitting-reform

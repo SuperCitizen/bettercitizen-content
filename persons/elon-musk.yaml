@@ -6,11 +6,6 @@ role: tech executive, entrepreneur
 affiliation: DOGE / Independent
 lean_left: 25
 lean_right: 75
-traits:
-  is_hyperbolic: true
-  is_sensible: false
-  is_religious: false
-  is_science_based: true
 twitter: elonmusk
 issue_stances:
   - slug: ai-regulation

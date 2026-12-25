@@ -6,11 +6,6 @@ role: bioethicist, ACA architect
 affiliation: University of Pennsylvania
 lean_left: 70
 lean_right: 30
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: ZekeEmanuel
 issue_stances:
   - slug: medicare-for-all

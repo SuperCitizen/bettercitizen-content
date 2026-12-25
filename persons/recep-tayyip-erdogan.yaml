@@ -7,11 +7,6 @@ affiliation: Justice and Development Party (AKP)
 party: AKP
 lean_left: 20
 lean_right: 70
-traits:
-  is_hyperbolic: true
-  is_sensible: false
-  is_religious: true
-  is_science_based: false
 twitter: RTErdogan
 issue_stances:
   - slug: nato-and-alliances

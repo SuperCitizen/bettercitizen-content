@@ -7,10 +7,5 @@ affiliation: Republican Party
 party: Republican
 lean_left: 20
 lean_right: 80
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: false
 twitter: SenatorTimScott
 issue_stances: []

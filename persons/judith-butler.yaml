@@ -6,11 +6,6 @@ role: philosopher, gender theorist
 affiliation: UC Berkeley
 lean_left: 85
 lean_right: 15
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 issue_stances:
   - slug: lgbtq-protections
     stance: Leading academic voice for transgender rights and against anti-trans legislation

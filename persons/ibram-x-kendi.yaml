@@ -6,10 +6,5 @@ role: author, academic
 affiliation: Boston University
 lean_left: 90
 lean_right: 10
-traits:
-  is_hyperbolic: false
-  is_sensible: false
-  is_religious: false
-  is_science_based: false
 twitter: DrIbram
 issue_stances: []

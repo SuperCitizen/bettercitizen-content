@@ -7,11 +7,6 @@ affiliation: Social Democratic Party of Germany (SPD)
 party: SPD
 lean_left: 60
 lean_right: 30
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 twitter: OlafScholz
 issue_stances:
   - slug: ukraine-support

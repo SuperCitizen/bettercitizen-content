@@ -7,11 +7,6 @@ affiliation: City of Boston
 party: Democratic
 lean_left: 75
 lean_right: 15
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: wutrain
 issue_stances:
   - slug: climate-policy

@@ -7,11 +7,6 @@ affiliation: United States Senate
 party: Democrat
 lean_left: 58
 lean_right: 38
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: SenMarkKelly
 issue_stances:
   - slug: second-amendment-regulation

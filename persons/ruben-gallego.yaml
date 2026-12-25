@@ -7,11 +7,6 @@ affiliation: United States Senate
 party: Democrat
 lean_left: 62
 lean_right: 32
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: SenRubenGallego
 issue_stances:
   - slug: border-security

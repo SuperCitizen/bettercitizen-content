@@ -7,11 +7,6 @@ affiliation: U.S. House of Representatives
 party: Democratic
 lean_left: 80
 lean_right: 20
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: RepSwalwell
 issue_stances:
   - slug: second-amendment-regulation

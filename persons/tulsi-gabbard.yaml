@@ -7,11 +7,6 @@ affiliation: Independent / Trump administration
 party: Independent
 lean_left: 40
 lean_right: 60
-traits:
-  is_hyperbolic: false
-  is_sensible: false
-  is_religious: true
-  is_science_based: false
 twitter: TulsiGabbard
 issue_stances:
   - slug: military-spending

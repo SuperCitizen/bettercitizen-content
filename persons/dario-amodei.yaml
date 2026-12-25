@@ -6,9 +6,4 @@ role: tech executive
 affiliation: Anthropic
 lean_left: 50
 lean_right: 50
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 issue_stances: []

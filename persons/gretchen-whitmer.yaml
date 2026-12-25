@@ -7,11 +7,6 @@ affiliation: State of Michigan
 party: Democrat
 lean_left: 70
 lean_right: 25
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: GovWhitmer
 issue_stances:
   - slug: abortion-access

@@ -6,9 +6,4 @@ role: jurist
 affiliation: U.S. Supreme Court
 lean_left: 12
 lean_right: 88
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: false
 issue_stances: []

@@ -7,11 +7,6 @@ affiliation: State of Maryland
 party: Democrat
 lean_left: 68
 lean_right: 28
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: true
-  is_science_based: true
 twitter: GovWesMoore
 issue_stances:
   - slug: minimum-wage

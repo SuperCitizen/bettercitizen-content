@@ -7,11 +7,6 @@ affiliation: U.S. House of Representatives (former)
 party: Republican
 lean_left: 10
 lean_right: 90
-traits:
-  is_hyperbolic: true
-  is_sensible: false
-  is_religious: false
-  is_science_based: false
 twitter: mattgaetz
 issue_stances:
   - slug: ukraine-support

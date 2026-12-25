@@ -6,11 +6,6 @@ role: historian, PBS host
 affiliation: Harvard University
 lean_left: 60
 lean_right: 40
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: henrylouisgates
 issue_stances:
   - slug: higher-education-funding

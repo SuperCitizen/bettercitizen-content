@@ -7,11 +7,6 @@ affiliation: Yesh Atid
 party: Yesh Atid
 lean_left: 55
 lean_right: 40
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 twitter: yairlapid
 issue_stances:
   - slug: israel-palestine-policy

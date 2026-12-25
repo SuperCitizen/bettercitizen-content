@@ -6,11 +6,6 @@ role: chief White House correspondent
 affiliation: The New York Times
 lean_left: 50
 lean_right: 40
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 twitter: maggieNYT
 issue_stances:
   - slug: misinformation-policy

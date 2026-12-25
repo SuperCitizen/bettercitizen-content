@@ -6,11 +6,6 @@ role: Harvard economist
 affiliation: Harvard University, Opportunity Insights
 lean_left: 60
 lean_right: 40
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 issue_stances:
   - slug: higher-education-funding
     stance: Research shows public colleges drive substantial upward mobility and merit increased investment

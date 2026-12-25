@@ -7,11 +7,6 @@ affiliation: United States Senate
 party: Democrat
 lean_left: 55
 lean_right: 38
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: SenFettermanPA
 issue_stances:
   - slug: israel-palestine-policy

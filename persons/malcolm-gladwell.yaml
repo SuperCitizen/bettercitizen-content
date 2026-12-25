@@ -6,10 +6,5 @@ role: author, journalist
 affiliation: The New Yorker / Pushkin Industries
 lean_left: 55
 lean_right: 45
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: Gladwell
 issue_stances: []

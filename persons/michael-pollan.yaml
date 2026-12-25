@@ -6,11 +6,6 @@ role: food and science writer
 affiliation: UC Berkeley
 lean_left: 65
 lean_right: 35
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: true
 twitter: michaelpollan
 issue_stances:
   - slug: drug-decriminalization

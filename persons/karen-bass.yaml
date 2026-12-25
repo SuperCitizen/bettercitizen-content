@@ -7,11 +7,6 @@ affiliation: City of Los Angeles
 party: Democratic
 lean_left: 70
 lean_right: 20
-traits:
-  is_hyperbolic: false
-  is_sensible: true
-  is_religious: false
-  is_science_based: false
 twitter: KarenBassLA
 issue_stances:
   - slug: zoning-reform

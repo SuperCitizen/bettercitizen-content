@@ -6,11 +6,6 @@ role: Crown Prince and Prime Minister of Saudi Arabia
 affiliation: Kingdom of Saudi Arabia
 lean_left: 10
 lean_right: 75
-traits:
-  is_hyperbolic: false
-  is_sensible: false
-  is_religious: true
-  is_science_based: false
 issue_stances:
   - slug: trade-with-china
     stance: Deepened economic and energy ties with China while preserving the U.S. security relationship

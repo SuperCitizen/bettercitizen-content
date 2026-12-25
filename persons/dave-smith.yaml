@@ -7,9 +7,4 @@ affiliation: Libertarian
 party: Libertarian
 lean_left: 30
 lean_right: 70
-traits:
-  is_hyperbolic: false
-  is_sensible: false
-  is_religious: false
-  is_science_based: false
 issue_stances: []

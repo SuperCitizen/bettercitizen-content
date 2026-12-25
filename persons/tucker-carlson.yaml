@@ -6,11 +6,6 @@ role: commentator
 affiliation: Independent
 lean_left: 15
 lean_right: 85
-traits:
-  is_hyperbolic: true
-  is_sensible: false
-  is_religious: false
-  is_science_based: false
 twitter: TuckerCarlson
 issue_stances:
   - slug: border-security
