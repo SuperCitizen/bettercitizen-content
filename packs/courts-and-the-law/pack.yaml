@@ -1,0 +1,21 @@
+schema: bettercitizen.content/v1
+slug: courts-and-the-law
+title: Courts and the Law
+summary: What happens when a dispute reaches a judge — what separates a civil
+  case from a criminal one, how state and federal courts fit together and how a
+  case climbs between them, and how judges decide what a law means and when to
+  let go of a precedent.
+author: SuperCitizen Editorial
+license: CC-BY-SA-4.0
+version: 1.0.0
+tags:
+  - civics-101
+level: intro
+official: true
+contested: true
+languages:
+  - en
+lessons:
+  - 01-civil-and-criminal.mdx
+  - 02-how-courts-are-built.mdx
+  - 03-how-judges-decide.mdx

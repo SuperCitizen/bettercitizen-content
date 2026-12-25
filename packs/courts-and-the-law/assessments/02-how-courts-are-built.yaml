@@ -1,0 +1,72 @@
+schema: bettercitizen.assessment/v1
+lesson: how-courts-are-built
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: "A tenant sues a landlord over a $1,200 deposit, using a claim that rests only on their state's housing law. Both live in that state. The tenant loses in the state's highest court. Can the U.S. Supreme Court hear the case?"
+    choices:
+      - id: a
+        text: "Yes, because it can review any decision by any court"
+      - id: b
+        text: "Yes, as long as at least four of the justices want to"
+      - id: c
+        text: "No, because the case raises no question of federal law"
+      - id: d
+        text: "No, because less than $75,000 is at stake in the case"
+    correct_choice_id: c
+    explanation: "State courts have the last word on state law, and this claim rests on nothing else. The justices may review a state high court only on a question of federal law. Option (a) tempts because the Court is often called the highest in the land, but it sits atop the federal ladder, not every ladder. Wanting to hear a case (b) can't create jurisdiction. The $75,000 rule (d) decides who can use a federal trial court when the two sides come from different states."
+    concepts: [federalism]
+
+  - id: q2
+    kind: multiple-choice
+    text: "A driver says that the police sold her car and kept the money. The trial judge rules that even if all of that is true, no law was broken, and ends the case. She appeals. What does the appeals court have to decide?"
+    choices:
+      - id: a
+        text: "Whether the facts that she claims, if true, would break the law"
+      - id: b
+        text: "Whether her story about the police and the car is really true"
+      - id: c
+        text: "Whether the trial judge should have believed her witnesses"
+      - id: d
+        text: "Whether the case should have started in a different court"
+    correct_choice_id: a
+    explanation: "The judge ended the case on a question of law, so that is the question that goes up. Nobody has found any facts yet, which is what happened to Geraldine Tyler too. Option (b) tempts because the truth of her story matters most to her, but it comes later: if she wins the appeal, the case goes back down and she gets the chance to prove it. No witnesses have testified, so there was nobody to believe (c), and neither side has asked about a different court (d)."
+    concepts: [judicial-branch]
+
+  - id: q3
+    kind: multiple-choice
+    text: "The federal court of appeals for one region holds that police need a warrant to fly a certain drone over a yard. A month later, the same question comes up in a federal trial court in a different region. What must that trial judge do?"
+    choices:
+      - id: a
+        text: "Follow the ruling, because federal law is the same everywhere"
+      - id: b
+        text: "Wait until the Supreme Court has settled the question"
+      - id: c
+        text: "Reject the ruling, because each region writes its own federal law"
+      - id: d
+        text: "Decide it, because another region's ruling isn't binding"
+    correct_choice_id: d
+    explanation: "A regional court of appeals binds the federal courts in its own circuit, not those elsewhere. The judge may find the other ruling persuasive and is free to disagree. Option (a) tempts because federal law is supposed to mean one thing everywhere, but until the Supreme Court speaks, regions can differ, as they did over Tyler's and Hall's homes. Trial judges can't put cases off until then (b), and disagreeing about what federal law means isn't the same as writing it (c)."
+    concepts: [judicial-branch]
+
+  - id: q4
+    kind: multiple-choice
+    text: "A state's highest court rules that the state's own constitution gives renters more privacy than the U.S. Constitution does. The governor wants the ruling overturned. What is true?"
+    choices:
+      - id: a
+        text: "A federal court can overturn it, because federal law outranks state law"
+      - id: b
+        text: "It stands, because a state may protect more than the U.S. Constitution requires"
+      - id: c
+        text: "It has no effect until the U.S. Supreme Court has reviewed and approved it"
+      - id: d
+        text: "It falls, because a right has to mean the same thing in every state"
+    correct_choice_id: b
+    explanation: "A state's high court has the last word on what its own constitution means, and giving people more protection doesn't conflict with federal law. Option (a) tempts because the Supremacy Clause does make federal law win, but only when the two conflict. Nothing needs the Supreme Court's approval first (c). And state constitutions differ (d): Michigan's high court required counties to return tax-sale surplus in 2020, three years before the U.S. Supreme Court read the federal Constitution the same way."
+    concepts: [supremacy-clause, federalism]
+
+  - id: q5
+    kind: free-response
+    text: "Someone says that a new state law violates the U.S. Constitution. Should a state court or a federal court decide first? Give the best case for the answer you find less convincing, and then your own."
+    socratic_seed: "Ask what the learner would say if the law were one they support, in a state where most judges were chosen by people who disagree with them. Then change the other fact: suppose the federal judge were the one they distrust. Which reasons survive both changes?"
+    concepts: [federalism, supremacy-clause]

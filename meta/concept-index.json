@@ -6,12 +6,12 @@
     "dangling_term_links": 0,
     "dangling_topic_tags": 253,
     "glossary_terms": 326,
-    "lessons": 204,
-    "orphan_glossary_terms": 103,
-    "packs": 55,
+    "lessons": 207,
+    "orphan_glossary_terms": 102,
+    "packs": 56,
     "packs_with_explicit_teaches": 1,
     "prerequisite_edges": 4,
-    "terms_referenced": 223
+    "terms_referenced": 224
   },
   "packs": {
     "america-in-the-world": {
@@ -1715,6 +1715,124 @@
         "ratification",
         "supermajority",
         "supremacy-clause"
+      ]
+    },
+    "courts-and-the-law": {
+      "assumes": [],
+      "lessons": [
+        {
+          "concepts": [
+            "double-jeopardy",
+            "due-process",
+            "judicial-branch",
+            "tort"
+          ],
+          "effective": [
+            "double-jeopardy",
+            "due-process",
+            "tort"
+          ],
+          "links": [
+            "double-jeopardy",
+            "due-process",
+            "tort"
+          ],
+          "slug": "civil-and-criminal",
+          "teaches": [],
+          "teaches_source": "links",
+          "title": "What's the difference between a civil case and a criminal one?"
+        },
+        {
+          "concepts": [
+            "eminent-domain",
+            "federalism",
+            "judicial-branch",
+            "supremacy-clause"
+          ],
+          "effective": [
+            "eminent-domain",
+            "federalism",
+            "supremacy-clause"
+          ],
+          "links": [
+            "eminent-domain",
+            "federalism",
+            "supremacy-clause"
+          ],
+          "slug": "how-courts-are-built",
+          "teaches": [],
+          "teaches_source": "links",
+          "title": "How are the courts built?"
+        },
+        {
+          "concepts": [
+            "judicial-branch",
+            "judicial-review",
+            "originalism",
+            "precedent",
+            "stare-decisis"
+          ],
+          "effective": [
+            "brown-v-board-of-education",
+            "originalism",
+            "precedent",
+            "roe-v-wade",
+            "stare-decisis"
+          ],
+          "links": [
+            "brown-v-board-of-education",
+            "originalism",
+            "precedent",
+            "roe-v-wade",
+            "stare-decisis"
+          ],
+          "slug": "how-judges-decide",
+          "teaches": [],
+          "teaches_source": "links",
+          "title": "How do judges decide?"
+        }
+      ],
+      "level": "intro",
+      "references": [
+        "brown-v-board-of-education",
+        "double-jeopardy",
+        "due-process",
+        "eminent-domain",
+        "federalism",
+        "originalism",
+        "precedent",
+        "roe-v-wade",
+        "stare-decisis",
+        "supremacy-clause",
+        "tort"
+      ],
+      "teaches": [
+        "brown-v-board-of-education",
+        "double-jeopardy",
+        "due-process",
+        "eminent-domain",
+        "federalism",
+        "originalism",
+        "precedent",
+        "roe-v-wade",
+        "stare-decisis",
+        "supremacy-clause",
+        "tort"
+      ],
+      "teaches_source": "links",
+      "title": "Courts and the Law",
+      "topics": [
+        "double-jeopardy",
+        "due-process",
+        "eminent-domain",
+        "federalism",
+        "judicial-branch",
+        "judicial-review",
+        "originalism",
+        "precedent",
+        "stare-decisis",
+        "supremacy-clause",
+        "tort"
       ]
     },
     "dark-money": {
@@ -8084,12 +8202,17 @@
       "glossary": true,
       "packs": [
         "america-in-the-world",
+        "courts-and-the-law",
         "supreme-court"
       ],
       "referenced_in": [
         {
           "lesson": "civil-rights-and-the-sixties",
           "pack": "america-in-the-world"
+        },
+        {
+          "lesson": "how-judges-decide",
+          "pack": "courts-and-the-law"
         },
         {
           "lesson": "judicial-review-and-its-critics",
@@ -8100,6 +8223,10 @@
         {
           "lesson": "civil-rights-and-the-sixties",
           "pack": "america-in-the-world"
+        },
+        {
+          "lesson": "how-judges-decide",
+          "pack": "courts-and-the-law"
         },
         {
           "lesson": "judicial-review-and-its-critics",
@@ -9324,18 +9451,27 @@
     "double-jeopardy": {
       "glossary": true,
       "packs": [
-        "bill-of-rights"
+        "bill-of-rights",
+        "courts-and-the-law"
       ],
       "referenced_in": [
         {
           "lesson": "first-ten-amendments",
           "pack": "bill-of-rights"
+        },
+        {
+          "lesson": "civil-and-criminal",
+          "pack": "courts-and-the-law"
         }
       ],
       "taught_in": [
         {
           "lesson": "first-ten-amendments",
           "pack": "bill-of-rights"
+        },
+        {
+          "lesson": "civil-and-criminal",
+          "pack": "courts-and-the-law"
         }
       ]
     },
@@ -9344,6 +9480,7 @@
       "packs": [
         "bill-of-rights",
         "bill-of-rights-2",
+        "courts-and-the-law",
         "emergency-powers",
         "immigration",
         "ranked-choice-voting-book"
@@ -9360,6 +9497,10 @@
         {
           "lesson": "incorporation",
           "pack": "bill-of-rights"
+        },
+        {
+          "lesson": "civil-and-criminal",
+          "pack": "courts-and-the-law"
         },
         {
           "lesson": "the-constitution-of-emergency",
@@ -9386,6 +9527,10 @@
         {
           "lesson": "incorporation",
           "pack": "bill-of-rights"
+        },
+        {
+          "lesson": "civil-and-criminal",
+          "pack": "courts-and-the-law"
         },
         {
           "lesson": "the-constitution-of-emergency",
@@ -9588,12 +9733,17 @@
       "glossary": true,
       "packs": [
         "bill-of-rights",
+        "courts-and-the-law",
         "housing"
       ],
       "referenced_in": [
         {
           "lesson": "first-ten-amendments",
           "pack": "bill-of-rights"
+        },
+        {
+          "lesson": "how-courts-are-built",
+          "pack": "courts-and-the-law"
         },
         {
           "lesson": "how-it-works",
@@ -9604,6 +9754,10 @@
         {
           "lesson": "first-ten-amendments",
           "pack": "bill-of-rights"
+        },
+        {
+          "lesson": "how-courts-are-built",
+          "pack": "courts-and-the-law"
         },
         {
           "lesson": "how-it-works",
@@ -10043,6 +10197,7 @@
         "city-councils",
         "climate",
         "congress",
+        "courts-and-the-law",
         "electoral-college",
         "federalism-1",
         "federalism-2",
@@ -10085,6 +10240,10 @@
         {
           "lesson": "two-chambers",
           "pack": "congress"
+        },
+        {
+          "lesson": "how-courts-are-built",
+          "pack": "courts-and-the-law"
         },
         {
           "lesson": "the-strongest-cases",
@@ -10183,6 +10342,10 @@
         {
           "lesson": "two-chambers",
           "pack": "congress"
+        },
+        {
+          "lesson": "how-courts-are-built",
+          "pack": "courts-and-the-law"
         },
         {
           "lesson": "the-strongest-cases",
@@ -12456,12 +12619,17 @@
       "glossary": true,
       "packs": [
         "american-conservatism",
+        "courts-and-the-law",
         "supreme-court"
       ],
       "referenced_in": [
         {
           "lesson": "what-it-believes",
           "pack": "american-conservatism"
+        },
+        {
+          "lesson": "how-judges-decide",
+          "pack": "courts-and-the-law"
         },
         {
           "lesson": "judicial-review-and-its-critics",
@@ -12472,6 +12640,10 @@
         {
           "lesson": "what-it-believes",
           "pack": "american-conservatism"
+        },
+        {
+          "lesson": "how-judges-decide",
+          "pack": "courts-and-the-law"
         },
         {
           "lesson": "judicial-review-and-its-critics",
@@ -13075,6 +13247,7 @@
       "glossary": true,
       "packs": [
         "bill-of-rights",
+        "courts-and-the-law",
         "housing",
         "supreme-court"
       ],
@@ -13082,6 +13255,10 @@
         {
           "lesson": "incorporation",
           "pack": "bill-of-rights"
+        },
+        {
+          "lesson": "how-judges-decide",
+          "pack": "courts-and-the-law"
         },
         {
           "lesson": "the-policy-landscape",
@@ -13096,6 +13273,10 @@
         {
           "lesson": "incorporation",
           "pack": "bill-of-rights"
+        },
+        {
+          "lesson": "how-judges-decide",
+          "pack": "courts-and-the-law"
         },
         {
           "lesson": "the-policy-landscape",
@@ -14020,12 +14201,17 @@
       "glossary": true,
       "packs": [
         "bill-of-rights",
+        "courts-and-the-law",
         "federalism"
       ],
       "referenced_in": [
         {
           "lesson": "the-quiet-amendments",
           "pack": "bill-of-rights"
+        },
+        {
+          "lesson": "how-judges-decide",
+          "pack": "courts-and-the-law"
         },
         {
           "lesson": "federal-vs-state",
@@ -14036,6 +14222,10 @@
         {
           "lesson": "the-quiet-amendments",
           "pack": "bill-of-rights"
+        },
+        {
+          "lesson": "how-judges-decide",
+          "pack": "courts-and-the-law"
         },
         {
           "lesson": "federal-vs-state",
@@ -14607,6 +14797,7 @@
       "glossary": true,
       "packs": [
         "citizens-united",
+        "courts-and-the-law",
         "supreme-court",
         "the-administrative-state"
       ],
@@ -14614,6 +14805,10 @@
         {
           "lesson": "what-it-held",
           "pack": "citizens-united"
+        },
+        {
+          "lesson": "how-judges-decide",
+          "pack": "courts-and-the-law"
         },
         {
           "lesson": "how-the-court-works",
@@ -14628,6 +14823,10 @@
         {
           "lesson": "what-it-held",
           "pack": "citizens-united"
+        },
+        {
+          "lesson": "how-judges-decide",
+          "pack": "courts-and-the-law"
         },
         {
           "lesson": "how-the-court-works",
@@ -15076,6 +15275,7 @@
       "packs": [
         "constitution-basics",
         "constitution-basics-2",
+        "courts-and-the-law",
         "federalism"
       ],
       "referenced_in": [
@@ -15086,6 +15286,10 @@
         {
           "lesson": "preamble-and-articles",
           "pack": "constitution-basics"
+        },
+        {
+          "lesson": "how-courts-are-built",
+          "pack": "courts-and-the-law"
         },
         {
           "lesson": "federal-state-conflict-today",
@@ -15104,6 +15308,10 @@
         {
           "lesson": "preamble-and-articles",
           "pack": "constitution-basics"
+        },
+        {
+          "lesson": "how-courts-are-built",
+          "pack": "courts-and-the-law"
         },
         {
           "lesson": "federal-state-conflict-today",
@@ -15365,6 +15573,24 @@
         {
           "lesson": "correlation-causation-and-the-study-behind-the-headline",
           "pack": "reading-the-numbers"
+        }
+      ]
+    },
+    "tort": {
+      "glossary": true,
+      "packs": [
+        "courts-and-the-law"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "civil-and-criminal",
+          "pack": "courts-and-the-law"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "civil-and-criminal",
+          "pack": "courts-and-the-law"
         }
       ]
     },
@@ -17268,7 +17494,6 @@
       "strict-constructionism",
       "supply-chain",
       "theocracy",
-      "tort",
       "trade-deficit",
       "trumpism",
       "trustee-model",
