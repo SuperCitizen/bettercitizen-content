@@ -147,9 +147,9 @@ treated without its own lesson.
 | 8 | Congressional Leadership | Partial (`how-bills-become-law` 02) |
 | 9 | How a Bill Becomes a Law | `how-bills-become-law` |
 | 10 | Congressional Decisions | **Gap** |
-| 11–12 | Presidential Power, 1–2 | Partial (`three-branches`, `emergency-powers`) |
+| 11–12 | Presidential Power, 1–2 | `presidency`; `emergency-powers` |
 | 13 | Congressional Delegation | `the-administrative-state` (advanced only) |
-| 14 | How Presidents Govern | **Gap** |
+| 14 | How Presidents Govern | `presidency` 02–04 |
 | 15–17 | Bureaucracy: basics, types, control | `the-administrative-state` (advanced only); **gap at intro** |
 | 18 | Legal System Basics | `courts-and-the-law` 01 |
 | 19–22 | Court structure, Supreme Court procedure, judicial review, judicial decisions | `courts-and-the-law` 02–03; `supreme-court` |
@@ -163,7 +163,7 @@ treated without its own lesson.
 | 39 | Political Campaigns | Partial (the money-in-politics packs) |
 | 40–41 | Political parties; party systems | `political-parties` |
 | 42–43 | Interest groups; how they form | `lobbying` (partial on collective action) |
-| 44–45 | Media institutions; media regulation | `media-literacy`; `free-speech` 03 |
+| 44–45 | Media institutions; media regulation | `media-literacy`; `free-speech` 04 |
 | 46–47 | Market economy; government regulation | **Gap** |
 | 48 | Monetary and Fiscal Policy | Fiscal: `federal-budget`. Monetary: **gap** |
 | 49 | Social Policy | Partial (`healthcare`); Social Security and Medicare: **gap** |

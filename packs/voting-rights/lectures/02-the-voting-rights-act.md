@@ -135,39 +135,43 @@ The Court explicitly invited Congress to write a new formula, one "based on curr
 
 So since 2013, every voting change, everywhere in the country, takes effect immediately. And challengers carry the burden of suing afterward. It is the posture from before 1965, with better statutes.
 
-Test that. After Shelby County, a city with a long record of voting discrimination redraws its council districts. Plaintiffs believe the new map dilutes minority votes. What is their legal position? Think it through.
-
-[long pause]
-
-The map takes effect. The plaintiffs must sue under Section Two, and they bear the burden of proving it unlawful.
-
-The map is not frozen, whatever the city's record: with no formula, Section Five binds no one. And the plaintiffs are not left without a remedy: Shelby County did not strike down the Voting Rights Act, and Section Two survives in full. But it works the old way. The map governs elections while they litigate.
+Take a city with a long record of voting discrimination, which redraws its council districts. Whatever that record, the new map takes effect. Voters who think it unlawful have a remedy, because Shelby County did not touch Section Two. But it works the old way. They must sue, they must prove their case, and the map governs elections while they litigate.
 
 So 2013 did not change whether a remedy exists. It changed the burden, and the timing.
 
 ## What Section Two can still do
 
-With preclearance dormant, Section Two carries the whole load. And since 2013, the Supreme Court has marked out its edges, in two directions.
+With preclearance dormant, Section Two carries the whole load. And since 2021, three Supreme Court rulings have marked out what it can do.
 
 The first case narrowed it. Brnovich v. Democratic National Committee, in 2021, concerned vote denial: challenges to the rules for casting and counting ballots. Arizona discarded ballots cast in the wrong precinct, and it made it a crime for most third parties to collect mail ballots. The Court upheld both rules, six to three.
 
-The majority did not announce a complete test. It listed guideposts instead. Among them: the size of the burden, where the "usual burdens of voting" do not count. The size of the racial disparity. And the strength of state interests, such as preventing fraud.
+The majority did not announce a complete test. It listed guideposts instead. Among them: the size of the burden, the size of the racial disparity, and the strength of state interests, such as preventing fraud.
 
 The practical message: a bare statistical disparity, plus inconvenience, will rarely be enough.
 
 The second case went the other way, and it surprised nearly everyone. Allen v. Milligan, in 2023, concerned vote dilution: the drawing of district lines.
 
-Alabama is roughly a quarter Black. Its congressional map had seven districts, and one of them had a Black majority. Defending that map, Alabama asked the Court to remake this part of the law around a "race-neutral benchmark."
+Alabama is roughly a quarter Black. One of its seven congressional districts had a Black majority. Defending that map, the state asked the Court to remake this part of the law.
 
-The Court refused, five to four. The opinion was by Chief Justice Roberts, the author of Shelby County. It reaffirmed the framework of an earlier case, called Gingles, which had governed for 37 years. And it affirmed the order that Alabama draw a second district where Black voters could elect a candidate of their choice.
+The Court refused, five to four. The opinion was by Chief Justice Roberts, the author of Shelby County. It reaffirmed the framework of a 1986 case, called Gingles. And it affirmed the order that Alabama draw a second district where Black voters could elect a candidate of their choice.
 
-Districting claims under Section Two, the Court said, remain exactly as strong as they were. No stronger. [beat] But no weaker.
+The third case changed what those claims have to prove. Louisiana v. Callais, in April of 2026.
 
-Hold the two cases side by side, and the law after 2013 comes into focus.
+A federal judge had held that Louisiana's map likely violated Section Two, so the legislature drew a second majority-Black district. Other voters sued, and called the new map a racial gerrymander. The Court agreed with them, six to three.
 
-> Section Two today: strong on district lines, weaker on procedures, always after the fact.
+Justice Alito wrote the opinion. Section Two, he said, reaches a map only when the evidence supports "a strong inference" that the state intended to give minority voters less opportunity, because of their race. The Court kept the Gingles framework. But now the plaintiffs' proof has to separate race from party.
 
-Against discriminatory district lines, Section Two remains a serious weapon. Against discriminatory voting procedures, it is a much weaker one. And in every case, the remedy arrives only after the contested rule has already governed elections. Lawsuits take years. Elections happen on schedule.
+His reason was the Fifteenth Amendment. It bars only intentional discrimination, he wrote, so a law enforcing it cannot reach "mere disparate impact."
+
+Justice Kagan wrote for the three dissenters. Congress changed Section Two in 1982, she answered, to reach discriminatory results, whatever the intent. And the Court had upheld its power to do that. The new test, she wrote, leaves Section Two "all but a dead letter."
+
+[pause]
+
+Hold the three cases side by side, and the law after 2013 comes into focus.
+
+> Section Two today: still nationwide, with more to prove, and always after the fact.
+
+On voting procedures, plaintiffs have had more to prove since Brnovich. On district lines, since Callais. How much that leaves is what the two opinions in Callais dispute. And in every case, the remedy arrives only after the contested rule has already governed elections. Lawsuits take years. Elections happen on schedule.
 
 Now pull something back from earlier. I said preclearance flipped two things. Can you still name them?
 
@@ -179,23 +183,23 @@ Those two explain a puzzle. Compare an objection under Section Five in 1980 with
 
 The objection stopped the practice before any election was held under it. The lawsuit runs while the practice is in force. By the final judgment, officials may have been elected under rules later held unlawful, and no court can rerun those elections.
 
-The same outcome on paper, and a very different remedy in practice. That asymmetry is the core of the argument for restoration, and that argument is our last step.
+That asymmetry is the core of the argument for restoration, and that argument is our last step.
 
 ## Should the machine be rebuilt?
 
-Begin on ground nobody disputes. The Court struck a formula, and invited a new one. So the proposals to rebuild answer Shelby County on its own terms: if the fault was a stale formula, write a fresh one.
+The Court struck a formula, and invited a new one. So the proposals to rebuild answer Shelby County on its own terms: if the fault was a stale formula, write a fresh one.
 
-The chief proposal is the John R. Lewis Voting Rights Advancement Act. It would tie coverage to recent voting-rights violations, ones that have been decided in court, on a rolling basis. A jurisdiction would earn coverage by its current conduct, and age out of it with a clean record. The bill passed the House in 2021. It was blocked in the Senate, by the filibuster. It has been reintroduced since.
+The chief proposal is the John R. Lewis Voting Rights Advancement Act. It would tie coverage to recent voting-rights violations, ones that have been decided in court, on a rolling basis. A jurisdiction would earn coverage by its current conduct, and age out of it with a clean record. The bill passed the House in 2021. It was blocked in the Senate, by the filibuster. It returned in 2025, and by late December of 2026 it had not come to a vote.
 
-Two camps argue over it: restorationists, and skeptics. Restorationists want to protect review before the election. Skeptics want to protect a state's power to enforce its own laws without asking first. And the debate between them divides on three honest questions.
+Two camps argue over it: restorationists, and skeptics. Restorationists want to protect review before the election. Skeptics want to protect a state's power to enforce its own laws without asking first. And the debate between them divides on four honest questions.
 
 Question one. Is the rainstorm over?
 
-Restorationists argue that it is not. They point to the wave of state voting legislation after 2013. And they point to the asymmetry you just worked through.
+Restorationists argue that it is not. They point to the wave of state voting legislation after 2013. They point to the asymmetry you just worked through. And they point to Callais, which in their view leaves Section Two too weak to stand in for preclearance.
 
 > The restorationist case: a remedy that comes after the election comes too late.
 
-Skeptics argue that it largely is. They point to registration and turnout in the formerly covered states, where the gaps have largely closed. That is the Shelby County majority's own table. And they point to Milligan, as proof that Section Two still has teeth where it matters most.
+Skeptics argue that it largely is. They point to registration and turnout in the formerly covered states, where the gaps have largely closed. That is the Shelby County majority's own table. And they add that Section Two still forbids intentional discrimination, in every state.
 
 [pause]
 
@@ -212,6 +216,12 @@ Restorationists argue that the Fifteenth Amendment already answers this. It has 
 Question three belongs to neither camp. It is a design problem. Can a formula based on violations be both effective and stable?
 
 A formula triggered by violations proved in court is only as fast as litigation itself. And slow litigation is the very weakness that preclearance existed to fix. Make the trigger stricter, and it invites the same objection about staleness, on a delay.
+
+[pause]
+
+Question four is the newest. Could Congress bring the older Section Two back?
+
+The bill would write a results test into the law itself. Skeptics can quote the majority in Callais: Congress cannot "enforce a constitutional right by changing what the right is." Restorationists can quote the dissent: the power to enforce the amendment went "not to this Court but to Congress."
 
 One exercise before we gather up, and it is the one question I will not answer. Take the camp you find less convincing, restorationist or skeptic. State its case as well as its best advocate would.
 
@@ -237,19 +247,19 @@ Four. Shelby County struck the formula, and only the formula. Section Five is st
 
 [beat]
 
-Five. Section Two today: strong on district lines, after Milligan. Weaker on procedures, after Brnovich. And always after the fact.
+Five. Section Two still covers the whole country. But since Brnovich, and now Callais, plaintiffs have more to prove. And its remedy always comes after the fact.
 
 [pause]
 
 Here is what is settled, and what is not.
 
-The mechanics and the record are settled: the design of the Act, its measured effect, and what the three cases held.
+The mechanics and the record are settled: the design of the Act, its measured effect, and what the four cases held.
 
 What is not settled is everything that depends on how you read a 0.16 percent objection rate. Whether deterrence was doing invisible work in 2013. Whether a lawsuit under Section Two is an adequate substitute for review before the fact. And whether any new formula can satisfy both "current needs" and the demand for speed.
 
-On those questions, the umbrella and the principle of equal sovereignty simply collide.
+On those questions, the umbrella and the principle of equal sovereignty collide. Callais adds two more: how much Section Two can still do, and how far Congress may go to change that.
 
-And we have not yet touched the rules being fought over now, jurisdiction by jurisdiction: registration systems, the maintenance of the rolls, ID, proof of citizenship. In that fight, every position claims this history as its own. The next lecture gives each of them its turn: the ballot-access expander, the election-integrity conservative, and the state-administration pragmatist.
+And we have not yet touched the rules being fought over now, jurisdiction by jurisdiction: registration systems, the maintenance of the rolls, ID, proof of citizenship. In that fight, every position claims this history as its own. The next lecture gives each of them its turn.
 
 For now, go back to Selma, and to what was signed five months after the bridge. Not a declaration. A machine. [beat] Its parts are still on the books, with the ignition removed.
 

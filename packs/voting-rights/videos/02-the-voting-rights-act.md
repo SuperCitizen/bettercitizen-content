@@ -53,4 +53,4 @@ Justice Ginsburg, for the dissent, wrote that throwing out preclearance while it
 
 - The dissent: an umbrella in a rainstorm
 
-The lesson has the registration numbers both sides treated as common ground, what the Act's Section 2 can still do after two later cases, and the debate over rebuilding the formula.
+The lesson has the registration numbers both sides treated as common ground, what the Act's Section 2 can still do after three later cases, and the debate over rebuilding the formula.

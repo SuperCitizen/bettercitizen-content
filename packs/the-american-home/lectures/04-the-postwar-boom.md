@@ -141,7 +141,7 @@ But the Court drew a line. The covenants themselves, standing alone, broke no ri
 
 In other words, a judge could no longer evict the Shelleys. But nothing stopped a developer from writing the clause into a deed. In 1953, in a case called Barrows versus Jackson, the Court closed one more door: no suits for damages either.
 
-The second layer was federal practice. The FHA's own Underwriting Manual of 1938 held that "if a neighborhood is to retain stability, it is necessary that properties shall continue to be occupied by the same social and racial groups." And it recommended covenants.
+The second layer was federal practice. The FHA's own Underwriting Manual of 1938 held that "if a neighborhood is to retain stability, it is necessary that properties shall continue to be occupied by the same social and racial classes." And it recommended covenants.
 
 From February 15, 1950, the FHA would not insure homes with newly recorded covenants. The VA adopted similar rules.
 

@@ -15,7 +15,7 @@ The first lesson traces the franchise from property qualifications through the 1
 
 - 1. The long expansion
 
-The second takes apart the Voting Rights Act of 1965, and what remains of it after Shelby County, Brnovich and Milligan.
+The second takes apart the Voting Rights Act of 1965, and what remains of it after Shelby County, Brnovich, Milligan and Callais.
 
 - 2. The Voting Rights Act
 

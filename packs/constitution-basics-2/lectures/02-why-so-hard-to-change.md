@@ -107,7 +107,7 @@ One amendment shows how much can turn on a detail of procedure.
 
 In 1972, Congress proposed the Equal Rights Amendment. It would bar the denial of equal rights under the law on account of sex. And Congress gave the states seven years to ratify.
 
-By 1977, thirty-five states had done so. That was three short of the number required. Congress extended the deadline to 1982, and no further state acted before it passed. Five states, meanwhile, had voted to take back their earlier ratifications.
+By 1977, thirty-five states had done so. That was three short of the number required. Congress extended the deadline to 1982, and no further state acted before it passed. Four states, meanwhile, had voted to take back their earlier ratifications. A fifth, South Dakota, voted that its own would lapse when the first deadline passed, in 1979.
 
 [pause]
 

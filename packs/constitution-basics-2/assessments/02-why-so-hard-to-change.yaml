@@ -42,7 +42,7 @@ questions:
       - id: b
         text: "Congress extended the original deadline from 1979 to 1982"
       - id: c
-        text: "Five states voted to withdraw their earlier ratifications"
+        text: "Four states voted to withdraw their earlier ratifications"
       - id: d
         text: "The Archivist stated in 2024 that the amendment cannot be published"
     correct_choice_id: a

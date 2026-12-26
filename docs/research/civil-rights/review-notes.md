@@ -112,7 +112,7 @@ The pack was published on December 26, 2026, and every item below was checked ag
 
 ## Pages in the library that are now out of date
 
-Found while researching and reviewing this pack. None of them has been changed. The new lessons link to none of the pages listed as wrong. The caption of lesson 2's Timeline does name the *Voting Rights* pack, as the issue asks, and one lesson of that pack is on the list; so the caption also sends readers to the *Gerrymandering* pack, which has the ruling of 2026 right. The lessons link to six pages that are listed as incomplete: `glossary/equal-protection.yaml` (lessons 1 and 3), `glossary/jim-crow.yaml` (lesson 2), `persons/clarence-thomas.yaml` (lessons 1, 2 and 4), `persons/brett-kavanaugh.yaml` (lesson 3), and `glossary/affirmative-action.yaml` and `cases/louisiana-v-callais.yaml` (lesson 4).
+Found while researching and reviewing this pack, and fixed afterwards, on December 26, 2026; the list says what was wrong before. The new lessons link to none of the pages listed as wrong. The caption of lesson 2's Timeline does name the *Voting Rights* pack, as the issue asks, and one lesson of that pack is on the list; so the caption also sends readers to the *Gerrymandering* pack, which has the ruling of 2026 right. The lessons link to six pages that are listed as incomplete: `glossary/equal-protection.yaml` (lessons 1 and 3), `glossary/jim-crow.yaml` (lesson 2), `persons/clarence-thomas.yaml` (lessons 1, 2 and 4), `persons/brett-kavanaugh.yaml` (lesson 3), and `glossary/affirmative-action.yaml` and `cases/louisiana-v-callais.yaml` (lesson 4).
 
 **Wrong now**
 

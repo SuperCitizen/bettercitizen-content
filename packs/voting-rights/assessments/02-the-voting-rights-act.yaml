@@ -14,7 +14,7 @@ questions:
       - id: d
         text: "The entire Voting Rights Act, as superseded by the 2006 reauthorization."
     correct_choice_id: c
-    explanation: "The Court, 5–4, struck only the §4(b) coverage formula: a remedy that treats states unequally must be justified by current conditions, and Congress had reauthorized in 2006 without updating triggers built on data from 1964, 1968, and 1972. Section 5 survives as written and Section 2 is untouched — but with no formula, no jurisdiction is covered, so preclearance binds no one. The engineering detail is the whole case: the Court removed the ignition, not the engine, and invited Congress to build a new one."
+    explanation: "The Court, 5–4, struck only the §4(b) coverage formula: a remedy that treats states unequally must be justified by current conditions, and Congress had reauthorized in 2006 without updating triggers built on data from 1964, 1968, and 1972. Section 5 survives as written and the ruling did not touch Section 2 — but with no formula, no jurisdiction is covered, so preclearance binds no one. The engineering detail is the whole case: the Court removed the ignition, not the engine, and invited Congress to build a new one."
     concepts: [voting-rights-act, civil-rights]
 
   - id: q2
@@ -62,7 +62,7 @@ questions:
       - id: d
         text: "Remanded without deciding, ordering Congress to clarify Section 2's scope."
     correct_choice_id: b
-    explanation: "Milligan — written by Chief Justice Roberts, the author of Shelby County — declined Alabama's invitation to remake §2 doctrine, calling the simulation-benchmark theory flawed in its fundamentals, and reaffirmed the Gingles framework that had governed for 37 years. The result preserved vote-dilution claims exactly as they were, requiring a second district where Black Alabamians could elect candidates of their choice. Read with Brnovich, it maps post-2013 law: Section 2 remains strong against district lines, weaker against voting procedures."
+    explanation: "Milligan — written by Chief Justice Roberts, the author of Shelby County — declined Alabama's invitation to remake §2 doctrine, calling the simulation-benchmark theory flawed in its fundamentals, and reaffirmed the Gingles framework that had governed for 37 years. The result left vote-dilution claims where they had stood since 1986 and required a second district where Black Alabamians could elect candidates of their choice. That lasted almost three years. In Louisiana v. Callais (April 29, 2026), 6–3, the Court kept the Gingles framework but updated it: a districting claim now succeeds only when the evidence supports a strong inference of intentional discrimination, and plaintiffs' proof must separate race from party."
     concepts: [voting-rights-act, civil-rights]
 
   - id: q5

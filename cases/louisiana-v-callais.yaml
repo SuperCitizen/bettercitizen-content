@@ -4,7 +4,7 @@ short_name: Callais
 court: scotus
 argued: 2025-10-15
 decided: 2026-04-29
-citation: 608 U.S. ___ (2026)
+citation: 608 U.S. 85 (2026)
 docket: No. 24-109 (with No. 24-110, Robinson v. Callais)
 holding: 'Because the Voting Rights Act did not require Louisiana to create a second majority-Black congressional district, no compelling interest justified the state''s use of race in drawing its new map, SB8, and that map is an unconstitutional racial gerrymander. Compliance with Section 2 of the Act, properly construed, can justify race-based districting, but Section 2 imposes liability only when the evidence supports a strong inference that a state intentionally drew its districts to give minority voters less opportunity because of their race, and the Court updated the Thornburg v. Gingles framework to match.'
 laws: []
@@ -34,7 +34,7 @@ body_md: |
   The next day, April 30, 2026, Governor Jeff Landry suspended Louisiana's U.S. House primaries, set for May 16, to give the legislature time to enact a new map. The other contests on that ballot went ahead.
 sources:
   - type: court-opinion
-    citation: 'Louisiana v. Callais, 608 U.S. ___ (2026) (Nos. 24-109 and 24-110, reargued October 15, 2025, decided April 29, 2026).'
+    citation: 'Louisiana v. Callais, 608 U.S. 85 (2026) (Nos. 24-109 and 24-110, reargued October 15, 2025, decided April 29, 2026).'
     url: https://www.supremecourt.gov/opinions/25pdf/24-109_21o3.pdf
   - type: website
     citation: 'Supreme Court of the United States, docket No. 24-109: argued March 24, 2025; restored to the calendar for reargument June 27, 2025; reargued October 15, 2025; judgment April 29, 2026.'

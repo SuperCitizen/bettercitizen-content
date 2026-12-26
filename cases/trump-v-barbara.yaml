@@ -36,6 +36,10 @@ body_md: |
   ## What followed
 
   The decision left Executive Order 14160 without effect. Because the holding rests on the Constitution, a statute cannot change the rule; under Kavanaugh's reading alone, one could have.
+
+  On August 6, 2026 the President signed a second order, Executive Order 14418. It says that it covers children "who do not fall within the rule of birthright citizenship as announced by the Supreme Court." When neither parent is a citizen, agencies are not to recognize a child's citizenship if either parent belongs to a designated terrorist group, if either works for a foreign government or for certain international organizations, if either paid for access to birthright citizenship or used fraud to get it, or if the child is born in a territory where no federal statute grants citizenship.
+
+  Two federal judges have blocked it in part. On September 2, 2026 a judge in Maryland barred its use against the children covered by *Barbara*, those whose parents were here unlawfully or temporarily. On November 25 a judge in Washington, D.C. barred its use against children in the first three of those groups, except the children of accredited diplomats. Neither ruling covers the fourth group, children born in the territories. The government appealed the Washington ruling on December 1, and no appeals court had decided by late December 2026.
 sources:
   - type: court-opinion
     citation: 'Trump v. Barbara, No. 25-365, 609 U.S. 719 (2026), slip opinion, including the syllabus, the concurrence of Jackson, J., the opinion of Kavanaugh, J., concurring in the judgment and dissenting in part, and the dissents of Thomas, J. (joined by Gorsuch, J.), Alito, J., and Gorsuch, J.'
@@ -46,3 +50,12 @@ sources:
   - type: court-opinion
     citation: 'Trump v. CASA, Inc., 606 U.S. 831 (2025).'
     url: https://www.supremecourt.gov/opinions/24pdf/606us2r66_j426.pdf
+  - type: website
+    citation: 'Executive Order 14418, "Continuing To Protect the Meaning and Value of American Citizenship," August 6, 2026, 91 Fed. Reg. 51991 (August 11, 2026).'
+    url: https://www.govinfo.gov/content/pkg/FR-2026-08-11/pdf/2026-16403.pdf
+  - type: court-opinion
+    citation: 'CASA, Inc. v. Trump, No. 25-cv-201 (D. Md. September 2, 2026), order and preliminary injunction.'
+    url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.574698/gov.uscourts.mdd.574698.182.0.pdf
+  - type: court-opinion
+    citation: 'Nathan v. Trump, No. 26-cv-3377 (D.D.C. November 25, 2026), memorandum opinion.'
+    url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297026/gov.uscourts.dcd.297026.52.0_1.pdf

@@ -1,30 +1,33 @@
 slug: voting-rights-act-restoration
 name: Voting Rights Act restoration
 category: elections-and-voting
-summary: Federal proposals (notably the John Lewis Voting Rights Advancement Act) to restore preclearance and other VRA protections weakened by Shelby County v. Holder (2013).
+summary: "Federal proposals, chiefly the John R. Lewis Voting Rights Advancement Act, to restore protections that Supreme Court rulings have ended or narrowed: federal review of voting changes in advance (Shelby County v. Holder, 2013) and lawsuits under Section 2 of the Voting Rights Act (Louisiana v. Callais, 2026)."
 body_md: |-
-  The Voting Rights Act of 1965 used a coverage formula in §4(b) to require certain jurisdictions with a history of discrimination to "preclear" voting changes with the federal government before implementing them. In Shelby County v. Holder (2013), the Supreme Court struck down the coverage formula as outdated, effectively suspending §5 preclearance.
+  The Voting Rights Act of 1965 worked in two ways. Section 5 required places with a history of discrimination to "preclear" voting changes with the federal government before using them. Section 2, which applies nationwide, is enforced by lawsuits over rules that discriminate by race.
 
-  Restoration proposals include the John Lewis Voting Rights Advancement Act, which would create a new coverage formula based on recent voting-rights violations, and the Freedom to Vote Act, which sets federal standards on registration, mail voting, and redistricting.
+  The Supreme Court has cut back both. In [[case:shelby-county-v-holder|Shelby County v. Holder]] (2013) it struck down the formula that decided which places Section 5 covered, so that section now covers no one. In [[case:louisiana-v-callais|Louisiana v. Callais]] (April 29, 2026) it narrowed what a Section 2 lawsuit over district lines can win. Such a claim now succeeds only when the evidence supports "a strong inference" that the state drew its districts to give minority voters less opportunity because of their race. The majority said that this is as far as the Fifteenth Amendment, which bars intentional discrimination, lets Congress go. The three dissenters said that Congress amended Section 2 in 1982 to reach discriminatory results, and that the ruling leaves it "all but a dead letter."
 
-  The debate centers on whether federal preclearance is needed to deter voting discrimination or whether existing §2 case-by-case litigation is sufficient.
+  The main proposal is the John R. Lewis Voting Rights Advancement Act, which would write a new coverage formula and put a test for Section 2 claims into the law. A version passed the House in August 2021 and stalled in the Senate. The 2025 version was written before *Callais* and had not had a vote in either chamber by late December 2026. Its sponsor said in November 2026 that a new version would respond to the ruling. A second bill, the Freedom to Vote Act, first introduced in 2021, would set federal standards for registration, mail voting and redistricting.
+
+  The debate is about three questions: whether federal review in advance is needed, whether Section 2 lawsuits are enough without it, and how far the Constitution lets Congress go.
 spectrum:
-  left: Progressives strongly support restoring preclearance and federalizing election standards as essential civil-rights protections.
-  center: Civil-rights moderates favor restoring preclearance with a updated coverage formula tied to current violations.
-  right: Conservatives generally view current §2 enforcement as sufficient and oppose new federal preclearance regimes.
+  left: Progressives strongly support restoring preclearance and setting federal election standards as essential civil-rights protections, and say that Callais makes a new law urgent.
+  center: Civil-rights moderates favor restoring preclearance with an updated coverage formula tied to recent violations, written to meet the Court's objections.
+  right: Conservatives generally oppose a new preclearance system. They hold that elections belong to the states, that the Constitution does not allow districts to be drawn by race, and that intentional discrimination is still illegal everywhere.
 contested:
   perspectives:
     - label: Restoration advocates
-      summary: Since Shelby County, formerly covered jurisdictions have enacted voting-restriction laws at higher rates than non-covered. Preclearance is the only effective deterrent.
+      summary: Since Shelby County, places that were once covered have been free to change voting rules without review, and Callais has taken away most of what Section 2 could do about district lines. A lawsuit that ends after the election comes too late. Only review in advance, together with a restored results test, can deter discrimination.
       key_concerns:
         - Deterring discriminatory voting changes
         - Updating coverage to reflect recent violations
+        - Restoring a results test for district maps
         - Federal floor on voting access
     - label: Federalism / states-rights skeptics
-      summary: Elections are constitutionally a state matter. Federal preclearance was a temporary, emergency measure tied to 1960s Jim Crow conditions; current §2 litigation handles real violations.
+      summary: Elections are constitutionally a state matter. Preclearance was a temporary emergency measure tied to 1960s Jim Crow conditions, and the gaps in registration and turnout that justified it have largely closed. Section 2 still forbids intentional discrimination, while a results test pushes states to sort voters by race, which the Constitution forbids.
       key_concerns:
         - State sovereignty over elections
-        - Sufficiency of §2 case-by-case enforcement
+        - Ending the use of race in drawing districts
         - Avoiding indefinite federal supervision
 shared_issues:
   - voting-rights-act
