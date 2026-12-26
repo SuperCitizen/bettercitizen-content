@@ -1,0 +1,72 @@
+schema: bettercitizen.assessment/v1
+lesson: equal-protection
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: "In 1971 Congress passed an amendment to the food stamp law that cut off households whose members were not all related. In 1973 the Supreme Court struck it down, 7–2, on the easiest test. Justice William Brennan wrote for the Court (a \"classification\" is a line): \"The legislative history that does exist, however, indicates that that amendment was intended to prevent so-called 'hippies' and 'hippie communes' from participating in the food stamp program. … The challenged classification clearly cannot be sustained by reference to this congressional purpose. For if the constitutional conception of 'equal protection of the laws' means anything, it must at the very least mean that a bare congressional desire to harm a politically unpopular group cannot constitute a *legitimate* governmental interest.\" Going by this passage, what did the rule lack that even the easiest test asks for?"
+    choices:
+      - id: a
+        text: "An important goal, with a line that fits it closely enough"
+      - id: b
+        text: "A goal that the government is allowed to have at all"
+      - id: c
+        text: "Proof from the government that the rule would really work"
+      - id: d
+        text: "A reason that lawmakers had given when they passed the rule"
+    correct_choice_id: b
+    explanation: "The easiest test asks whether a sensible lawmaker could have thought that the line serves a goal the government is allowed to have. The Court's word for such a goal is \"legitimate,\" and it says that a bare wish to harm an unpopular group isn't one. Option (a) tempts because it asks for a goal too, but that is the middle test, and this line got the easiest. On the easiest test the government need not prove that its rule works (c), and a reason that nobody gave at the time can still save a rule (d): the truck rule passed on one. The passage leaves out the reason that the government gave in court, which was to stop fraud. The Court saw no sensible link between that goal and this line, though the two dissenting Justices did."
+    concepts: [equal-protection]
+
+  - id: q2
+    kind: multiple-choice
+    text: "Jan Hannah bought a house in Cleburne, Texas, in 1980, to be a home for thirteen people with intellectual disabilities. The city said that the home needed a special permit, and then refused to give one. It pointed to the neighbors' fears, the risk of floods and the number of people in the house, among other things. A nursing home or a fraternity house on the same spot would have needed no permit. Under the Equal Protection Clause, which test does the city's line get, and when does the city win?"
+    choices:
+      - id: a
+        text: "The middle: the city wins if it has an important goal, such as safety"
+      - id: b
+        text: "The middle: the city wins if its line closely fits an important goal"
+      - id: c
+        text: "The easiest: the city wins if it has a lawful goal, such as safety"
+      - id: d
+        text: "The easiest: the city wins if its line sensibly serves a lawful goal"
+    correct_choice_id: d
+    explanation: "Disability gets the easiest test, but easy isn't automatic: the line still has to serve the goal. In City of Cleburne v. Cleburne Living Center (1985), which decided only this one home's case, all nine Justices ruled against the city: fear alone didn't count, said the Court, and a nursing home on that spot would flood just as much. Few laws have failed this test, so it's easy to think that a lawful goal is enough (c). But with the trucks the Court could think of a sensible difference, and here it found none. A lower court had used the middle test (a and b), and three Justices wanted a harder look too, but the majority said no."
+    concepts: [equal-protection]
+
+  - id: q3
+    kind: multiple-choice
+    text: "Suppose a State passes two laws. One bars people over 80 from driving after dark, to prevent crashes. The other lets people over 65 take classes at State colleges for free, to fill empty seats. A driver of 84 sues over the first law and a student of 30 over the second, both under the Equal Protection Clause. How will a judge test the two laws?"
+    choices:
+      - id: a
+        text: "With a harder test for the first, because it takes more away"
+      - id: b
+        text: "With a harder test for the second, because its goal is weaker"
+      - id: c
+        text: "With the same test, because both laws have a lawful goal"
+      - id: d
+        text: "With the same test, because both laws draw their line by age"
+    correct_choice_id: d
+    explanation: "The line picks the test. Both laws draw theirs by age, so both get the easiest one, and a sensible reason will do. Option (c) has the right result for the wrong reason: every test asks for at least a lawful goal, but only after the line has picked which test it is. So a weaker goal (b) doesn't bring a harder test, and here a heavier loss (a) doesn't either, though losing the night roads can cost more than paying for a class. The Court gave age the easiest test because the law, it said, has not mistreated the old as it has some others, and old age comes to us all."
+    concepts: [equal-protection]
+
+  - id: q4
+    kind: multiple-choice
+    text: "After a divorce, a mother in Florida had custody of her child. She was white, and she married a Black man. State law told judges to do what was best for the child. In 1982 a judge gave custody to the father. The judge did not find the mother unfit, but said that other people's prejudice was sure to hurt the child. No lawmaker had drawn a line by race. Does the Equal Protection Clause apply to the judge's order?"
+    choices:
+      - id: a
+        text: "Yes, because a judge who gives an order is acting for the State"
+      - id: b
+        text: "Yes, because the clause bars anyone from acting on prejudice"
+      - id: c
+        text: "No, because the prejudice belonged to private people, not the State"
+      - id: d
+        text: "No, because the clause limits the people who make laws, not judges"
+    correct_choice_id: a
+    explanation: "The judge drew this line, and a judge acting as a judge is the State. In Palmore v. Sidoti (1984) all nine Justices accepted that prejudice might hurt the child and still ruled against the order: \"Private biases may be outside the reach of the law,\" wrote Chief Justice Warren Burger, \"but the law cannot, directly or indirectly, give them effect.\" The near miss is (b): the clause does apply, but not to everyone who acts on prejudice, because it takes a statute to bind private people. Option (c) would fit the Moose Lodge, where a private club acted on its own prejudice, but here a court acted on other people's. The clause limits every part of the State, judges as well as lawmakers (d)."
+    concepts: [equal-protection, civil-war-amendments]
+
+  - id: q5
+    kind: free-response
+    text: "In 1972 New Orleans banned food carts in the French Quarter, to protect the old district's look and its tourist trade. Vendors who had worked there for eight years or more could stay. Two qualified, and each had been there for 20 years or more. Nancy Dukes had been there for two years, and had to go. In New Orleans v. Dukes (1976) the city won, on the easiest test. Put the lesson's three questions to this rule. Then give the best argument for each side, starting with the side you like less. Which side do you find stronger, and why?"
+    socratic_seed: "Ask whether Justice Robert Jackson's warning, about rules that fall on only a few, fits a rule that spared two vendors and fell on the rest. Then press the side the learner chose: if it is the city, ask how anyone could tell this exception from a favor to two people, and who would undo it if judges won't; if it is Dukes, ask whether a city has to ban every cart or none, and why judges should settle that and not the council."
+    concepts: [equal-protection, judicial-review]

@@ -6,12 +6,12 @@
     "dangling_term_links": 0,
     "dangling_topic_tags": 253,
     "glossary_terms": 326,
-    "lessons": 209,
-    "orphan_glossary_terms": 101,
-    "packs": 56,
+    "lessons": 213,
+    "orphan_glossary_terms": 100,
+    "packs": 57,
     "packs_with_explicit_teaches": 1,
     "prerequisite_edges": 4,
-    "terms_referenced": 225
+    "terms_referenced": 226
   },
   "packs": {
     "america-in-the-world": {
@@ -1095,6 +1095,130 @@
         "municipal-government",
         "public-comment",
         "strong-mayor"
+      ]
+    },
+    "civil-rights": {
+      "assumes": [],
+      "lessons": [
+        {
+          "concepts": [
+            "civil-rights",
+            "civil-war-amendments",
+            "equal-protection",
+            "federalism",
+            "judicial-review"
+          ],
+          "effective": [
+            "civil-war-amendments",
+            "equal-protection"
+          ],
+          "links": [
+            "civil-war-amendments",
+            "equal-protection"
+          ],
+          "slug": "equal-protection",
+          "teaches": [],
+          "teaches_source": "links",
+          "title": "What does \"equal protection of the laws\" actually require?"
+        },
+        {
+          "concepts": [
+            "brown-v-board-of-education",
+            "civil-rights",
+            "commerce-clause",
+            "equal-protection",
+            "jim-crow"
+          ],
+          "effective": [
+            "brown-v-board-of-education",
+            "commerce-clause",
+            "jim-crow"
+          ],
+          "links": [
+            "brown-v-board-of-education",
+            "commerce-clause",
+            "jim-crow"
+          ],
+          "slug": "from-plessy-to-the-civil-rights-act",
+          "teaches": [],
+          "teaches_source": "links",
+          "title": "How did \"separate but equal\" fall, and what replaced it?"
+        },
+        {
+          "concepts": [
+            "amendment",
+            "civil-rights",
+            "equal-protection"
+          ],
+          "effective": [
+            "amendment",
+            "equal-protection"
+          ],
+          "links": [
+            "amendment",
+            "equal-protection"
+          ],
+          "slug": "sex-discrimination",
+          "teaches": [],
+          "teaches_source": "links",
+          "title": "When may the law treat men and women differently?"
+        },
+        {
+          "concepts": [
+            "affirmative-action",
+            "civil-rights",
+            "equal-protection",
+            "meritocracy"
+          ],
+          "effective": [
+            "affirmative-action",
+            "meritocracy"
+          ],
+          "links": [
+            "affirmative-action",
+            "meritocracy"
+          ],
+          "slug": "affirmative-action",
+          "teaches": [],
+          "teaches_source": "links",
+          "title": "When may the law count race?"
+        }
+      ],
+      "level": "intro",
+      "references": [
+        "affirmative-action",
+        "amendment",
+        "brown-v-board-of-education",
+        "civil-war-amendments",
+        "commerce-clause",
+        "equal-protection",
+        "jim-crow",
+        "meritocracy"
+      ],
+      "teaches": [
+        "affirmative-action",
+        "amendment",
+        "brown-v-board-of-education",
+        "civil-war-amendments",
+        "commerce-clause",
+        "equal-protection",
+        "jim-crow",
+        "meritocracy"
+      ],
+      "teaches_source": "links",
+      "title": "Civil Rights",
+      "topics": [
+        "affirmative-action",
+        "amendment",
+        "brown-v-board-of-education",
+        "civil-rights",
+        "civil-war-amendments",
+        "commerce-clause",
+        "equal-protection",
+        "federalism",
+        "jim-crow",
+        "judicial-review",
+        "meritocracy"
       ]
     },
     "climate": {
@@ -7591,14 +7715,37 @@
         }
       ]
     },
+    "affirmative-action": {
+      "glossary": true,
+      "packs": [
+        "civil-rights"
+      ],
+      "referenced_in": [
+        {
+          "lesson": "affirmative-action",
+          "pack": "civil-rights"
+        }
+      ],
+      "taught_in": [
+        {
+          "lesson": "affirmative-action",
+          "pack": "civil-rights"
+        }
+      ]
+    },
     "amendment": {
       "glossary": true,
       "packs": [
+        "civil-rights",
         "constitution-basics",
         "constitution-basics-1",
         "electoral-college"
       ],
       "referenced_in": [
+        {
+          "lesson": "sex-discrimination",
+          "pack": "civil-rights"
+        },
         {
           "lesson": "how-it-changes",
           "pack": "constitution-basics-1"
@@ -7613,6 +7760,10 @@
         }
       ],
       "taught_in": [
+        {
+          "lesson": "sex-discrimination",
+          "pack": "civil-rights"
+        },
         {
           "lesson": "how-it-changes",
           "pack": "constitution-basics-1"
@@ -8246,6 +8397,7 @@
       "glossary": true,
       "packs": [
         "america-in-the-world",
+        "civil-rights",
         "courts-and-the-law",
         "supreme-court"
       ],
@@ -8253,6 +8405,10 @@
         {
           "lesson": "civil-rights-and-the-sixties",
           "pack": "america-in-the-world"
+        },
+        {
+          "lesson": "from-plessy-to-the-civil-rights-act",
+          "pack": "civil-rights"
         },
         {
           "lesson": "how-judges-decide",
@@ -8267,6 +8423,10 @@
         {
           "lesson": "civil-rights-and-the-sixties",
           "pack": "america-in-the-world"
+        },
+        {
+          "lesson": "from-plessy-to-the-civil-rights-act",
+          "pack": "civil-rights"
         },
         {
           "lesson": "how-judges-decide",
@@ -8703,6 +8863,7 @@
       "packs": [
         "america-in-the-world",
         "bill-of-rights",
+        "civil-rights",
         "voting-rights"
       ],
       "referenced_in": [
@@ -8717,6 +8878,10 @@
         {
           "lesson": "incorporation",
           "pack": "bill-of-rights"
+        },
+        {
+          "lesson": "equal-protection",
+          "pack": "civil-rights"
         },
         {
           "lesson": "the-long-expansion",
@@ -8735,6 +8900,10 @@
         {
           "lesson": "incorporation",
           "pack": "bill-of-rights"
+        },
+        {
+          "lesson": "equal-protection",
+          "pack": "civil-rights"
         },
         {
           "lesson": "the-long-expansion",
@@ -8860,6 +9029,7 @@
       "glossary": true,
       "packs": [
         "america-in-the-world",
+        "civil-rights",
         "federalism",
         "federalism-2"
       ],
@@ -8867,6 +9037,10 @@
         {
           "lesson": "industrial-rise",
           "pack": "america-in-the-world"
+        },
+        {
+          "lesson": "from-plessy-to-the-civil-rights-act",
+          "pack": "civil-rights"
         },
         {
           "lesson": "who-decides",
@@ -8881,6 +9055,10 @@
         {
           "lesson": "industrial-rise",
           "pack": "america-in-the-world"
+        },
+        {
+          "lesson": "from-plessy-to-the-civil-rights-act",
+          "pack": "civil-rights"
         },
         {
           "lesson": "who-decides",
@@ -9882,6 +10060,7 @@
     "equal-protection": {
       "glossary": true,
       "packs": [
+        "civil-rights",
         "electoral-college",
         "gerrymandering",
         "ranked-choice-voting-book",
@@ -9889,6 +10068,14 @@
         "the-american-home"
       ],
       "referenced_in": [
+        {
+          "lesson": "equal-protection",
+          "pack": "civil-rights"
+        },
+        {
+          "lesson": "sex-discrimination",
+          "pack": "civil-rights"
+        },
         {
           "lesson": "how-its-played-out",
           "pack": "electoral-college"
@@ -9919,6 +10106,14 @@
         }
       ],
       "taught_in": [
+        {
+          "lesson": "equal-protection",
+          "pack": "civil-rights"
+        },
+        {
+          "lesson": "sex-discrimination",
+          "pack": "civil-rights"
+        },
         {
           "lesson": "how-its-played-out",
           "pack": "electoral-college"
@@ -11807,6 +12002,7 @@
       "packs": [
         "america-in-the-world",
         "bill-of-rights",
+        "civil-rights",
         "electoral-college",
         "federalism",
         "voting-rights"
@@ -11831,6 +12027,10 @@
         {
           "lesson": "incorporation",
           "pack": "bill-of-rights"
+        },
+        {
+          "lesson": "from-plessy-to-the-civil-rights-act",
+          "pack": "civil-rights"
         },
         {
           "lesson": "how-its-played-out",
@@ -11865,6 +12065,10 @@
         {
           "lesson": "incorporation",
           "pack": "bill-of-rights"
+        },
+        {
+          "lesson": "from-plessy-to-the-civil-rights-act",
+          "pack": "civil-rights"
         },
         {
           "lesson": "how-its-played-out",
@@ -12229,12 +12433,17 @@
       "glossary": true,
       "packs": [
         "american-progressivism",
+        "civil-rights",
         "communitarianism"
       ],
       "referenced_in": [
         {
           "lesson": "internal-disagreements",
           "pack": "american-progressivism"
+        },
+        {
+          "lesson": "affirmative-action",
+          "pack": "civil-rights"
         },
         {
           "lesson": "internal-disagreements",
@@ -12245,6 +12454,10 @@
         {
           "lesson": "internal-disagreements",
           "pack": "american-progressivism"
+        },
+        {
+          "lesson": "affirmative-action",
+          "pack": "civil-rights"
         },
         {
           "lesson": "internal-disagreements",
@@ -17503,7 +17716,6 @@
       "abolition",
       "ad-hominem",
       "afd",
-      "affirmative-action",
       "algorithmic-bias",
       "anti-zionism",
       "antisemitism",

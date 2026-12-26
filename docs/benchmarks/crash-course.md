@@ -151,10 +151,10 @@ treated without its own lesson.
 | 13 | Congressional Delegation | `the-administrative-state` (advanced only) |
 | 14 | How Presidents Govern | **Gap** |
 | 15–17 | Bureaucracy: basics, types, control | `the-administrative-state` (advanced only); **gap at intro** |
-| 18 | Legal System Basics | **Gap** |
-| 19–22 | Court structure, Supreme Court procedure, judicial review, judicial decisions | `supreme-court` (court structure partial) |
+| 18 | Legal System Basics | `courts-and-the-law` 01 |
+| 19–22 | Court structure, Supreme Court procedure, judicial review, judicial decisions | `courts-and-the-law` 02–03; `supreme-court` |
 | 23–28 | Civil liberties: religion, speech, press, search and seizure, due process | `free-speech`; the rest partial in `bill-of-rights` |
-| 29–32 | Equal protection, sex discrimination, discrimination, affirmative action | **Gap** (`voting-rights` covers voting only) |
+| 29–32 | Equal protection, sex discrimination, discrimination, affirmative action | `civil-rights` (voting is in `voting-rights`) |
 | 33–34 | Public opinion; shaping public opinion | `reading-the-numbers` 01; `media-literacy` |
 | 35 | Political Ideology | The ideology packs (traditions); **gap on where views come from** |
 | 36 | Election Basics | Partial (`primaries-and-caucuses`, `electoral-college`, `voting-systems-overview`) |
