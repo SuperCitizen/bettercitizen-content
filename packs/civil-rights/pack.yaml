@@ -1,0 +1,22 @@
+schema: bettercitizen.content/v1
+slug: civil-rights
+title: Civil Rights
+summary: When may the law treat people differently, and how good does the
+  reason have to be? What equal protection asks of governments, how separate
+  but equal gave way to the Civil Rights Act, when a line between men and women
+  can stand, and when the law may count race.
+author: SuperCitizen Editorial
+license: CC-BY-SA-4.0
+version: 1.0.0
+tags:
+  - civics-101
+level: intro
+official: true
+contested: true
+languages:
+  - en
+lessons:
+  - 01-equal-protection.mdx
+  - 02-from-plessy-to-the-civil-rights-act.mdx
+  - 03-sex-discrimination.mdx
+  - 04-affirmative-action.mdx

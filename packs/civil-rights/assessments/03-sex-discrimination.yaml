@@ -1,0 +1,72 @@
+schema: bettercitizen.assessment/v1
+lesson: sex-discrimination
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: "In West Virginia v. B.P.J. (2026) the Supreme Court let a State limit girls' school teams to students whose sex at birth was female. Suppose that another State passes a law that lets athletes like B.P.J. play on girls' teams. An athlete there sues, and says that the 2026 ruling forbids this law. Does it?"
+    choices:
+      - id: a
+        text: "Yes, because the Court said that girls' teams must go by sex at birth"
+      - id: b
+        text: "Yes, because all nine Justices rejected B.P.J.'s claim under Title IX"
+      - id: c
+        text: "No, because the Court said that each State may pick the rule it likes"
+      - id: d
+        text: "No, because the Court said what States may do and left this open"
+    correct_choice_id: d
+    explanation: "The ruling says that a State may limit girls' teams by sex at birth, not that it must (a). Whether schools may let athletes like B.P.J. play on girls' teams is another question, and the Court wrote that it was not deciding it. The near miss is (c), because \"may\" sounds like a free choice. But only half of that choice has been ruled on, so a case about this second law could still come out either way. The nine votes on Title IX (b) were on whether that law makes a State open the teams, not on whether it lets a State open them."
+    concepts: [equal-protection]
+
+  - id: q2
+    kind: multiple-choice
+    text: "Ida Phillips applied for an assembly job at Martin Marietta, a large private company, in 1966. It told her that it was taking no applications from women with small children. It did employ men with small children, and most of the people it hired for that job were women. May the company keep this rule?"
+    choices:
+      - id: a
+        text: "No, unless it proves that the rule is a true job requirement"
+      - id: b
+        text: "Yes, as long as most of those it hires for the job are women"
+      - id: c
+        text: "Yes, since the rule turns on having small children, not on sex"
+      - id: d
+        text: "No, since the Equal Protection Clause binds companies as well"
+    correct_choice_id: a
+    explanation: "The jobs law asks whether sex was one of the reasons, and here it was: a father of small children could have the job, and a mother could not. In Phillips v. Martin Marietta Corp. (1971) the Supreme Court said, with no dissent, that the law doesn't allow one hiring rule for women and another for men, and it sent the case back to see whether the company could prove a true job requirement. Hiring mostly women (b) sounds like a good defense, but the law protects each person, not the total. Small children (c) counted only against mothers, and the Equal Protection Clause (d) binds governments, not companies."
+    concepts: [civil-rights]
+
+  - id: q3
+    kind: multiple-choice
+    text: "In 1981, in Rostker v. Goldberg, the Supreme Court voted 6–3 to let Congress register only men for a possible draft. The list was for finding combat troops, the Court said, and women were barred from combat. In December 2015 the Pentagon decided to open every combat job to women. As of December 2026 only men are put on the list, and the Court has not ruled on it again. Which of lesson 1's three questions about any line does the 2015 change touch?"
+    choices:
+      - id: a
+        text: "Who drew the line, because the change came from the Pentagon"
+      - id: b
+        text: "What the line is, because women may now do the same jobs as men"
+      - id: c
+        text: "How good the reason is, because the combat bar was part of it"
+      - id: d
+        text: "None of them, because the Court has already let the line stand"
+    correct_choice_id: c
+    explanation: "The first two questions get the same answers as in 1981: Congress draws this line (a), and it runs between men and women (b). What has changed is a fact behind the reason, and so perhaps how closely the line fits. It is tempting to say that nothing changes while the 1981 ruling stands (d), but a ruling rests on its reasons, and a fact behind this one has changed. That doesn't tell you who would win a new case. One side can say that the line no longer fits, and the other that the Court gives Congress wide room on military matters."
+    concepts: [equal-protection]
+
+  - id: q4
+    kind: multiple-choice
+    text: "This example is invented. Last year 3 in 100 of the men who climbed in a State park had to be rescued, and 1 in 100 of the women. To save lives, the park now makes men, but not women, take a two-day course before they climb. A man sues. On the Court's reasoning in Whitener's case, who most likely wins, and why?"
+    choices:
+      - id: a
+        text: "The park, because men need rescue three times as often as women"
+      - id: b
+        text: "The man, because the rule falls mostly on men who need no rescue"
+      - id: c
+        text: "The man, because the law has to treat men and women the same way"
+      - id: d
+        text: "The park, because saving lives is as important as a goal can be"
+    correct_choice_id: b
+    explanation: "Saving lives is an important goal (d), but the middle test also asks whether the line fits it closely enough. To reach 3 men in 100, this rule puts the other 97 through the course too, much as Oklahoma turned away every young man to reach a few. Comparing men with women (a) tempts because the average is true. Justice Rehnquist, dissenting, did just that and found reason enough for so small a burden, but the Court asked how many of the men the reason fit. And the law doesn't always have to treat men and women the same way (c): some lines by sex do stand."
+    concepts: [equal-protection]
+
+  - id: q5
+    kind: free-response
+    text: "Think of a line between men and women that seems fair to you. It can come from the lesson or from your own life, as long as a law, a public school or a government program draws it. (If none seems fair to you, take the one that comes closest.) Put the middle test's two questions to it. Then give the best case against it, in words that its opponents would accept."
+    socratic_seed: "Ask what the learner would say to one person whom the line doesn't fit, and what they would say to the people whom it protects if a court struck it down tomorrow. Then, whichever way they lean, ask which fact would change their mind."
+    concepts: [equal-protection, civil-rights]

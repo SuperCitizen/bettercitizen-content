@@ -1,0 +1,72 @@
+schema: bettercitizen.assessment/v1
+lesson: from-plessy-to-the-civil-rights-act
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: "In 1964 two Justices wrote about Hooper's, neither of them for the Court. Justice Arthur Goldberg wrote that \"the Constitution guarantees to all Americans the right to be treated as equal members of the community with respect to public accommodations,\" meaning places open to the public. Justice Hugo Black wrote: \"We express no views as to the power of Congress … to prevent racial discrimination in the operation of privately owned businesses …. Our sole conclusion is that Section 1 of the Fourteenth Amendment, standing alone, does not prohibit privately owned restaurants from choosing their own customers.\" Which question do the two answer differently?"
+    choices:
+      - id: a
+        text: "Whether Congress may pass a law that opens restaurants to every race"
+      - id: b
+        text: "Whether it is fair for an owner to turn customers away over race"
+      - id: c
+        text: "Whether the Constitution already opens restaurants to every race"
+      - id: d
+        text: "Whether Hooper's belonged to a private owner or to the public"
+    correct_choice_id: c
+    explanation: "Justice Goldberg says that the Constitution already gives everyone an equal right to be served. Justice Hugo Black says that the part of it at stake, the Fourteenth Amendment, does not do so \"standing alone,\" with no other law. Option (a) comes close, because he brings up Congress, but only to say that he gives no view, and Justice Goldberg's sentence isn't about it. Both say what the Constitution requires, not what is fair (b). And nobody doubts that Hooper's had a private owner (d): a public accommodation is a place open to the public, whoever owns it."
+    concepts: [equal-protection, civil-rights]
+
+  - id: q2
+    kind: multiple-choice
+    text: "Ten Black boys and girls sat down at a store's lunch counter in Greenville, South Carolina, in 1960, and were convicted of trespass. A city law forbade serving Black and white customers at the same counter. The city argued that the store's manager would have turned them away even without that law. In 1963 all nine Justices agreed that the Fourteenth Amendment did not allow the convictions. Why did the Amendment settle this case, when it did not settle Hooper's?"
+    choices:
+      - id: a
+        text: "Because a city law had drawn the line by race"
+      - id: b
+        text: "Because the manager had turned them away over race"
+      - id: c
+        text: "Because the lunch counter was open to the public"
+      - id: d
+        text: "Because a government had arrested and convicted them"
+    correct_choice_id: a
+    explanation: "The Fourteenth Amendment binds governments, and in Peterson v. City of Greenville a government had drawn the line. It does not bind a store's manager (b), and his own reasons did not matter, the Court said, because the city's law had left him no choice. Option (d) is the near miss, because an arrest and a conviction are a government's acts too. But at Hooper's, which was also open to the public (c), a government had arrested and convicted students for crossing a line that an owner had drawn, and the Justices split over whether the Amendment reached that."
+    concepts: [equal-protection, jim-crow]
+
+  - id: q3
+    kind: multiple-choice
+    text: "Suppose that a museum puts up a sign about the House's final vote on the Civil Rights Act. It says that 136 of 171 Republicans voted yes, a larger share than the Democrats' 153 of 244. It also says that Democrats cast more of the yes votes, 153 of the 289. Every number is right, and a visitor from either party can say, \"We passed it.\" What does the sign leave out?"
+    choices:
+      - id: a
+        text: "That Democrats had more members in the House than Republicans"
+      - id: b
+        text: "That most members of one of the two parties voted against it"
+      - id: c
+        text: "That within each region the vote split along party lines"
+      - id: d
+        text: "That region divided the members more than their party did"
+    correct_choice_id: d
+    explanation: "The sign counts the whole country at once, and that hides the widest gap. In the eleven Southern States about nine in ten members voted no, and everywhere else about nine in ten voted yes. Option (a) is true, and it explains how either visitor can be right: a smaller share of a larger party can still be more votes. But the sign already shows that, with 171 Republicans voting and 244 Democrats. By the same arithmetic Democrats also cast more of the no votes, 91 of the 126, and 83 of those came from the South. More than half of each party voted yes (b), and inside each region most members of both parties voted the same way (c)."
+    concepts: [civil-rights]
+
+  - id: q4
+    kind: multiple-choice
+    text: "In the 1970s Alabama would not hire a prison guard who was under 120 pounds or under five feet two. The rule named neither sex, but about two in five American women fell short of it, and very few men did. Dianne Rawlinson, turned down for her weight, sued under the jobs law. She did not say that this rule was meant to keep women out. What happens to her claim against this rule, and why?"
+    choices:
+      - id: a
+        text: "It fails, because nobody chose the rule in order to keep women out"
+      - id: b
+        text: "It succeeds, unless the State shows that the job needs the rule"
+      - id: c
+        text: "It fails, because the rule is the same for women and for men"
+      - id: d
+        text: "It succeeds, because the rule shuts out more women than men"
+    correct_choice_id: b
+    explanation: "This is the second way to break the jobs law: a rule that shuts out more of one group, unless the employer shows that the job needs it. Option (a) tempts because it would be right under the Constitution, as Helen Feeney found, but under the jobs law good intent was not enough in the Duke Power case. Being the same for everyone (c) did not save Duke Power's rules either. And (d) stops too soon, because a gap starts the question and does not end it. Alabama said that guards need strength, but gave no evidence that height and weight measured it, so in Dothard v. Rawlinson (1977) it lost on this rule. A fair test of strength itself would satisfy the law, the Court added; and on a second rule, which kept women out of close-contact jobs in violent maximum-security prisons for men, the State won."
+    concepts: [civil-rights]
+
+  - id: q5
+    kind: free-response
+    text: "Pick one rule that an employer might use today to choose workers: a test, a degree or a physical standard. Suppose that it shuts out more of one group than another, and that nobody meant it to. Should the employer have to show that the job needs it? Make the best case, about your own rule, for the answer that you like less. Then say what evidence would change your mind, or why none could."
+    socratic_seed: "Ask whether people who give that answer would accept the case as their own. If the learner says that the employer shouldn't have to show it, ask what they would say if nobody had ever checked that the rule picks better workers; if they say that it should, ask what they would say if the rule did pick better workers and the gap stayed the same. Then change which group the rule shuts out, and ask whether the answer changes too."
+    concepts: [civil-rights]

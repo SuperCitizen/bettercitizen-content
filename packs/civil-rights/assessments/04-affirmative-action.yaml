@@ -1,0 +1,72 @@
+schema: bettercitizen.assessment/v1
+lesson: affirmative-action
+questions:
+  - id: q1
+    kind: multiple-choice
+    text: "In 2006 Michigan's voters banned \"preferential treatment\" by race at public colleges. In April 2014, in Schuette v. BAMN, the Supreme Court let the ban stand. Justice Stephen Breyer agreed with that result. He wrote, for himself and nine years before the 2023 ruling: \"The Constitution allows local, state, and national communities to adopt narrowly tailored race-conscious programs designed to bring about greater inclusion and diversity. But the Constitution foresees the ballot box, not the courts, as the normal instrument for resolving differences and debates about the merits of these programs.\" (Race-conscious programs count race. Narrowly tailored ones go no further than their goal needs.) Suppose that in 2015 another State's voters choose to keep such programs, and a rejected applicant sues. Going by Breyer's two sentences, what should the judges do?"
+    choices:
+      - id: a
+        text: "Strike them down, because he had let a ban on such programs stand"
+      - id: b
+        text: "Let them stand, because the Constitution prefers them to a ban"
+      - id: c
+        text: "Strike them down, because judges and not voters decide what is lawful"
+      - id: d
+        text: "Let them stand, because they are lawful and the voters chose them"
+    correct_choice_id: d
+    explanation: "Breyer keeps two questions apart: whether the Constitution allows such programs, and who decides whether to have them. He says that it does, and that voters, not courts, normally decide, so a vote to keep the programs stands, just as Michigan's vote to end them did. Option (a) tempts because he let the ban stand, but people may vote down something that the Constitution allows. His second sentence takes no side on the programs' \"merits\" (b), and though judges do decide what is lawful (c), his first sentence says that these programs are. In 2023 the majority struck down the use of race in college admissions, so his first sentence no longer describes the law there."
+    concepts: [affirmative-action, judicial-review]
+
+  - id: q2
+    kind: multiple-choice
+    text: "Suppose that after the 2023 ruling a State university takes the question about race off its form. Instead, it gives two points to every essay whose writer says that he or she is Black, Hispanic or American Indian. Maya's essay is about the chess club that she runs, and one line says that she is Black. Does the ruling let the university give her the two points?"
+    choices:
+      - id: a
+        text: "Yes, because a college may consider what an essay says about race"
+      - id: b
+        text: "No, because the points go to her race and not to anything she did"
+      - id: c
+        text: "Yes, as long as the university weighs the rest of her file as well"
+      - id: d
+        text: "No, because an essay may no longer mention the race of its writer"
+    correct_choice_id: b
+    explanation: "Running the club can earn Maya credit, but these two points go to every writer who names one of the three groups, so they reward race itself. The majority said two things about essays: a college may consider how race affected the writer's life, and it may not use essays to bring the old system back. Option (a) remembers the first and forgets the second. Weighing the whole file (c) was enough under the ruling of 2003, but Harvard did that too, and lost. And (d) goes too far: an essay may still mention race, and a writer who overcame discrimination may get credit, the majority said, for courage and determination."
+    concepts: [affirmative-action, equal-protection]
+
+  - id: q3
+    kind: multiple-choice
+    text: "Imagine two friends, Ray and Nora, talking about what followed the 2023 ruling. Ray says that the mix of students at Harvard can't have changed much, because the number of Black college students across the country has grown. Nora says that fewer Black students must be going to college now, because the Black share of Harvard's first-year class fell, by Harvard's own count, from 18 percent in 2023 to 9.3 percent in 2026. Which number would show whether each claim is true?"
+    choices:
+      - id: a
+        text: "For each, the number already given, because both numbers are correct"
+      - id: b
+        text: "For both, the national number, because Harvard's students are in it"
+      - id: c
+        text: "For each, the other's number, because it covers the right students"
+      - id: d
+        text: "For both, Harvard's number, because other colleges go the same way"
+    correct_choice_id: c
+    explanation: "Ray's claim is about Harvard, but his number counts students in the whole country. Nora's claim is about the whole country, but her number is one college's share. Swap the two numbers and both claims fall: Harvard's Black share dropped by almost half, and the national number went up. Harvard's students are in the national count (b), but they are far too few to show up in it, and (d) takes one college for the whole country. Both numbers are correct (a), but a correct number can still be about the wrong students."
+    concepts: [affirmative-action]
+
+  - id: q4
+    kind: multiple-choice
+    text: "Suppose that in 1979, a year after the Davis ruling, two State colleges count race as a plus. Each compares every file with all the others. The first says that students learn more beside people whose lives were not like their own. The second says that the whole country held Black Americans back for generations, and that a college should help to put that right. Going by Justice Powell's opinion, which college has a good enough reason?"
+    choices:
+      - id: a
+        text: "Only the first, because its reason is about what its students learn"
+      - id: b
+        text: "Only the second, because its reason is about righting an old wrong"
+      - id: c
+        text: "Both of them, because each one compares every file with all the others"
+      - id: d
+        text: "Neither of them, because the sixteen places at Davis were struck down"
+    correct_choice_id: a
+    explanation: "The first college's reason is the one that Powell accepted, a varied student body, though he was speaking only for himself. The second wants to make up for discrimination by society at large, and he turned that reason down: such an idea of harm, he wrote in the Davis case, Regents v. Bakke (1978), \"may be ageless in its reach into the past.\" Option (b) is the near miss, because four other Justices did accept the second college's reason. Comparing every file (c) was his condition for the reason that he accepted, and it doesn't save the other one. The sixteen places fell (d), but in 1978 race could still count."
+    concepts: [affirmative-action, equal-protection]
+
+  - id: q5
+    kind: free-response
+    text: "Wisconsin gave grants to help students stay in private and technical colleges there. A student had to need the money, and also be Black, American Indian or Hispanic, or have come to the United States after 1975 with roots in Laos, Vietnam or Cambodia. These groups dropped out more often than others, the State said. In June 2026, in Rabiebna v. Higher Educational Aids Board, its highest court struck the program down. All seven justices agreed that the State had not shown a strong enough reason to choose this way. Three of them criticized the 2023 ruling, but wrote that they had to follow it. Redraw the program with the same money, but with race and family origin out of it. What is gained, and what is lost? Then take the view that convinces you least (Repair, Colorblind, Diversity or \"Class, not race\"), and make its best case about these grants."
+    socratic_seed: "If the learner wants race left out, ask what they would tell a student whose family the law once held back, now that the same money is spread over more people; if they want it kept in, ask what they would tell a student just as poor whose family came from a country that wasn't on the list. Then ask whether their view would change if fewer students from the old list stayed in college under the new program, or if just as many did."
+    concepts: [affirmative-action, equal-protection, meritocracy]
